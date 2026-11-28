@@ -46,6 +46,7 @@ export interface ScoreAxes {
 }
 
 export interface ScoreRun {
+  method?: "llm" | "heuristic" | "unavailable";
   score: number;
   axes: ScoreAxes;
 }

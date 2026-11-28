@@ -1,0 +1,112 @@
+{
+  "asOf": "2026-11-28",
+  "scope": "Metadata from GitHub API; documentation reviewed separately on default branches. No external project installed or benchmarked; not a guarantee that every reviewed document matches the recorded head.",
+  "repositories": [
+    {
+      "repo": "KKKKhazix/AIHOT",
+      "url": "https://github.com/KKKKhazix/AIHOT",
+      "defaultBranch": "main",
+      "head": "646f402dca9dd3462c8d60af45412cceeae1fcda",
+      "pushedAt": "2026-11-28T10:50:27Z",
+      "archived": false,
+      "license": "MIT",
+      "description": "一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。"
+    },
+    {
+      "repo": "sansan0/TrendRadar",
+      "url": "https://github.com/sansan0/TrendRadar",
+      "defaultBranch": "master",
+      "head": "d56f408caecd979283d879dbe809267c10e503d1",
+      "pushedAt": "2026-11-26T12:51:50Z",
+      "archived": false,
+      "license": "GPL-3.0",
+      "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。"
+    },
+    {
+      "repo": "dgtlmoon/changedetection.io",
+      "url": "https://github.com/dgtlmoon/changedetection.io",
+      "defaultBranch": "master",
+      "head": "c55647b33de5c7c2c1b698d1c90554413de8b732",
+      "pushedAt": "2026-11-27T09:40:57Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!"
+    },
+    {
+      "repo": "CLIMADA-project/climada_python",
+      "url": "https://github.com/CLIMADA-project/climada_python",
+      "defaultBranch": "main",
+      "head": "cc0b21516a156384f718e328c59b60138dc1775c",
+      "pushedAt": "2026-11-27T15:08:35Z",
+      "archived": false,
+      "license": "GPL-3.0",
+      "description": "CLIMADA is a free and open-source software framework for climate risk assessment and adaptation option appraisal."
+    },
+    {
+      "repo": "miniflux/v2",
+      "url": "https://github.com/miniflux/v2",
+      "defaultBranch": "main",
+      "head": "329307189a02fcdf33f33bead0a406a857f425a7",
+      "pushedAt": "2026-11-28T05:16:35Z",
+      "archived": false,
+      "license": "Apache-2.0",
+      "description": "Minimalist and opinionated feed reader"
+    },
+    {
+      "repo": "DIYgod/RSSHub",
+      "url": "https://github.com/DIYgod/RSSHub",
+      "defaultBranch": "master",
+      "head": "f9b4010db22ffde514374e87cacad66363673146",
+      "pushedAt": "2026-11-28T11:15:27Z",
+      "archived": false,
+      "license": "AGPL-3.0",
+      "description": "🧡 Everything is RSSible"
+    },
+    {
+      "repo": "lfnovo/open-notebook",
+      "url": "https://github.com/lfnovo/open-notebook",
+      "defaultBranch": "main",
+      "head": "0c1e7abbd77411057d8feef02fc4588ec9a556d6",
+      "pushedAt": "2026-11-18T12:36:53Z",
+      "archived": false,
+      "license": "MIT",
+      "description": "An Open Source implementation of Notebook LM with more flexibility and features"
+    },
+    {
+      "repo": "shreyapatro/ESG-Sentinel-Agentic-ESG-Intelligence-Sentiment-Analysis",
+      "url": "https://github.com/shreyapatro/ESG-Sentinel-Agentic-ESG-Intelligence-Sentiment-Analysis",
+      "defaultBranch": "main",
+      "head": "999be398c84162b231f07516dae537fec892ec88",
+      "pushedAt": "2026-07-31T08:53:16Z",
+      "archived": false,
+      "license": null,
+      "description": "An agentic RAG system that tracks ESG (Environmental, Social, Governance) health for Indian-listed companies by ingesting annual reports, news, and regulatory filings — then answers natural language queries with grounded, cited evidence."
+    }
+  ],
+  "localAudit": {
+    "internalRecords": 2852,
+    "feedEligible": 693,
+    "displayedStories": 574,
+    "eligibleCurated": 28,
+    "explicitProgressMatters": 2,
+    "serializedEligibleItemsBytes": 1308092,
+    "measurementNote": "Local snapshot inspected during this review; JSON bytes are neither compressed HTTP nor browser performance. Existing uncommitted changes are included."
+  },
+  "primaryReferences": [
+    "KKKKhazix/AIHOT",
+    "sansan0/TrendRadar",
+    "dgtlmoon/changedetection.io",
+    "CLIMADA-project/climada_python"
+  ],
+  "evidence": [
+    "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/docs/selection.md",
+    "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/docs/story-digest-evaluation.md",
+    "https://raw.githubusercontent.com/KKKKhazix/AIHOT/main/packages/backend/src/sources/config-keys.ts",
+    "https://raw.githubusercontent.com/sansan0/TrendRadar/master/README-EN.md",
+    "https://raw.githubusercontent.com/sansan0/TrendRadar/master/config/search_queries.txt",
+    "https://raw.githubusercontent.com/dgtlmoon/changedetection.io/master/README.md",
+    "https://raw.githubusercontent.com/CLIMADA-project/climada_python/main/climada/engine/impact_calc.py",
+    "https://miniflux.app/features.html",
+    "https://raw.githubusercontent.com/lfnovo/open-notebook/main/docs/3-USER-GUIDE/citations.md"
+  ]
+}

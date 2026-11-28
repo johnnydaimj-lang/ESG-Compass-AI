@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "checkedOn": "2026-11-28",
+  "scope": "Public source pages read for historical evaluation candidates only. Paraphrases and stage hints are assistant drafts, not professional gold or current legal advice. No public ingestion. Missing page publication dates remain empty.",
+  "matters": [
+    {
+      "id": "eu-batteries-2022-2023",
+      "aliases": ["2023/1542", "batter(?:y|ies) regulation", "电池法规", "电池条例"],
+      "documents": [
+        {"id":"batteries-deal","title":"Council and Parliament strike provisional deal to create a sustainable life cycle for batteries","titleZh":"欧盟电池规则达成临时政治协议","url":"https://www.consilium.europa.eu/en/press/press-releases/2022/12/09/council-and-parliament-strike-provisional-deal-to-create-a-sustainable-life-cycle-for-batteries/","publishedAt":"2022-12-09","summaryZh":"欧盟理事会与欧洲议会就电池全生命周期规则达成临时政治协议。官方正文明确仍待两机构正式通过，不能将协议当作法规已经生效。","locator":"正文开头说明临时协议仍待正式通过；页面保留原发布日期及后续补充协议文本的修改说明。","sourceName":"欧盟理事会","region":"欧盟"},
+        {"id":"batteries-adoption","title":"Council adopts new regulation on batteries and waste batteries","titleZh":"欧盟理事会正式通过电池与废电池法规","url":"https://www.consilium.europa.eu/en/press/press-releases/2023/07/10/council-adopts-new-regulation-on-batteries-and-waste-batteries/","publishedAt":"2023-07-10","summaryZh":"欧盟理事会宣布通过电池与废电池法规，规则覆盖电池生命周期、废弃回收和生产者责任。通过、刊登、生效及分阶段适用仍须分别判断。","locator":"页面日期与正文首段的通过动作；后文Next steps说明签署、刊登及生效步骤。","sourceName":"欧盟理事会","region":"欧盟"}
+      ]
+    },
+    {
+      "id": "issb-inaugural-2022-2023",
+      "aliases": ["IFRS S[12]", "ISSB", "国际可持续准则"],
+      "documents": [
+        {"id":"issb-proposals","title":"ISSB delivers proposals that create comprehensive global baseline of sustainability disclosures","titleZh":"ISSB就首批可持续披露准则草案征求意见","url":"https://www.ifrs.org/news-and-events/news/2022/03/issb-delivers-proposals-that-create-comprehensive-global-baseline-of-sustainability-disclosures/","publishedAt":"2022-03-31","summaryZh":"ISSB就一般可持续信息与气候相关披露的首批准则草案开展公众咨询。草案征求意见属于准则制定阶段，不等同已发布准则或各司法辖区已强制采用。","locator":"正文首段及咨询期说明；具体日期另由IFRS Foundation 2022年报的年度回顾核对。","dateEvidence":"https://www.ifrs.org/content/dam/ifrs/about-us/funding/2022/ifrs-foundation-annual-report-2022.pdf","sourceName":"IFRS Foundation","region":"全球"},
+        {"id":"issb-issuance","title":"ISSB issues inaugural global sustainability disclosure standards","titleZh":"ISSB发布IFRS S1与IFRS S2","url":"https://www.ifrs.org/news-and-events/news/2023/06/issb-issues-ifrs-s1-ifrs-s2.html/","publishedAt":"2023-06-26","summaryZh":"ISSB正式发布IFRS S1与IFRS S2，分别涵盖一般可持续相关财务信息及气候披露。国际准则发布与各辖区采纳是不同事实，不能据此推断所有企业已经承担相同法定义务。","locator":"正文首段、About the Standards与Adoption of the ISSB Standards；日期由同机构2023年6月26日发布材料交叉核对。","dateEvidence":"https://www.ifrs.org/news-and-events/news/2023/06/integrated-reporting-concepts-embedded-in-issb-standards/","sourceName":"IFRS Foundation","region":"全球"}
+      ]
+    },
+    {
+      "id": "eudr-delay-amendment-2024",
+      "aliases": ["EUDR", "2023/1115", "EU deforestation", "欧盟.{0,20}毁林"],
+      "documents": [
+        {"id":"eudr-delay-deal","title":"EU deforestation law: Council and Parliament agree on its targeted amendment","titleZh":"欧盟毁林法延期修订达成临时协议","url":"https://www.consilium.europa.eu/en/press/press-releases/2024/12/03/eu-deforestation-law-council-and-parliament-agree-on-its-targeted-amendment/","publishedAt":"2024-12-03","summaryZh":"欧盟理事会与议会就毁林法规适用日期延期修订达成临时协议，当时仍待确认及正式通过。该历史材料不能用于推定2026年的最新适用时间。","locator":"正文首段及Next steps，区分临时协议与后续正式立法步骤。","sourceName":"欧盟理事会","region":"欧盟"},
+        {"id":"eudr-delay-adoption","title":"EU deforestation law: Council formally adopts its one-year postponement","titleZh":"欧盟理事会正式通过毁林法适用延期修订","url":"https://www.consilium.europa.eu/en/press/press-releases/2024/12/18/eu-deforestation-law-council-formally-adopts-its-one-year-postponement/","publishedAt":"2024-12-18","summaryZh":"欧盟理事会正式通过毁林法规适用日期延期修订，公告说明随后须签署并刊登。样本只描述2024年当时的立法步骤，不代表当前全部规则状态。","locator":"正文首段及Next steps，并与页面Background中12月3日协议节点对照。","sourceName":"欧盟理事会","region":"欧盟"}
+      ]
+    },
+    {
+      "id": "sec-climate-rule-2024",
+      "aliases": ["33-11275", "33-11280", "S7-10-22", "climate.related disclosure rules", "气候披露规则"],
+      "documents": [
+        {"id":"sec-final-rule","title":"The Enhancement and Standardization of Climate-Related Disclosures for Investors","titleZh":"SEC发布气候相关披露最终规则","url":"https://www.sec.gov/rule-release/33-11275","publishedAt":"2024-03-06","summaryZh":"SEC发布编号33-11275的气候相关披露最终规则。规则页面中的原定生效日需要结合后续暂停命令核对，不能仅依该日期推断规则已按计划执行。","locator":"Details中的Final、Release Number与SEC Issue Date；原定Effective Date不作为已发生执行事实。","sourceName":"美国证券交易委员会","region":"美国"},
+        {"id":"sec-stay","title":"In the Matter of the Enhancement and Standardization of Climate-Related Disclosures for Investors — Order Issuing Stay","titleZh":"SEC就气候相关披露最终规则发出暂停命令","url":"https://www.sec.gov/files/rules/other/2024/33-11280.pdf","publishedAt":"2024-04-04","summaryZh":"SEC在编号33-11280的命令中暂停此前气候披露最终规则，等待相关司法审查。暂停是独立的程序进展，不能写成规则已经撤销或把2024年状态当成当前结论。","locator":"PDF第1页标题、日期及S7-10-22案号；后续页命令的暂停决定及范围。","sourceName":"美国证券交易委员会","region":"美国"}
+      ]
+    }
+  ],
+  "controls": [
+    {"id":"weekly-281","group":"weekly-esgtoday-281","title":"ESG Today: Week in Review","titleZh":"ESG今日：一周回顾","url":"https://www.esgtoday.com/esg-today-week-in-review-281/","publishedAt":"2026-11-01","summaryZh":"该页面按栏目汇总过去一周多篇ESG报道并链接原文，整体不是单一新事件。可用于发现线索，但不能把整篇回顾作为独立事件刷新时间线。","locator":"页面标题、署名日期、开头的周度汇总说明及多个栏目链接。","category":"roundup","sourceName":"ESG Today"},
+    {"id":"weekly-276","group":"weekly-esgtoday-276","title":"ESG Today: Week in Review","titleZh":"ESG今日：一周回顾","url":"https://www.esgtoday.com/esg-today-week-in-review-276/","publishedAt":"2026-09-27","summaryZh":"该页面以周回顾形式集合多个不同事项的报道。需回到被链接文章分别核查事实、日期与重复情况，不能把本汇总直接当成新的企业或监管事件。","locator":"页面标题、署名日期和多个不同主题的周度报道链接。","category":"roundup","sourceName":"ESG Today"},
+    {"id":"ifrs-monthly","group":"issb-inaugural-2022-2023","title":"June 2023 monthly news summary","titleZh":"IFRS基金会2023年6月新闻月度汇总","url":"https://www.ifrs.org/news-and-events/news/2023/06/june-2023-monthly-news-summary/","publishedAt":"","summaryZh":"该页面汇总IFRS基金会一个月内的多项新闻与活动，包含首批ISSB准则发布的链接。应追溯各独立事项原文，不能把月度汇总再作为准则新增进展。","locator":"正文开头的月度总结说明，以及ISSB准则发布和活动等多个小节。","category":"roundup","sourceName":"IFRS Foundation"},
+    {"id":"gri-academy","group":"gri-service-pages","title":"Online training for sustainability professionals","titleZh":"GRI可持续发展专业培训目录","url":"https://www.globalreporting.org/reporting-support/education/gri-academy/","publishedAt":"","summaryZh":"页面介绍GRI培训课程、专业认证与学习路径，是教育服务目录，不是新发布的ESG事件。课程涉及人权或披露议题本身不足以赋予事件资格。","locator":"主标题及认证课程、学习路径与考试说明。","category":"training","sourceName":"Global Reporting Initiative"},
+    {"id":"ifrs-jobs","group":"issb-inaugural-2022-2023","title":"Our current openings at IFRS Foundation","titleZh":"IFRS基金会招聘职位列表","url":"https://job-boards.eu.greenhouse.io/ifrsfoundation","publishedAt":"","summaryZh":"页面提供基金会职位与招聘入口，其中包含可持续准则相关岗位。机构权威或招聘主题与ESG有关，不等于存在值得进入事件时间线的新事实。","locator":"招聘页主标题、Join our team及岗位列表；不记录具体岗位数以避免动态列表失真。","category":"recruitment","sourceName":"IFRS Foundation招聘平台"},
+    {"id":"ifrs-calendar","group":"issb-inaugural-2022-2023","title":"Meeting and events calendar","titleZh":"IFRS会议与活动日历","url":"https://www.ifrs.org/news-and-events/calendar/","publishedAt":"","summaryZh":"页面按年份、月份和会议类型检索活动日程，是导航与日历入口。会议安排不能替代已经发生的准则变化或实质成果。","locator":"按年、月、类型筛选会议的操作说明。","category":"calendar","sourceName":"IFRS Foundation"},
+    {"id":"gri-jobs","group":"gri-service-pages","title":"Work at GRI","titleZh":"GRI招聘与职业机会入口","url":"https://www.globalreporting.org/about-gri/work-at-gri/","publishedAt":"","summaryZh":"该页面介绍加入GRI及职位机会，属于招聘入口。不能因为机构从事可持续报告标准工作，就把招聘导航作为ESG重要事件收录。","locator":"Work at GRI页面主标题及职位/申请入口。","category":"recruitment","sourceName":"Global Reporting Initiative"},
+    {"id":"ifrs-products","group":"issb-inaugural-2022-2023","title":"IFRS Sustainability products and services","titleZh":"IFRS可持续发展教育产品与服务目录","url":"https://www.ifrs.org/products-and-services/sustainability-products-and-services/","publishedAt":"","summaryZh":"页面介绍可持续发展教育、资质与服务产品，是常设服务入口。仅出现准则名称或培训信息，不足以判定有新的监管或企业行动。","locator":"教育产品和服务介绍区，区别于正式准则发布公告。","category":"training","sourceName":"IFRS Foundation"}
+  ]
+}

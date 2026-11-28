@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
     "/api/v1/public/climate-risk": ["./data/climate/heat-snapshot.json"],
   },
   outputFileTracingExcludes: {
+    "/**": ["./data/evaluation/**/*", "./scripts/evaluation/**/*", "./.local-tools/**/*"],
     "/api/v1/public/climate-risk": ["./data/climate/evidence/**/*"],
   },
   async headers() {

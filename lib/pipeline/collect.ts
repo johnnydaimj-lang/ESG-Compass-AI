@@ -7,6 +7,8 @@ import type { RawMaterial, SourceTier } from "@/lib/contracts/pipeline";
 import type { ContentItem } from "@/lib/contracts/content";
 import { CONTENT_WINDOW_START } from "./config";
 import { cleanSummaryText, compactText, stableHash } from "./text";
+import type { SourceScope } from "./source-scope";
+import { fetchEuQuery } from "./eu-request";
 
 export interface SourceFallbackConfig extends Partial<Omit<SourceConfig, "fallbacks">> {
   name: string;
@@ -28,12 +30,14 @@ export interface SourceConfig {
   fallbackOnEmpty?: boolean;
   fallbacks?: SourceFallbackConfig[];
   keywords?: string[];
+  scope?: SourceScope;
   recencyDays?: number;
   limit?: number;
   timeoutMs?: number;
   renderWaitMs?: number;
   linkPatterns?: string[];
   followArticleMetadata?: boolean;
+  articleDateSelector?: string;
   maxArticleFetches?: number;
   useDefaultUserAgent?: boolean;
   preferBodyDate?: boolean;
@@ -47,6 +51,8 @@ export interface SourceConfig {
 }
 
 export function sourceTierFor(source: SourceConfig): SourceTier {
+  // 搜索聚合不是发布机构，也不因 RSS 传输格式自动升级为高可信来源。
+  try { if (new URL(source.rssUrl || source.url).hostname === "news.google.com") return "T2"; } catch { /* retain legacy type rules */ }
   const type = source.type.toLowerCase();
   if (["mofcom", "eu-presscorner", "worldbank", "api"].includes(type)) return "T1";
   if (["sec-investreport"].includes(type)) return "T1";
@@ -92,6 +98,7 @@ function firstParagraph(value: string, max = 500): string {
 
 export async function collectRssSource(source: SourceConfig): Promise<RawMaterial[]> {
   const feedUrl = source.rssUrl || source.url;
+  const isGoogleNews = new URL(feedUrl).hostname === "news.google.com";
   const parser = new Parser({ timeout: 20_000 });
   let feed;
   try {
@@ -115,10 +122,12 @@ export async function collectRssSource(source: SourceConfig): Promise<RawMateria
   }
   const tier = sourceTierFor(source);
 
-  return (feed.items || []).map((item) => {
+  const feedItems = isGoogleNews ? (feed.items || []).slice(0, Math.max(1, Math.min(source.limit ?? 20, 50))) : feed.items || [];
+  return feedItems.map((item) => {
     const title = compactText(item.title);
     const summary = firstParagraph(item.content || item["content:encoded"] || item.contentSnippet || item.summary || "");
-    const publishedAt = toPublishedTimestamp(compactText(item.isoDate || item.pubDate));
+    const rawDate = compactText(item.isoDate || item.pubDate);
+    const publishedAt = source.scope && !rawDate ? "" : toPublishedTimestamp(rawDate);
     const articleUrl = compactText(item.link);
     const id = `src-${stableHash(`${source.id}:${articleUrl || title}:${publishedAt}`)}`;
     const content: ContentItem = {
@@ -483,7 +492,13 @@ async function enrichArticleMetadata(items: RawMaterial[], source: SourceConfig)
         }
         continue;
       }
-      const metadata = extractArticleMetadata(await res.text(), Date.now(), Boolean(source.preferBodyDate));
+      const html = await res.text();
+      const metadata = extractArticleMetadata(html, Date.now(), Boolean(source.preferBodyDate));
+      if (!metadata.publishedAt && source.articleDateSelector) {
+        const $ = load(html);
+        const date = extractDate($(source.articleDateSelector).first().text());
+        if (date) metadata.publishedAt = `${date}T00:00:00.000Z`;
+      }
       if (process.env.DEBUG_SOURCE === source.id) {
         process.stderr.write(`[article:${source.id}] ${metadata.publishedAt || "no-date"} ${item.articleUrl}\n`);
       }
@@ -908,23 +923,29 @@ interface EuPressResource {
   docutype?: { code?: string };
 }
 
-export async function collectEuPressCornerSource(source: SourceConfig): Promise<RawMaterial[]> {
+export async function collectEuPressCornerSource(source: SourceConfig, onWarning?: (warning: string) => void): Promise<RawMaterial[]> {
   const base = new URL(source.url);
   const queries = source.keywords?.length
     ? source.keywords.slice(0, 6)
     : ["climate", "sustainability", "biodiversity", "environment", "green finance", "human rights"];
   const resources: EuPressResource[] = [];
+  const failures: string[] = [];
   for (const query of queries) {
     const url = new URL(base);
     url.searchParams.set("language", "en");
     url.searchParams.set("text", query);
-    const res = await fetch(url, {
-      headers: { Accept: "application/json" },
-      signal: AbortSignal.timeout(source.timeoutMs ?? 30_000),
-    });
-    if (!res.ok) throw new Error(`EU Press Corner HTTP ${res.status}`);
-    const payload = await res.json() as { docuLanguageListResources?: EuPressResource[] };
-    resources.push(...(payload.docuLanguageListResources || []));
+    try {
+      resources.push(...await fetchEuQuery(url, source.timeoutMs) as EuPressResource[]);
+    } catch (error) {
+      failures.push(`${query}: ${error instanceof Error ? error.message : String(error)}`);
+    }
+  }
+
+  if (failures.length === queries.length) throw new Error(failures.join("; "));
+  if (failures.length) {
+    const warning = `部分查询失败，保留成功结果：${failures.join("; ")}`;
+    if (onWarning) onWarning(warning);
+    else process.stderr.write(`[eu-presscorner] ${warning}\n`);
   }
 
   const uniqueResources = [...new Map(resources.map((resource) => [resource.refCode, resource])).values()];

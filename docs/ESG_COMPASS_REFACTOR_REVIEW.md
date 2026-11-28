@@ -1,5 +1,7 @@
 # Competitive Research Snapshot
 
+最新复核：2026-11-28，见文末“2026-11-28 GitHub 方案复核”。保留以下 2026-11-19 研究作为历史基线；旧统计不是当前统计。
+
 ## 1. Scope
 
 **Company/product:** ESG Compass AI | **Category:** ESG专业信息筛选与事件解释 | **Decision supported:** 在保持轻量定位的前提下，选择值得复用的项目经验与渐进重构顺序 | **Competitors analyzed:** AIHOT、Miniflux、TrendRadar、RSSHub（均为参考对象，不等同直接商业竞品）
@@ -129,3 +131,109 @@
 2. 管理层比较矩阵：集中比较收益、复杂度和迁移成本。
 3. 未来两季度产品风险与机会：明确先后顺序和不做事项。
 4. 验证假设的问题：用目标用户阅读任务检查界面和启示是否有用。
+
+## 2026-11-28 GitHub 方案复核
+
+### 1. Scope
+
+**Company/product:** ESG Compass AI | **Category:** ESG 重要事件发现、核验与理解 | **Decision supported:** 在保持快讯简单的前提下选择可复用机制和下一批优化 | **Competitors analyzed:** AIHOT、TrendRadar、changedetection.io、CLIMADA；均为能力参考，不等于同定位竞品。
+
+**Inference｜中高：** 继续使用现有 Next.js 和发布快照架构。优先补齐编辑判断与证据质量，分组件借鉴，不整体迁移。产品应帮助读者说明“发生什么变化、为何重要、自己的企业应核对什么”。
+
+**Fact｜高：** GitHub 官方 API 已核查八个候选的默认分支、head、许可证标识和归档状态，记录于 [本次快照](../data/research/github-reference-review-2026-11-28.json)。四个主要参考均未归档。head 是元数据采样值；文档按默认分支读取，不保证每段与记录的 head 同一提交。未安装外部项目，项目声称不等于生产效果实测。
+
+**Fact｜高：** 本地当前快照 2,852 条内部记录，693 条过公开资格，折叠为 574 个故事，公开合格精选 28 条；显式进展事项 2 个。693 条完整记录 JSON 序列化为 1,308,092 字节，仅用于发现列表数据可裁剪空间，不是 HTTP 传输大小或加载性能测量。以上统计含当前工作区已有未提交修改，不表示线上状态。
+
+### 2. Competitor Snapshots
+
+#### Competitor: AIHOT
+
+- **Positioning — Fact｜高：** 数字生命卡兹克的行业热点站框架，代码声明 MIT；Compass 的 THIRD_PARTY_NOTICES 已记录对其流水线和双评分等模式的参考。不是一个尚未利用过的全新底座。[仓库](https://github.com/KKKKhazix/AIHOT)、[许可证](https://github.com/KKKKhazix/AIHOT/blob/main/LICENSE)。
+- **Relevant capability — Fact｜高：** SelectBench 以人工标注的行业材料做校准；足分后仍判断具体信息增量；代表报道考虑来源身份与材料完整度；综述提示词可在同输入上并排比较。[精选与校准](https://github.com/KKKKhazix/AIHOT/blob/main/docs/selection.md)、[综述评测](https://github.com/KKKKhazix/AIHOT/blob/main/docs/story-digest-evaluation.md)。
+- **Likely strength — Inference｜中高：** 最值得借鉴的是“人工样本—错误诊断—改提示词—留出样本复测”的编辑闭环，能回答 Compass 门槛是否真正有效，而不只检查代码是否严格执行 75 分。
+- **Likely weakness — Inference｜中高：** AI 行业的源等级阈值、宽泛全部动态和事件合并偏好不能直接搬来。其文档允许某些未评分资料出现在全部动态；Compass 应继续待评不公开，法规阶段也不能因主题接近而自动合并。
+- **Key source URL:** [精选与校准](https://github.com/KKKKhazix/AIHOT/blob/main/docs/selection.md)。本轮另查了 [配置校验代码](https://github.com/KKKKhazix/AIHOT/blob/main/packages/backend/src/sources/config-keys.ts)，可借鉴“不认识的配置直接报错”，避免无效配置静默回落通用抓取。
+
+#### Competitor: TrendRadar
+
+- **Positioning — Fact｜高：** 支持热榜、RSS 与定时网页搜索的资讯监测项目，仓库声明 GPL-3.0。[仓库](https://github.com/sansan0/TrendRadar)、[许可证](https://github.com/sansan0/TrendRadar/blob/master/LICENSE)。
+- **Relevant capability — Fact｜高：** 搜索任务可指定主题、站点、时间窗、排除词和数量限制，同一主题多条查询合并去重；README 描述搜索相关性、站点权威度和跨日去重漏斗。[搜索配置](https://github.com/sansan0/TrendRadar/blob/master/config/search_queries.txt)、[官方说明](https://github.com/sansan0/TrendRadar/blob/master/README-EN.md)。
+- **Likely strength — Inference｜中高：** 适合补齐 Compass“监管执法、极端天气经营损失、人权供应链、企业适应行动”等问题导向发现任务。当前七个 Google 通道只覆盖四家国际专业机构和三个中国监管机构，不能据此认为全球企业事件已覆盖。
+- **Likely weakness — Fact｜高：** README 明示搜索结果绕过常规关键词及 AI 筛选，另有 AI 筛选失败回退关键词的设计。**Inference｜高：** 不适合直接套入 Compass 的公开发布路径；搜索相关性和网站权威分也不能证明事件重要性或原文身份。
+- **Key source URL:** [官方 README](https://github.com/sansan0/TrendRadar/blob/master/README-EN.md)。只借鉴查询任务及预算管理思路，正式内容仍走 Compass 范围、日期、聚类、评分与摘要门槛；不因改搜索提供商而直接发布。
+
+#### Competitor: changedetection.io
+
+- **Positioning — Fact｜高：** 网页变化监测工具，仓库声明 Apache-2.0。[仓库](https://github.com/dgtlmoon/changedetection.io)。
+- **Relevant capability — Fact｜高：** CSS/XPath/JSONPath 等定位过滤，差异历史，PDF 文本、大小或校验和变化监测，以及 Webhook 通知。[官方说明](https://github.com/dgtlmoon/changedetection.io/blob/master/README.md)。
+- **Likely strength — Inference｜中高：** 可小范围验证“发布机构原文先行”：监测法规正文、FAQ 和实施指引，留下旧版与新版差异证据，再寻找解读；比只等媒体更新更贴合产品既定方向。
+- **Likely weakness — Inference｜高：** 技术差异不等于政策进展。导航、Cookie、排版、附件重打包、FAQ 更正都可能触发变化；需标注原文版本和变化性质，不能把抓取日当法律生效日。
+- **Key source URL:** [官方 README](https://github.com/dgtlmoon/changedetection.io/blob/master/README.md)。建议先拿 5–10 个已核验官方页面做后台候选试验，不把变化提醒直接塞入首页。
+
+#### Competitor: CLIMADA
+
+- **Positioning — Fact｜高：** ETH Zurich 等贡献者维护的气候风险与适应选项评估框架，仓库声明 GPL-3.0。[仓库](https://github.com/CLIMADA-project/climada_python)。
+- **Relevant capability — Fact｜高：** 支持概率影响、避免损失、不确定性和影响函数校准；计算代码显式接收危险事件、暴露资产及影响函数，并检查匹配关系。[说明](https://github.com/CLIMADA-project/climada_python/blob/main/README.md)、[ImpactCalc 代码](https://github.com/CLIMADA-project/climada_python/blob/main/climada/engine/impact_calc.py)。
+- **Likely strength — Inference｜中高：** 可作为气候实验室下一阶段的物理风险计算参考，使界面中的参数连接到可说明的危险—暴露—脆弱性链条；将一次可复算离线输出做成轻量交互，优于先堆完整 GIS 操作台。
+- **Likely weakness — Inference｜高：** 仍需要适合地区、灾种和资产类型的数据、影响函数及校准。它不是完整气候世界模型，不能自动提供所有 IPCC/NGFS/IEA 情景，也不直接解决碳价风险、财务报表计量或披露结论。
+- **Key source URL:** [ImpactCalc](https://github.com/CLIMADA-project/climada_python/blob/main/climada/engine/impact_calc.py)。先选一个灾种与一个有证据的示例，验证数据条件、许可和可复算性后决定是否依赖；本轮未接入或计算损失结果。
+
+### 3. Quick Comparison
+
+以下“适用”均为面向 Compass 的设计判断，不是效果排名。
+
+| 维度 | Compass 当前 | AIHOT | TrendRadar | changedetection.io | CLIMADA |
+| --- | --- | --- | --- | --- | --- |
+| 用户任务 | 看重要 ESG 变化并理解影响 | 行业热点阅读 | 个人主题与舆情监测 | 知道具体页面改了什么 | 评估灾害与资产影响 |
+| 最值得借鉴 | 保留轻量首页与证据分层 | 精选校准、信息增量评测 | 有界主题搜索 | 原文版本差异 | 科学计算与敏感性 |
+| 不宜照搬 | 不因量大放松门槛 | AI 专属评分及宽松例外 | 搜索绕过发布筛选、热榜导向 | 自动把网页变化当政策进展 | 完整复杂建模界面 |
+| 建议方式 | 渐进优化 | 方法和评测流程 | 查询任务设计 | 后台小范围辅助 | 离线独立验证 |
+| 证据层次 | 代码与本地快照 | 官方文档及配置代码 | 官方文档及配置 | 官方功能说明 | 文档及核心计算代码 |
+
+**补充筛选：**
+
+- **Fact｜高：** [Miniflux](https://miniflux.app/features.html)强调阅读、响应式和精简界面，并处理正文提取与跟踪参数。**Inference｜中高：** 借鉴阅读层级，保留快讯原布局；不移入个人未读收件箱。
+- **Fact｜高：** [RSSHub](https://github.com/DIYgod/RSSHub)可作为订阅适配能力参考，当前上游声明 AGPL-3.0；旧分支或 fork 的 MIT 标识不能代替当前上游许可。**Inference｜中：** 只有具体原始信源确实缺适配时再核查对应路由，不无差别接入大量订阅。
+- **Fact｜高：** [Open Notebook 引用说明](https://github.com/lfnovo/open-notebook/blob/main/docs/3-USER-GUIDE/citations.md)明确引用指向整条材料，不能据此取得页码、段落定位或保证支持结论。**Inference｜高：** 后台研究可参考，公开事件详情应争取“具体事实—证据片段/位置—文档版本”的关联；不为引用功能引入公众聊天入口。
+- **Fact｜中：** [ESG Sentinel](https://github.com/shreyapatro/ESG-Sentinel-Agentic-ESG-Intelligence-Sentiment-Analysis)自述把年报、新闻、情绪模型与公司评分结合；GitHub API 未返回明确许可证标识。**Inference｜高：** 领域标签相似，不代表比 Compass 成熟。新闻语气不等于 ESG 表现，披露与报道语气不同也不足以证明漂绿；暂不作为重构底座。未验证其自述模型效果。
+
+声明许可用于筛选依赖候选，不构成对某种复制、部署或组合方式已合规的判断。本轮未复制第三方实现。
+
+### 4. So What?
+
+**三个策略含义：**
+
+1. **Inference｜高：** 先校准编辑价值，再扩量。两次同模型评分有助于观察波动，却不是两个独立证据来源，也不能证明分数与专业读者判断一致。沿用 75/45 等硬门槛，先增加 ESG 人工样本及留出集，不凭对标项目改分数。
+2. **Inference｜中高：** 用“事件身份与实际变化”组织内容，比更多卡片或更多渠道更有价值。后台建议区分转载、实质进展、解读、历史回顾；只有核实的新事实才能产生进展。首页仅在需要时保留小型“新增进展”提示，正文及不同观点留在详情。
+3. **Inference｜中高：** 创新应发生在理解和证据层：具体影响链、有限条件下的企业自查、可复算的气候示例；不扩成企业评级、预警平台或综合研究工作台。
+
+**两个竞争风险：**
+
+- **Inference｜中高：** 普通 AI 聚合与摘要能力容易被替代。若只增加来源和自动摘要，专业价值很难体现；应形成可检验的编辑判断与行业知识，而非增加功能总量。
+- **Inference｜高：** “有链接、有分数”容易形成可靠性错觉。检索页、转载来源、当事方声明与正式执法决定必须保留不同证据地位；多家转载也不代表多份独立核实。
+
+**两个产品机会：**
+
+- **Inference｜中高：** 把官方原文变化接到既有“原文—进展—解读”路径上。先监测已核验的重点文档，后台呈现差异和候选，审核后再进入详情时间线；不新建首页模块。
+- **Inference｜中高：** 对少量精选事件提供“事实变化—影响机制—适用条件—企业自查”短说明，并把有数据基础的气候风险案例链接到现有实验室。没有适用证据时不生成通用行动要求。
+
+**三个待验证假设：**
+
+- **Assumption｜待验证：** 读者在三分钟内能从较少事件中识别更重要的变化。用相同材料的新旧卡片任务验证，衡量理解正确性与完成时间，不只看点击率。
+- **Assumption｜待验证：** 主题搜索比四家机构词更能补齐企业案例。拿一份独立列出的已知重要事件清单检查漏收，并人工检查新增合格事件的比例，不能用采集数量证明覆盖率。
+- **Assumption｜待验证：** 经核验的企业自查提示能产生迁移价值。让使用者说出为何与自身业务有关及下一步需核对何种资料，而不是只问“是否喜欢”。
+
+**本地代码核查与边界：**
+
+- **Fact｜高：** `structureMaterial` 在自动候选事实中用 `sourceName` 填主体，动作按关键词提取；这不足以识别真正采取行动的企业。显式进展使用人工成员与核验文档，不能把这一自动候选限制夸大成全部公开时间线错误。优先把事件参与方、文档发布者与报道媒体分开。
+- **Fact｜高：** `clusterMaterials` 仍以原文词面余弦和默认 14 天窗口归组。**Inference｜中高：** 中英同事、跨期政策进展和相似他企事件需要独立评测；不能据此宣称已有误并率或直接接入向量库。
+- **Fact｜高：** `collapseByStory` 在相同精选状态下优先最早发布稿，首页仍向客户端传全部合格记录。**Inference｜中：** 应分别解决“最新实质进展可见”与列表载荷问题；原始事件日和最近进展日不能混用，也不靠估算 JSON 大小宣称提速。
+- **Fact｜高：** 评分提示词有五轴规则，但 LLM 结果仅保存单个整数及空轴值。**Inference｜中高：** 可在后台先增加简短的评分证据/降分原因和模型版本记录，供人工复核；不要把模型生成理由当作其实际内部推理，更不必在首页展开五轴雷达图。
+- 本轮只有研究文档和元数据记录更新，没有修改产品功能、评分门槛、信源配置、PRD 承诺或线上部署。采纳某批后再同步 PRD、技术方案和验收。
+
+### 后续四项可执行工作
+
+1. **评分与聚类评测行动卡：** 选取约 100 条真实材料，覆盖重要监管、经营损失、实质行动、解读、转载、宣传及会议行程；开发样本与留出样本分开，另设中英文/不同阶段的关系样本。先报告错误类型，再决定模型或提示词变更。
+2. **证据与进展比较矩阵：** 用现有两个已核验事项，验证原文版本差异、解读互链和实质进展识别，限定 5–10 个页面；预算和误报量可观察后再扩。
+3. **产品机会原型：** 快讯仅小幅优化，详情试做一组有依据的影响链与自查问题，按三分钟阅读任务评估；再决定分页与数据裁剪，不增首页大区块。
+4. **气候实验室验证问题单：** 用 CLIMADA 一个灾种确认数据、资产暴露、影响函数和复算结果；区分情景假设、模拟损失、历史实际损失及会计判断，验证后决定接入深度。

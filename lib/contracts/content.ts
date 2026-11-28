@@ -76,9 +76,17 @@ export interface StructuredFact {
   action: string;
   object: string;
   occurredAt: string | null;
+  extractionStatus?: "unverified" | "source_supported";
+  sourceAttribution?: string;
+  materialId?: string;
+  evidenceLocator?: string;
+  evidenceSourceUrl?: string;
+  evidenceQuote?: string;
+  evidenceReviewer?: string;
 }
 
 export interface PipelineMetadata {
+  scoreStatus?: "scored" | "unavailable";
   score: number;
   scoreThreshold: number;
   scorePass: boolean;

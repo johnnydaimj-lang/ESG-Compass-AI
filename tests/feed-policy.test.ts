@@ -47,6 +47,11 @@ test("低分内容即使多源聚类也不进入公开列表", () => {
   assert.equal(isFeedEligible(multiA), false);
   assert.equal(isFeedEligible(multiB), false);
   assert.equal(isFeedEligible(item("threshold", 30, "Source A")), true);
+  assert.equal(isFeedEligible(item("overflow", 101, "Source A")), false);
+  assert.equal(isFeedEligible(item("fraction", 75.5, "Source A")), false);
+  const unavailable = item("pending", 90, "Source A");
+  unavailable.pipeline!.scoreStatus = "unavailable";
+  assert.equal(isFeedEligible(unavailable), false);
   assert.equal(isFeedEligible({ ...single, pipeline: undefined }), false);
 });
 

@@ -1,4 +1,9 @@
 node_modules/
+.local-tools/
+# Keep blind samples, draft labels and held-out reviews out of the public repository.
+data/evaluation/*
+!data/evaluation/discovery-task-drafts.json
+!data/evaluation/supplemental-sources-2026-11-28.json
 npm-cache/
 .npm-cache/
 .next/

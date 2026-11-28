@@ -528,30 +528,27 @@
     },
     {
       "id": "pwc-esg",
-      "name": "普华永道（PwC）ESG 洞察",
-      "url": "https://weixin.sogou.com/weixin?type=2&query=%E6%99%AE%E5%8D%8E%E6%B0%B8%E9%81%93",
-      "type": "wechat-search",
+      "name": "普华永道（PwC）ESG 洞察（Google News 检索）",
+      "url": "https://news.google.com/rss/search?q=%22PwC%22+%28ESG+OR+sustainability+OR+%22climate+risk%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "type": "rss",
       "contentType": "观点",
       "region": "全球",
       "language": "en",
       "enabled": true,
-      "requiresEnv": "SOGOU_COOKIE",
-      "fallbackOnEmpty": true,
-      "fallbacks": [
-        {
-          "name": "Google News（PwC 专项）",
-          "type": "rss",
-          "url": "https://news.google.com/rss/search?q=PwC%20ESG%20sustainability%20disclosure%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-          "limit": 20,
-          "backfillLimit": 20,
-          "timeoutMs": 20000
-        }
-      ],
-      "query": "普华永道",
-      "wechatAccountName": "普华永道",
-      "notes": "公众号官方账号追踪：普华永道",
-      "recoveryCategory": "公众号自动抓取",
-      "recoveryPlan": "已接入公众号官方账号过滤"
+      "fallbackOnEmpty": false,
+      "fallbacks": [],
+      "notes": "Google News 专项发现通道；检索结果不是被搜索机构的官方披露。仅收集实质 ESG 事件及分析，原文核验、去重、双次评分和公开门槛不变。",
+      "recoveryCategory": "Google News 主通道",
+      "recoveryPlan": "英文国际检索；直接官网披露通道另行保留",
+      "limit": 20,
+      "timeoutMs": 20000,
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "news.google.com"
+        ],
+        "requireTopicInTitle": true
+      }
     },
     {
       "id": "kpmg-esg",
@@ -580,84 +577,75 @@
     },
     {
       "id": "bakermckenzie-esg",
-      "name": "贝克·麦坚时（Baker McKenzie）ESG/监管洞察",
-      "url": "https://weixin.sogou.com/weixin?type=2&query=%E8%B4%9D%E5%85%8B%C2%B7%E9%BA%A6%E5%9D%9A%E6%97%B6",
-      "type": "wechat-search",
+      "name": "贝克·麦坚时（Baker McKenzie）ESG/监管洞察（Google News 检索）",
+      "url": "https://news.google.com/rss/search?q=%22Baker+McKenzie%22+%28ESG+OR+sustainability+OR+%22climate+risk%22+OR+%22human+rights%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "type": "rss",
       "contentType": "观点",
       "region": "全球",
       "language": "en",
       "enabled": true,
-      "requiresEnv": "SOGOU_COOKIE",
-      "fallbackOnEmpty": true,
-      "fallbacks": [
-        {
-          "name": "Google News（Baker McKenzie 专项）",
-          "type": "rss",
-          "url": "https://news.google.com/rss/search?q=Baker%20McKenzie%20ESG%20regulation%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-          "limit": 20,
-          "backfillLimit": 20,
-          "timeoutMs": 20000
-        }
-      ],
-      "query": "贝克·麦坚时",
-      "wechatAccountName": "奋迅贝克麦坚时法律天地",
-      "notes": "公众号官方账号追踪：奋迅·贝克麦坚时法律天地",
-      "recoveryCategory": "公众号自动抓取",
-      "recoveryPlan": "已接入公众号官方账号过滤"
+      "fallbackOnEmpty": false,
+      "fallbacks": [],
+      "notes": "Google News 专项发现通道；检索结果不是被搜索机构的官方披露。仅收集实质 ESG 事件及分析，原文核验、去重、双次评分和公开门槛不变。",
+      "recoveryCategory": "Google News 主通道",
+      "recoveryPlan": "英文国际检索；直接官网披露通道另行保留",
+      "limit": 20,
+      "timeoutMs": 20000,
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "news.google.com"
+        ],
+        "requireTopicInTitle": true
+      }
     },
     {
       "id": "dlapiper-esg",
-      "name": "DLA Piper 洞察",
-      "url": "https://weixin.sogou.com/weixin?type=2&query=DLA%20Piper",
-      "type": "wechat-search",
+      "name": "DLA Piper 洞察（Google News 检索）",
+      "url": "https://news.google.com/rss/search?q=%22DLA+Piper%22+%28ESG+OR+sustainability+OR+%22climate+risk%22+OR+%22human+rights%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "type": "rss",
       "contentType": "观点",
       "region": "全球",
       "language": "en",
       "enabled": true,
-      "requiresEnv": "SOGOU_COOKIE",
-      "fallbackOnEmpty": true,
-      "fallbacks": [
-        {
-          "name": "Google News（DLA Piper 专项）",
-          "type": "rss",
-          "url": "https://news.google.com/rss/search?q=DLA%20Piper%20ESG%20regulation%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-          "limit": 20,
-          "backfillLimit": 20,
-          "timeoutMs": 20000
-        }
-      ],
-      "query": "DLA Piper",
-      "wechatAccountName": "欧华律师事务所",
-      "notes": "公众号官方账号追踪：欧华律师事务所（DLA Piper）",
-      "recoveryCategory": "公众号自动抓取",
-      "recoveryPlan": "已接入公众号官方账号过滤"
+      "fallbackOnEmpty": false,
+      "fallbacks": [],
+      "notes": "Google News 专项发现通道；检索结果不是被搜索机构的官方披露。仅收集实质 ESG 事件及分析，原文核验、去重、双次评分和公开门槛不变。",
+      "recoveryCategory": "Google News 主通道",
+      "recoveryPlan": "英文国际检索；直接官网披露通道另行保留",
+      "limit": 20,
+      "timeoutMs": 20000,
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "news.google.com"
+        ],
+        "requireTopicInTitle": true
+      }
     },
     {
       "id": "freshfields-esg",
-      "name": "富而德（Freshfields）洞察",
-      "url": "https://weixin.sogou.com/weixin?type=2&query=%E5%AF%8C%E8%80%8C%E5%BE%B7",
-      "type": "wechat-search",
+      "name": "富而德（Freshfields）洞察（Google News 检索）",
+      "url": "https://news.google.com/rss/search?q=%22Freshfields%22+%28ESG+OR+sustainability+OR+%22climate+risk%22+OR+%22human+rights%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+      "type": "rss",
       "contentType": "观点",
       "region": "全球",
       "language": "en",
       "enabled": true,
-      "requiresEnv": "SOGOU_COOKIE",
-      "fallbackOnEmpty": true,
-      "fallbacks": [
-        {
-          "name": "Google News（Freshfields 专项）",
-          "type": "rss",
-          "url": "https://news.google.com/rss/search?q=Freshfields%20ESG%20regulation%20when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
-          "limit": 20,
-          "backfillLimit": 20,
-          "timeoutMs": 20000
-        }
-      ],
-      "query": "富而德",
-      "wechatAccountName": "富而德律师事务所",
-      "notes": "公众号官方账号追踪：富而德律师事务所",
-      "recoveryCategory": "公众号自动抓取",
-      "recoveryPlan": "已接入公众号官方账号过滤"
+      "fallbackOnEmpty": false,
+      "fallbacks": [],
+      "notes": "Google News 专项发现通道；检索结果不是被搜索机构的官方披露。仅收集实质 ESG 事件及分析，原文核验、去重、双次评分和公开门槛不变。",
+      "recoveryCategory": "Google News 主通道",
+      "recoveryPlan": "英文国际检索；直接官网披露通道另行保留",
+      "limit": 20,
+      "timeoutMs": 20000,
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "news.google.com"
+        ],
+        "requireTopicInTitle": true
+      }
     },
     {
       "id": "nortonrose-esg",
@@ -1240,84 +1228,75 @@
     },
     {
       "id": "sse-news",
-      "name": "上交所公告与规则",
-      "url": "https://weixin.sogou.com/weixin?type=2&query=%E4%B8%8A%E4%BA%A4%E6%89%80%E5%8F%91%E5%B8%83%20%E5%85%AC%E5%91%8A",
-      "type": "wechat-search",
+      "name": "上交所公告与规则（Google News 检索）",
+      "url": "https://news.google.com/rss/search?q=%E4%B8%8A%E4%BA%A4%E6%89%80%20%E5%8F%AF%E6%8C%81%E7%BB%AD%20%E6%8A%AB%E9%9C%B2%20%E8%A7%84%E5%88%99%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+      "type": "rss",
       "contentType": "政策",
       "region": "中国",
       "language": "zh",
       "enabled": true,
-      "requiresEnv": "SOGOU_COOKIE",
-      "fallbackOnEmpty": true,
-      "fallbacks": [
-        {
-          "name": "Google News（上交所专项）",
-          "type": "rss",
-          "url": "https://news.google.com/rss/search?q=%E4%B8%8A%E4%BA%A4%E6%89%80%20%E5%8F%AF%E6%8C%81%E7%BB%AD%20%E6%8A%AB%E9%9C%B2%20%E8%A7%84%E5%88%99%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
-          "limit": 20,
-          "backfillLimit": 20,
-          "timeoutMs": 20000
-        }
-      ],
-      "query": "上交所发布 公告",
-      "wechatAccountName": "上交所发布",
-      "notes": "公众号官方账号追踪：上交所发布",
-      "recoveryCategory": "公众号自动抓取",
-      "recoveryPlan": "已接入公众号官方账号过滤"
+      "fallbackOnEmpty": false,
+      "fallbacks": [],
+      "notes": "Google News 专项发现通道；检索结果不是被搜索机构的官方披露。仅收集实质 ESG 事件及分析，原文核验、去重、双次评分和公开门槛不变。",
+      "recoveryCategory": "Google News 主通道",
+      "recoveryPlan": "中文本地监管检索；直接官网披露通道另行保留",
+      "limit": 20,
+      "timeoutMs": 20000,
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "news.google.com"
+        ],
+        "requireTopicInTitle": true
+      }
     },
     {
       "id": "bse-news",
-      "name": "北交所新闻与公告",
-      "url": "https://weixin.sogou.com/weixin?type=2&query=%E5%8C%97%E4%BA%A4%E6%89%80%20%E5%85%AC%E5%91%8A%20%E5%85%A8%E5%9B%BD%E8%82%A1%E8%BD%AC",
-      "type": "wechat-search",
+      "name": "北交所新闻与公告（Google News 检索）",
+      "url": "https://news.google.com/rss/search?q=%E5%8C%97%E4%BA%A4%E6%89%80%20%E5%8F%AF%E6%8C%81%E7%BB%AD%20%E6%8A%AB%E9%9C%B2%20%E8%A7%84%E5%88%99%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+      "type": "rss",
       "contentType": "政策",
       "region": "中国",
       "language": "zh",
       "enabled": true,
-      "requiresEnv": "SOGOU_COOKIE",
-      "fallbackOnEmpty": true,
-      "fallbacks": [
-        {
-          "name": "Google News（北交所专项）",
-          "type": "rss",
-          "url": "https://news.google.com/rss/search?q=%E5%8C%97%E4%BA%A4%E6%89%80%20%E5%8F%AF%E6%8C%81%E7%BB%AD%20%E6%8A%AB%E9%9C%B2%20%E8%A7%84%E5%88%99%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
-          "limit": 20,
-          "backfillLimit": 20,
-          "timeoutMs": 20000
-        }
-      ],
-      "query": "北交所 公告 全国股转",
-      "wechatAccountName": "北交所发布",
-      "notes": "公众号官方账号追踪：北交所发布",
-      "recoveryCategory": "公众号自动抓取",
-      "recoveryPlan": "已接入公众号官方账号过滤"
+      "fallbackOnEmpty": false,
+      "fallbacks": [],
+      "notes": "Google News 专项发现通道；检索结果不是被搜索机构的官方披露。仅收集实质 ESG 事件及分析，原文核验、去重、双次评分和公开门槛不变。",
+      "recoveryCategory": "Google News 主通道",
+      "recoveryPlan": "中文本地监管检索；直接官网披露通道另行保留",
+      "limit": 20,
+      "timeoutMs": 20000,
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "news.google.com"
+        ],
+        "requireTopicInTitle": true
+      }
     },
     {
       "id": "nfra-news",
-      "name": "金融监管总局通知公告",
-      "url": "https://weixin.sogou.com/weixin?type=2&query=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%20%E5%9B%BD%E5%AE%B6%E9%87%91%E8%9E%8D%E7%9B%91%E7%9D%A3%E7%AE%A1%E6%80%BB%E5%B1%80",
-      "type": "wechat-search",
+      "name": "金融监管总局通知公告（Google News 检索）",
+      "url": "https://news.google.com/rss/search?q=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%20%E7%BB%BF%E8%89%B2%E9%87%91%E8%9E%8D%20%E5%8F%AF%E6%8C%81%E7%BB%AD%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+      "type": "rss",
       "contentType": "政策",
       "region": "中国",
       "language": "zh",
       "enabled": true,
-      "requiresEnv": "SOGOU_COOKIE",
-      "fallbackOnEmpty": true,
-      "fallbacks": [
-        {
-          "name": "Google News（金融监管总局专项）",
-          "type": "rss",
-          "url": "https://news.google.com/rss/search?q=%E9%87%91%E8%9E%8D%E7%9B%91%E7%AE%A1%E6%80%BB%E5%B1%80%20%E7%BB%BF%E8%89%B2%E9%87%91%E8%9E%8D%20%E5%8F%AF%E6%8C%81%E7%BB%AD%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
-          "limit": 20,
-          "backfillLimit": 20,
-          "timeoutMs": 20000
-        }
-      ],
-      "query": "金融监管总局 国家金融监督管理总局",
-      "wechatAccountName": "国家金融监督管理总局",
-      "notes": "公众号官方账号追踪：国家金融监督管理总局",
-      "recoveryCategory": "公众号自动抓取",
-      "recoveryPlan": "已接入公众号官方账号过滤"
+      "fallbackOnEmpty": false,
+      "fallbacks": [],
+      "notes": "Google News 专项发现通道；检索结果不是被搜索机构的官方披露。仅收集实质 ESG 事件及分析，原文核验、去重、双次评分和公开门槛不变。",
+      "recoveryCategory": "Google News 主通道",
+      "recoveryPlan": "中文本地监管检索；直接官网披露通道另行保留",
+      "limit": 20,
+      "timeoutMs": 20000,
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "news.google.com"
+        ],
+        "requireTopicInTitle": true
+      }
     },
     {
       "id": "sec-investreports",
@@ -1525,6 +1504,150 @@
       "language": "en",
       "notes": "芬兰警方环境违法调查通报；建议实现 webpage 适配器后启用。",
       "enabled": false,
+      "fallbacks": []
+    },
+    {
+      "id": "guardian-climate",
+      "name": "卫报气候专题（限定 ESG）",
+      "url": "https://www.theguardian.com/environment/climate-crisis/rss",
+      "type": "rss",
+      "contentType": "观点",
+      "region": "全球",
+      "language": "en",
+      "enabled": true,
+      "limit": 20,
+      "recencyDays": 30,
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "theguardian.com"
+        ],
+        "excludeTitlePatterns": [
+          "\\blive\\b",
+          "latest updates",
+          "daily briefing"
+        ],
+        "excludeUrlPatterns": [
+          "/live/"
+        ]
+      },
+      "notes": "用户2026-11-20授权增加限定ESG媒体。已验证气候专题RSS，关注具体政策、融资、企业影响及有证据争议；排除直播、会务和泛新闻，须通过双条件范围过滤及既有评分入库。",
+      "fallbacks": []
+    },
+    {
+      "id": "dialogue-earth-zh",
+      "name": "对话地球中文（限定 ESG 分析）",
+      "url": "https://dialogue.earth/zh/feed/",
+      "type": "rss",
+      "contentType": "观点",
+      "region": "全球",
+      "language": "zh",
+      "enabled": true,
+      "limit": 20,
+      "recencyDays": 30,
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "dialogue.earth"
+        ],
+        "excludeTitlePatterns": [
+          "直播",
+          "一周回顾",
+          "每周简报"
+        ]
+      },
+      "notes": "用户2026-11-20授权增加限定ESG媒体。中文国际环境媒体，不标作中国内地信源；已验证RSS及COP谈判文本、气候融资、碳移除分析样本。不将会议观察自动认定为新政策进展。",
+      "fallbacks": []
+    },
+    {
+      "id": "china-energy-environment",
+      "name": "中国能源报·生态环保（限定 ESG）",
+      "url": "https://www.cnenergynews.cn/sthb",
+      "type": "webpage",
+      "contentType": "观点",
+      "region": "中国",
+      "language": "zh",
+      "enabled": true,
+      "limit": 15,
+      "recencyDays": 30,
+      "linkPatterns": [
+        "^https://www\\.cnenergynews\\.cn/article/[A-Za-z0-9]+$"
+      ],
+      "selectors": {
+        "item": ".item_info",
+        "title": "h4",
+        "link": "a",
+        "date": "span",
+        "summary": "p"
+      },
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "cnenergynews.cn"
+        ],
+        "excludeTitlePatterns": [
+          "人事任免",
+          "领导活动",
+          "欢迎宴会"
+        ]
+      },
+      "notes": "用户2026-11-20授权增加国内限定ESG媒体。仅采中国能源报社官网生态环保栏目的正文卡片和真实日期，不采首页综合推荐、人事、一般油价及能源安全新闻；继续经过ESG双条件过滤与评分。",
+      "fallbacks": []
+    },
+    {
+      "id": "apec-esg-newsroom",
+      "name": "APEC 官方新闻与分析（限定 ESG）",
+      "url": "https://www.apec.org/what-we-achieved/newsroom",
+      "type": "webpage",
+      "contentType": "政策",
+      "region": "亚太",
+      "language": "en",
+      "enabled": true,
+      "limit": 8,
+      "maxArticleFetches": 8,
+      "followArticleMetadata": true,
+      "articleDateSelector": ".eyd-page-header__date",
+      "timeoutMs": 15000,
+      "recencyDays": 30,
+      "selectors": {
+        "item": "a[href*='/press/news-releases/'], a[href*='/press/blogs/']",
+        "link": ":scope",
+        "title": "h3,h4,h2"
+      },
+      "linkPatterns": [
+        "^https://www\\.apec\\.org/press/(?:news-releases|blogs)/20[0-9]{2}/[^?#]+$"
+      ],
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "apec.org"
+        ],
+        "requireTopicInTitle": true,
+        "excludeTitlePatterns": [
+          "welcomes? leaders",
+          "arrival",
+          "attendance"
+        ]
+      },
+      "notes": "APEC新闻室实际入口已验证；不采泛经济增长、通胀、外交与领导人行程，只允许正文含明确ESG议题及实质机制、数据或分析。博客仍属机构分析，不因官方域名视作法规原文。",
+      "fallbacks": []
+    },
+    {
+      "id": "reuters-sustainability-candidate",
+      "name": "路透社可持续发展（待接入）",
+      "url": "https://www.reuters.com/sustainability/",
+      "type": "webpage",
+      "contentType": "观点",
+      "region": "全球",
+      "language": "en",
+      "enabled": false,
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "reuters.com"
+        ]
+      },
+      "notes": "用户希望增加Reuters。本次公开入口直连返回401，未证明可稳定采集；Reuters Connect提供订阅式API/RSS，待可验证的公开正文通道或已授权订阅再启用。不绕过访问限制，不用搜索摘要冒充路透原文。",
       "fallbacks": []
     }
   ]

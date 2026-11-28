@@ -1,0 +1,153 @@
+{
+  "checkedAt": "2026-11-20T11:21:40.184Z",
+  "purpose": "Read-only source validation; samples are candidates, not published events",
+  "sources": [
+    {
+      "id": "guardian-climate",
+      "status": "readable",
+      "rawCount": 13,
+      "scopedCount": 5,
+      "sample": [
+        {
+          "title": "Cop31 told it risks being ‘ghost’ summit as all mentions of fossil fuels removed from draft text",
+          "date": "2026-11-19T17:58:21.000Z",
+          "url": "https://www.theguardian.com/environment/2026/nov/19/cop31-risks-becoming-ghost-summit-after-all-mentions-of-fossil-fuels-removed-from-draft-text",
+          "summary": "Draft agreement also fails to show how developing countries will receive financial help to deal with climate crisis Cop31 live – latest updates Every mention of fossil fuels has been expunge"
+        },
+        {
+          "title": "IPCC report delay will threaten global effort to tackle climate crisis, says top scientist",
+          "date": "2026-11-19T07:16:45.000Z",
+          "url": "https://www.theguardian.com/science/2026/nov/19/ipcc-report-delay-climate-crisis-scientist",
+          "summary": "Johan Rockström, one of world’s leading climate experts, says slowing down scientific work puts cooperation at risk Climate science is “foundational” to the Paris agreement and worldwide pro"
+        },
+        {
+          "title": "World ‘held hostage by oil mafia’, says Panama minister at Cop 31",
+          "date": "2026-11-18T17:07:06.000Z",
+          "url": "https://www.theguardian.com/environment/2026/nov/18/world-held-hostage-by-oil-mafia-says-panama-minister-at-cop-31",
+          "summary": "Key issues unresolved as summit enters final days, with 30 countries signed up to forge fossil fuel treaty separate to UN process The world is “being held hostage by the petroleum mafia” and"
+        },
+        {
+          "title": "The Guardian view on climate and debt: a vicious cycle the world must break at Cop31 | Editorial",
+          "date": "2026-11-17T19:08:05.000Z",
+          "url": "https://www.theguardian.com/commentisfree/2026/nov/17/the-guardian-view-on-climate-debt-a-vicious-cycle-the-world-must-break-at-cop31",
+          "summary": "Poor countries are paying creditors instead of preparing for climate disasters. The international financial system must stop deepening their vulnerability The catastrophe that struck Nepal’s"
+        },
+        {
+          "title": "What’s left to do as Cop31 enters its frantic final days",
+          "date": "2026-11-20T07:00:24.000Z",
+          "url": "https://www.theguardian.com/environment/2026/nov/19/whats-left-to-do-as-cop31-enters-its-frantic-final-days",
+          "summary": "The diplomatic battles shaping the future of climate action • Don’t get Down to Earth delivered to your inbox? Sign up here The end is in sight. If all goes as planned, countries as diverse "
+        }
+      ],
+      "excluded": [
+        "Cop31 live: ‘We didn’t come here to beg’, African ministers say as climate talks enter final day",
+        "Cop31 as it happened: rich world offering ‘crumbs’ to help poor countries adapt to climate breakdown, campaigners say",
+        "After 49 years, Nasa’s Voyager 1 is one light-day away from us. Can we save this ‘pale blue dot’? | Kim Heacox"
+      ]
+    },
+    {
+      "id": "dialogue-earth-zh",
+      "status": "readable",
+      "rawCount": 10,
+      "scopedCount": 5,
+      "sample": [
+        {
+          "title": "COP31观察 | 第九天：第二次全球盘点悄然启动",
+          "date": "2026-11-19T12:21:51.000Z",
+          "url": "https://dialogue.earth/zh/3/60160742/",
+          "summary": "11月18日，第二次全球盘点在安塔利亚启动，各方提出了不同的盘点重点，从升温超过1.5°C的风险，到减排承诺兑现了多少、资金和技术支持有没有跟上。 The post COP31观察 | 第九天：第二次全球盘点悄然启动 appeared first on 对话地球 ."
+        },
+        {
+          "title": "COP31观察 | 第八天：海洋日，让我们来聊一聊碳移除和CCUS",
+          "date": "2026-11-18T11:13:54.000Z",
+          "url": "https://dialogue.earth/zh/3/60160606/",
+          "summary": "欧盟气候委员把封面决定草案比作一张“购物清单”，CCS是他点名的争议之一。恰逢大会海洋主题日，围绕海洋碳移除的科学争论也提出了一个问题：这些技术应当在当前的气候行动中排在什么位置？ The post COP31观察 | 第八天：海洋日，让我们来聊一聊碳移除和CCUS appeared first on 对话地球 ."
+        },
+        {
+          "title": "COP31观察 | 第七天：封面决定草案第一稿快速出炉",
+          "date": "2026-11-17T12:45:58.000Z",
+          "url": "https://dialogue.earth/zh/3/60160401/",
+          "summary": "COP31主席团在第二周首日发布封面决定首稿，将“摆脱化石燃料”“逐步淘汰化石燃料”和“35-35”电气化目标一并摆上谈判桌，适应资金增至三倍的基线和核算口径也成为争议焦点。 The post COP31观察 | 第七天：封面决定草案第一稿快速出炉 appeared first on 对话地球 ."
+        },
+        {
+          "title": "COP31观察 | 第二天：巴西的高光时刻，不算晚",
+          "date": "2026-11-11T11:16:05.000Z",
+          "url": "https://dialogue.earth/zh/3/60159221/",
+          "summary": "巴西高调把\"摆脱化石燃料路线图\"带到了安塔利亚，与此次大会力推的电气化目标该如何协同？谈判内外又该如何协同？ The post COP31观察 | 第二天：巴西的高光时刻，不算晚 appeared first on 对话地球 ."
+        },
+        {
+          "title": "COP31观察 | 第一天：“谈判议程”还是“气候行动议程”?",
+          "date": "2026-11-10T11:35:10.000Z",
+          "url": "https://dialogue.earth/zh/3/60159213/",
+          "summary": "谈判议程在争议中通过。在1.5°C目标已经“失守”的背景下，双主席引领“双层多边主义”，COP31力争与众不同。 The post COP31观察 | 第一天：“谈判议程”还是“气候行动议程”? appeared first on 对话地球 ."
+        }
+      ],
+      "excluded": [
+        "COP31观察 | 第五、六天：重磅记者会轮番上演以及封面决定",
+        "COP31观察｜第四天：巴西的存在感依然满满",
+        "COP31观察 | 第三天：“35-35”倡议，犹豫者众，各有各的原因"
+      ]
+    },
+    {
+      "id": "china-energy-environment",
+      "status": "readable",
+      "rawCount": 10,
+      "scopedCount": 6,
+      "sample": [
+        {
+          "title": "矿坑里“长”出好风景",
+          "date": "2026-11-19T00:00:00.000Z",
+          "url": "https://www.cnenergynews.cn/article/4U5QDa5miFh",
+          "summary": "这座矿山被关停后，留下3本沉甸甸的“欠账”：山体损毁、植被消亡的生态账，边坡失稳、威胁群众安全的安全账，矿坑污水、粉尘扰民的环境账。"
+        },
+        {
+          "title": "海南推进城乡建设低碳转型 全面推广绿色建筑",
+          "date": "2026-11-11T00:00:00.000Z",
+          "url": "https://www.cnenergynews.cn/article/4TypBUJmdQK",
+          "summary": "记者10日从《海南省应对气候变化的政策与行动2026年度报告》白皮书新闻发布会上获悉，海南近年来加快提升建筑领域绿色低碳发展质量，目前绿色建筑实现全面推广，装配式建造“应建尽建”"
+        },
+        {
+          "title": "持续改善环境质量 推进和实现碳达峰——从“十五五”专项规划看绿色发展新气象",
+          "date": "2026-11-05T00:00:00.000Z",
+          "url": "https://www.cnenergynews.cn/article/4Ttniifr27g",
+          "summary": "“十五五”规划纲要对“加快经济社会发展全面绿色转型 建设美丽中国”作出系统部署"
+        },
+        {
+          "title": "守护一方山水 收获多彩秋光",
+          "date": "2026-11-02T00:00:00.000Z",
+          "url": "https://www.cnenergynews.cn/article/4TrYXEB4dUj",
+          "summary": "数据印证着变化。湿地鸟类种类数量与修复前相比大幅提升，滨海湿地水动力提升30%，自然岸线保有率上升。生态旅游为渔民转产辟出路径，一部分养殖户成为生态护鸟员。湿地观鸟栈道、科普基地年接待游客超50万人次。"
+        },
+        {
+          "title": "生态修复的“系统”解法",
+          "date": "2026-11-02T00:00:00.000Z",
+          "url": "https://www.cnenergynews.cn/article/4TrYTCAJujG",
+          "summary": "从塞北到江南、从沿海到山区，这样的生态蝶变处处发生。生态修复的“系统”解法，让美丽中国画卷不断铺展。"
+        }
+      ],
+      "excluded": [
+        "柬埔寨累计清理逾3600平方公里受战争爆炸物污染土地",
+        "全国地表水Ⅰ—Ⅲ类水质比例为86.1%",
+        "前三季度全国地表水水质改善"
+      ]
+    },
+    {
+      "id": "apec-esg-newsroom",
+      "status": "readable",
+      "rawCount": 5,
+      "scopedCount": 0,
+      "sample": [],
+      "excluded": [
+        "Xi to APEC Leaders: Asia-Pacific Cooperation Must Not Turn Backward | APEC",
+        "Why APEC Economic Leaders' Week 2026 Matters for the Asia-Pacific Economy | APEC",
+        "Why Does Everything Cost More?"
+      ]
+    }
+  ],
+  "reuters": {
+    "status": "candidate-disabled",
+    "httpStatus": 401,
+    "checkedUrl": "https://www.reuters.com/sustainability/",
+    "note": "Direct access failed. User confirms no subscription; use publicly verifiable media first."
+  }
+}

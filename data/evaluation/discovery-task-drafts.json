@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "tasks": [
+    {
+      "id": "climate-operating-impact",
+      "topic": "极端天气对企业经营的实际影响",
+      "provider": "google-news-rss",
+      "enabled": false,
+      "reviewStatus": "draft",
+      "cadence": "daily",
+      "lookbackDays": 30,
+      "maxCandidates": 20,
+      "maxEvidenceFetches": 5,
+      "paidBudget": 0,
+      "queries": [
+        {
+          "locale": "en-US",
+          "text": "(flood OR hurricane OR heatwave OR drought) (factory OR plant OR company) (shutdown OR disruption OR losses)"
+        },
+        {
+          "locale": "zh-CN",
+          "text": "(洪水 OR 台风 OR 高温 OR 干旱) (企业 OR 工厂) (停产 OR 损失 OR 供应链)"
+        }
+      ],
+      "evidenceRequirements": [
+        "具体企业、地点、受影响业务与实际发生日",
+        "企业披露或可追溯原始事实；区分已发生损失与估计",
+        "天气造成经营影响不等于已经证明人为气候变化的因果归因"
+      ]
+    },
+    {
+      "id": "rights-supply-chain",
+      "topic": "人权与供应链执法和具体争议",
+      "provider": "google-news-rss",
+      "enabled": false,
+      "reviewStatus": "draft",
+      "cadence": "daily",
+      "lookbackDays": 30,
+      "maxCandidates": 20,
+      "maxEvidenceFetches": 5,
+      "paidBudget": 0,
+      "queries": [
+        {
+          "locale": "en-GB",
+          "text": "(\"forced labour\" OR \"forced labor\" OR \"human rights\") (company OR supplier) (penalty OR ban OR investigation OR court)"
+        },
+        {
+          "locale": "zh-CN",
+          "text": "(人权 OR 强迫劳动 OR 劳工) (企业 OR 供应商) (调查 OR 处罚 OR 禁令 OR 诉讼)"
+        }
+      ],
+      "evidenceRequirements": [
+        "司法/执法机构或可核验的当事方材料",
+        "分清指控、调查、裁决及整改阶段",
+        "具体供应链关联，排除一般外交或政治新闻"
+      ]
+    },
+    {
+      "id": "environment-nature-enforcement",
+      "topic": "环境与生物多样性相关许可、停工和处罚",
+      "provider": "google-news-rss",
+      "enabled": false,
+      "reviewStatus": "draft",
+      "cadence": "daily",
+      "lookbackDays": 30,
+      "maxCandidates": 20,
+      "maxEvidenceFetches": 5,
+      "paidBudget": 0,
+      "queries": [
+        {
+          "locale": "en-US",
+          "text": "(pollution OR deforestation OR biodiversity) (company OR facility OR project) (penalty OR suspension OR permit OR enforcement)"
+        },
+        {
+          "locale": "zh-CN",
+          "text": "(污染 OR 环保 OR 生物多样性) (企业 OR 基地 OR 工厂) (停工 OR 检查 OR 处罚 OR 许可)"
+        }
+      ],
+      "evidenceRequirements": [
+        "具体设施、问题及有依据的监管动作",
+        "暂停检查不等于最终认定违法",
+        "保留原始许可、执法或司法文档位置"
+      ]
+    },
+    {
+      "id": "disclosure-policy-execution",
+      "topic": "披露政策与执行的实质变化",
+      "provider": "google-news-rss",
+      "enabled": false,
+      "reviewStatus": "draft",
+      "cadence": "daily",
+      "lookbackDays": 30,
+      "maxCandidates": 20,
+      "maxEvidenceFetches": 5,
+      "paidBudget": 0,
+      "queries": [
+        {
+          "locale": "en-GB",
+          "text": "(\"sustainability disclosure\" OR \"climate disclosure\" OR \"human rights due diligence\") (regulation OR \"final rule\" OR guidance) (site:sec.gov OR site:consilium.europa.eu OR site:ifrs.org OR site:gov.uk)"
+        },
+        {
+          "locale": "zh-CN",
+          "text": "(可持续披露 OR 气候披露 OR 人权尽职调查 OR 供应链尽职调查) (规则 OR 指引 OR 实施) site:gov.cn"
+        }
+      ],
+      "evidenceRequirements": [
+        "发布机构具体文档及版本",
+        "提出、通过、生效与适用日期分开",
+        "截止日、日程或新增解读不得自动形成进展"
+      ]
+    },
+    {
+      "id": "transition-resource-action",
+      "topic": "企业转型、循环利用与资源行动",
+      "provider": "google-news-rss",
+      "enabled": false,
+      "reviewStatus": "draft",
+      "cadence": "daily",
+      "lookbackDays": 30,
+      "maxCandidates": 20,
+      "maxEvidenceFetches": 5,
+      "paidBudget": 0,
+      "queries": [
+        {
+          "locale": "en-US",
+          "text": "(recycling OR decarbonisation OR \"renewable power\" OR \"water reuse\") (company OR supplier) (investment OR commissioned OR \"signed agreement\")"
+        },
+        {
+          "locale": "zh-CN",
+          "text": "(减排 OR 循环利用 OR 绿电 OR 再生水) (企业 OR 供应商) (投产 OR 投资 OR 签署 OR 实施)"
+        }
+      ],
+      "evidenceRequirements": [
+        "主体、实际动作、规模与执行阶段",
+        "目标或承诺不能当作已实现效果",
+        "企业自述保留归属，不以获奖、排名或口号补足事实"
+      ]
+    },
+    {
+      "id": "adaptation-opportunity",
+      "topic": "适应、韧性与有依据的气候机遇",
+      "provider": "google-news-rss",
+      "enabled": false,
+      "reviewStatus": "draft",
+      "cadence": "daily",
+      "lookbackDays": 30,
+      "maxCandidates": 20,
+      "maxEvidenceFetches": 5,
+      "paidBudget": 0,
+      "queries": [
+        {
+          "locale": "en-US",
+          "text": "(\"climate adaptation\" OR \"climate resilience\") (company OR factory OR supply-chain) (implemented OR investment OR project OR opportunity)"
+        },
+        {
+          "locale": "zh-CN",
+          "text": "(气候适应 OR 气候韧性 OR 抗洪 OR 抗旱) (企业 OR 工厂 OR 供应链) (措施 OR 改造 OR 项目 OR 机遇)"
+        }
+      ],
+      "evidenceRequirements": [
+        "措施针对的明确风险与适用条件",
+        "区分投入、预计避免损失、实际结果和收入机会",
+        "回溯案例保留实际发生日，不作为今日新事件"
+      ]
+    }
+  ]
+}

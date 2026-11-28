@@ -1,0 +1,8 @@
+name: esg-compass-climada
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - climada=6.2.0
+# Environment recipe only. A solved environment lock is required after installation;
+# these pins alone do not guarantee identical transitive dependencies or data inputs.

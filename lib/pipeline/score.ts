@@ -89,10 +89,11 @@ export function decideSelection(
   sourceTier: SourceTier,
   options: { threshold?: number; understandFloor?: number } = {}
 ): ScoreDecision {
-  const threshold = options.threshold ?? CURATION_FLOOR;
-  const understandFloor = options.understandFloor ?? UNDERSTAND_FLOOR;
+  const threshold = Math.max(CURATION_FLOOR, options.threshold ?? CURATION_FLOOR);
+  const understandFloor = Math.max(UNDERSTAND_FLOOR, options.understandFloor ?? UNDERSTAND_FLOOR);
   const displayScore = Math.floor((runs[0].score + runs[1].score) / 2);
   const selected = sourceTier !== "SIGNAL"
+    && runs.every((run) => run.method !== "unavailable" && Number.isInteger(run.score) && run.score >= 0 && run.score <= 100)
     && displayScore > threshold
     && runs[0].score >= understandFloor
     && runs[1].score >= understandFloor;

@@ -1,6 +1,22 @@
 # ESG Compass v2 架构说明
 
+2026-11-28 第三批：lib/discovery/shadow.ts与discovery:shadow实现仅内部手动试采，固定RSS地址、禁止跳转、20秒/2MB响应限制、429/503熔断、失败隔离、语言轮询及精确索引URL去重。source署名用RSS自定义数组保留属性，标题与片段去掉署名后再做规则初筛，所有候选为discovery_only且未评分/未核验。结果在部署排除的data/evaluation内，不能写publication。scripts/climate/check-climada-readiness.mjs只检查本机解释器、官方固定版本与源文件哈希；无安装、数据下载、引擎执行或接口变更。环境配方不等于已解算锁，见 [CLIMADA计划](CLIMADA_PROOF_OF_LIFE_PLAN.md)。
+
+2026-11-28 第二批实现：evaluation/supplement.ts基于有定位的真实源清单生成独立候选版本，保留原集与review，做开发/留出别名重叠拦截；无pipeline的新材料在快照重放中明确不可用。lib/discovery/task-plan.ts校验仅预览的disabled任务，限制提供商、时间/数量/字段并输出固定Google RSS URL，不接生产采集或调度。roundup-policy.ts以窄模式识别monthly/quarterly news summary及中文对应汇总，预筛与公共资格共同生效，不排除普通年度/周期研究报告。评测与预标注另存规则哈希；所有新数据仍在部署追踪已排除的data/evaluation内。
+
+评测隔离补充：next.config.ts对所有路由显式排除data/evaluation和scripts/evaluation的部署文件追踪。既有微信模块动态文件访问会追踪工作目录，因此仅“不在public目录”不足以避免评测材料随服务端产物打包；验收需检查实际nft清单不含评测路径。此排除不改变publication和气候快照的读取。
+
+M0预标注层：lib/evaluation/preannotate.ts仅用冻结正文、摘要和既有降噪规则生成draft，独立写preannotations，既不使用评分/精选字段作标签，也不改dataset.review。evaluation:preannotate不联网或调用模型，结果不属于PredictionBundle或正式gold；盲输入与复核包继续隔离模型既有答案。
+
+2026-11-28 M0离线评测实现：lib/evaluation/quality.ts定义version=1的冻结材料、review状态和预测契约，校验哈希、重复ID、已知事项/材料跨集合及专业标签证据字段。scripts/evaluation/prepare.ts按快照哈希抽样并保留既有标注，盲输入采用字段白名单；run.ts重放现行快照或比较指定预测，不调用模型，所有产物限于data/evaluation。未复核样本不作gold，缺预测计入分母，同故事只给same_story_unresolved。报告区分规则审计、专业指标和未评估发布门槛，不写publication或改变生产链。见 [操作说明](EVALUATION_RUNBOOK.md)。
+
+2026-11-28 目标架构计划：[PRODUCT_IMPROVEMENT_PLAN.md](PRODUCT_IMPROVEMENT_PLAN.md) 第5节定义拟议内部评测、主题查询、证据、关系候选与气候运行清单。继续现有 Next.js 和发布快照分层，按 M0–M4 逐批实现；新增 schema 与接口目前尚未实施，不预设数据库、微服务或向量库迁移。
+
 ## 1. 参考边界
+
+2026-11-26 稳定性与评分边界：`lib/pipeline/eu-request.ts` 对单查询实施最多三次请求及 300/600ms 间隔，4xx（429 除外）和结构不符立即失败。欧盟 collector 按原查询词收集，部分失败通过回调传入 sourceRuns.warning 和 status.warnings，不丢弃成功查询，不修改原有 IP 文种与 ESG 过滤。
+
+`score-validation.ts` 只接受 0–100 整数，不强制类型转换或截断越界值。`scoreMaterialWithLlm` 两次评分任一失败则返回 method=unavailable 的零分记录；发布 metadata 增加可选 scoreStatus，待评分仍保存在内部快照以便重试，但由 isFeedEligible 统一阻止公开。快照复用保留不可用状态，增量处理将其视为待重试。精选判断锁定 75/45 下限并排除 unavailable；公开入口另拒绝非整数和越界分数。snapshot/live 模式只复用历史评分，新材料标记 unavailable；管理入口也不能通过非 LLM 模式生成替代分数。历史无 scoreStatus 字段的已发布记录保持兼容，不能据此推定其评分方法。
 
 v2 借鉴 AIHOT 的分层方式，不复制其品牌、视觉和 AI 行业 Prompt。可复用的模式包括：
 
@@ -303,3 +319,37 @@ five-year case collector -> evidence gate -> case index
 `prefilterMaterial` 在宽泛 ESG 词匹配之前调用该规则（可使用正文）；`isFeedEligible` 基于实际展示的标题／摘要再次校验，防止旧分数及元数据绕过。候选已被排除时，首页、公开内容 API、知识专区查询、事件详情和新生成日报继续复用既有资格机制，不改原始发布记录或旧分数，也不在页面临时调用 LLM。原始日报快照仍由既有生成流程维护，本批不重写。
 
 AI 预筛和评分规则同步区分“来源可信”与“事件有 ESG 注意力价值”，纯会务即使进入评分也不得高于 20；既有公开最低分门槛及精选门槛不变。回归覆盖中外出席预告、议程主题、泛泛讲话、数字噪声、具体绿色债券发行、机制发布、实质争议和普通法规。当前 2,223 条快照对比：资格从 538 到 534，折叠后快讯从 461 到 459，四条材料对应两组会务／纪念报道；绿色主权债券发行和 COP 登记册机制事件保留。该数量是本次快照审计，不是全量语义误判率。
+
+## 12. 限定媒体信源与局部刷新
+
+`SourceConfig.scope` 引用 `source-scope.ts` 的 `esg-substantive-v1` profile，强制批准的文章域名、可解析日期和 ESG 议题＋事件／分析依据的合取判断，可附标题／URL 排除规则，APEC 启用标题级议题要求。主流水线在实时采集结果与既有材料处理入口分别校验，所有适配器一致；fallback 不能覆盖父源更严格的 scope。范围外材料不进入评分。既有无 scope 信源行为不变，不能以本次接入宣称全部历史来源已完成收敛。
+
+`articleDateSelector` 仅在通用元数据没有日期时读取具体正文日期；APEC 使用明确日期元素。限定 RSS 缺少原发布日期时保留空值并被范围校验拒绝，不补当前时间。单源检查显示原始／范围内数量；来源可读但范围内为零属于正常空批，不谎称抓取故障或强行入库。
+
+`--source-ids` 限定 live/llm 本次联网来源，校验 id 已启用，旧快照仍完整参与合并，非目标既有内容沿用评分；状态显式记录局部命令与警告。新／变更材料继续原有评分和去重。此参数不增加定时任务或公开 API。新媒体具体配置、验证证据、Reuters 待接入状态与更新流程见 `MEDIA_SOURCE_SCOPE_PLAN.md`。
+
+## 2026-11-28 Google News 检索通道
+
+七个来源保留原配置 ID，主 URL/type 改为 Google News RSS，无 SOGOU_COOKIE 依赖，不自动回退到搜狗。名称追加检索标识，历史名称通过既有归一化匹配兼容；历史来源与文章日期不改写。国际四通道使用 en-US/US:en，国内三通道保留 zh-CN/CN:zh-Hans。sourceTierFor 对 news.google.com 固定 T2，不因 RSS 格式升级可信等级；Google URL 只表示发现链接，不证明发布机构身份。collectRssSource 对 Google 默认截取 20 条、硬上限 50，其他 RSS 不变；范围规则要求标题有 ESG 主题且材料有事件或分析证据。补充 due diligence、case study/案例作为证据表达，仍必须同时满足 ESG 主题。真实采集复测只验证发现通道，不等于入库或上线。
+
+## 分阶段改进技术设计（2026-11-28，待实现）
+
+M0评测产物与正式发布数据分离；开发/留出按事项拆分，待复核标签不作gold。双分、材料/提示词哈希、模型版本和错误原因写内部审计，不记录密钥或要求内部思维。
+
+M1版本化DiscoveryTask在现有collect/source-scope周边接入，检索结果先成EvidenceRecord候选，补发布者、主体、日期及证据位置再走完整筛选链。影子运行不写正式快照，任务配置不得降低门槛。搜索页与域名限制不证明官方身份。
+
+M2在structure/cluster层区分文档、事实与持续事项，维护RelationCandidate的proposed/confirmed/rejected/conflict状态及修订。只有confirmed关系投影至现有event-progress/policy-context；人工关系不可自动覆盖。既有ID、原始日期不批量改写，缺字段保留未知；先比较候选，再逐项更新关联，不全量重聚历史库。
+
+M3继续复用详情和专区解析器，必要时实施精简列表与分页；筛选、URL状态、日期含义及所有公共出口的同一资格必须回归。M4离线运行固定版本CLIMADA，产物包含数据许可、输入哈希、影响函数、频率定义、情景及覆盖；浏览器只读已验收快照，不加载完整计算环境。
+
+[完整计划](PRODUCT_IMPROVEMENT_PLAN.md)第5–7节规定拟议字段、工作定位、首批任务及回退。新增字段保持兼容、版本迁移显式；每批以独立开关或影子产物验证，故障沿用最近有效快照。本次没有修改运行契约或部署结构。
+
+### 2026-11-28：事实提取兼容修正与研究隔离
+
+StructuredFact新增可选extractionStatus、sourceAttribution、materialId、evidenceLocator；旧快照仍可读。structureMaterial默认unverified且subject/action/object为空、occurredAt=null，发布者单存。可选ReviewedFactEvidence需正文包含原片段、各字段在片段中、同源文章链接、定位及复核署名；索引链接不充当原文。发生日期需为有效日历日、片段明确出现且不晚于发布时间；否则整个证据输入不采纳。source_supported不升级到已确认关系/正式文件/专业gold。未核实factKey以材料ID隔离，避免空字段合并；聚类继续沿用原有文本逻辑，评分与公开资格不变。
+
+.local-tools隔离安装工具/环境/缓存，并从Git、TypeScript和Next文件追踪排除。评测材料和标签默认Git忽略，仅检索草案及公开来源清单允许共享；现有部署追踪继续排除evaluation。CLIMADA环境与Next.js分离，运行清单与离线结果后续独立校验，不由浏览器执行Python。
+证据支持事实同时持久保存原文URL、原片段及复核署名（evidenceSourceUrl/evidenceQuote/evidenceReviewer），保证后续可回查，不能只留下支持状态。
+sourceAttribution记录现有来源署名/采集通道标签，不自动认证原始出版者；特别是Google检索配置名称不等于命中报道的媒体身份。发布者身份未知时不从机构查询词补齐。
+
+CLIMADA6.2.0基准由独立Python3.12运行，固定259包win-64显式锁；run-benchmark.ps1仅临时修改进程PATH，benchmark.py先在本地输出目录配置CLIMADA数据路径再导入。包内HDF5与脚本记录SHA256，独立公式插值核对输出。结果只写.local-tools，annualExpectedLoss=null，无网页/API连接，不将本地计算依赖打入Next构建。

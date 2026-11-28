@@ -2,7 +2,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { RawMaterial, ScoreRun } from "@/lib/contracts/pipeline";
 import { promptText } from "./prompt";
-import { runHeuristicScores } from "./score";
+import { validatedAttentionScore } from "./score-validation";
 import { hasEditorialFirstPerson } from "./summary-quality";
 
 export interface LlmConfig {
@@ -57,9 +57,7 @@ async function attentionScore(system: string, user: string, config: LlmConfig): 
     const text = data.choices?.[0]?.message?.content || "";
     const json = text.match(/\{[\s\S]*\}/)?.[0];
     if (!json) return null;
-    const score = Number((JSON.parse(json) as { attentionScore?: unknown }).attentionScore);
-    if (!Number.isFinite(score)) return null;
-    return Math.max(0, Math.min(100, Math.round(score)));
+    return validatedAttentionScore((JSON.parse(json) as { attentionScore?: unknown }).attentionScore);
   } catch {
     return null;
   }
@@ -69,7 +67,10 @@ const EMPTY_AXES = { significance: 0, novelty: 0, credibility: 0, resonance: 0, 
 
 export async function scoreMaterialWithLlm(material: RawMaterial): Promise<[ScoreRun, ScoreRun]> {
   const config = getLlmConfig();
-  const fallback = runHeuristicScores(material, material.sourceTier || "T2");
+  const fallback: [ScoreRun, ScoreRun] = [
+    { score: 0, axes: EMPTY_AXES, method: "unavailable" },
+    { score: 0, axes: EMPTY_AXES, method: "unavailable" },
+  ];
   if (!config) return fallback;
   const system = promptText("selection-score", { siteName: "ESG Compass" });
   const user = `标题：${material.title}\n正文：${material.summary || ""}\n${material.body || ""}`;
@@ -77,8 +78,8 @@ export async function scoreMaterialWithLlm(material: RawMaterial): Promise<[Scor
   const second = await attentionScore(system, user, config);
   if (first === null || second === null) return fallback;
   return [
-    { score: first, axes: EMPTY_AXES },
-    { score: second, axes: EMPTY_AXES },
+    { score: first, axes: EMPTY_AXES, method: "llm" },
+    { score: second, axes: EMPTY_AXES, method: "llm" },
   ];
 }
 

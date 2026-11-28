@@ -1,5 +1,13 @@
 # ESG Compass API 接入说明
 
+2026-11-28 第三批离线/手动操作：discovery:shadow -- --live仅执行一次限量RSS网络样本，非定时采集和公开API；climate:climada-check默认检查本地，--online读取官方元数据，可用--release=v6.2.0固定版本避开latest API依赖。两者产物均为内部记录，不修改source开关、生产评分和发布快照，HTTP接口及前台能力不变。原文人工阅读记录与自动请求统计分开，不将搜索候选转换成已核验事件。
+
+2026-11-28 第二批离线命令：新增evaluation:supplement与discovery:preview；evaluation:preannotate支持--dataset，与evaluation:run共同处理独立补充集。补充来源和查询草案均不写sources/publication，不新增HTTP接口。新源未评分不可用状态不得转换为历史评分；主题查询编译不发请求、不排程，配置不支持启用或下调评分字段。详见EVALUATION_RUNBOOK.md、DISCOVERY_TASK_PLAN.md。
+
+2026-11-28 M0实际操作新增：npm run evaluation:prepare 与 evaluation:run为离线命令，不新增HTTP端点或公共字段。内部version=1数据与预测JSON规范见 [EVALUATION_RUNBOOK.md](EVALUATION_RUNBOOK.md)。外部预测必须绑定caseId/inputHash，默认评开发集；holdout需显式选择。数据、gold、审计与结果仅供内部评测，不进入公开API；返回码0不代表生产质量验收通过。
+
+2026-11-28 接口计划边界：[PRODUCT_IMPROVEMENT_PLAN.md](PRODUCT_IMPROVEMENT_PLAN.md) 中的 ReviewCase、ScoreAudit、DiscoveryTask、EvidenceRecord、RelationCandidate、ClimateRunManifest 均为拟议内部契约，本次不新增端点或修改公共响应。gold、调用审计及未经确认的关联不公开；新搜索不绕过 isFeedEligible。M4 仅离线计算，若以后扩展 climate-risk，需明确引擎/情景版本、覆盖、单位和验证状态，验证旧客户端兼容后再登记实际参数；计划不承诺任意坐标或全情景数值。
+
 ESG Compass 提供两组只读 API：
 
 - `/api/v1/public/*`：个人工作平台可直接调用，无需共享密钥。
@@ -133,6 +141,8 @@ for (const item of payload.items) {
 - 公开接口只返回通过评分与摘要质量门槛的内容。
 - 公开内容资格同时排除纯会议出席、行程、日程及缺少实质 ESG 内容的会务报道；历史评分较高或来源为官方也不能绕过。具体会议成果和有证据的争议继续正常评分，响应字段不变。
 
+新增媒体范围（2026-11-20）：SourceConfig.scope 为采集端约束，不新增公开响应字段。域名、日期、明确 ESG 主题与事件／分析依据必须同时满足；通过该门槛仍需既有评分、摘要质量和入库流程。`npm run source:check -- --source=<id>` 返回原始与范围内数量。`npm run pipeline -- --mode=llm --source-ids=id1,id2` 只刷新指定已启用来源，保留既有快照，状态明确标为局部运行；不是全信源健康检查。Reuters 候选保持停用。详见 `MEDIA_SOURCE_SCOPE_PLAN.md`。
+
 ## 2026-11-19：事项进展快照
 
 公开内容 API 的响应字段和筛选不变。本批事项进展仅由服务端页面读取 `data/publication/event-progress.json`（version 1），通过 contentId 引用既有公开合格内容，事件详情与知识专区共用查询。没有新增接口或自动写入任务；常规采集发布不覆盖人工维护的事项文件。快照缺失或版本不支持时不显示进展模块，不回退旧内容。运营 schema 与维护步骤见 `EVENT_PROGRESS_TECHNICAL_PLAN.md`。
@@ -142,3 +152,16 @@ for (const item of payload.items) {
 事项快照 version 1 扩展可选 `policy`（issuer、issuerHost、document、insights）。仅服务端详情页使用，不自动暴露为公开 API 字段。来源文章与官方文档分别标注；解读只引用通过公开资格校验的 contentId，不从 sourceRefs 或故事簇自动推导。`trace:upstream` 新提取链接不再继承报道发布时间，并接纳 PDF 候选；新旧链接均需核验后才可成为政策官方原文。数据结构、更新流程和首批证据见 `POLICY_SOURCE_AND_INSIGHT_PLAN.md`。
 
 2026-11-20：policy 可选增加 eventIds，明确政策事件成员；双向查询不依赖进展节点有效。insights 反向解析为对应政策，可返回多个明确关联，始终排除不合格内容；详情列表不推荐当前文章自身。公开 API 响应未增加字段。按用户最终确认，政策页与解读页均直接展示已收录进展，专区事项入口统一使用 #event-progress；#policy-context 保留用于定位官方文档。
+## 2026-11-26 采集故障与评分状态
+
+欧盟 Press Corner：此前状态记录 HTTP 500；本次真实适配器复测成功返回 2 条符合既有过滤的材料。加入查询级重试及部分成功保留；查询失败仍输出可追溯警告，不能把一次恢复等同于上游永久稳定。
+
+七个搜狗主通道缺 Cookie 的来源已有 Google News 备用通道成功记录，仍保留主通道配置告警。邮箱的 MAILBOX_HOST / MAILBOX_USER / MAILBOX_PASSWORD 尚缺，未伪造凭据或关闭警告。历史未匹配来源名称属于来源映射问题，不能自动映射成已验证发布机构。
+
+ContentItem.pipeline 新增可选 scoreStatus: scored | unavailable。unavailable 内容只留内部快照供重试，所有公开列表/API沿用 isFeedEligible 拦截。LLM 缺配置或一次评分失败不再降级为启发式分数；生产采集继续使用 --mode=llm，snapshot/live 只复用既有评分，新材料保留待评，不产生可公开的启发式替代分数。2026-11-26 检查内部快照 2628 条、标记精选 27 条，未发现不满足分数/源等级门槛的精选或越界分数；该检查不追溯证明历史双次评分过程。
+
+## 2026-11-28 搜狗切换 Google News
+
+七个原搜狗主通道已改为 Google News RSS；国际机构使用英文检索、中国监管机构使用中文检索，不再需要搜狗 Cookie。保留来源 ID 与停用候选状态，取消搜狗自动回退；所有结果须过 ESG 范围、有效日期、去重、双次 LLM 评分及公开质量门槛。Google 条目按 T2 发现线索处理，不视为机构原文。每批最多 20 条，查询窗口 30 天；没有结果不会自动放宽查询到泛财经内容。官网原文溯源规则不变，Google 聚合链接未解析到原文时不推定原文已验证。
+
+2026-11-28：structureMaterial可选接收ReviewedFactEvidence，默认不猜测主体/发生日期。新增StructuredFact元数据为可选字段，旧快照兼容；source_supported仅原文支持，不是政策关联或正式发布授权。评测标签及模型环境保持本地隔离。

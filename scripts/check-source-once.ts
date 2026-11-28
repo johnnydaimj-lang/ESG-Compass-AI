@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
+import { isWithinSourceScope } from "@/lib/pipeline/source-scope";
 
 import {
   closeBrowserRender,
@@ -51,8 +52,9 @@ async function collect(): Promise<Awaited<ReturnType<typeof collectRssSource>>> 
 
 collect()
   .then((items) => {
-    process.stdout.write(`${selectedSource.id} | ${items.length} 条\n`);
-    for (const item of items.slice(0, 10)) {
+    const scoped = items.filter((item) => isWithinSourceScope(item, selectedSource.scope));
+    process.stdout.write(`${selectedSource.id} | 原始 ${items.length} 条，范围内 ${scoped.length} 条\n`);
+    for (const item of scoped.slice(0, 10)) {
       process.stdout.write(`- ${item.publishedAt.slice(0, 10)} | ${item.title}\n  ${item.articleUrl}\n`);
     }
   })

@@ -14,6 +14,16 @@ interface PortalConfig {
 
 const PORTALS: PortalConfig[] = [
   {
+    id: "guardian-climate",
+    sourceMatch: "卫报气候专题",
+    rssUrl: "https://www.theguardian.com/environment/climate-crisis/rss",
+  },
+  {
+    id: "dialogue-earth-zh",
+    sourceMatch: "对话地球中文",
+    rssUrl: "https://dialogue.earth/zh/feed/",
+  },
+  {
     id: "esgtoday",
     sourceMatch: "ESG Today",
     rssUrl: "https://www.esgtoday.com/feed/",

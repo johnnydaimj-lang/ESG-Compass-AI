@@ -36,6 +36,7 @@ export function toPublishedItem(
       ? understanding.editorialJudgment || material.content.recommendReason
       : "",
     pipeline: {
+      scoreStatus: decision.runs.some((run) => run.method === "unavailable") ? "unavailable" : "scored",
       score: decision.displayScore,
       scoreThreshold: decision.threshold,
       scorePass: selected,

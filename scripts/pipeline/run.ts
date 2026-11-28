@@ -26,12 +26,13 @@ import { calculateHeat } from "@/lib/pipeline/heat";
 import { prefilterMaterial } from "@/lib/pipeline/prefilter";
 import { promptVersion, promptVersions } from "@/lib/pipeline/prompt";
 import { toPublishedItem, type ProcessedMaterial } from "@/lib/pipeline/publication";
-import { decideSelection, recommendReasonFor, runHeuristicScores } from "@/lib/pipeline/score";
+import { decideSelection, recommendReasonFor } from "@/lib/pipeline/score";
 import { generateRecommendReasonsWithLlm, scoreMaterialWithLlm } from "@/lib/pipeline/llm";
 import { structureMaterial } from "@/lib/pipeline/structure";
 import { cleanSummaryText, stableHash } from "@/lib/pipeline/text";
 import { buildFallbackSources } from "@/lib/pipeline/source-fallback";
 import { understandMaterial } from "@/lib/pipeline/understand";
+import { isWithinSourceScope } from "@/lib/pipeline/source-scope";
 import { readPipelineStatus, readPublishedContents, writeDaily, writeHeatHistory, writePublicationBundle } from "@/lib/publication-store";
 
 interface SourceFile {
@@ -62,6 +63,7 @@ const legacyContentsFile = resolve(root, "data", "contents.json");
 const sourcesFile = resolve(root, "data", "sources.json");
 const mode = (process.argv.find((arg) => arg.startsWith("--mode="))?.split("=")[1] || "snapshot") as RunMode;
 const preserveLegacySelection = !process.argv.includes("--no-preserve-selection");
+const requestedSourceIds = process.argv.find((arg) => arg.startsWith("--source-ids="))?.slice("--source-ids=".length).split(",").filter(Boolean);
 
 function readJson<T>(path: string, fallback: T): T {
   try {
@@ -197,7 +199,7 @@ async function liveSourceRuns(
   const runs: SourceRunStatus[] = [];
   const collected: RawMaterial[] = [];
 
-  async function collectSource(source: SourceConfig): Promise<{ items: RawMaterial[]; channel: string; emptyWarning: string }> {
+  async function collectSourceRaw(source: SourceConfig): Promise<{ items: RawMaterial[]; channel: string; emptyWarning: string; warning?: string }> {
     const type = source.type.toLowerCase();
     if (type === "sec-investreport") {
       return { items: await collectSecInvestreports(source), channel: type, emptyWarning: "" };
@@ -209,7 +211,11 @@ async function liveSourceRuns(
       return { items: await collectWorldBankSource(source), channel: type, emptyWarning: "" };
     }
     if (type === "eu-presscorner") {
-      return { items: await collectEuPressCornerSource(source), channel: type, emptyWarning: "" };
+      {
+        const queryWarnings: string[] = [];
+        const items = await collectEuPressCornerSource(source, (warning) => queryWarnings.push(warning));
+        return { items, channel: type, emptyWarning: queryWarnings.join("；"), warning: queryWarnings.join("；") };
+      }
     }
     if (type === "webpage") {
       return {
@@ -229,6 +235,13 @@ async function liveSourceRuns(
       return { items: await collectRssSource(source), channel: type, emptyWarning: "" };
     }
     throw new Error(`实时模式尚未实现 ${source.type} 适配器`);
+  }
+
+  async function collectSource(source: SourceConfig) {
+    const result = await collectSourceRaw(source);
+    const items = result.items.filter((item) => isWithinSourceScope(item, source.scope));
+    return { ...result, items, emptyWarning: result.items.length > 0 && !items.length
+      ? "本批条目均不在限定 ESG 范围内，未进入评分" : result.emptyWarning };
   }
 
   async function tryFallbacks(source: SourceConfig): Promise<{
@@ -319,7 +332,7 @@ async function liveSourceRuns(
       collected.push(...result.items);
       const warning = result.items.length === 0
         ? `${result.emptyWarning || (source.fallbackOnEmpty ? "主通道未返回条目" : "")}${fallbackFailureDetail}`
-        : "";
+        : result.warning || "";
       runs.push({ ...base, state: "ok", count: result.items.length, rawCount: result.items.length, error: "", warning, channel: result.channel, fallbackUsed: false });
       if (warning) warnings.push(`${source.name}：${warning}`);
     } catch (error) {
@@ -360,7 +373,9 @@ async function acquireMaterials(
     return snapshot;
   }
 
-  const { runs, collected } = await liveSourceRuns(sources, warnings, startedAt);
+  const collectionSources = requestedSourceIds ? sources.filter((source) => requestedSourceIds.includes(source.id)) : sources;
+  if (requestedSourceIds) warnings.push(`局部采集：仅刷新 ${requestedSourceIds.join(", ")}，其他内容沿用发布快照；不代表全信源健康检查。`);
+  const { runs, collected } = await liveSourceRuns(collectionSources, warnings, startedAt);
   sourceRuns.push(...runs);
 
   // 实时结果优先，快照材料补齐尚未实现适配器的信源，避免公开内容在切换时消失。
@@ -396,11 +411,12 @@ function decisionFromSnapshot(material: RawMaterial): ScoreDecision {
   const pipeline = material.content.pipeline;
   const score = typeof pipeline?.score === "number" ? pipeline.score : 0;
   const threshold = typeof pipeline?.scoreThreshold === "number" ? pipeline.scoreThreshold : CURATION_FLOOR;
-  const selected = Boolean(material.content.recommended);
+  const selected = Boolean(material.content.recommended) && pipeline?.scoreStatus !== "unavailable"
+    && Number.isFinite(score) && score > CURATION_FLOOR && score <= 100 && pipeline?.sourceTier !== "SIGNAL";
   const axes: ScoreAxes = { significance: 0, novelty: 0, credibility: 0, resonance: 0, actionability: 0 };
   const runs: [ScoreRun, ScoreRun] = [
-    { score, axes },
-    { score, axes },
+    { score, axes, method: pipeline?.scoreStatus === "unavailable" ? "unavailable" : undefined },
+    { score, axes, method: pipeline?.scoreStatus === "unavailable" ? "unavailable" : undefined },
   ];
   return {
     runs,
@@ -416,6 +432,10 @@ async function main() {
   const startedAt = new Date();
   const sourceConfig = readJson<SourceFile>(sourcesFile, { sources: [] });
   const sources = (sourceConfig.sources || []).filter((source): source is SourceConfig => Boolean(source && source.id));
+  if (requestedSourceIds) {
+    if (!requestedSourceIds.length || mode === "snapshot") throw new Error("--source-ids 仅适用于 live/llm 模式，且不能为空");
+    for (const id of requestedSourceIds) if (!sources.some((source) => source.id === id && source.enabled !== false)) throw new Error(`未找到已启用信源：${id}`);
+  }
   const warnings: string[] = [];
   const sourceRuns: SourceRunStatus[] = [];
 
@@ -437,6 +457,11 @@ async function main() {
 
   const prefiltered: Array<{ material: RawMaterial; prefilter: PrefilterResult; sourceTier: SourceTier }> = [];
   for (const material of rawMaterials) {
+    const configuredSource = findSource(material.content, sources);
+    if (configuredSource?.scope && !isWithinSourceScope(material, configuredSource.scope)) {
+      blocked += 1;
+      continue;
+    }
     const prefilter: PrefilterResult = prefilterMaterial(material);
     if (prefilter.label === "BLOCK") {
       blocked += 1;
@@ -458,7 +483,23 @@ async function main() {
   const scored = await mapWithConcurrency(prefiltered, mode === "llm" ? 6 : 1, async (entry) => {
     const publishedMs = Date.parse(entry.material.publishedAt);
     // 新进入系统的材料即使发布日期较早，也必须评分；不能因为增量窗口而拿到 0 分。
-    const isNewToSystem = !entry.material.content.pipeline;
+    const isNewToSystem = !entry.material.content.pipeline || entry.material.content.pipeline.scoreStatus === "unavailable";
+    // 非 LLM 模式只复用历史评分；新材料待评，不能通过管理入口绕过正式评分。
+    if (mode !== "llm") {
+      if (!isNewToSystem) {
+        incrementalReusedCount += 1;
+        return { ...entry, runs: null as [ScoreRun, ScoreRun] | null };
+      }
+      const axes: ScoreAxes = { significance: 0, novelty: 0, credibility: 0, resonance: 0, actionability: 0 };
+      const runs: [ScoreRun, ScoreRun] = [{ score: 0, axes, method: "unavailable" }, { score: 0, axes, method: "unavailable" }];
+      return { ...entry, runs };
+    }
+    const sourceRequested = !requestedSourceIds || requestedSourceIds.includes(entry.material.sourceId || "")
+      || sources.some((source) => requestedSourceIds.includes(source.id) && (source.name === entry.material.sourceName || source.url === entry.material.sourceUrl));
+    if (requestedSourceIds && !sourceRequested && !isNewToSystem) {
+      incrementalReusedCount += 1;
+      return { ...entry, runs: null as [ScoreRun, ScoreRun] | null };
+    }
     const isIncrementalNew = isNewToSystem || !incrementalEnabled || !Number.isFinite(publishedMs) || publishedMs >= incrementalCutoffMs;
     if (!isIncrementalNew) {
       incrementalReusedCount += 1;
@@ -467,9 +508,7 @@ async function main() {
     incrementalScoredCount += 1;
     return {
       ...entry,
-      runs: mode === "llm"
-        ? await scoreMaterialWithLlm(entry.material)
-        : runHeuristicScores(entry.material, entry.sourceTier),
+      runs: await scoreMaterialWithLlm(entry.material),
     };
   });
 
@@ -571,7 +610,9 @@ async function main() {
     .slice(0, 30);
 
   if (mode === "llm") {
-    warnings.push("llm 模式：优先使用 LLM 评分，无 LLM_API_KEY 或调用失败时回退到确定性评分适配器。");
+    warnings.push("llm 模式：两次独立评分均成功才可入选；缺配置或调用失败保留待评分，不回退启发式高分。待评内容不公开，后续运行重试。");
+    const unavailableCount = contents.filter((item) => item.pipeline?.scoreStatus === "unavailable").length;
+    if (unavailableCount) warnings.push(`评分不可用：${unavailableCount} 条保留为待评分，已阻止公开展示及精选。`);
   }
   if (mode === "live") {
     warnings.push("实时模式仅对已实现的 RSS 适配器联网，其余信源沿用快照材料。");
@@ -583,7 +624,7 @@ async function main() {
   const finishedAt = new Date();
   const status: PipelineStatus = {
     pipelineVersion: PIPELINE_VERSION,
-    command: "npm run pipeline",
+    command: requestedSourceIds ? `npm run pipeline -- --mode=${mode} --source-ids=${requestedSourceIds.join(",")}` : "npm run pipeline",
     mode,
     startedAt: startedAt.toISOString(),
     finishedAt: finishedAt.toISOString(),

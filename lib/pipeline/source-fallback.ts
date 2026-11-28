@@ -12,6 +12,7 @@ export function buildFallbackSources(source: SourceConfig): SourceConfig[] {
     type: fallback.type,
     contentType: fallback.contentType || source.contentType,
     region: fallback.region || source.region,
+    scope: source.scope || fallback.scope,
     enabled: true,
     requiresEnv: fallback.requiresEnv,
     fallbacks: [],

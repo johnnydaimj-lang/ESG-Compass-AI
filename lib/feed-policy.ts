@@ -33,8 +33,9 @@ export function buildStorySourceCounts(items: readonly ContentItem[]): Map<strin
 }
 
 export function isFeedEligible(item: ContentItem): boolean {
+  if (item.pipeline?.scoreStatus === "unavailable") return false;
   const score = item.pipeline?.score;
-  if (typeof score !== "number" || !Number.isFinite(score) || score < MIN_FEED_SCORE) return false;
+  if (typeof score !== "number" || !Number.isInteger(score) || score < MIN_FEED_SCORE || score > 100) return false;
   const title = String(item.titleZh || item.title || "").trim();
   const summary = String(item.summaryZh || item.summary || "").trim();
   return !isPeriodicRoundupTitle(item.title)
