@@ -1,6 +1,7 @@
 // 发布前摘要质量修复：抓取原文正文，重写标题复述、缺失或截断的摘要。
 
 import type { ContentItem } from "@/lib/contracts/content";
+import { parseItemScope, validateItemScope } from "@/lib/pipeline/item-scope";
 import { closeArticleBrowser, fetchArticleContent } from "@/lib/pipeline/article-content";
 import { buildDailyReport } from "@/lib/pipeline/daily";
 import { getLlmConfig } from "@/lib/pipeline/llm";
@@ -198,10 +199,13 @@ function syncRecommendReason(item: ContentItem): void {
 
 async function main() {
   const contents = readPublishedContents();
+  const requestedIds = parseItemScope(process.argv.slice(2));
+  validateItemScope(requestedIds, contents);
   let fixed = 0;
   let repaired = 0;
   const rewriteCandidates: SummaryRepair[] = [];
   for (const item of contents) {
+    if (requestedIds && !requestedIds.has(item.id)) continue;
     const repair = REPAIRS[item.id];
     if (repair) {
       Object.assign(item, repair);

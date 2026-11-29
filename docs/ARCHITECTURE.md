@@ -356,3 +356,6 @@ CLIMADA6.2.0基准由独立Python3.12运行，固定259包win-64显式锁；run-
 
 ### 2026-11-29：企业证据侧表与渐进披露
 company-evidence.ts解析data/research/company-event-evidence.json，显式contentId+材料SHA256绑定；只对isFeedEligible内容展示。校验日期、角色、具体HTTPS地址、定位/摘录、单一匹配和完整学习提示，失败隐藏，不按主题/公司名/簇猜关系。CompanyEvidence为服务端详情组件，CompanyLearning使用原生details并供客户端实验室案例复用；链接与展开控件平级。替换已核对事件的旧ImpactCard，避免重复模板；不影响政策双向关联及进展。climate-risk-cases新增quarter精度和可选learning，6项历史扩充独立存放；不修改新闻快照或模型计算。evidence:company-check为离线完整性检查，审计写evaluation并保持部署排除。具体契约与边界见COMPANY_EVENT_EVIDENCE_PLAN.md。
+
+### 2026-11-29：限定源补采及可回放上下文
+SourceConfig.articleBodySelector与RSS.followArticleMetadata显式启用正文补读；保留RSS原标题和明确日期，正文失败不回退伪成功。原文body用于本轮评分，快照content.body保留最多280字符原文主题上下文用于范围回放，非全文存档/官方身份凭证。摘要最多700字符；PubDate忽略大小写，无时区时间只归一化日历日。网页keywords在条数预算前筛选，RSS显式limit限制最多50。SourceScope补充具体治理、净零、天气工具词，仍需允许域名+ESG主题+实质依据；conference-policy保留安全立法实质行为。局部source-ids仅评分本批来源，翻译/摘要修复共用item-scope精确限制IDs，默认为原流程。上游审计分发通道仅产sourceRefs候选。验证与独立专业审查不混用，详见WEEKLY_REFERENCE_COVERAGE_AUDIT.md。

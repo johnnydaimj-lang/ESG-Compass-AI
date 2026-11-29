@@ -5,6 +5,13 @@ import { extractArticleMetadata, extractDate, isExcludedArticleUrl, isPlausibleP
 
 const NOW = Date.UTC(2026, 10, 2, 12);
 
+test("government PubDate metadata is case-insensitive and timezone-free clocks retain only their date", () => {
+  const html = '<meta name="ArticleTitle" content="生产安全草案"><meta name="PubDate" content="2026-10-30 14:29">';
+  assert.equal(extractArticleMetadata(html, NOW).publishedAt, "2026-10-30T00:00:00.000Z");
+  assert.equal(extractArticleMetadata('<meta name="PubDate" content="2026年10月30日">', NOW).publishedAt, "2026-10-30T00:00:00.000Z");
+  assert.equal(extractArticleMetadata('<meta name="MakeTime" content="2026-10-30">', NOW).publishedAt, "");
+});
+
 test("extractDate ignores future deadlines and chooses the latest plausible date", () => {
   const text = "Published October 29, 2026. Comments are due January 18, 2027.";
   assert.equal(extractDate(text, NOW), "2026-10-29");

@@ -14,6 +14,11 @@ interface PortalConfig {
 
 const PORTALS: PortalConfig[] = [
   {
+    id: "europawire-eca-green-audit",
+    sourceMatch: "EuropaWire 审计新闻稿分发",
+    rssUrl: "https://news.europawire.eu/?s=NGEU+green+bonds&feed=rss2",
+  },
+  {
     id: "guardian-climate",
     sourceMatch: "卫报气候专题",
     rssUrl: "https://www.theguardian.com/environment/climate-crisis/rss",

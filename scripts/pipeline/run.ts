@@ -496,7 +496,7 @@ async function main() {
     }
     const sourceRequested = !requestedSourceIds || requestedSourceIds.includes(entry.material.sourceId || "")
       || sources.some((source) => requestedSourceIds.includes(source.id) && (source.name === entry.material.sourceName || source.url === entry.material.sourceUrl));
-    if (requestedSourceIds && !sourceRequested && !isNewToSystem) {
+    if (requestedSourceIds && !sourceRequested) {
       incrementalReusedCount += 1;
       return { ...entry, runs: null as [ScoreRun, ScoreRun] | null };
     }

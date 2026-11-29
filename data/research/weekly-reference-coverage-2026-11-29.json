@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "checkedOn": "2026-11-29",
+  "reference": "User-provided list of ten event groups; WeChat page inaccessible",
+  "reviewMethod": "assistant_source_check_not_professional_gold",
+  "initialGroupsWithPublicRelatedCoverage": 4,
+  "rows": [
+    {
+      "number": 1,
+      "topic": "COP31结果与治理改革讨论",
+      "before": "covered_related",
+      "after": "covered_related",
+      "records": [
+        {
+          "id": "src-1mtlujy",
+          "title": "COP31取得进展，推进《巴黎协定》的实施，但在多项关键议题上停滞不前",
+          "url": "https://unfccc.int/news/cop31-delivers-progress-that-advances-implementation-of-the-paris-agreement-but-stalls-on-range-of",
+          "score": 59,
+          "public": true,
+          "publishedAt": "2026-11-23T00:00:00.000Z",
+          "source": "联合国气候变化框架公约（UNFCCC）新闻"
+        },
+        {
+          "id": "src-n5ql0n",
+          "title": "Cop31的失败促使各方呼吁紧急改革联合国气候峰会",
+          "url": "https://www.theguardian.com/environment/2026/nov/23/failure-cop31-calls-urgent-reform-un-climate-summits",
+          "score": 34,
+          "public": true,
+          "publishedAt": "2026-11-23T12:21:23.000Z",
+          "source": "卫报气候专题（限定 ESG）"
+        }
+      ],
+      "primary": "https://unfccc.int/news/cop31-delivers-progress-that-advances-implementation-of-the-paris-agreement-but-stalls-on-range-of",
+      "note": "总体封面协议未形成不等于全部议题无进展；FT具体报道未核读，不将评论与预测记为谈判决定。"
+    },
+    {
+      "number": 2,
+      "topic": "NVIDIA董事会恢复黄仁勋职务",
+      "before": "missing_event",
+      "after": "collected_below_public_threshold",
+      "records": [
+        {
+          "id": "src-124tby5",
+          "title": "英伟达董事会恢复黄仁勋总裁、首席执行官及董事会成员职务",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+          "score": 28,
+          "public": false,
+          "publishedAt": "2026-11-23T13:55:00.000Z",
+          "source": "NVIDIA 公司治理公告（限定 ESG）"
+        }
+      ],
+      "primary": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+      "note": "公司公告确认复职及政府意见、独董调查和合规治理安排；股价31%及FT评价未随公司公告作为事实补录。28分保留内部，不放宽门槛。"
+    },
+    {
+      "number": 3,
+      "topic": "NZAOA承诺与治理改革",
+      "before": "missing_event",
+      "after": "new_public",
+      "records": [
+        {
+          "id": "src-1ubhqqd",
+          "title": "净零资产所有者联盟（NZAOA）为资产所有者开辟新的“观察员”路径；保留1.5°C承诺",
+          "url": "https://www.unepfi.org/industries/investment/nzaoa-opens-new-observer-pathway-for-asset-owners-retains-1-5c-pledge/",
+          "score": 45,
+          "public": true,
+          "publishedAt": "2026-11-26T14:30:26.000Z",
+          "source": "UNEP FI 可持续金融（限定 ESG）"
+        }
+      ],
+      "primary": "https://www.unepfi.org/industries/investment/nzaoa-opens-new-observer-pathway-for-asset-owners-retains-1-5c-pledge/",
+      "note": "公开公告及声明支持观察员/等效第三方审核及目标；已读声明未直接使用overshoot，不把媒体解释写成声明原话，10.6万亿美元未在本次原文核验。"
+    },
+    {
+      "number": 4,
+      "topic": "首批长三角气温指数互换",
+      "before": "missing_event",
+      "after": "new_public",
+      "records": [
+        {
+          "id": "src-immyw1",
+          "title": "银行间市场首批气温指数互换试点交易成功落地",
+          "url": "https://jrj.sh.gov.cn/QT186/20261126/943647e2072f46068f695416cc19518c.html",
+          "score": 60,
+          "public": true,
+          "publishedAt": "2026-11-26T00:00:00.000Z",
+          "source": "上海金融官网（气候金融与绿色金融限定）"
+        }
+      ],
+      "primary": "https://jrj.sh.gov.cn/QT186/20261126/943647e2072f46068f695416cc19518c.html",
+      "note": "上海金融官网转载CfetsOnline，保留署名；26日为发布时间，正文仅说近日交易，不能当作精确成交日。"
+    },
+    {
+      "number": 5,
+      "topic": "国务院会议中的生产安全草案",
+      "before": "missing_event",
+      "after": "new_public_esg_subset",
+      "records": [
+        {
+          "id": "src-6vhl8x",
+          "title": "国务院常务会议审议通过生产安全事故隐患排查治理条例草案",
+          "url": "https://scca.miit.gov.cn/xwdt/szyw/art/2026/art_8de580602b1347a9b0b54fce44d23cac.html",
+          "score": 58,
+          "public": true,
+          "publishedAt": "2026-11-27T00:00:00.000Z",
+          "source": "通信管理局转载新华社（生产安全与治理限定）"
+        }
+      ],
+      "primary": "https://scca.miit.gov.cn/xwdt/szyw/art/2026/art_8de580602b1347a9b0b54fce44d23cac.html",
+      "note": "新华社政府官网转载；聚焦安全生产及投资者权益，不泛收资本市场流动性安排，草案通过不等于正式公布施行。"
+    },
+    {
+      "number": 6,
+      "topic": "欧盟分类标准技术筛选调整",
+      "before": "public",
+      "after": "existing_public",
+      "records": [
+        {
+          "id": "src-1v23t58",
+          "title": "欧盟委员会简化欧盟分类标准以界定可持续活动",
+          "url": "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities",
+          "score": 60,
+          "public": true,
+          "publishedAt": "2026-11-27T10:20:34.000Z",
+          "source": "ESG Today（全球 ESG 新闻）"
+        }
+      ],
+      "primary": "https://finance.ec.europa.eu/news/commission-adopts-amended-criteria-simplify-eu-taxonomy-2026-11-26_en",
+      "note": "具体授权法案采用与审查/生效需区分，不以媒体分类法报道推定全部已生效。"
+    },
+    {
+      "number": 7,
+      "topic": "美国养老金ESG投资规则提案",
+      "before": "public",
+      "after": "existing_public",
+      "records": [
+        {
+          "id": "src-br27ke",
+          "title": "美国劳工部提案预计将使150亿美元退休资产流出ESG基金",
+          "url": "https://www.esgtoday.com/u-s-dol-proposes-retirement-plan-rules-expected-to-shift-15-billion-out-of-esg-funds/?utm_source=rss&utm_medium=rss&utm_campaign=u-s-dol-proposes-retirement-plan-rules-expected-to-shift-15-billion-out-of-esg-funds",
+          "score": 56,
+          "public": true,
+          "publishedAt": "2026-11-24T16:22:51.000Z",
+          "source": "ESG Today（全球 ESG 新闻）"
+        }
+      ],
+      "primary": "https://www.dol.gov/newsroom/releases/ebsa/ebsa20261123",
+      "note": "已有ESG Today报道；DOL入口本次403，未声称已完整读取官方规则。保留提案状态，不泛称气候财务风险被禁止考虑。"
+    },
+    {
+      "number": 8,
+      "topic": "EuGB增长与NGEU审计（两件事）",
+      "before": "missing_both_atomic_events",
+      "after": "audit_public_market_growth_pending",
+      "records": [
+        {
+          "id": "src-18u5am1",
+          "title": "欧盟审计机构呼吁加强对“下一代欧盟”绿色债券的支出控制和透明度",
+          "url": "https://news.europawire.eu/eu-auditors-call-for-stronger-spending-controls-and-transparency-on-nextgenerationeu-green-bonds/eu-press-release/2026/11/26/13/20/08/189737/",
+          "score": 70,
+          "public": true,
+          "publishedAt": "2026-11-26T12:20:08.000Z",
+          "source": "EuropaWire 审计新闻稿分发（绿色债券限定）"
+        }
+      ],
+      "primary": "https://www.eca.europa.eu/ECAPublications/SR-2026-28/SR-2026-28_EN.pdf",
+      "pendingSource": "https://www.environmental-finance.com/content/news/report-eugb-appears-to-be-delivering-amid-massive-growth.html",
+      "note": "原始ECA报告已读；通过公开分发新闻稿入库，分发日26日，不冒充25日报告日。EF增长报道402，尚未补入。EuGB与NGEU框架不是同一对象。"
+    },
+    {
+      "number": 9,
+      "topic": "NBIM反对撤销Rule14a-8",
+      "before": "missing_event",
+      "after": "new_public",
+      "records": [
+        {
+          "id": "src-v9ncfg",
+          "title": "NBIM反对撤销SEC股东提案规则14a-8",
+          "url": "https://www.nbim.no/en/news-and-insights/consultations/2026/sec-proposal-to-rescind-rule-14a-8-and-amend-rule-14a-4/",
+          "score": 75,
+          "public": true,
+          "publishedAt": "2026-11-23T09:52:52.000Z",
+          "source": "NBIM 尽责管理与治理咨询（限定 ESG）"
+        }
+      ],
+      "primary": "https://www.nbim.no/en/news-and-insights/consultations/2026/sec-proposal-to-rescind-rule-14a-8-and-amend-rule-14a-4/",
+      "note": "信函签署20日、网页刊发23日。投资者咨询意见不是SEC最终决定；原文资产口径为美元，不沿用二手材料的欧元口径。"
+    },
+    {
+      "number": 10,
+      "topic": "Ardian Averrhoa NBS募资",
+      "before": "public",
+      "after": "existing_public",
+      "records": [
+        {
+          "id": "src-simbhg",
+          "title": "Ardian为基于自然的解决方案基金筹集超过2.5亿美元",
+          "url": "https://www.esgtoday.com/ardian-raises-over-250-million-for-nature-based-solutions-fund/?utm_source=rss&utm_medium=rss&utm_campaign=ardian-raises-over-250-million-for-nature-based-solutions-fund",
+          "score": 32,
+          "public": true,
+          "publishedAt": "2026-11-23T10:06:23.000Z",
+          "source": "ESG Today（全球 ESG 新闻）"
+        }
+      ],
+      "primary": "https://www.ardian.com/news-insights/press-releases/ardians-averrhoa-nbs-strategy-secures-eur230m-dedicated-large-scale",
+      "note": "原文确认累计2.3亿欧元；现有媒体美元折算标题不能视为另一笔募资，计划碳汇/回报不能当作已实现。"
+    }
+  ],
+  "audit": {
+    "before": 2647,
+    "after": 2663,
+    "added": 16,
+    "publicAdded": 11,
+    "visible": 683,
+    "curated": 27,
+    "oldMissing": [],
+    "oldScoreChanged": [],
+    "scopeFailures": []
+  }
+}

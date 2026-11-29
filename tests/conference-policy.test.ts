@@ -45,6 +45,12 @@ test("actual ESG mechanisms, financing and concrete negotiating disputes survive
   }
 });
 
+test("adopted safety legislation survives while an attendance notice remains procedural", () => {
+  assert.equal(isProceduralConferenceNews("总理主持召开国务院常务会议，审议通过生产安全事故隐患排查治理条例草案", "明确企业隐患排查责任及整改要求。"), false);
+  assert.equal(isProceduralConferenceNews("领导将出席安全生产会议", "会议将讨论未来工作方向。"), true);
+  assert.equal(isProceduralConferenceNews("总理主持召开国务院常务会议", "研究资本市场流动性与普通投融资改革。"), true);
+});
+
 test("substantive conference reporting and normal regulations continue through existing scoring", () => {
   for (const headline of ["COP31见证第6.2条国际登记册首个版本启动", "COP31协议草案删除化石燃料转型措辞", "欧盟通过可持续报告披露新规"]) {
     assert.equal(isProceduralConferenceNews(headline), false);

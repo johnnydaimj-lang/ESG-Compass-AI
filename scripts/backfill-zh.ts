@@ -2,6 +2,7 @@
 // 优先使用已配置的 LLM 批量翻译，失败项再回退到公开翻译接口。
 
 import { getLlmConfig } from "@/lib/pipeline/llm";
+import { parseItemScope, validateItemScope } from "@/lib/pipeline/item-scope";
 import { buildDailyReport } from "@/lib/pipeline/daily";
 import { readPublishedContents, readStories, writeDaily, writePublishedContents } from "@/lib/publication-store";
 
@@ -229,10 +230,13 @@ async function runQueue(tasks: string[], concurrency = 4): Promise<Array<{ ok: b
 
 async function main() {
   const contents = readPublishedContents();
+  const requestedIds = parseItemScope(process.argv.slice(2));
+  validateItemScope(requestedIds, contents);
   const tasks: string[] = [];
   const slots: Array<{ itemIndex: number; field: "titleZh" | "summaryZh" }> = [];
 
   contents.forEach((item, itemIndex) => {
+    if (requestedIds && !requestedIds.has(item.id)) return;
     if (needsChinese(item.title) && !usable(item.titleZh || "", item.title)) {
       tasks.push(item.title);
       slots.push({ itemIndex, field: "titleZh" });

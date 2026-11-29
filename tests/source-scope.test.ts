@@ -5,6 +5,14 @@ import { buildFallbackSources } from "../lib/pipeline/source-fallback";
 import { sourceTierFor, type SourceConfig } from "../lib/pipeline/collect";
 
 const now = Date.parse("2026-11-20T12:00:00Z");
+
+test("governance, safety and weather hedging require substantive ESG evidence, not ordinary markets or AI releases", () => {
+  for (const material of [item("Board reinstates executive", "Independent directors investigate and establish a compliance committee to oversee risk."),
+    item("首批气温指数互换落地", "交易机制用于气候风险管理。"),
+    item("生产安全事故隐患排查治理条例草案通过", "企业隐患排查与责任治理。")]) assert.equal(isWithinSourceScope(material, scope, now), true);
+  for (const material of [item("New AI GPU launches", "Company announces a faster processor with higher financial returns."),
+    item("资本市场投融资改革部署", "研究提升金融市场流动性与交易效率。")]) assert.equal(isWithinSourceScope(material, scope, now), false);
+});
 const scope: SourceScope = { profile: "esg-substantive-v1", allowedHosts: ["example.com"], excludeTitlePatterns: ["\\blive\\b"], excludeUrlPatterns: ["/live/"] };
 function item(title: string, summary = "") {
   return { title, summary, articleUrl: "https://example.com/news/article", publishedAt: "2026-11-19T00:00:00Z" };

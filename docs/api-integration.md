@@ -167,3 +167,5 @@ ContentItem.pipeline 新增可选 scoreStatus: scored | unavailable。unavailabl
 2026-11-28：structureMaterial可选接收ReviewedFactEvidence，默认不猜测主体/发生日期。新增StructuredFact元数据为可选字段，旧快照兼容；source_supported仅原文支持，不是政策关联或正式发布授权。评测标签及模型环境保持本地隔离。
 
 2026-11-29：新增内部企业证据侧表和evidence:company-check命令，无公开API变更。材料hash覆盖ID、原始/中文标题摘要正文、链接及发布日期；核对方法明确为assistant_source_check，非专业gold。正文变化或证据失效需要重新核对，不允许只刷新哈希。未增信源、启用主题任务或改评分。
+
+2026-11-29覆盖补源：新增6个已验证限定通道，ECA官方滚动入口保持disabled；用户本轮明确授权补源。RSS可显式followArticleMetadata/articleBodySelector，保留feed日期及原标题；政府PubDate兼容。backfill:zh与fix:summaries支持--ids=id,id（空、重复、未知ID拒绝），trace:upstream增加EuropaWire审计稿来源。partial pipeline不重评其他来源待评项；公开API契约未变，30/>75/45规则未变。核验矩阵存data/research/weekly-reference-coverage-2026-11-29.json。

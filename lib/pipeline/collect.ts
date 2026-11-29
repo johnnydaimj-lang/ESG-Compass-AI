@@ -8,6 +8,7 @@ import type { ContentItem } from "@/lib/contracts/content";
 import { CONTENT_WINDOW_START } from "./config";
 import { cleanSummaryText, compactText, stableHash } from "./text";
 import type { SourceScope } from "./source-scope";
+import { sourceScopeExcerpt } from "./source-scope";
 import { fetchEuQuery } from "./eu-request";
 
 export interface SourceFallbackConfig extends Partial<Omit<SourceConfig, "fallbacks">> {
@@ -38,6 +39,7 @@ export interface SourceConfig {
   linkPatterns?: string[];
   followArticleMetadata?: boolean;
   articleDateSelector?: string;
+  articleBodySelector?: string;
   maxArticleFetches?: number;
   useDefaultUserAgent?: boolean;
   preferBodyDate?: boolean;
@@ -123,7 +125,7 @@ export async function collectRssSource(source: SourceConfig): Promise<RawMateria
   const tier = sourceTierFor(source);
 
   const feedItems = isGoogleNews ? (feed.items || []).slice(0, Math.max(1, Math.min(source.limit ?? 20, 50))) : feed.items || [];
-  return feedItems.map((item) => {
+  const materials = feedItems.map((item) => {
     const title = compactText(item.title);
     const summary = firstParagraph(item.content || item["content:encoded"] || item.contentSnippet || item.summary || "");
     const rawDate = compactText(item.isoDate || item.pubDate);
@@ -171,6 +173,8 @@ export async function collectRssSource(source: SourceConfig): Promise<RawMateria
     }
     return true;
   });
+  const bounded = source.limit === undefined ? materials : materials.slice(0, Math.max(1, Math.min(source.limit, 50)));
+  return source.followArticleMetadata ? enrichArticleMetadata(bounded, source, true) : bounded;
 }
 
 const DATE_PATTERN = /(20\d{2})[-/.年](\d{1,2})[-/.月](\d{1,2})/;
@@ -339,7 +343,9 @@ export function extractWebpageMaterials(html: string, source: SourceConfig, allo
   }
 
   // 通用回退只接受带日期的链接，避免把导航栏、登录入口等当作新闻。
-  const chosen = (allowUndated ? candidates : candidates.filter((candidate) => candidate.date)).slice(0, limit * 2);
+  const chosen = (allowUndated ? candidates : candidates.filter((candidate) => candidate.date))
+    .filter((candidate) => !source.keywords?.length || source.keywords.some((keyword) => `${candidate.title} ${candidate.summary}`.toLowerCase().includes(keyword.toLowerCase())))
+    .slice(0, limit * 2);
   if (process.env.DEBUG_SOURCE === source.id) {
     process.stderr.write(`[collect:${source.id}] candidates=${candidates.length} dated=${candidates.filter((item) => item.date).length} allowed=${chosen.length}\n`);
   }
@@ -442,12 +448,13 @@ export function extractArticleMetadata(
     || jsonLdDate
     || html.match(/"datePublished"\s*:\s*"([^"]+)"/i)?.[1]
     || html.match(/"publishDate"\s*:\s*"([^"]+)"/i)?.[1]
-    || meta(['meta[property="article:published_time"]', 'meta[name="pubdate"]', 'meta[itemprop="datePublished"]'])
+    || meta(['meta[property="article:published_time"]', 'meta[name="pubdate" i]', 'meta[itemprop="datePublished"]'])
     || $("time[datetime]").first().attr("datetime")
     || "";
   const parsedDate = Date.parse(rawDate);
   const dateOnly = extractDate(rawDate, now);
-  const hasTime = /T\d{2}:\d{2}|\b(?:\d{2}:\d{2}|GMT|UTC)\b/i.test(rawDate);
+  const hasTime = /T\d{2}:\d{2}|\b(?:\d{2}:\d{2}|GMT|UTC)\b/i.test(rawDate)
+    && /(?:Z|[+-]\d{2}:?\d{2}|GMT|UTC)\s*$/i.test(rawDate);
   const publishedAt = hasTime && Number.isFinite(parsedDate) && isPlausiblePublishedDate(rawDate, now)
     ? new Date(parsedDate).toISOString()
     : dateOnly ? `${dateOnly}T00:00:00.000Z` : "";
@@ -473,7 +480,7 @@ export function extractArticleMetadata(
   return { title, summary, publishedAt };
 }
 
-async function enrichArticleMetadata(items: RawMaterial[], source: SourceConfig): Promise<RawMaterial[]> {
+async function enrichArticleMetadata(items: RawMaterial[], source: SourceConfig, datedFeed = false): Promise<RawMaterial[]> {
   const max = Math.min(source.maxArticleFetches ?? source.limit ?? 20, items.length);
   const enriched: RawMaterial[] = [];
   for (let index = 0; index < max; index += 1) {
@@ -494,6 +501,14 @@ async function enrichArticleMetadata(items: RawMaterial[], source: SourceConfig)
       }
       const html = await res.text();
       const metadata = extractArticleMetadata(html, Date.now(), Boolean(source.preferBodyDate));
+      let body = "";
+      if (source.articleBodySelector) {
+        const $ = load(html);
+        const selected = $(source.articleBodySelector).first().clone();
+        selected.find("script,style,nav,header,footer").remove();
+        body = cleanSummaryText(selected.text()).slice(0, 8000);
+        if (!body || !metadata.title) continue;
+      }
       if (!metadata.publishedAt && source.articleDateSelector) {
         const $ = load(html);
         const date = extractDate($(source.articleDateSelector).first().text());
@@ -502,12 +517,15 @@ async function enrichArticleMetadata(items: RawMaterial[], source: SourceConfig)
       if (process.env.DEBUG_SOURCE === source.id) {
         process.stderr.write(`[article:${source.id}] ${metadata.publishedAt || "no-date"} ${item.articleUrl}\n`);
       }
+      if (!metadata.publishedAt && datedFeed && isPlausiblePublishedDate(item.publishedAt)) metadata.publishedAt = item.publishedAt;
       if (!metadata.publishedAt || !isPlausiblePublishedDate(metadata.publishedAt)) continue;
       item.publishedAt = metadata.publishedAt;
-      item.title = metadata.title || item.title;
-      item.summary = metadata.summary || item.summary || item.title;
+      item.title = datedFeed ? item.title : metadata.title || item.title;
+      item.summary = firstParagraph(metadata.summary || item.summary || item.title, 700);
+      if (body) item.body = body;
       item.content = {
         ...item.content,
+        ...(body ? { body: sourceScopeExcerpt(body) } : {}),
         title: item.title,
         summary: item.summary,
         publishedAt: item.publishedAt,
