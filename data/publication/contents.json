@@ -12,7 +12,7 @@
     "articleUrl": "https://www.eco-business.com/news/indonesian-communities-turn-to-fire-free-farming-as-wildfires-spread/",
     "esgTopic": "合规与监管",
     "titleZh": "随着野火蔓延，印度尼西亚社区转向无火耕作",
-    "summaryZh": "随着野火蔓延，印度尼西亚社区转向无火耕作",
+    "summaryZh": "随着野火蔓延",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -29,7 +29,7 @@
         "亚洲"
       ],
       "fact": {
-        "title": "Indonesian communities turn to",
+        "title": "随着野火蔓延，印度尼西亚社区转向无火耕作",
         "subject": "",
         "action": "",
         "object": "",
@@ -72,7 +72,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Corporate climate risk attenti",
+        "title": "企业气候风险关注通过透明度、媒体监督和绿色创新及供应链溢出效",
         "subject": "",
         "action": "",
         "object": "",
@@ -390,7 +390,7 @@
     "id": "src-1tr1ps5",
     "title": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立",
     "summary": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-29T00:00:00.000Z",
     "importanceLevel": "中",
@@ -411,7 +411,7 @@
       "storyId": "story-7xll09",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -476,7 +476,7 @@
     "id": "src-x90w8d",
     "title": "国家能源局召开长三角电力市场建设推进会",
     "summary": "国家能源局召开长三角电力市场建设推进会",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-29T00:00:00.000Z",
     "importanceLevel": "中",
@@ -497,7 +497,7 @@
       "storyId": "story-fww9y7",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -674,7 +674,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Swimming the Strait of Hormuz:",
+        "title": "横渡霍尔木兹海峡：刘易斯·皮尤谈战争被忽视的环境代价",
         "subject": "",
         "action": "",
         "object": "",
@@ -691,7 +691,7 @@
     "id": "src-hkqwsk",
     "title": "ITF Supply Chain Guidance bridges the gap on transport worker engagement - Business and Human Rights Centre",
     "summary": "ITF Supply Chain Guidance bridges the gap on transport worker engagement Business and Human Rights Centre",
-    "contentType": "行业",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-28T04:16:46.000Z",
     "importanceLevel": "中",
@@ -700,7 +700,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlc0WjVuU1pVcmpBbmF5NWwzVXZqaTVSbEJoaGJHQ2pUSWFaMVF4U040Vk1xeXpoTjJsRldIakg1NjVJV21iZ0U2VW5xejdHdGcxNWR1WlNQaGdxdjZKMlVScHMwcURKeUhpQmFuT3ZKb0h1dER2TU9iNGFWNTBWTll3ZzloSE1nc3ZsRzlrbG9oMGFINjlxd2Z1ZHNrWEJKb0pqRVMxSHBwR2JYc1BfR2psNXA5ODlwRUE?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "ITF供应链指南弥合了运输工人参与方面的差距 - 商业与人权中心",
-    "summaryZh": "",
+    "summaryZh": "ITF供应链指南弥合了运输工人参与方面的差距 - 商业与人权中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -708,11 +708,11 @@
       "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-ux2cvz",
       "heat": 0,
       "tags": [
-        "行业",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -906,7 +906,7 @@
     "id": "src-1v23t58",
     "title": "EU Commission Simplifies EU Taxonomy Criteria to Classify Sustainable Activities",
     "summary": "The European Commission announced the adoption of two new delegated acts aimed at simplifying requirements",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-27T10:20:34.000Z",
     "importanceLevel": "中",
@@ -927,7 +927,7 @@
       "storyId": "story-omooyw",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -1087,7 +1087,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPckcxMWY2QUZPOXhhMkRYdlRrWmtzWFYxN3d1NlJVR092TGo3ZWJtTHdyejIwcFBzTHlPWEVfTEE5SW9abVJyM2p4Qjh2RW1qVkVVV1VMWFdUWE9VNHRnMkhpRmRYNVN1TkU2YlFfMFlpN3ZSWlpUNGxkZEprd0xuZUk5TTZFc19CNHV0b2t3NA?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "普华永道泰国在2026年AMCHAM企业影响力大奖中因可持续发展获得表彰 - 普华永道",
-    "summaryZh": "",
+    "summaryZh": "普华永道泰国在2026年AMCHAM企业影响力大奖中因可持续发展获得表彰 - 普华永道",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -1104,7 +1104,7 @@
         "全球"
       ],
       "fact": {
-        "title": "PwC Thailand recognised for su",
+        "title": "普华永道泰国在2026年AMCHAM企业影响力大奖中因可持续",
         "subject": "",
         "action": "",
         "object": "",
@@ -1207,7 +1207,7 @@
     "id": "src-1m019yu",
     "title": "蓝佛安会见国际农业发展基金总裁拉里奥",
     "summary": "蓝佛安会见国际农业发展基金总裁拉里奥",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-27T00:00:00.000Z",
     "importanceLevel": "中",
@@ -1228,7 +1228,7 @@
       "storyId": "story-bh1ir5",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -1293,7 +1293,7 @@
     "id": "src-1jk7yfn",
     "title": "蓝佛安会见国际农业发展基金总裁拉里奥",
     "summary": "蓝佛安会见国际农业发展基金总裁拉里奥",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-27T00:00:00.000Z",
     "importanceLevel": "中",
@@ -1314,7 +1314,7 @@
       "storyId": "story-bh1ir5",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -1431,7 +1431,7 @@
     "articleUrl": "http://sx.mof.gov.cn/gzdt/caizhengjiancha/202611/t20261118_4004917.htm",
     "esgTopic": "合规与监管",
     "titleZh": "财政部陕西监管局：创新开展“点线面”立体式监管提升预算执行常态化监...",
-    "summaryZh": "",
+    "summaryZh": "财政部陕西监管局：创新开展“点线面”立体式监管提升预算执行常态化监",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -1938,7 +1938,7 @@
     "id": "src-6mqgk3",
     "title": "多部门联合部署做好稳投资工作",
     "summary": "多部门联合部署做好稳投资工作",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国上海",
     "publishedAt": "2026-11-27T00:00:00.000Z",
     "importanceLevel": "中",
@@ -1959,7 +1959,7 @@
       "storyId": "story-lfii4e",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国上海"
       ],
@@ -2067,7 +2067,7 @@
     "id": "src-f3ts5z",
     "title": "福建省工业和信息化厅关于组织申报2027年省工业重点节能改造及通用设备更新提标项目的通知",
     "summary": "福建省工业和信息化厅关于组织申报2027年省工业重点节能改造及通用设备更新提标项目的通知",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国福建",
     "publishedAt": "2026-11-27T00:00:00.000Z",
     "importanceLevel": "中",
@@ -2088,7 +2088,7 @@
       "storyId": "story-8w055k",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国福建"
       ],
@@ -2291,7 +2291,7 @@
     "articleUrl": "https://www.cac.gov.cn/2026-11/27/c_1797537991293787.htm",
     "esgTopic": "合规与监管",
     "titleZh": "中国经济看“新”丨人工智能训练师走俏，具身智能产业“解锁”新图景",
-    "summaryZh": "",
+    "summaryZh": "中国经济看“新”丨人工智能训练师走俏",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -2451,6 +2451,50 @@
     }
   },
   {
+    "id": "src-6vhl8x",
+    "title": "李强主持召开国务院常务会议 听取推动高质量发展综合督查情况汇报 研究持续深化资本市场投融资综合改革工作 听取国家标准体系建设情况汇报 审议通过《生产安全事故隐患排查治理条例（草案）》",
+    "summary": "新华社北京11月27日电 国务院总理李强11月27日主持召开国务院常务会议，听取推动高质量发展综合督查情况汇报，研究持续深化资本市场投融资综合改革工作，听取国家标准体系建设情况汇报，审议通过《生产安全事故隐患排查治理条例（草案）》。 会议指出，要深入抓好督查发现问题整改，举一反三、以点带面推进问题解决，推动全年各项目标任务高质量完成。要积极吸纳各地提出的意见建议，在研究明年工作思路时统筹予以考虑，切实改进相关工作。要以督查整改为契机，抓好长效机制建设，调整完善不适应高质量发展要求的政策举措，优化实施方式，健全激励约束机制，打好政策组合拳。 会议指出，资本市场事关经济发展大局。要坚持目标导向、问题导向，坚持逆周期调节和改革攻坚两手抓，持续完善资本市场稳市机制，实施好存量政策，谋划出台增量政策，促进资本市场平稳健康发展。要推动上市公司加大分红回购力度，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。完善保险、企业年金、社保基金等中长期资金入市支持引导政策，不断壮大中长期投资力量。加强输入性风险防范应对。要通过深化改革增强资本市场高质量发展的内生动力，加快发展多层次资本市场。要依法强化资本市场全链条监管，坚决查处财务造假、违规减持等行为，有效保护投资者合法权益。",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-11-27T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "通信管理局转载新华社（生产安全与治理限定）",
+    "sourceUrl": "https://scca.miit.gov.cn/xwdt/szyw/index.html",
+    "articleUrl": "https://scca.miit.gov.cn/xwdt/szyw/art/2026/art_8de580602b1347a9b0b54fce44d23cac.html",
+    "esgTopic": "合规与监管",
+    "body": "新华社北京11月27日电 国务院总理李强11月27日主持召开国务院常务会议，听取推动高质量发展综合督查情况汇报，研究持续深化资本市场投融资综合改革工作，听取国家标准体系建设情况汇报，审议通过《生产安全事故隐患排查治理条例（草案）》。会议指出，要深入抓好督查发现问题整改，举一反三、以点带面推进问题解决，推动全年各项目标任务高质量完成。要积极吸纳各地提出的意见建议，在研究明年工作思路时统筹予以考虑，切实改进相关工作。要以督查整改为契机，抓好长效机制建设，调整完善不适应高质量发展要求的政策举措，优化实施方式，健全激励约束机制，打好政策组合拳。会议指出，资本市场",
+    "titleZh": "国务院常务会议审议通过生产安全事故隐患排查治理条例草案",
+    "summaryZh": "国务院常务会议11月27日审议通过《生产安全事故隐患排查治理条例（草案）》，提出重点行业隐患整改销号闭环、重大事故隐患判定标准及部门监督管理等要求，强调压实各方面责任。会议同时提出依法查处财务造假、违规减持，保护投资者合法权益。本次为草案审议进展，不是条例正式公布施行。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 58,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-x0ch5z",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "李强主持召开国务院常务会议 听取推动高质量发展综合督查情况汇",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "通信管理局转载新华社（生产安全与治理限定）",
+        "materialId": "src-6vhl8x",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-sd3f5o",
     "title": "PSSB Holdings (M) Sdn Bhd - Business and Human Rights Centre",
     "summary": "PSSB Holdings (M) Sdn Bhd Business and Human Rights Centre",
@@ -2573,6 +2617,49 @@
         "occurredAt": null,
         "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
         "materialId": "src-1dkt55h",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-kr0s9w",
+    "title": "Beyond Antalya: Sustaining momentum for climate action and finance",
+    "summary": "Debrief from COP31: from transformational finance and transition planning to adaptation and resilience, discover how UNEP FI is working with governments and financial institutions through the UNFCCC and Paris Agreement processes.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-11-26T17:23:42.000Z",
+    "importanceLevel": "中",
+    "sourceName": "UNEP FI 可持续金融（限定 ESG）",
+    "sourceUrl": "https://www.unepfi.org/feed/",
+    "articleUrl": "https://www.unepfi.org/themes/climate-change/beyond-antalya-sustaining-momentum-for-climate-action-and-finance/",
+    "esgTopic": "合规与监管",
+    "titleZh": "超越安塔利亚：保持气候行动与融资的势头",
+    "summaryZh": "COP31回顾：从转型融资与转型规划到适应与韧性，了解联合国环境规划署金融倡议（UNEP FI）如何通过《联合国气候变化框架公约》（UNFCCC）和《巴黎协定》进程与各国政府及金融机构合作。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 12,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-1qwzbel",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Beyond Antalya: Sustaining mom",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "UNEP FI 可持续金融（限定 ESG）",
+        "materialId": "src-kr0s9w",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -2755,7 +2842,7 @@
     "id": "src-5aydgf",
     "title": "A blueprint for the United Kingdom’s next era of growth",
     "summary": "After years of economic stagnation, the United Kingdom has an opportunity to renew its economic dynamism through investment.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-26T16:00:00.000Z",
     "importanceLevel": "中",
@@ -2776,7 +2863,7 @@
       "storyId": "story-1nn44hv",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -2788,6 +2875,99 @@
         "occurredAt": null,
         "sourceAttribution": "麦肯锡可持续发展洞察",
         "materialId": "src-5aydgf",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1ubhqqd",
+    "title": "NZAOA opens new ‘observer’ pathway for asset owners; retains 1.5°C pledge",
+    "summary": "NZAOA’s updated Commitment Statement reaffirms signatories' support for the Paris Agreement goals and their contribution to global net-zero emissions by 2050, in line with the 1.5°C by 2100 objective.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-11-26T14:30:26.000Z",
+    "importanceLevel": "中",
+    "sourceName": "UNEP FI 可持续金融（限定 ESG）",
+    "sourceUrl": "https://www.unepfi.org/feed/",
+    "articleUrl": "https://www.unepfi.org/industries/investment/nzaoa-opens-new-observer-pathway-for-asset-owners-retains-1-5c-pledge/",
+    "esgTopic": "合规与监管",
+    "titleZh": "净零资产所有者联盟（NZAOA）为资产所有者开辟新的“观察员”路径；保留1.5°C承诺",
+    "summaryZh": "净零资产所有者联盟经成员投票批准改革，重申2050年全球净零和2100年1.5℃目标；新增观察员路径，给予最多三年成为正式签署方的准备期。签署方目标和进展可由联盟或符合相同最低要求、深度与质量标准的独立第三方复核。联盟强调支持实体经济减排，而非仅调整投资组合。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 45,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-17ozylq",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "NZAOA opens new ‘observer’ pat",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "UNEP FI 可持续金融（限定 ESG）",
+        "materialId": "src-1ubhqqd",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    },
+    "sourceRefs": [
+      {
+        "sourceName": "UNEP FI / NZAOA",
+        "sourceUrl": "https://www.unepfi.org/wordpress/wp-content/uploads/2026/03/NZAOA_Commitment_Statement.pdf",
+        "title": "NZAOA Commitment Statement"
+      }
+    ]
+  },
+  {
+    "id": "src-mjhkh",
+    "title": "Integrating Sustainability Risks into Risk Appetite Setting for Banks",
+    "summary": "Sustainability risks are environmental and social conditions or events that can result in significant adverse impacts on financial institutions and their counterparties. A bank’s sustainability risk appetite defines the level and types of sustainability-related risks that the organization is willing to accept in pursuit of its strategy and business objectives.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-11-26T14:00:55.000Z",
+    "importanceLevel": "中",
+    "sourceName": "UNEP FI 可持续金融（限定 ESG）",
+    "sourceUrl": "https://www.unepfi.org/feed/",
+    "articleUrl": "https://www.unepfi.org/industries/banking/integrating-sustainability-risks-into-risk-appetite-setting-for-banks/",
+    "esgTopic": "合规与监管",
+    "titleZh": "将可持续性风险纳入银行风险偏好设定",
+    "summaryZh": "可持续性风险是指可能对金融机构及其交易对手造成重大不利影响的环境和社会状况或事件。银行的可持线性风险偏好定义了该机构在追求其战略和业务目标时愿意接受的可持续性相关风险的水平与类型。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 28,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-1g934qb",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Integrating Sustainability Ris",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "UNEP FI 可持续金融（限定 ESG）",
+        "materialId": "src-mjhkh",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -2881,10 +3061,60 @@
     }
   },
   {
+    "id": "src-18u5am1",
+    "title": "EU auditors call for stronger spending controls and transparency on NextGenerationEU green bonds",
+    "summary": "Audit finds reported green expenditure exceeded actual green spending by around 10% in examined projects IN BRIEFKEY TAKEAWAYSFAQs The European Court of Auditors has identified weaknesses in the controls governing expenditure financed through NextGenerationEU green bonds, of which €78.5 billion … Read the full press release →",
+    "contentType": "行业",
+    "region": "欧盟",
+    "publishedAt": "2026-11-26T12:20:08.000Z",
+    "importanceLevel": "中",
+    "sourceName": "EuropaWire 审计新闻稿分发（绿色债券限定）",
+    "sourceUrl": "https://news.europawire.eu/?s=NGEU+green+bonds&feed=rss2",
+    "articleUrl": "https://news.europawire.eu/eu-auditors-call-for-stronger-spending-controls-and-transparency-on-nextgenerationeu-green-bonds/eu-press-release/2026/11/26/13/20/08/189737/",
+    "esgTopic": "合规与监管",
+    "titleZh": "欧盟审计机构呼吁加强对“下一代欧盟”绿色债券的支出控制和透明度",
+    "summaryZh": "欧洲审计院11月25日发布的报告指出，欧盟委员会截至2025年底已发行785亿欧元“下一代欧盟”绿色债券，但成员国报告的绿色支出未在欧盟层面得到系统核验。在所审查项目中，报告的绿色支出比实际绿色支出高出约10%，部分支出无法追溯且包含非绿色投资。审计机构建议扩大报告支出与债券发行之间的缓冲额度，并更全面披露绿色债券发行的成本与收益；报告还指出该框架未要求完全符合欧盟分类法。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 70,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-126kjaf",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "合规与监管",
+        "欧盟"
+      ],
+      "fact": {
+        "title": "EU auditors call for stronger ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "EuropaWire 审计新闻稿分发（绿色债券限定）",
+        "materialId": "src-18u5am1",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    },
+    "sourceRefs": [
+      {
+        "sourceName": "欧洲审计院",
+        "sourceUrl": "https://www.eca.europa.eu/ECAPublications/SR-2026-28/SR-2026-28_EN.pdf",
+        "title": "第28/2026号特别报告：NGEU绿色债券"
+      }
+    ]
+  },
+  {
     "id": "src-o3ik8w",
     "title": "Maritime trade stagnates amid geopolitical uncertainty",
     "summary": "Seaborne trade that underpins the global economy continues to slow, while disruption from conflict and climate-related factors is hitting least-developed economies and small island nations hardest, UN economists said on Thursday.",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-26T12:00:00.000Z",
     "importanceLevel": "中",
@@ -2905,7 +3135,7 @@
       "storyId": "story-4qqd0c",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -2926,7 +3156,7 @@
   {
     "id": "src-1qb89yh",
     "title": "SFC obtains disqualification orders against three former directors of China Longevity Group Company Limited over material financial misstatements and disclosure failures",
-    "summary": "",
+    "summary": "SFC obtains disqualification orders against three former directors of China Longevity Group Company Limited over material financial misstatements and disclosure failures",
     "contentType": "政策",
     "region": "香港",
     "publishedAt": "2026-11-26T08:59:38.000Z",
@@ -3055,7 +3285,7 @@
   {
     "id": "src-1qne14i",
     "title": "New speech by Elisa Ng: Speech at the Capital Markets Hong Kong Forum 2026",
-    "summary": "",
+    "summary": "New speech by Elisa Ng: Speech at the Capital Markets Hong Kong Forum 2026",
     "contentType": "政策",
     "region": "香港",
     "publishedAt": "2026-11-26T08:21:48.000Z",
@@ -3228,7 +3458,7 @@
     "id": "src-4ohdjk",
     "title": "EV Truck Producer Harbinger Secures $100 Million Debt Package to Grow Electrification Platform",
     "summary": "Electric vehicle producer Harbinger announced that it has secured more than $100 million in debt",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-26T06:25:00.000Z",
     "importanceLevel": "中",
@@ -3249,7 +3479,7 @@
       "storyId": "story-14laagl",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -3314,7 +3544,7 @@
     "id": "src-1xt1mgi",
     "title": "商务部等8部门关于印发《服务贸易发展“十五五”规划》的通知",
     "summary": "商务部等8部门关于印发《服务贸易发展“十五五”规划》的通知",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "importanceLevel": "中",
@@ -3335,7 +3565,7 @@
       "storyId": "story-1m1ojef",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -3443,7 +3673,7 @@
     "id": "src-yszd8h",
     "title": "商务部等9部门关于深入推进再生资源回收体系建设 促进回收行业高质量发展的意见",
     "summary": "商务部等9部门关于深入推进再生资源回收体系建设 促进回收行业高质量发展的意见",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "importanceLevel": "中",
@@ -3464,7 +3694,7 @@
       "storyId": "story-369ws4",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -4862,7 +5092,7 @@
     "id": "src-atqb5l",
     "title": "国家发展改革委组织召开三峡水运新通道建设有关会议",
     "summary": "国家发展改革委组织召开三峡水运新通道建设有关会议",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "importanceLevel": "中",
@@ -4883,7 +5113,7 @@
       "storyId": "story-15mmn8o",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -4905,7 +5135,7 @@
     "id": "src-1egu4l5",
     "title": "国家发展改革委召开视频会议调度督促政府投资资金支付使用和项目储备工作",
     "summary": "国家发展改革委召开视频会议调度督促政府投资资金支付使用和项目储备工作",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "importanceLevel": "中",
@@ -4926,7 +5156,7 @@
       "storyId": "story-1gcaag5",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -4991,7 +5221,7 @@
     "id": "src-1ch38c3",
     "title": "关于发布对外投资管理办法配套格式文本(2026年版)的通知",
     "summary": "关于发布对外投资管理办法配套格式文本(2026年版)的通知",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "importanceLevel": "中",
@@ -5012,7 +5242,7 @@
       "storyId": "story-1eufodn",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -5034,7 +5264,7 @@
     "id": "src-gb7sxy",
     "title": "关于印发《“一老一小”服务体系建设实施方案》的通知",
     "summary": "关于印发《“一老一小”服务体系建设实施方案》的通知",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "importanceLevel": "中",
@@ -5055,7 +5285,7 @@
       "storyId": "story-1h0m38d",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -5120,7 +5350,7 @@
     "id": "src-cea3wm",
     "title": "关于印发《“十五五”新型储能实施方案》的通知",
     "summary": "关于印发《“十五五”新型储能实施方案》的通知",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "importanceLevel": "中",
@@ -5141,7 +5371,7 @@
       "storyId": "story-1lpgoui",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -5163,7 +5393,7 @@
     "id": "src-mm8utb",
     "title": "关于印发《全国守信激励措施基础清单(2026年版)》的通知",
     "summary": "关于印发《全国守信激励措施基础清单(2026年版)》的通知",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "importanceLevel": "中",
@@ -5184,7 +5414,7 @@
       "storyId": "story-9da6cy",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -5636,7 +5866,7 @@
     "id": "src-1v4cqcj",
     "title": "“坚定信心、勇毅前行，携手建设亚太共同体”",
     "summary": "“坚定信心、勇毅前行",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "importanceLevel": "中",
@@ -5645,7 +5875,7 @@
     "articleUrl": "https://www.cac.gov.cn/2026-11/26/c_1797453432346506.htm",
     "esgTopic": "合规与监管",
     "titleZh": "“坚定信心、勇毅前行，携手建设亚太共同体”",
-    "summaryZh": "",
+    "summaryZh": "“坚定信心、勇毅前行",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -5657,7 +5887,7 @@
       "storyId": "story-36y360",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -5765,7 +5995,7 @@
     "id": "src-1dw2iio",
     "title": "《新一代通信网建设实施方案》印发",
     "summary": "《新一代通信网建设实施方案》印发",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "importanceLevel": "中",
@@ -5786,7 +6016,7 @@
       "storyId": "story-11zjdyt",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -5808,7 +6038,7 @@
     "id": "src-o9p4bu",
     "title": "Public-private collaboration pivots on clear roles and reliable services",
     "summary": "Public-private collaboration pivots on clear roles and reliable services",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "importanceLevel": "中",
@@ -5829,7 +6059,7 @@
       "storyId": "story-1nu3fr7",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -5884,6 +6114,49 @@
         "occurredAt": null,
         "sourceAttribution": "福建省工业和信息化厅",
         "materialId": "src-fdh3rj",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-immyw1",
+    "title": "银行间市场首批气温指数互换试点交易成功落地",
+    "summary": "近日，浦发银行、兴业银行、国泰海通证券、中金公司、东方证券和银河证券通过交易中心本币交易系统顺利完成首批挂钩长三角气温指数的互换试点交易。此次天气衍生品试点交易的落地，丰富了金融机构气候风险管理工具体系，为我国气候投融资市场高质量发展注入了全新动能。 近年来，全球气候变化加剧，对我国众多产业的生产经营稳定性带来现实挑战。气温指数互换作为重要的天气衍生工具，能够帮助气候敏感企业对冲气温波动带来的经营损益，稳定经营预期；为金融机构提供标准化气候风险对冲渠道，实现气候风险市场化定价，提升服务实体经济气候风险管理效能；同时填补银行间市场天气衍生品实践空白，健全气候风险市场化管理体系，助力实体经济提升气候适应能力。 下一步，交易中心将继续在中国人民银行领导下，携手上海市气象局，立足实体经济气候风险管理需求，持续完善天气衍生品产品体系，拓展覆盖区域范围与行业应用场景，推动扩大市场参与者队伍，促进金融与气象深度融合、协调发展，为做好金融“五篇大文章”与加快建设气候适应型社会提供有力金融支撑。",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-11-26T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "上海金融官网（气候金融与绿色金融限定）",
+    "sourceUrl": "https://jrj.sh.gov.cn/QT186/index.html",
+    "articleUrl": "https://jrj.sh.gov.cn/QT186/20261126/943647e2072f46068f695416cc19518c.html",
+    "esgTopic": "合规与监管",
+    "titleZh": "银行间市场首批气温指数互换试点交易成功落地",
+    "summaryZh": "浦发银行、兴业银行、国泰海通证券、中金公司、东方证券和银河证券通过交易中心本币交易系统完成首批挂钩长三角气温指数的互换试点交易。气温指数互换可帮助气候敏感企业对冲气温波动带来的经营损益，并为金融机构提供标准化气候风险对冲渠道。交易中心表示，下一步将在中国人民银行领导下携手上海市气象局，完善天气衍生品产品体系，拓展覆盖区域与行业应用场景，并扩大市场参与者队伍。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 60,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-140jitc",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "银行间市场首批气温指数互换试点交易成功落地",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "上海金融官网（气候金融与绿色金融限定）",
+        "materialId": "src-immyw1",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -6281,7 +6554,7 @@
     "id": "src-6f5rn6",
     "title": "Spain has been hit hard by the climate crisis. Why are politicians saying so little about it before the election?",
     "summary": "Wildfires and floods can do little to move climate change up voters’ list of priorities, experts say Beneath the blackened branches of a pine tree that rises high above a landscape of scorched hillsides and the odd charred and ruined house, two older men address the obvious. Four months after one of the summer’s many wildfires threatened to devour the hamlet of El Morro , an hour west of Madrid, local people are still counting the cost and awaiting compensation.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-25T13:00:26.000Z",
     "importanceLevel": "中",
@@ -6302,7 +6575,7 @@
       "storyId": "story-w4xu24",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -6324,7 +6597,7 @@
     "id": "src-1qwynrh",
     "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
     "summary": "For women in Gaza who lost their husbands in the war, providing for a family no longer means just putting food on the table. Now it also means finding shelter, hauling water and keeping children in school – all from a tent.",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-25T12:00:00.000Z",
     "importanceLevel": "中",
@@ -6345,7 +6618,7 @@
       "storyId": "story-fuy876",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -6496,7 +6769,7 @@
     "id": "src-1qiyp6c",
     "title": "BBVA Launches Transition Finance Framework to Back Decarbonization of Hard-to-Abate Sectors",
     "summary": "Spanish bank BBVA announced the launch of its new Transition Debt Finance Framework",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-25T09:42:41.000Z",
     "importanceLevel": "中",
@@ -6517,7 +6790,7 @@
       "storyId": "story-18oq3vq",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -6582,7 +6855,7 @@
     "id": "src-t6vh0n",
     "title": "LEGO Plans New €1 Billion 100% Renewables-Powered Factory in Portugal",
     "summary": "The LEGO Group announced plans to build a new factory in Estarreja",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-25T09:19:19.000Z",
     "importanceLevel": "中",
@@ -6603,7 +6876,7 @@
       "storyId": "story-18jsjke",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -6625,7 +6898,7 @@
     "id": "src-drgumr",
     "title": "Sarasin & Partners Hires Fiona Manning to Lead Responsible Global Equity Strategy",
     "summary": "UK-based thematic investment manager Sarasin & Partners announced a series of new hires",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-25T08:30:51.000Z",
     "importanceLevel": "中",
@@ -6646,7 +6919,7 @@
       "storyId": "story-zq258z",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -6763,7 +7036,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbTdIUXhLZGxyeFgta0Y0YjFqMzVxOG1BMnl4am1pM1U2YnJaWXNiTUZ5OV9NVUZZN0pTYjkzZUU3ZG80ajBQQ0lnRmVRMGZlemdpQnJlUS1tUzV2aXdHc19WQ1I3LXJnbFl3djc5ZG80UHhFRkJlVjJPZ1V0bUZvOUNMNXd4Qlp5bVNxcGpFY0RfYWRsaWRCZVpuNFhnT0JONnNnOW13TFZEcDRfelo1R2lYS3dlaGYzTXF0QWlMVk1YN0JmWmRucDRn?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "从隐形到保护：国际劳工组织通过针对平台工人的里程碑式保护措施 - 商业与人权中心",
-    "summaryZh": "",
+    "summaryZh": "从隐形到保护：国际劳工组织通过针对平台工人的里程碑式保护措施 - 商业与人权中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -6771,7 +7044,7 @@
       "score": 39,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-17c4hse",
       "heat": 0,
       "tags": [
@@ -6873,6 +7146,92 @@
         "occurredAt": null,
         "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
         "materialId": "src-1mk7utj",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-11ddjtu",
+    "title": "Transformational Finance for Climate: From theory of change to implementation",
+    "summary": "The Transformational Finance for Climate Group has launched its new COP31 working paper as a consultation document, bringing together governments and public and private financial institutions to explore how climate finance can better support country-led pathways, address systemic barriers and unlock investment at scale.",
+    "contentType": "行业",
+    "region": "全球",
+    "publishedAt": "2026-11-25T04:03:09.000Z",
+    "importanceLevel": "中",
+    "sourceName": "UNEP FI 可持续金融（限定 ESG）",
+    "sourceUrl": "https://www.unepfi.org/feed/",
+    "articleUrl": "https://www.unepfi.org/themes/climate-change/blog-transformational-finance-for-climate-cop31/",
+    "esgTopic": "合规与监管",
+    "titleZh": "气候转型融资：从变革理论到实施",
+    "summaryZh": "气候转型融资小组发布了其新的COP31工作文件作为磋商文件，汇集各国政府以及公共和私人金融机构，探讨气候融资如何更好地支持国家主导的路径、解决系统性障碍并大规模释放投资。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 23,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-gglniw",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Transformational Finance for C",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "UNEP FI 可持续金融（限定 ESG）",
+        "materialId": "src-11ddjtu",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1env7ew",
+    "title": "Transformational Finance for Climate: From theory of change to implementation – COP31 working paper",
+    "summary": "This working paper from the Transformational Finance for Climate Group provides a framework for countries to tailor to their national contexts to achieve “transformational finance”.",
+    "contentType": "政策",
+    "region": "全球",
+    "publishedAt": "2026-11-25T03:55:24.000Z",
+    "importanceLevel": "中",
+    "sourceName": "UNEP FI 可持续金融（限定 ESG）",
+    "sourceUrl": "https://www.unepfi.org/feed/",
+    "articleUrl": "https://www.unepfi.org/themes/climate-change/transformational-finance-for-climate-from-theory-of-change-to-implementation-cop31-working-paper/",
+    "esgTopic": "合规与监管",
+    "titleZh": "气候转型融资：从变革理论到实施——COP31工作文件",
+    "summaryZh": "这份来自气候转型融资小组的工作文件提供了一个框架，供各国根据本国国情加以调整，以实现“转型融资”。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 38,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-1wjk7cr",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Transformational Finance for C",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "UNEP FI 可持续金融（限定 ESG）",
+        "materialId": "src-1env7ew",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -7183,7 +7542,7 @@
   {
     "id": "src-1i0kezq",
     "title": "Technology, Media, and Telecommunications",
-    "summary": "Technology, Media",
+    "summary": "Technology",
     "contentType": "观点",
     "region": "全球",
     "publishedAt": "2026-11-25T00:00:00.000Z",
@@ -7193,7 +7552,7 @@
     "articleUrl": "https://www.bcg.com/industries/technology-media-telecommunications/overview",
     "esgTopic": "合规与监管",
     "titleZh": "科技、媒体与电信",
-    "summaryZh": "",
+    "summaryZh": "科技、媒体与电信",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -7270,7 +7629,7 @@
     "id": "src-okff6h",
     "title": "生态环境部召开京津冀美丽中国先行区建设工作推进会",
     "summary": "生态环境部召开京津冀美丽中国先行区建设工作推进会",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "importanceLevel": "中",
@@ -7291,7 +7650,7 @@
       "storyId": "story-6unawl",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -8044,7 +8403,7 @@
     "id": "src-1go04ih",
     "title": "国家发展改革委组织召开三峡水运新通道建设有关会议2026/11/25 国家发展改革委召开视频会议调度督促政府投资资金支付使用和项目储备工作2026/11/23 第六次中澳战略经济对话成功召开2026/11/06 国家发展改革委与阿曼有关部门签署北斗卫星等合作文件2026/11/03 郑栅洁主任会见澳大利亚西澳州州长库克并签署合作文件2026/11/03",
     "summary": "国家发展改革委组织召开三峡水运新通道建设有关会议2026/11/25 国家发展改革委召开视频会议调度督促政府投资资金支付使用和项目储备工作2026/11/23 第六次中澳战略经济对话成功召开2026/11/06 国家发展改革委与阿曼有关部门签署北斗卫星等合作文件2026/11/03 郑栅洁主任会见澳大利亚西澳州州长库克并签署合作文件2026/11/03",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "importanceLevel": "中",
@@ -8065,7 +8424,7 @@
       "storyId": "story-ufn6pl",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -8087,7 +8446,7 @@
     "id": "src-1yy23us",
     "title": "国家发展改革委组织召开三峡水运新通道建设有关会议",
     "summary": "国家发展改革委组织召开三峡水运新通道建设有关会议",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "importanceLevel": "中",
@@ -8108,7 +8467,7 @@
       "storyId": "story-15mmn8o",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -8130,7 +8489,7 @@
     "id": "src-i4p3n7",
     "title": "国家发展改革委召开视频会议调度督促政府投资资金支付使用和项目储备工作",
     "summary": "国家发展改革委召开视频会议调度督促政府投资资金支付使用和项目储备工作",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "importanceLevel": "中",
@@ -8151,7 +8510,7 @@
       "storyId": "story-1gcaag5",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -8216,7 +8575,7 @@
     "id": "src-2dpyxq",
     "title": "国家发展改革委与阿曼有关部门签署北斗卫星等合作文件",
     "summary": "国家发展改革委与阿曼有关部门签署北斗卫星等合作文件",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "importanceLevel": "中",
@@ -8237,7 +8596,7 @@
       "storyId": "story-1jrzxje",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -8259,7 +8618,7 @@
     "id": "src-1ob4nqc",
     "title": "郑栅洁主任会见澳大利亚西澳州州长库克并签署合作文件",
     "summary": "郑栅洁主任会见澳大利亚西澳州州长库克并签署合作文件",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-25T00:00:00.000Z",
     "importanceLevel": "中",
@@ -8280,7 +8639,7 @@
       "storyId": "story-120jydt",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -9033,7 +9392,7 @@
     "id": "src-br27ke",
     "title": "U.S. DOL Proposal Estimated to Shift $15 Billion of Retirement Assets Out of ESG Funds",
     "summary": "The U.S.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-24T16:22:51.000Z",
     "importanceLevel": "中",
@@ -9054,7 +9413,7 @@
       "storyId": "story-2ku10c",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -9119,7 +9478,7 @@
     "id": "src-1tyddcr",
     "title": "CIP Raises $1.9 Billion Through New Instrument Providing Investors Access to Energy Transition Infrastructure Funds",
     "summary": "Energy infrastructure investment manager Copenhagen Infrastructure Partners (CIP) announced the close of its first rated",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-24T12:52:42.000Z",
     "importanceLevel": "中",
@@ -9140,7 +9499,7 @@
       "storyId": "story-11csqq9",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -9152,6 +9511,49 @@
         "occurredAt": null,
         "sourceAttribution": "ESG Today（全球 ESG 新闻）",
         "materialId": "src-1tyddcr",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-69anuy",
+    "title": "Heightened Human Rights Diligence for Banks in Conflict Affected Areas",
+    "summary": "This guidance offers commercial banks practical support on how to implement heightened Human Rights Due Diligence (hHRDD) in corporate banking, particularly in corporate lending and project finance, focusing on the importance of strengthening systemic mechanisms to prevent financial flows from contributing to conflict.",
+    "contentType": "政策",
+    "region": "全球",
+    "publishedAt": "2026-11-24T12:45:43.000Z",
+    "importanceLevel": "中",
+    "sourceName": "UNEP FI 可持续金融（限定 ESG）",
+    "sourceUrl": "https://www.unepfi.org/feed/",
+    "articleUrl": "https://www.unepfi.org/industries/banking/heightened-human-rights-diligence-for-banks-in-conflict-affected-areas/",
+    "esgTopic": "合规与监管",
+    "titleZh": "银行在受冲突影响地区加强人权尽职调查",
+    "summaryZh": "本指南为商业银行提供实务支持，说明如何在公司银行业务中实施强化的人权尽职调查（hHRDD），尤其是在公司贷款和项目融资方面，重点关注加强系统性机制以防止资金流动助长冲突的重要性。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 56,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-hqqykr",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Heightened Human Rights Dilige",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "UNEP FI 可持续金融（限定 ESG）",
+        "materialId": "src-69anuy",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -9205,7 +9607,7 @@
     "id": "src-1uhhtoe",
     "title": "Meta Reconsiders Net Zero Goal as AI Buildout Drives 45% Spike in Emissions",
     "summary": "Meta, the owner of Facebook, Instagram, and WhatsApp, revealed in its newly released 2026 Sustainability",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-24T12:20:37.000Z",
     "importanceLevel": "中",
@@ -9226,7 +9628,7 @@
       "storyId": "story-3dhv35",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -9849,8 +10251,8 @@
   {
     "id": "src-1pxokd2",
     "title": "New speech by Kelvin Wong: Remarks at Listing Ceremony of the First Company under the New Uncertificated Securities Market Regime",
-    "summary": "",
-    "contentType": "政策",
+    "summary": "New speech by Kelvin Wong: Remarks at Listing Ceremony of the First Company under the New Uncertificated Securities Market Regime",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-11-24T02:00:48.000Z",
     "importanceLevel": "中",
@@ -9871,7 +10273,7 @@
       "storyId": "story-1xp5fth",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -10710,7 +11112,7 @@
     "id": "src-htxbcq",
     "title": "共同将建设亚太共同体的愿景变为现实（和音）",
     "summary": "共同将建设亚太共同体的愿景变为现实（和音）",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-24T00:00:00.000Z",
     "importanceLevel": "中",
@@ -10731,7 +11133,7 @@
       "storyId": "story-17vwc9o",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -10762,7 +11164,7 @@
     "articleUrl": "https://www.cac.gov.cn/2026-11/24/c_1797277534500432.htm",
     "esgTopic": "合规与监管",
     "titleZh": "学习新语｜APEC深圳会议学习手册，请收藏",
-    "summaryZh": "",
+    "summaryZh": "学习新语｜APEC深圳会议学习手册",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -11022,7 +11424,7 @@
     "titleZh": "Cop31破裂：气候谈判为何分崩离析？- 最新消息",
     "summaryZh": "在Cop31气候峰会上，各国17年来首次未能达成一项基石性协议。此次谈判由土耳其和澳大利亚共同主持，本意是达成一项协议，为气候行动注入紧迫性，并为脆弱国家提供资金支持。然而，由于在化石燃料以及对受气候危机影响国家的支持问题上陷入僵局，该协议最终未能达成。",
     "recommended": true,
-    "recommendReason": "COP31十七年来首次未能达成基石性协议，僵局集中在化石燃料与脆弱国家资金支持，这为判断后续气候谈判走向和转型风险提供了关键节点。",
+    "recommendReason": "COP31十七年来首次未能达成基石性协议，化石燃料与脆弱国家资金分歧是僵局核心，需关注其对全球气候治理节奏的实际影响。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 85,
@@ -11097,7 +11499,7 @@
     "id": "src-16y8of5",
     "title": "COP31: Key outcomes agreed at the UN climate talks in Antalya",
     "summary": "The COP31 climate talks in Antalya, Turkey, have failed to reach agreement on a “pact” that lacked clear references to… The post COP31: Key outcomes agreed at the UN climate talks in Antalya appeared first on Carbon Brief .",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-23T16:15:51.000Z",
     "importanceLevel": "中",
@@ -11118,7 +11520,7 @@
       "storyId": "story-gziy1g",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -11226,7 +11628,7 @@
     "id": "src-dc22xm",
     "title": "Global Economics Intelligence executive summary, October 2026",
     "summary": "Energy market shocks, rising bond yields, mounting sovereign debt, and climbing inflation challenge policymakers and central bankers, but growth remains somewhat resilient.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-23T16:00:00.000Z",
     "importanceLevel": "中",
@@ -11247,7 +11649,7 @@
       "storyId": "story-d2bjlk",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -11431,6 +11833,50 @@
         "occurredAt": null,
         "sourceAttribution": "卫报气候专题（限定 ESG）",
         "materialId": "src-s2zbgp",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-124tby5",
+    "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+    "summary": "NVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board. The Board of Directors voted unanimously to reinstate Mr. Huang following a series of discussions and meetings with Mr. Huang, after which the Board was satisfied with respect to Mr. Huang’s candor and ability to lead NVIDIA. In the process of reaching its decision, the Board received input from senior levels of the United States government, and based on that input, the Board is confident that Mr. Huang’s reinstatement poses no national security risk.",
+    "contentType": "行业",
+    "region": "美国",
+    "publishedAt": "2026-11-23T13:55:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "NVIDIA 公司治理公告（限定 ESG）",
+    "sourceUrl": "https://nvidianews.nvidia.com/releases.xml",
+    "articleUrl": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+    "esgTopic": "合规与监管",
+    "body": "Huang has been the target of a foreign intelligence effort, the Board formed a committee comprised solely of independent directors to investigate, and the committee retained independent counsel to assist it in that investigation.",
+    "titleZh": "英伟达董事会恢复黄仁勋总裁、首席执行官及董事会成员职务",
+    "summaryZh": "英伟达董事会11月23日宣布恢复黄仁勋总裁、首席执行官及董事职务。董事会称已听取美国政府高层意见，并表示独立董事调查将继续；公司另设国家安全与出口管制委员会，启动首席合规官招聘。公告记录董事会决定及自身声明，未公布调查结论。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 28,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-ijxirm",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "合规与监管",
+        "美国"
+      ],
+      "fact": {
+        "title": "NVIDIA Board Reinstates Jensen",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "NVIDIA 公司治理公告（限定 ESG）",
+        "materialId": "src-124tby5",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -11913,7 +12359,7 @@
   {
     "id": "src-7nosro",
     "title": "SFC issues restriction notice to DA YUE Financial Group Limited",
-    "summary": "",
+    "summary": "SFC issues restriction notice to DA YUE Financial Group Limited",
     "contentType": "政策",
     "region": "香港",
     "publishedAt": "2026-11-23T09:53:54.000Z",
@@ -11947,6 +12393,50 @@
         "occurredAt": null,
         "sourceAttribution": "香港证监会（SFC）新闻稿",
         "materialId": "src-7nosro",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-v9ncfg",
+    "title": "SEC Proposal to Rescind Rule 14a-8 and Amend Rule 14a-4",
+    "summary": "Our CEO Nicolai Tangen interviews leaders of some of the largest companies in the world. You will get to know the companies, their leaders and our role as an owner. Letter to the U.S. Securities and Exchange Commission, 20 November 2026. We refer to the Securities and Exchange Commission (SEC)’s request for comment on its proposal to rescind Rule 14a-8 and to amend Rule 14a-4(c) (Release No. 34-106383; File No. S7-2026-32). Norges Bank Investment Management (NBIM) is the investment management division of the Norwegian Central Bank that manages the Norwegian Government Pension Fund Global. We work to safeguard and build financial wealth for future generations.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-11-23T09:52:52.000Z",
+    "importanceLevel": "中",
+    "sourceName": "NBIM 尽责管理与治理咨询（限定 ESG）",
+    "sourceUrl": "https://www.nbim.no/en/news-and-insights/consultations/",
+    "articleUrl": "https://www.nbim.no/en/news-and-insights/consultations/2026/sec-proposal-to-rescind-rule-14a-8-and-amend-rule-14a-4/",
+    "esgTopic": "合规与监管",
+    "body": "We are concerned that diverging and evolving State and company-specific procedures would add costs, complexity and uncertainty, and make shareholder rights more challenging to exercise in practice.",
+    "titleZh": "NBIM反对撤销SEC股东提案规则14a-8",
+    "summaryZh": "NBIM在11月20日致SEC的信函中反对撤销Rule 14a-8，该信函网页11月23日发布。机构认为统一的股东提案渠道有助于行使股东权利、维护市场信心和长期价值，担忧州与公司程序分化增加成本和不确定性，建议针对性修订而非整体撤销。该文为投资者咨询意见，不是SEC已作出的最终决定。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 75,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-b8rfbz",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "SEC Proposal to Rescind Rule 1",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "NBIM 尽责管理与治理咨询（限定 ESG）",
+        "materialId": "src-v9ncfg",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -12183,7 +12673,7 @@
     "titleZh": "欧盟与英国同意自2028年起连接碳市场",
     "summaryZh": "欧盟委员会与英国政府宣布达成协议，将双方的排放交易体系连接起来。",
     "recommended": true,
-    "recommendReason": "欧盟与英国碳市场自2028年起连接，意味着碳价与合规成本将跨市场传导，跨境经营企业的碳资产配置和履约策略需提前重估。",
+    "recommendReason": "欧盟与英国碳市场自2028年起连接，涉及配额互认与价格传导，跨境碳成本管理需提前评估。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 85,
@@ -12257,8 +12747,8 @@
   {
     "id": "src-148p5en",
     "title": "New speech by Kelvin Wong: Remarks at ChinaAMC Offshore RMB Bond ETF Launch Ceremony",
-    "summary": "",
-    "contentType": "政策",
+    "summary": "New speech by Kelvin Wong: Remarks at ChinaAMC Offshore RMB Bond ETF Launch Ceremony",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-11-23T01:52:55.000Z",
     "importanceLevel": "中",
@@ -12279,7 +12769,7 @@
       "storyId": "story-f1isma",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -13118,7 +13608,7 @@
     "id": "src-1guf9sj",
     "title": "Insurance Industry",
     "summary": "Insurance Industry",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "importanceLevel": "中",
@@ -13139,7 +13629,7 @@
       "storyId": "story-16xfqkz",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -14580,7 +15070,7 @@
     "id": "src-iahrpo",
     "title": "AIM for Scale and partners expand AI weather forecasting training to strengthen national weather services for farmers",
     "summary": "AIM for Scale and partners expand AI weather forecasting training to strengthen national weather services for farmers",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "importanceLevel": "中",
@@ -14601,7 +15091,7 @@
       "storyId": "story-1f23dwc",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -14623,7 +15113,7 @@
     "id": "src-qj8580",
     "title": "Technical cooperation and data diplomacy is WMO hallmark",
     "summary": "Technical cooperation and data diplomacy is WMO hallmark",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "importanceLevel": "中",
@@ -14644,7 +15134,7 @@
       "storyId": "story-u9efxz",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -14666,7 +15156,7 @@
     "id": "src-kwrscn",
     "title": "WMO and UNDP sign agreement to advance Early Warnings for All",
     "summary": "WMO and UNDP sign agreement to advance Early Warnings for All",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-23T00:00:00.000Z",
     "importanceLevel": "中",
@@ -14687,7 +15177,7 @@
       "storyId": "story-b7uurn",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -15354,7 +15844,7 @@
     "id": "src-pct0vi",
     "title": "What it really takes to get value from AI: Highlights from McKinsey Media Day",
     "summary": "Companies are pouring money into AI, but few see returns. McKinsey leaders explain what separates the few—from picking problems to redesigning roles.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-22T16:00:00.000Z",
     "importanceLevel": "中",
@@ -15375,7 +15865,7 @@
       "storyId": "story-1mh8gn1",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -15526,7 +16016,7 @@
     "id": "src-wuw6ui",
     "title": "Rewiring GCC countries for AI: Realizing value in government",
     "summary": "AI use is near universal in the Gulf Cooperation Council, but value creation has not kept pace. In the public sector, turning adoption into impact requires attention to delivery and sovereignty issues.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-22T16:00:00.000Z",
     "importanceLevel": "中",
@@ -15547,7 +16037,7 @@
       "storyId": "story-8oau38",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -15623,7 +16113,7 @@
     "titleZh": "COP31在未达成气候协议的情况下结束，联合国秘书长警告“科学上没有模糊之处”",
     "summaryZh": "COP31于周日结束，未能达成气候协议，谈判代表未能克服在化石燃料问题上的分歧，为期两周的谈判及两天加班就此收尾，联合国秘书长安东尼奥·古特雷斯称这是“令人深感失望”的挫折。",
     "recommended": true,
-    "recommendReason": "联合国新闻确认COP31无协议收尾，古特雷斯称“深感失望”，与卫报报道互为印证，可用于判断化石燃料分歧对后续谈判议程的持续影响。",
+    "recommendReason": "联合国新闻确认COP31无果而终，古特雷斯称“深感失望”，为判断后续谈判窗口与各国自主贡献调整提供官方口径。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 76,
@@ -15655,7 +16145,7 @@
     "id": "src-1jm76mh",
     "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
     "summary": "Secretary-General António Guterres on Sunday expressed deep disappointment over the collapse of COP31 climate negotiations, using a visit to Barbados to call for stronger action on fossil fuels, climate finance and support for vulnerable nations.",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-22T12:00:00.000Z",
     "importanceLevel": "中",
@@ -15676,7 +16166,7 @@
       "storyId": "story-bojli7",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -16687,7 +17177,7 @@
     "id": "src-f82dap",
     "title": "COP31观察|第十天：场外传来别样消息",
     "summary": "11 月 19 日，COP31 第二版封面决定草案删去了化石燃料措辞，“减缓工作方案”也发布第二版草案，“非指令性”更频繁出现。 The post COP31观察|第十天：场外传来别样消息 appeared first on 对话地球 .",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-20T11:25:36.000Z",
     "importanceLevel": "中",
@@ -16708,7 +17198,7 @@
       "storyId": "story-1h547l9",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -17160,7 +17650,7 @@
     "id": "src-ytmy7m",
     "title": "REDD+ countries explore new ways to fund forest conservation",
     "summary": "REDD+ countries explore new ways to fund forest conservation",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-20T00:00:00.000Z",
     "importanceLevel": "中",
@@ -17181,7 +17671,7 @@
       "storyId": "story-1cw35xz",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -18502,7 +18992,7 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-brings-business-and-government-together-cop31-accelerate-clean-energy",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织在COP31汇聚企业与政府，加速清洁能源转型",
-    "summaryZh": "",
+    "summaryZh": "联合国全球契约组织在COP31汇聚企业与政府",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -19353,7 +19843,7 @@
     "id": "src-1xn0kqw",
     "title": "APEC合作如何惠及百姓生活",
     "summary": "APEC合作如何惠及百姓生活",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-20T00:00:00.000Z",
     "importanceLevel": "中",
@@ -19374,7 +19864,7 @@
       "storyId": "story-cciyf8",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -19405,7 +19895,7 @@
     "articleUrl": "https://www.cac.gov.cn/2026-11/20/c_1796931114408780.htm",
     "esgTopic": "合规与监管",
     "titleZh": "坚持以上率下，抓住“关键少数”（评论员观察）——持之以恒推进全面从严治党⑥",
-    "summaryZh": "",
+    "summaryZh": "坚持以上率下",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -19909,6 +20399,49 @@
     }
   },
   {
+    "id": "src-hmki74",
+    "title": "COP31: NZAOA calls for three shifts to turn commitments into implementation",
+    "summary": "The Net-Zero Asset Owner Alliance (NZAOA) welcomes the draft cover decision published by the COP31 Presidency on 19 November.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-11-19T16:43:30.000Z",
+    "importanceLevel": "中",
+    "sourceName": "UNEP FI 可持续金融（限定 ESG）",
+    "sourceUrl": "https://www.unepfi.org/feed/",
+    "articleUrl": "https://www.unepfi.org/industries/investment/cop31-nzaoa-calls-for-three-shifts-to-turn-commitments-into-implementation/",
+    "esgTopic": "合规与监管",
+    "titleZh": "COP31：NZAOA呼吁实现三大转变，将承诺转化为实施",
+    "summaryZh": "净零资产所有者联盟（NZAOA）欢迎COP31主席国于11月19日发布的封面决定草案。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 20,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-17h79x3",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "COP31: NZAOA calls for three s",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "UNEP FI 可持续金融（限定 ESG）",
+        "materialId": "src-hmki74",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-26nn9k",
     "title": "Advancing US economic mobility in the age of AI",
     "summary": "AI could widen economic gaps in the United States—or help close them. Whether it becomes a force for opportunity depends on the choices leaders make now.",
@@ -19955,7 +20488,7 @@
     "id": "src-1wcawd2",
     "title": "The new consolidation: M&A shifts in European consumer tech and media",
     "summary": "As Europe’s media landscape evolves, our analysis identifies the deal archetypes driving consolidation and where the next transactions are most likely to emerge.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-19T16:00:00.000Z",
     "importanceLevel": "中",
@@ -19976,7 +20509,7 @@
       "storyId": "story-t6rr6a",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -20342,7 +20875,7 @@
     "id": "src-ks85qb",
     "title": "COP31观察 | 第九天：第二次全球盘点悄然启动",
     "summary": "11月18日，第二次全球盘点在安塔利亚启动，各方提出了不同的盘点重点，从升温超过1.5°C的风险，到减排承诺兑现了多少、资金和技术支持有没有跟上。 The post COP31观察 | 第九天：第二次全球盘点悄然启动 appeared first on 对话地球 .",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-19T12:21:51.000Z",
     "importanceLevel": "中",
@@ -20363,7 +20896,7 @@
       "storyId": "story-awvztu",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -20745,7 +21278,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcTEzUXByODNmZTRzRU1XT2I3Y0lzR2cxcUVLUm13dUxFdV83cEY4V21RWXdxcVJXN21uSS1YeTAxdmVFQUtkSFlERDdkVUxQdHd2WUFlb29VdEVCdWZIeWJJRDlxWDFDTnVJeGphdTZmT3BvSExfUG0yX0N2WGdoN2ZtZnZJeEYyUDI1Y0RINWwwd09i?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "加利福尼亚州报告要求与可持续发展鉴证 - 普华永道",
-    "summaryZh": "",
+    "summaryZh": "加利福尼亚州报告要求与可持续发展鉴证 - 普华永道",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -20762,7 +21295,7 @@
         "全球"
       ],
       "fact": {
-        "title": "California reporting requireme",
+        "title": "加利福尼亚州报告要求与可持续发展鉴证 - 普华永道",
         "subject": "",
         "action": "",
         "object": "",
@@ -21080,7 +21613,7 @@
     "id": "src-1x086d6",
     "title": "“These are crucial days ahead for climate cooperation. And we have no time to lose” - UN Climate Chief at COP31 press conference UN Climate Statement",
     "summary": "“These are crucial days ahead for climate cooperation.",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-19T00:00:00.000Z",
     "importanceLevel": "中",
@@ -21089,7 +21622,7 @@
     "articleUrl": "https://unfccc.int/news/these-are-crucial-days-ahead-for-climate-cooperation-and-we-have-no-time-to-lose-un-climate-chief-at",
     "esgTopic": "合规与监管",
     "titleZh": "“未来这些天对气候合作至关重要。我们一刻也不能浪费”——联合国气候负责人在COP31新闻发布会上的发言 联合国气候声明",
-    "summaryZh": "",
+    "summaryZh": "“未来这些天对气候合作至关重要。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -21101,7 +21634,7 @@
       "storyId": "story-ofzy8b",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -21166,7 +21699,7 @@
     "id": "src-crs5ii",
     "title": "COP31: Businesses, governments, investors, cities and initiatives rally behind electrification",
     "summary": "COP31: Businesses, governments, investors, cities and initiatives rally behind electrification",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-19T00:00:00.000Z",
     "importanceLevel": "中",
@@ -21187,7 +21720,7 @@
       "storyId": "story-kxr7lr",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -21725,7 +22258,7 @@
     "id": "src-inz4oz",
     "title": "福建省工业和信息化厅等四部门关于印发进一步支持福安电机电器产业高质量发展若干措施的通知",
     "summary": "福建省工业和信息化厅等四部门关于印发进一步支持福安电机电器产业高质量发展若干措施的通知",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国福建",
     "publishedAt": "2026-11-19T00:00:00.000Z",
     "importanceLevel": "中",
@@ -21746,7 +22279,7 @@
       "storyId": "story-9yayzq",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国福建"
       ],
@@ -22155,7 +22688,7 @@
     "id": "src-ix8wzh",
     "title": "Expert Q&A: What a New Transmission and Permitting Bill Means for Energy in the US",
     "summary": "The Bipartisan American Affordability and Jobs Act aims to make electricity more affordable, secure and reliable. Here's what's at stake.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-19T00:00:00.000Z",
     "importanceLevel": "中",
@@ -22176,7 +22709,7 @@
       "storyId": "story-119rklc",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -22284,7 +22817,7 @@
     "id": "src-t31dvd",
     "title": "Stefan Latuski on transforming public sector services at scale",
     "summary": "The chief information officer of Germany’s Federal Employment Agency shares how his organization has reimagined customer communication by simplifying and standardizing processes—not just by replacing its technology.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-18T16:00:00.000Z",
     "importanceLevel": "中",
@@ -22305,7 +22838,7 @@
       "storyId": "story-19czu0a",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -24312,7 +24845,7 @@
     "id": "src-1o6inde",
     "title": "中国人民银行与加拿大财政部、加拿大央行共同签署《中加金融工作组工作规范...",
     "summary": "中国人民银行与加拿大财政部、加拿大央行共同签署《中加金融工作组工作规范",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-18T00:00:00.000Z",
     "importanceLevel": "中",
@@ -24321,7 +24854,7 @@
     "articleUrl": "http://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026111809190698994/index.html",
     "esgTopic": "合规与监管",
     "titleZh": "中国人民银行与加拿大财政部、加拿大央行共同签署《中加金融工作组工作规范...",
-    "summaryZh": "",
+    "summaryZh": "中国人民银行与加拿大财政部、加拿大央行共同签署《中加金融工作组工作规范",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -24333,7 +24866,7 @@
       "storyId": "story-vzh0ef",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -24613,7 +25146,7 @@
     "id": "src-1dl2819",
     "title": "福建省工业和信息化厅关于组织开展2026年工业和信息化领域人工智能典型应用场景征集工作的通知",
     "summary": "福建省工业和信息化厅关于组织开展2026年工业和信息化领域人工智能典型应用场景征集工作的通知",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国福建",
     "publishedAt": "2026-11-18T00:00:00.000Z",
     "importanceLevel": "中",
@@ -24634,7 +25167,7 @@
       "storyId": "story-unhbec",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国福建"
       ],
@@ -25052,7 +25585,7 @@
     "articleUrl": "https://www.cac.gov.cn/2026-11/18/c_1796758553590953.htm",
     "esgTopic": "合规与监管",
     "titleZh": "“智能好物”热卖，消费解锁新空间（读数）",
-    "summaryZh": "",
+    "summaryZh": "“智能好物”热卖",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -25258,7 +25791,7 @@
     "id": "src-2n1de7",
     "title": "“An ambitious outcome is within reach,” UN Climate Chief at COP31 event to launch the second global stocktake",
     "summary": "“An ambitious outcome is within reach,” UN Climate Chief at COP31 event to launch the second global stocktake",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-18T00:00:00.000Z",
     "importanceLevel": "中",
@@ -25279,7 +25812,7 @@
       "storyId": "story-1ibjx8u",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -25301,7 +25834,7 @@
     "id": "src-2emn1d",
     "title": "UN Global Compact Launches Business Integrity Accelerator to Help Companies Fight Corruption",
     "summary": "The United Nations Global Compact today launched the Business Integrity Accelerator (BIA), a global action-oriented capacity-building programme focused on advancing anti-corruption, business ethics, and compliance across companies of all sizes, sectors and geographies. The initiative empowers businesses to go beyond compliance and embed integrity at the heart of corporate strategy, decisions and policies, helping to drive responsible conduct in today’s increasingly complex operating environments.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-18T00:00:00.000Z",
     "importanceLevel": "中",
@@ -25310,7 +25843,7 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-launches-business-integrity-accelerator-help-companies-fight-corruption",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织推出商业诚信加速器，帮助企业打击腐败",
-    "summaryZh": "",
+    "summaryZh": "联合国全球契约组织推出商业诚信加速器",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -25322,7 +25855,7 @@
       "storyId": "story-6zj2mg",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -25344,7 +25877,7 @@
     "id": "src-xtx32a",
     "title": "‘AI Diffusion’ 2.0: BIS Introduces New Export Controls on Advanced GPUs and Overseas Data Centers",
     "summary": "‘AI Diffusion’ 2.0: BIS Introduces New Export Controls on Advanced GPUs and Overseas Data Centers",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-18T00:00:00.000Z",
     "importanceLevel": "中",
@@ -25365,7 +25898,7 @@
       "storyId": "story-14lo4hl",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -25774,7 +26307,7 @@
     "id": "src-aw218d",
     "title": "Capital, Suppliers and Data: How Three US Regimes Now Restrict Biotech Dealings With China",
     "summary": "Capital, Suppliers and Data: How Three US Regimes Now Restrict Biotech Dealings With China",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-18T00:00:00.000Z",
     "importanceLevel": "中",
@@ -25795,7 +26328,7 @@
       "storyId": "story-1b5zr1a",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -26204,7 +26737,7 @@
     "id": "src-1ybwbnf",
     "title": "Technology’s next frontier",
     "summary": "Five of the 14 trends in McKinsey’s 2026 tech trends report are on pace to attract at least twice as much investment as in 2025. What does this rapid growth mean for business and society?",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-17T16:00:00.000Z",
     "importanceLevel": "中",
@@ -26225,7 +26758,7 @@
       "storyId": "story-r3maw6",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -26719,7 +27252,7 @@
   {
     "id": "src-19n0ohq",
     "title": "SFC and Financial Markets Standards Board sign agreement to further dialogue on global market standards and developments",
-    "summary": "",
+    "summary": "SFC and Financial Markets Standards Board sign agreement to further dialogue on global market standards and developments",
     "contentType": "政策",
     "region": "香港",
     "publishedAt": "2026-11-17T09:22:34.000Z",
@@ -26848,7 +27381,7 @@
   {
     "id": "src-rrt7os",
     "title": "SFC bans Kim Chung Wan for life for serious misconduct",
-    "summary": "",
+    "summary": "SFC bans Kim Chung Wan for life for serious misconduct",
     "contentType": "政策",
     "region": "香港",
     "publishedAt": "2026-11-17T09:05:23.000Z",
@@ -27193,7 +27726,7 @@
     "id": "src-k5gztm",
     "title": "助力上海国际绿色金融枢纽建设，两部门发文：构建“五化”绿色金融服务体系 - Sohu",
     "summary": "助力上海国际绿色金融枢纽建设",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-17T08:00:00.000Z",
     "importanceLevel": "中",
@@ -27214,7 +27747,7 @@
       "storyId": "story-13ga9ci",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -28107,7 +28640,7 @@
     "titleZh": "商务部 科技部公告2026年第48号 就修订《中国禁止出口限制出口技术目录》公开征求意见并对相关技术出口实施临时登记管理",
     "summaryZh": "商务部、科技部拟修订《中国禁止出口限制出口技术目录》，就人工智能、生物医药、光伏三个领域40项技术公开征求意见，并同步对相关技术实施出口前登记管理。人工智能领域涉及大模型、智能体、算力集群等23项技术，已通过开源、发表论文等方式进入公共领域的技术不纳入管理；生物医药领域涉及细胞和基因治疗、小核酸药等5项技术，不涉及所有权转让的对外授权模式适用自动许可等便利措施；光伏领域涉及多晶硅、硅片、电池制造等12项技术。自公告发布之日起至目录正式修订实施之日止，出口附件所列技术前须在商务部业务系统统一平台登记，已开始但尚未完成的出口也在登记范围内。",
     "recommended": true,
-    "recommendReason": "征求意见稿同步设置出口前登记过渡义务，且明确开源、论文等已公开技术不纳入管理，光伏、AI、生物医药企业的技术出口合规路径需按此重新梳理。",
+    "recommendReason": "征求意见稿同步设临时登记，AI、生物医药、光伏40项技术出口前须登记，已启动未完成项目亦在范围内，技术出海合规需立即排查。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -28913,7 +29446,7 @@
     "id": "src-1bu9e6s",
     "title": "COP31 Sees Launch of First Version of Article 6.2 International Registry",
     "summary": "COP31 Sees Launch of First Version of Article 6.2 International Registry",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-17T00:00:00.000Z",
     "importanceLevel": "中",
@@ -28934,7 +29467,7 @@
       "storyId": "story-17e6qm5",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -29985,6 +30518,49 @@
     }
   },
   {
+    "id": "src-1qom3md",
+    "title": "Integrating Sustainability Risks into Risk Appetite Setting for Banks: CRO Brief",
+    "summary": "This brief supports Chief Risk Officers in deciding which sustainability risks belong within the bank’s existing risk appetite framework, how they will be governed, and which limits and management actions are required. The guidance is based on industry research and insights from EY Luxembourg and the UNEP FI Risk Centre research group on risk appetite setting for sustainability risks and reflects practices across banks at different maturity levels.",
+    "contentType": "政策",
+    "region": "全球",
+    "publishedAt": "2026-11-16T16:50:57.000Z",
+    "importanceLevel": "中",
+    "sourceName": "UNEP FI 可持续金融（限定 ESG）",
+    "sourceUrl": "https://www.unepfi.org/feed/",
+    "articleUrl": "https://www.unepfi.org/publications/integrating-sustainability-risks-into-risk-appetite-setting-for-banks-cro-brief/",
+    "esgTopic": "合规与监管",
+    "titleZh": "将可持续发展风险纳入银行风险偏好设定：CRO 简报",
+    "summaryZh": "本简报支持首席风险官决定哪些可持续发展风险应纳入银行现有的风险偏好框架、这些风险将如何被治理，以及需要哪些限额和管理措施。该指南基于行业研究以及安永卢森堡和联合国环境规划署金融倡议风险中心研究小组关于可持续发展风险偏好设定的见解，并反映了不同成熟度水平银行的实践。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 38,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-y2fvq1",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Integrating Sustainability Ris",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "UNEP FI 可持续金融（限定 ESG）",
+        "materialId": "src-1qom3md",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-1w3q7dp",
     "title": "Steel: Forging the foundation for the future of India",
     "summary": "As India’s steel industry expands capacity to meet rising demand, it has an opportunity to sharpen cost competitiveness, secure raw materials, and lower emissions.",
@@ -30031,7 +30607,7 @@
     "id": "src-3jh1xp",
     "title": "Global Banking Annual Review 2026: Precision with speed",
     "summary": "Banking outdid itself—again—earning a record $1.3 trillion in profits in 2025. Now the AI disruption dividend is up for grabs, and it will go to the banks that move with precision and speed. This time, there is no grace period.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-16T16:00:00.000Z",
     "importanceLevel": "中",
@@ -30052,7 +30628,7 @@
       "storyId": "story-1u3ijwb",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -30891,7 +31467,7 @@
     "id": "src-1jnivd",
     "title": "HKEX Launches Offshore RMB Bond Index",
     "summary": "HKEX Launches Offshore RMB Bond Index",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-11-16T00:30:00.000Z",
     "importanceLevel": "中",
@@ -30912,7 +31488,7 @@
       "storyId": "story-19a4wnk",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -31117,7 +31693,7 @@
     "titleZh": "布干维尔：力拓同意设立 2.5 亿美元的基金，以补救原住民社区的环境和人权影响",
     "summaryZh": "2026 年 11 月 16 日，继七年前就前潘古纳矿场影响提出人权申诉后，力拓与布干维尔社区领袖、布干维尔自治政府和前子公司 BCL 达成协议，设立一个独立补救基金。力拓将在十年内捐款 2.5 亿美元，资助环境修复和社会项目，解决当地原住民社区持续遭受的伤害。",
     "recommended": true,
-    "recommendReason": "力拓十年出资2.5亿美元设立独立补救基金，是原住民人权申诉推动企业补救的落地案例，为供应链人权尽职调查和争议解决提供可参照路径。",
+    "recommendReason": "力拓十年出资2.5亿美元设独立补救基金，回应七年前原住民人权申诉，为矿业历史遗留环境与人权责任的处置提供可参照结构。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 87,
@@ -34723,6 +35299,50 @@
     }
   },
   {
+    "id": "src-6fr10f",
+    "title": "Response to CSA Consultation Paper 51-406 Modernizing the Regulation of Public Companies",
+    "summary": "Our CEO Nicolai Tangen interviews leaders of some of the largest companies in the world. You will get to know the companies, their leaders and our role as an owner. Letter to the Canadian Securities Administrators, 13 November 2026. We refer to the Canadian Securities Administrators (CSA)’s consultation on modernizing the regulation of public companies. We appreciate the opportunity to contribute our perspective. Norges Bank Investment Management (NBIM) is the investment management division of the Norwegian Central Bank that manages the Norwegian Government Pension Fund Global. We work to safeguard and build financial wealth for future generations.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-11-13T11:16:14.000Z",
+    "importanceLevel": "中",
+    "sourceName": "NBIM 尽责管理与治理咨询（限定 ESG）",
+    "sourceUrl": "https://www.nbim.no/en/news-and-insights/consultations/",
+    "articleUrl": "https://www.nbim.no/en/news-and-insights/consultations/2026/response-to-csa-consultation-paper-51-406-modernizing-the-regulation-of-public-companies/",
+    "esgTopic": "合规与监管",
+    "body": "Finally, we encourage the publication of a roadmap for aligning with the standards of the International Sustainability Standards Board (ISSB) for reporting financially material sustainability-related information.",
+    "titleZh": "对 CSA 咨询文件 51-406《上市公司监管现代化》的回应",
+    "summaryZh": "挪威银行投资管理公司（NBIM）就加拿大证券管理者（CSA）关于上市公司监管现代化的咨询提交信函，建议发布与国际可持续发展准则理事会（ISSB）标准对齐的路线图，用于报告具有财务重要性的可持续相关信息。该信函日期为2026年11月13日，NBIM在信中说明其作为挪威政府全球养老基金管理机构的身份。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 47,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1goiwar",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Response to CSA Consultation P",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "NBIM 尽责管理与治理咨询（限定 ESG）",
+        "materialId": "src-6fr10f",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-u57pbt",
     "title": "EU Parliament, Council Strike Deal to Give Industry €10 Billion in Additional Free Carbon Allowances",
     "summary": "Lawmakers in the European Parliament and EU Member States announced that they reached a late-night",
@@ -34993,7 +35613,7 @@
     "articleUrl": "https://unfccc.int/news/face-the-facts-follow-the-science-choose-the-future-and-never-give-up-un-secretary-general-at-his",
     "esgTopic": "合规与监管",
     "titleZh": "“面对事实。遵循科学。选择未来。永不放弃”联合国秘书长在COP31最后一次新闻发布会上的外部演讲",
-    "summaryZh": "",
+    "summaryZh": "“面对事实。遵循科学。选择未来。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -35027,7 +35647,7 @@
     "id": "src-3yw56r",
     "title": "UN Climate Chief at COP31 today: “Climate finance must help countries break free”",
     "summary": "UN Climate Chief at COP31 today: “Climate finance must help countries break free”",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-13T00:00:00.000Z",
     "importanceLevel": "中",
@@ -35048,7 +35668,7 @@
       "storyId": "story-1l9sqpk",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -35855,7 +36475,7 @@
     "titleZh": "关于印发《“十五五”新型储能实施方案》的通知",
     "summaryZh": "国家发展改革委、国家能源局联合印发《“十五五”新型储能实施方案》，以发改能源〔2026〕1565号文下发各省、自治区、直辖市及新疆生产建设兵团发展改革委、能源局、国家能源局各派出机构和有关中央企业。通知要求各地结合实际抓好贯彻落实。正文未披露方案的具体目标、装机规模、支持政策及实施时间表。",
     "recommended": true,
-    "recommendReason": "通知仅明确印发主体和文号，未披露装机规模、支持政策与时间表，读者可据此判断储能政策落地细节仍待配套文件，暂不宜过度解读。",
+    "recommendReason": "方案正文未披露装机目标、支持政策与时间表，仅明确落实要求，储能项目投资判断暂缺关键参数。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 80,
@@ -36102,7 +36722,7 @@
     "id": "src-1edbbr5",
     "title": "全国支持小微企业融资协调工作机制培训会在广西壮族自治区南宁市举办",
     "summary": "全国支持小微企业融资协调工作机制培训会在广西壮族自治区南宁市举办",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-13T00:00:00.000Z",
     "importanceLevel": "中",
@@ -36123,7 +36743,7 @@
       "storyId": "story-iogddx",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -36188,7 +36808,7 @@
     "id": "src-m1l93e",
     "title": "“微短剧里感受‘小而美’——跨越山海的温暖创作计划”正式启动",
     "summary": "“微短剧里感受‘小而美’——跨越山海的温暖创作计划”正式启动",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-13T00:00:00.000Z",
     "importanceLevel": "中",
@@ -36209,7 +36829,7 @@
       "storyId": "story-hmicte",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -36231,7 +36851,7 @@
     "id": "src-wwkbm8",
     "title": "国家发展改革委民营局围绕农业、制造业等领域向民营企业公开推介50个投资项目",
     "summary": "国家发展改革委民营局围绕农业、制造业等领域向民营企业公开推介50个投资项目",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-13T00:00:00.000Z",
     "importanceLevel": "中",
@@ -36252,7 +36872,7 @@
       "storyId": "story-1njc0tv",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -38177,7 +38797,7 @@
     "titleZh": "英国拟议强制性供应链森林砍伐尽职调查规则",
     "summaryZh": "英国政府就拟议的供应链森林砍伐尽职调查法规启动公众咨询，要求使用关键森林砍伐关联商品的企业评估供应链，确保不助长非法森林砍伐。拟议规则覆盖与欧盟森林砍伐法规（EUDR）相同的商品类别，适用全球年收入超过100万英镑的相关企业，涉及咖啡、可可、牛、大豆、油棕、橡胶和木材及其衍生产品。与EUDR不同，英国暂未寻求禁止非无森林砍伐商品，但表示未来有意过渡至无森林砍伐标准。咨询内容包括尽职调查体系要求、商品可追溯性与地理定位数据、风险缓解至可忽略水平、年度报告及包括罚款在内的执法措施，截止日期为2027年1月17日。",
     "recommended": true,
-    "recommendReason": "英国拟议规则覆盖与EUDR相同商品但暂不禁止非无森林砍伐商品，咨询截止2027年1月17日，涉及咖啡、棕榈油等供应链企业需关注两地监管差异。",
+    "recommendReason": "英国拟议规则覆盖与EUDR相同商品，年收入超100万英镑企业适用，但暂不禁止非无森林砍伐商品，咨询截止2027年1月17日，供应链追溯准备需提前。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -38433,7 +39053,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzcXU3OEVCZnRqdDlYZm1PRFYyT1d4ZUZZUWlBWHFKMlFCMGVmcHA2M25LTXpCdU8zYlZSQ3BaVllaRWt4dDZZX1poSTlEUkp4N1lFNXpPVm5mOERaaHppTEttLXRlbmRQb0t3dnM5MERMcG1ZY1pj?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "上交所发布沪市出海企业ESG管理实践案例集 - zqrb.cn",
-    "summaryZh": "",
+    "summaryZh": "上交所发布沪市出海企业ESG管理实践案例集 - zqrb.cn",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -38476,7 +39096,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzcXU3OEVCZnRqdDlYZm1PRFYyT1d4ZUZZUWlBWHFKMlFCMGVmcHA2M25LTXpCdU8zYlZSQ3BaVllaRWt4dDZZX1poSTlEUkp4N1lFNXpPVm5mOERaaHppTEttLXRlbmRQb0t3dnM5MERMcG1ZY1pj?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "上交所发布沪市出海企业ESG管理实践案例集 - zqrb.cn",
-    "summaryZh": "",
+    "summaryZh": "上交所发布沪市出海企业ESG管理实践案例集 - zqrb.cn",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -40316,7 +40936,7 @@
     "id": "src-1hgzows",
     "title": "Programmatic M&A in Australia: The most reliable way to unlock value",
     "summary": "Fewer than one in 20 Australian-listed companies pursued programmatic M&A over the past decade, but they delivered the highest excess shareholder returns of any cohort.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-11T16:00:00.000Z",
     "importanceLevel": "中",
@@ -40337,7 +40957,7 @@
       "storyId": "story-1nvx7e2",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -40359,7 +40979,7 @@
     "id": "src-qqj1mv",
     "title": "Rural healthcare and America’s $340 billion workforce earnings opportunity",
     "summary": "Rural facilities are closing as staffing shortages worsen. Yet 38 million “bridge workers”—nearly 100 times the national workforce shortage—could move into nursing and allied health roles and gain economic mobility.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-11T16:00:00.000Z",
     "importanceLevel": "中",
@@ -40380,7 +41000,7 @@
       "storyId": "story-mkknqj",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -40402,7 +41022,7 @@
     "id": "src-17gjoas",
     "title": "Proving AI’s business value: Views from PayPal Ads SVP and GM Mark Grether",
     "summary": "PayPal Ads’ Mark Grether describes how marketers connect technology investment to measurable outcomes by using proprietary transaction data, CMO–CFO alignment, and changes to customer journeys.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-11T16:00:00.000Z",
     "importanceLevel": "中",
@@ -40423,7 +41043,7 @@
       "storyId": "story-300k4x",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -40488,7 +41108,7 @@
     "id": "src-m2pt6m",
     "title": "Beyond delivery: The human and economic toll of preeclampsia in the US",
     "summary": "Preeclampsia affects about one in 11 births a year in the United States, causing complications for mothers and babies and contributing to $28 billion in costs. More innovation and investment could help.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-11T16:00:00.000Z",
     "importanceLevel": "中",
@@ -40509,7 +41129,7 @@
       "storyId": "story-1tlhmdl",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -40583,7 +41203,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY21BcE5CTVhmWTQ0ZU0tNzJ2Z2ZURzNySGt4YVpTUXhJUzIwMi1rUklCcmM2eUF3TVB6ZzZFbTI1QmpldkhTa3VxQVJrSnJSRF80cXEzMFVka3dPSEZ3dHZ2a2pldlpBNS1FUll4aFVvWVZhV01KZHFRU19YRkZld1hhV0ViaGtON09YU2FvUUlJdllWTlZwVy1QZmlGcVRoYWtwQ0lvemdSZldiWGVuZnp2OTlqZmtNMXNsd04zbG5ackZYWFkwU25Xa1ZILUx4a3dZNWsxbEgxS3R2eG80?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "从自愿到强制：英国人权尽职调查 - DLA Piper GENIE",
-    "summaryZh": "",
+    "summaryZh": "从自愿到强制：英国人权尽职调查 - DLA Piper GENIE",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -40600,7 +41220,7 @@
         "全球"
       ],
       "fact": {
-        "title": "From voluntary to mandatory: U",
+        "title": "从自愿到强制：英国人权尽职调查 - DLA Piper GE",
         "subject": "",
         "action": "",
         "object": "",
@@ -40918,7 +41538,7 @@
     "id": "src-1mmr175",
     "title": "Analysis: Climate-finance pledges fall 70% as countries meet at COP31",
     "summary": "The amount of public funding pledged to help developing countries tackle climate change has dropped by more than 70% in… The post Analysis: Climate-finance pledges fall 70% as countries meet at COP31 appeared first on Carbon Brief .",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-11T07:00:00.000Z",
     "importanceLevel": "中",
@@ -40939,7 +41559,7 @@
       "storyId": "story-1wjx0v5",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -41013,7 +41633,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51dGFaV3c0dGZGV0pNTkpXaW9ncGRuRS1xY2FlTHpEQnBhUktySGpMTWFnME8xWnVhRVJMeUlUbEVGb0paY2l0WGZTZXFpM3hrV0w1MElEUFpUTFhvT3RuTW93UGE3dHVDZnBIdldRclFiV1ZacTZqMk5KOA?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "可持续发展报告 - 普华永道",
-    "summaryZh": "",
+    "summaryZh": "可持续发展报告 - 普华永道",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -41030,7 +41650,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Sustainability Reporting - PwC",
+        "title": "可持续发展报告 - 普华永道",
         "subject": "",
         "action": "",
         "object": "",
@@ -43593,7 +44213,7 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-calls-faster-climate-action-business-leaders-gather-cop31",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织呼吁加快气候行动，商界领袖齐聚COP31",
-    "summaryZh": "",
+    "summaryZh": "联合国全球契约组织呼吁加快气候行动",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -43798,8 +44418,8 @@
   {
     "id": "src-ttc43l",
     "title": "海南推进城乡建设低碳转型 全面推广绿色建筑",
-    "summary": "记者10日从《海南省应对气候变化的政策与行动2026年度报告》白皮书新闻发布会上获悉，海南近年来加快提升建筑领域绿色低碳发展质量，目前绿色建筑实现全面推广",
-    "contentType": "观点",
+    "summary": "记者10日从《海南省应对气候变化的政策与行动2026年度报告》白皮书新闻发布会上获悉",
+    "contentType": "政策",
     "region": "中国",
     "publishedAt": "2026-11-11T00:00:00.000Z",
     "importanceLevel": "中",
@@ -43820,7 +44440,7 @@
       "storyId": "story-12kz9b2",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "中国"
       ],
@@ -43842,7 +44462,7 @@
     "id": "src-1tx98sc",
     "title": "Analysis: Which countries have sent the most delegates to COP31?",
     "summary": "More than 92,000 people have registered to attend the COP31 climate summit in Antalya, Turkey, potentially making it the largest… The post Analysis: Which countries have sent the most delegates to COP31? appeared first on Carbon Brief .",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-10T17:21:37.000Z",
     "importanceLevel": "中",
@@ -43863,7 +44483,7 @@
       "storyId": "story-1ip49pu",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -44367,7 +44987,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1pmaFpmSXFHeFZnV19TUVBOaUpvX1oxR0tQTHFzYURvb2lHUHhPV0ItdURFS1ViWDFfc2JJdjRYZWRVTmNJTW5ZYmc3QmlyZk56RkJMbk8yRG1HSHh5Wk9RRmFWMnJSYTY1R0U2ZWdvMldZUl84UWRZNjQxdlUtQ0IwN0NlZmUxZGNPR3dJUDNRc1dXVFZ5aWhpQ2VCbUcyaTVNblUzR290QTltejc1Ul9CMUhFTFhSaVBubWNzeUQwd3pHcGJCUkVmcnYzQQ?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "可持续发展的财务价值：从主张到数字 - 普华永道荷兰",
-    "summaryZh": "",
+    "summaryZh": "可持续发展的财务价值：从主张到数字 - 普华永道荷兰",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -44384,7 +45004,7 @@
         "全球"
       ],
       "fact": {
-        "title": "The financial value of sustain",
+        "title": "可持续发展的财务价值：从主张到数字 - 普华永道荷兰",
         "subject": "",
         "action": "",
         "object": "",
@@ -44401,7 +45021,7 @@
     "id": "src-7ymajb",
     "title": "The UK's New ISSB-based Sustainability Reporting Rules For Listed Companies - Legal 500",
     "summary": "The UK's New ISSB-based Sustainability Reporting Rules For Listed Companies Legal 500",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-10T08:00:00.000Z",
     "importanceLevel": "中",
@@ -44410,7 +45030,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdng5TXgzd2xGSDFnSm5wZ0hLbzRwR09MVVVFbmZKNmdndXdkdm1zS1pXUzZPVXlMY3MzOU5GcG56cXJqY05oeVlLUVg2WWNvSXZxX0Nyckl3SmdELXh0dFpzMUhSUUVKNEFsbDRLT2tZeFVjQ0RmV09hRVEydEVyWHg4aUoxd3lvdkxOYUdXaENtdlAyc0dyU2tZUXRCRm9wbFpqZ29USFI5NHRUVFY0TGRaRjZ4cm95TGhKeUVzaWJYX2NSX2hIelRRVnpJTmRBZWtibDdQZ0hsOUxFVFM2Q05JWUJpem8?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "英国针对上市公司的新基于ISSB的可持续发展报告规则 - Legal 500",
-    "summaryZh": "",
+    "summaryZh": "英国针对上市公司的新基于ISSB的可持续发展报告规则 - Legal 500",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -44422,12 +45042,12 @@
       "storyId": "story-etfr1u",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
       "fact": {
-        "title": "The UK's New ISSB-based Sustai",
+        "title": "英国针对上市公司的新基于ISSB的可持续发展报告规则 - L",
         "subject": "",
         "action": "",
         "object": "",
@@ -44444,7 +45064,7 @@
     "id": "src-1ngv5bb",
     "title": "Analysis: Fossil-fuel CO2 emissions set to dip in 2026 as Iran conflict hits oil use",
     "summary": "Carbon dioxide (CO2) emissions from fossil fuels and cement are projected to fall by around 0.4% in 2026 to 38.2bn… The post Analysis: Fossil-fuel CO2 emissions set to dip in 2026 as Iran conflict hits oil use appeared first on Carbon Brief .",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-10T01:01:00.000Z",
     "importanceLevel": "中",
@@ -44465,7 +45085,7 @@
       "storyId": "story-kuu5is",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -45089,7 +45709,7 @@
     "id": "src-1cl1gf6",
     "title": "Brilliant Moves: Coffee with The Coca-Cola Company CEO Henrique Braun",
     "summary": "The Coca-Cola Company’s Henrique Braun and McKinsey’s Vik Malhotra discuss how an enduring institution keeps moving forward, and why staying constructively discontented may be the secret to staying relevant.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-09T16:00:00.000Z",
     "importanceLevel": "中",
@@ -45110,7 +45730,7 @@
       "storyId": "story-ozjplu",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -45132,7 +45752,7 @@
     "id": "src-1n5ggof",
     "title": "System advantage: The new source of value in chemicals",
     "summary": "As the favorable conditions that long supported the chemicals industry fade, advantage is being redefined around where companies compete and how they operate, innovate, and deploy their cash.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-09T16:00:00.000Z",
     "importanceLevel": "中",
@@ -45153,7 +45773,7 @@
       "storyId": "story-1osf4jx",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -45596,7 +46216,7 @@
     "id": "src-3ysst8",
     "title": "Q&A: What is the Belém-Antalya mechanism for a ‘just transition’?",
     "summary": "One of the key expected outcomes from the upcoming COP31 climate summit in Antalya, Turkey, is the launch of a… The post Q&A: What is the Belém-Antalya mechanism for a ‘just transition’? appeared first on Carbon Brief .",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-09T08:00:00.000Z",
     "importanceLevel": "中",
@@ -45617,7 +46237,7 @@
       "storyId": "story-t5tblp",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -45734,7 +46354,7 @@
     "articleUrl": "https://www.ifrs.org/content/ifrs/home/news-and-events/news/2026/11/meet-new-iasb-chair-sam-woods.html",
     "esgTopic": "合规与监管",
     "titleZh": "认识新任IASB主席Sam Woods",
-    "summaryZh": "",
+    "summaryZh": "认识新任IASB主席Sam Woods",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -46553,7 +47173,7 @@
     "titleZh": "商务部 海关总署公告2026年第50号 公布对盾构机等物项实施出口管制的决定",
     "summaryZh": "商务部、海关总署公布对盾构机、岩石隧道掘进机、高原型湿喷机、步履式挖掘机及相关关键部件和技术实施出口管制，自2026年11月18日起正式实施，两用物项出口管制清单同步更新。向与中国存在争议的敏感国家和地区出口须向国务院商务主管部门申请许可，未经许可不得出口；向其他国家和地区出口以登记填报信息方式获得出口凭证，出口经营者及最终用户须承诺未经许可不得向相关敏感国家和地区转移、提供原产于中国的上述物项。海关对填报信息真实性存疑的将依法质疑，质疑期间货物不予放行。",
     "recommended": true,
-    "recommendReason": "盾构机等物项出口管制自2026年11月18日实施，敏感地区须许可、其他地区登记，工程机械出口企业的合同履约与最终用户承诺安排需相应调整。",
+    "recommendReason": "盾构机等物项自2026年11月18日起出口管制，敏感地区须许可、其他地区登记，海关质疑期间不予放行，工程装备出口流程需重排。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 80,
@@ -49904,7 +50524,7 @@
     "id": "src-kzt1b1",
     "title": "EU to push for accelerated global climate action at COP31",
     "summary": "At the COP31 UN Climate Change Conference in Antalya, Türkiye, from 9-20 November, the European Union will work with international partners to accelerate global climate action and deliver on the goals of the Paris Agreement.",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "欧盟",
     "publishedAt": "2026-11-06T00:00:00.000Z",
     "importanceLevel": "中",
@@ -49925,7 +50545,7 @@
       "storyId": "story-13qcg7f",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "欧盟"
       ],
@@ -50732,7 +51352,7 @@
     "titleZh": "商务部 海关总署公告2026年第50号 公布对盾构机等物项实施出口管制的决定",
     "summaryZh": "经国务院批准，公告对盾构机、岩石隧道掘进机及其刀具刀盘、螺旋输送机、管片拼装机、主驱动系统等零部件和再制造技术实施出口管制，同时管制具有跨越障碍、涉水、跨壕沟或爬坡特定能力的步履式挖掘机及电液比例控制技术，以及海拔3000米以上使用的高原型湿喷机及发动机、空压机等零部件和相关技术。向与中国存在争议的敏感国家和地区出口须申请许可，向其他国家和地区出口以登记填报信息方式获得出口凭证，境外组织和个人未经许可不得转移、提供原产于中国的上述物项。措施自2026年11月18日起实施。",
     "recommended": true,
-    "recommendReason": "该条补充了刀具刀盘、主驱动系统及再制造技术等具体管制范围，并明确境外组织未经许可不得转移，比概要更利于企业逐项比对受控物项。",
+    "recommendReason": "管制清单细化至刀具刀盘、主驱动、再制造技术及高原型湿喷机零部件，境外转移亦受限，出口企业须核查最终用户承诺链条。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 83,
@@ -54247,7 +54867,7 @@
     "id": "src-unh68k",
     "title": "Suomen suuryritysten kasvumahdollisuus: välikatsaus",
     "summary": "Vuosi sitten tutkimuksemme osoitti, että Suomen suurimmat listatut yhtiöt ovat kasvaneet selvästi hitaammin kuin globaalit verrokit. Näemme jo myönteistä kehitystä – seuraavaksi kasvua on aika vauhdittaa suurilla liikkeillä.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-05T16:00:00.000Z",
     "importanceLevel": "中",
@@ -54268,7 +54888,7 @@
       "storyId": "story-1qhrb2",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -54333,7 +54953,7 @@
     "id": "src-1y6nkb5",
     "title": "Assessing the growth trajectory of Finland’s largest companies",
     "summary": "A year after revealing the growth gap between the country’s largest publicly listed companies and their global peers, we find positive movement—now it’s time to accelerate, with bigger moves.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-05T16:00:00.000Z",
     "importanceLevel": "中",
@@ -54354,7 +54974,7 @@
       "storyId": "story-1v79ws4",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -56718,7 +57338,7 @@
     "id": "src-1iongkl",
     "title": "持续改善环境质量 推进和实现碳达峰——从“十五五”专项规划看绿色发展新气象",
     "summary": "“十五五”规划纲要对“加快经济社会发展全面绿色转型 建设美丽中国”作出系统部署",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-05T00:00:00.000Z",
     "importanceLevel": "中",
@@ -56739,7 +57359,7 @@
       "storyId": "story-1ptylpa",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -56804,7 +57424,7 @@
     "id": "src-e8f70q",
     "title": "Quality for quantity: The gains from investing in population health",
     "summary": "McKinsey Senior Partners Drew Ungerman and Pooja Kumar discuss the massive opportunities available to improve quality of life and economies by investing in three aspects of population health.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-04T16:00:00.000Z",
     "importanceLevel": "中",
@@ -56825,7 +57445,7 @@
       "storyId": "story-r60mwm",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -56890,7 +57510,7 @@
     "id": "src-1p1ev6p",
     "title": "Reinventing the channel: How can your partner ecosystem fuel AI growth?",
     "summary": "AI presents an opportunity for technology vendors to reinvent their sales channels. This comprehensive overhaul would require five key moves.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-04T16:00:00.000Z",
     "importanceLevel": "中",
@@ -56911,7 +57531,7 @@
       "storyId": "story-n6pqim",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -57073,7 +57693,7 @@
     "titleZh": "欧盟委员会废除《绿色声明指令》",
     "summaryZh": "欧盟委员会周三透露，其已正式撤回《绿色声明指令》。",
     "recommended": true,
-    "recommendReason": "欧盟委员会正式撤回《绿色声明指令》，此前基于该指令规划的绿色宣称举证与审核安排需重新评估，漂绿合规的监管预期随之改变。",
+    "recommendReason": "欧盟委员会正式撤回《绿色声明指令》，企业绿色宣称的合规基线随之变化，漂绿风险监管路径需重新评估。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 85,
@@ -57345,7 +57965,7 @@
     "titleZh": "欧盟监管机构提议简化银行、保险公司和投资者的分类法报告规则",
     "summaryZh": "欧洲三大主要金融监管机构——欧洲监管机构（ESAs）宣布发布提议，旨在简化银行、保险公司和投资者的分类法报告规则。",
     "recommended": true,
-    "recommendReason": "欧洲监管机构提议简化银行、保险和投资者的分类法报告规则，涉及披露口径与数据负担调整，金融机构需跟踪提议落地对报告流程的影响。",
+    "recommendReason": "欧洲三大监管机构提议简化分类法报告规则，银行、保险与投资者披露负担可能调整，需跟踪简化口径与落地时间。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -57570,7 +58190,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVWhuVUhuZFhPMjlWSWRQMXFHZnNZbkFQSXJiUnBqeDlRd1VCLTBTcF93QXI0SzRLdlctdmd0VXJyX05vR2VPNW1ESkhobkZDSGRia1BWSExkZzFuZ3hoU1c3WWpfTXNVTFdSeGpaMXc4NHhNODhQWXRWTmFqWE04UkF5YXpqUmpTUi01N0I3eVVaaDJCUU9RV29kVzBjREd5R2p3NWdMNVNPYXUzTmpFcmVWYWZBWU5aWlVFSTM3ZE81MEhlNlBmX0NsOElXdnVVQXpnN2F0aEdvdUozSHNhcHlJcUNlbzNadmF3Y2RR?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "国际法中的尽职调查：环境、人权与网络安全 - 富而德",
-    "summaryZh": "",
+    "summaryZh": "国际法中的尽职调查：环境、人权与网络安全 - 富而德",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -57587,7 +58207,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Due Diligence in International",
+        "title": "国际法中的尽职调查：环境、人权与网络安全 - 富而德",
         "subject": "",
         "action": "",
         "object": "",
@@ -58303,7 +58923,7 @@
     "titleZh": "关于同意南方区域电力市场转入正式运行的复函",
     "summaryZh": "国家发展改革委办公厅、国家能源局综合司复函国家能源局南方监管局和南方电网公司，原则同意南方区域电力市场转入正式运行。复函要求一体化建设运营该市场，进一步扩大交易范围和规模，推动除保障性用户外的电力用户全部直接参与市场交易，并完善适应新能源运行特性的市场机制。南方能源监管局需会同有关派出机构加强批发交易监管，协同地方政府规范零售市场；国家发展改革委、国家能源局将持续指导并完善配套政策。",
     "recommended": true,
-    "recommendReason": "南方区域电力市场转入正式运行，并要求保障性用户外电力用户全部直接入市，区域内工商业用户的购电合同与绿电交易策略面临实质调整。",
+    "recommendReason": "南方区域电力市场转入正式运行，要求保障性用户外电力用户全部直接入市，新能源市场机制完善，用电企业与售电策略需相应调整。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -59281,7 +59901,7 @@
     "id": "src-1h2yja2",
     "title": "HKEX to Introduce 12 Stock Futures Contracts",
     "summary": "HKEX to Introduce 12 Stock Futures Contracts",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-11-03T08:00:00.000Z",
     "importanceLevel": "中",
@@ -59302,7 +59922,7 @@
       "storyId": "story-1sew3ki",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -59367,7 +59987,7 @@
     "id": "src-6e8dma",
     "title": "UN Global Compact Convenes Latin American Leaders in Montevideo and Launches CEO-led Coalition",
     "summary": "The United Nations Global Compact today convened its second Latin America and the Caribbean Leaders Forum in Montevideo, Uruguay, bringing together more than 300 leaders from business, government, finance, the UN and academia to accelerate collective action on sustainable development and showcase how Latin America and the Caribbean is delivering innovative, scalable solutions to global challenges.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-03T00:00:00.000Z",
     "importanceLevel": "中",
@@ -59376,7 +59996,7 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-convenes-latin-american-leaders-montevideo-and-launches-ceo-led-coalition",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约在蒙得维的亚召集拉丁美洲领导人并启动由CEO领导的联盟",
-    "summaryZh": "",
+    "summaryZh": "联合国全球契约在蒙得维的亚召集拉丁美洲领导人并启动由CEO领导的联盟",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -59388,7 +60008,7 @@
       "storyId": "story-ijeugk",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -61249,6 +61869,94 @@
         "occurredAt": null,
         "sourceAttribution": "ESG Today（全球 ESG 新闻）",
         "materialId": "src-tcly9h",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1r6gl12",
+    "title": "EFRAG consultation on sustainability reporting standards for non-EU groups",
+    "summary": "Our CEO Nicolai Tangen interviews leaders of some of the largest companies in the world. You will get to know the companies, their leaders and our role as an owner. Letter to EFRAG, 30 October 2026. Norges Bank Investment Management (NBIM) is the investment management division of the Norwegian Central Bank (Norges Bank). We are responsible for investing the Norwegian Government Pension Fund Global. As of year-end 2025, we managed EUR 1.79 trillion in assets, invested in the shares of 7,201 companies across 67 countries. As a long-term, global investor, we believe our returns depend on sustainable development in economic, environmental and social terms.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-11-02T12:05:53.000Z",
+    "importanceLevel": "中",
+    "sourceName": "NBIM 尽责管理与治理咨询（限定 ESG）",
+    "sourceUrl": "https://www.nbim.no/en/news-and-insights/consultations/",
+    "articleUrl": "https://www.nbim.no/en/news-and-insights/consultations/2026/efrag-consultation-on-sustainability-reporting-standards-for-non-eu-groups/",
+    "esgTopic": "合规与监管",
+    "body": "This response builds on our engagement throughout the simplification of the European Sustainability Reporting Standards (ESRS).[1] ESRS-40a will apply from financial year 2028 to non-EU groups with significant activity in the EU, setting out the sustainability information they mu",
+    "titleZh": "EFRAG 关于非欧盟集团可持续发展报告标准的咨询",
+    "summaryZh": "挪威银行投资管理公司（NBIM）就EFRAG关于非欧盟集团可持续发展报告标准的咨询提交信函，该回应延续其在欧洲可持续发展报告标准（ESRS）简化过程中的参与。信函提到，ESRS-40a将自2028财年起适用于在欧盟有重要活动的非欧盟集团，规定其须披露的可持续信息。NBIM截至2025年底管理1.79万亿欧元资产，投资于67个国家的7,201家公司。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 52,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1xkc0w1",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "EFRAG consultation on sustaina",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "NBIM 尽责管理与治理咨询（限定 ESG）",
+        "materialId": "src-1r6gl12",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1d2cmry",
+    "title": "Financial Conduct Authority Primary Market Bulletin No 66",
+    "summary": "Our CEO Nicolai Tangen interviews leaders of some of the largest companies in the world. You will get to know the companies, their leaders and our role as an owner. Letter to the Financial Conduct Authority, 28 October 2026 We refer to the Financial Conduct Authority’s consultation GC26/6 (Primary Market Bulletin No. 66), published on 30 September 2026, on draft Technical Note 803.1 (TN 803.1), the proposed amendments to TN 801.4 and the proposed deletion of TN 802.3. We welcome the opportunity to contribute an investor perspective on how the “comply or explain” approach in Policy Statement PS26/19 should operate in practice.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-11-02T11:48:12.000Z",
+    "importanceLevel": "中",
+    "sourceName": "NBIM 尽责管理与治理咨询（限定 ESG）",
+    "sourceUrl": "https://www.nbim.no/en/news-and-insights/consultations/",
+    "articleUrl": "https://www.nbim.no/en/news-and-insights/consultations/2026/financial-conduct-authority-primary-market-bulletin-no-66/",
+    "esgTopic": "合规与监管",
+    "body": "We need consistent, comparable, reliable and decision-useful information from companies on sustainability-related risks and opportunities that are financially material to their business.",
+    "titleZh": "英国金融行为监管局初级市场公报第66号",
+    "summaryZh": "挪威银行投资管理公司（NBIM）就英国金融行为监管局（FCA）2026年9月30日发布的咨询文件GC26/6（初级市场公报第66号）提交信函，该咨询涉及技术说明803.1草案、对TN 801.4的拟议修订及拟删除TN 802.3。NBIM指出，政策声明PS26/19将全部英国SRS披露置于“遵守或解释”基础上，其回应聚焦技术说明如何限制该机制导致披露不完整和不可比的风险，并建议明确监管意图、先适用重要性和相称性、将“解释”限于特殊和过渡情形，同时鼓励FCA监督发行人使用情况并承诺审查。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 53,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-g3kg9d",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Financial Conduct Authority Pr",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "NBIM 尽责管理与治理咨询（限定 ESG）",
+        "materialId": "src-1d2cmry",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -64020,7 +64728,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LWlpjRlN6dzJWdUljUl92R25xVmlqejlYRWRvSm5oc2hnTS1zVnBhRk1PV2k5b2VNcDJoTEYxY2p4SVFteTZ5c2ViWG9kMm1HZDRGZkNTcmo1OE5KbTNMdU1vRzFKVkV6OXd5bHFJS09fVjA?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "可持续发展报告 - 普华永道",
-    "summaryZh": "",
+    "summaryZh": "可持续发展报告 - 普华永道",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -64037,7 +64745,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Sustainability Report - PwC",
+        "title": "可持续发展报告 - 普华永道",
         "subject": "",
         "action": "",
         "object": "",
@@ -64441,7 +65149,7 @@
     "id": "src-6mp5a2",
     "title": "生态环境部环境规划院董战峰：完善ESG金融投资政策体系，引导长期资本参与 - 财联社",
     "summary": "生态环境部环境规划院董战峰：完善ESG金融投资政策体系",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-10-31T07:00:00.000Z",
     "importanceLevel": "中",
@@ -64462,7 +65170,7 @@
       "storyId": "story-6lxhfc",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -67592,7 +68300,7 @@
     "id": "src-zfawb7",
     "title": "IFRS Foundation Trustees announce two reappointments to the ISSB",
     "summary": "IFRS Foundation Trustees announce two reappointments to the ISSB",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-10-30T00:00:00.000Z",
     "importanceLevel": "中",
@@ -67613,7 +68321,7 @@
       "storyId": "story-177vuof",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -68193,7 +68901,7 @@
   {
     "id": "src-1cso2ih",
     "title": "Closing statement by the Executive Secretary of the Convention on Biological Diversity at the 2026 United Nations Biodiversity Conference, Yerevan, 30...",
-    "summary": "Closing statement by the Executive Secretary of the Convention on Biological Diversity at the 2026 United Nations Biodiversity Conference, Yerevan",
+    "summary": "Closing statement by the Executive Secretary of the Convention on Biological Diversity at the 2026 United Nations Biodiversity Conference",
     "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-10-30T00:00:00.000Z",
@@ -68203,7 +68911,7 @@
     "articleUrl": "https://www.cbd.int/doc/speech/2026/sp-2026-10-30-cop17-en.pdf",
     "esgTopic": "合规与监管",
     "titleZh": "生物多样性公约执行秘书在2026年联合国生物多样性大会闭幕式上的闭幕辞，埃里温，30...",
-    "summaryZh": "",
+    "summaryZh": "生物多样性公约执行秘书在2026年联合国生物多样性大会闭幕式上的闭幕辞",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -70744,7 +71452,7 @@
     "titleZh": "商务部 海关总署公告2026年第50号 公布对盾构机等物项实施出口管制的决定",
     "summaryZh": "经国务院批准，商务部、海关总署决定对盾构机等物项实施出口管制，涵盖全断面隧道掘进机及刀具刀盘、螺旋输送机、管片拼装机、主驱动系统等零部件和相关再制造技术，以及跨越垂直障碍超1.2米等特定性能的步履式挖掘机和用于海拔3000米以上地区的高原型湿喷机及其零部件、相关技术。向与中国存在争议的敏感国家和地区出口须申请许可，向全球其他国家和地区出口以登记填报信息方式获得出口凭证，出口经营者及最终用户须承诺未经许可不得向相关国家和地区转移。措施自2026年11月18日起实施，管制清单同步更新。",
     "recommended": true,
-    "recommendReason": "盾构机及关键零部件首次纳入出口管制，且按目的国区分许可与登记两种路径，出口企业需重新评估海外订单的合规流程与最终用户承诺义务。",
+    "recommendReason": "盾构机及关键零部件被纳入出口管制，且按目的地分设许可与登记凭证两条路径，出口企业需据此重排合同与最终用户承诺。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 86,
@@ -70787,7 +71495,7 @@
     "titleZh": "商务部 海关总署 中央军委装备发展部公告2026年第49号 公布优化调整无人机相关物项出口管制措施的决定",
     "summaryZh": "经国务院、中央军委批准，商务部等三部门公布优化调整无人机相关物项出口管制措施，自2026年11月18日起实施，两用物项出口管制清单同步更新。管制范围涵盖自动驾驶仪、云台稳定与任务载荷技术、特定续航与抗风能力的无人驾驶航空器及飞艇、专用发动机、无线电通信设备、射程300公里以上或具备气雾剂布撒能力的无人机，以及无刷电机、电子调速器、碳纤维桨叶等部件和相关软件技术。出口须向商务主管部门申请许可，报关时须申报特性指标并注明是否属于管制物项。符合条件的企业可适用登记填报获取出口凭证、通用许可等便利措施。",
     "recommended": true,
-    "recommendReason": "无人机管制按技术指标细化到续航、抗风与载荷能力，报关须申报特性指标，供应链企业需核对部件与软件是否落入清单。",
+    "recommendReason": "无人机管制清单细化到电机、桨叶和软件技术，并保留通用许可便利，供应链合规需按部件层级重新识别管制属性。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -70873,7 +71581,7 @@
     "titleZh": "商务部 科技部公告2026年第48号 就修订《中国禁止出口限制出口技术目录》公开征求意见并对相关技术出口实施临时登记管理",
     "summaryZh": "商务部、科技部拟在《中国禁止出口限制出口技术目录》中增列人工智能、生物医药、光伏三个领域共40项技术，并于2026年10月16日至11月15日公开征求意见。其中人工智能23项，已通过开源、发表论文进入公共领域的技术不纳入管理；生物医药5项，不涉及所有权转让的对外授权适用自动许可等便利措施；光伏12项，管理范围含关键核心设备。公告发布之日起至目录正式修订实施前，相关技术出口须在商务部平台办理出口前登记，已开始未完成的出口也在登记范围内。",
     "recommended": true,
-    "recommendReason": "AI、生物医药、光伏共40项技术拟入目录，且过渡期内出口即须登记，涉及技术授权与开源边界的企业应关注征求意见窗口。",
+    "recommendReason": "AI、生物医药、光伏共40项技术拟入目录，过渡期即启动出口前登记，技术出口企业须在正式修订前处理存量交易。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -71249,7 +71957,7 @@
     "id": "src-js4ora",
     "title": "GCF financing tops USD 3 billion for consecutive record year as reforms continue to deliver",
     "summary": "GCF financing tops USD 3 billion for consecutive record year as reforms continue to deliver",
-    "contentType": "行业",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-10-29T00:00:00.000Z",
     "importanceLevel": "中",
@@ -71270,7 +71978,7 @@
       "storyId": "story-lteoal",
       "heat": 0,
       "tags": [
-        "行业",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -72195,7 +72903,7 @@
     "id": "src-15x08y0",
     "title": "HKEX Expands Integrated Fund Platform with Launch of Platform and Nominee Services",
     "summary": "HKEX Expands Integrated Fund Platform with Launch of Platform and Nominee Services",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-10-28T04:00:00.000Z",
     "importanceLevel": "中",
@@ -72216,7 +72924,7 @@
       "storyId": "story-1g8qenq",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -72292,7 +73000,7 @@
     "titleZh": "关于同意南方区域电力市场转入正式运行的复函",
     "summaryZh": "国家发展改革委、国家能源局原则同意南方区域电力市场转入正式运行。南方电网公司和南方能源监管局需一体化建设运营该市场，扩大交易范围和规模，落实省间送电，完善保供中长期合同高比例签约履约机制和适应新能源特性的市场机制，推动除保障性用户外的电力用户全部直接参与市场交易，并强化与跨电网经营区常态化交易的衔接。南方能源监管局将会同有关派出机构加强批发交易监管，并协同地方政府规范电力零售市场。",
     "recommended": true,
-    "recommendReason": "南方区域电力市场转入正式运行，明确用户直接参与交易与新能源市场机制，是观察电力市场化改革落地节奏的具体节点。",
+    "recommendReason": "南方区域电力市场转入正式运行，明确用户直接入市与新能源市场机制，为观察电力市场化交易和绿电消纳提供制度节点。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -75088,7 +75796,7 @@
     "titleZh": "证监会发布《上市公司可持续发展报告电子化规范》等3项行业标准",
     "summaryZh": "中国证监会发布公告〔2026〕13号，公布《上市公司可持续发展报告电子化规范》（JR/T 0356—2026）等3项金融行业推荐性标准，自2026年10月26日公布之日起施行。该规范对上市公司可持续发展报告的数据元素、分类编码、实例文档生成和文件格式作出统一规定，为ESG报告数据的机器读取、采集和比较提供标准基础。",
     "recommended": true,
-    "recommendReason": "可持续发展报告电子化规范统一数据元素与文件格式，为ESG报告机器读取和跨公司比较提供标准基础，影响披露系统建设。",
+    "recommendReason": "可持续发展报告电子化规范统一数据元素与文件格式，ESG数据机器可读和跨公司比较由此具备标准基础。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 84,
@@ -75551,7 +76259,7 @@
     "id": "src-1r0iioz",
     "title": "HKEX Launches Artificial Intelligence and Semiconductor Indices",
     "summary": "HKEX Launches Artificial Intelligence and Semiconductor Indices",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-10-23T08:30:00.000Z",
     "importanceLevel": "中",
@@ -75572,7 +76280,7 @@
       "storyId": "story-gpj2t7",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -77658,7 +78366,7 @@
     "id": "src-cqfwz1",
     "title": "RBA Announces New and Improved Onsite Assessments for Global Supply Chains",
     "summary": "RBA Announces New and Improved Onsite Assessments for Global Supply Chains",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-10-22T00:00:00.000Z",
     "importanceLevel": "中",
@@ -77679,7 +78387,7 @@
       "storyId": "story-1tzrynz",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -79077,7 +79785,7 @@
     "id": "src-1f8bevg",
     "title": "HKEX Launches Green Equity Designation Programme to Strengthen Capital Support for Green Economy",
     "summary": "HKEX Launches Green Equity Designation Programme to Strengthen Capital Support for Green Economy",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-10-20T02:06:00.000Z",
     "importanceLevel": "中",
@@ -79098,7 +79806,7 @@
       "storyId": "story-35bx6q",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -80109,7 +80817,7 @@
     "id": "src-1458iys",
     "title": "EU invests over €390 million in 135 new climate and environment projects",
     "summary": "The European Commission has today granted more than €390 million to 135 new projects across Europe under the LIFE programme for environment and climate action.",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "欧盟",
     "publishedAt": "2026-10-19T00:00:00.000Z",
     "importanceLevel": "中",
@@ -80130,7 +80838,7 @@
       "storyId": "story-15yep2u",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "欧盟"
       ],
@@ -80247,7 +80955,7 @@
     "articleUrl": "https://www.cbd.int/doc/speech/2026/sp-2026-10-19-cop17-en.pdf",
     "esgTopic": "合规与监管",
     "titleZh": "生物多样性公约执行秘书在缔约方大会第十七次会议开幕式上的发言……",
-    "summaryZh": "",
+    "summaryZh": "生物多样性公约执行秘书在缔约方大会第十七次会议开幕式上的发言",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -81625,7 +82333,7 @@
     "titleZh": "加利福尼亚锁定11月第一份企业气候报告的截止日期",
     "summaryZh": "加利福尼亚州行政法办公室（OAL）已批准该州新的企业温室气体与气候风险披露法规，并将2026年11月10日定为首次温室气体排放报告的截止日期。",
     "recommended": true,
-    "recommendReason": "加州新规获批并锁定11月10日首次报告截止日，在加州经营的企业需按州法而非仅联邦口径准备温室气体数据。",
+    "recommendReason": "加州新规获批并锁定首份温室气体报告截止日，在加州经营的企业需按明确时间表准备披露。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -82392,7 +83100,7 @@
     "id": "src-oh50fl",
     "title": "Readout of the Eighth MDBs & Credit Rating Agencies Roundtable",
     "summary": "Since 2023, Chief Financial Officers and Chief Risk Officers from multilateral development banks (MDBs) and other development finance institutions (DFIs) have maintained a structured dialogue with credit rating agencies (CRAs).",
-    "contentType": "行业",
+    "contentType": "评级",
     "region": "全球",
     "publishedAt": "2026-10-15T00:00:00.000Z",
     "importanceLevel": "中",
@@ -82413,7 +83121,7 @@
       "storyId": "story-17d05vj",
       "heat": 0,
       "tags": [
-        "行业",
+        "评级",
         "合规与监管",
         "全球"
       ],
@@ -83642,7 +84350,7 @@
     "id": "src-jmkmgq",
     "title": "AIIB Achieves EDGE Move Certification in Gender Equity and Workplace Inclusion",
     "summary": "The Asian Infrastructure Investment Bank (AIIB) has achieved EDGE Move certification, the second level of the globally recognized EDGE standard, in recognition of measurable progress in gender equity and workplace inclusion.",
-    "contentType": "行业",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-10-13T00:00:00.000Z",
     "importanceLevel": "中",
@@ -83663,7 +84371,7 @@
       "storyId": "story-1m003ga",
       "heat": 0,
       "tags": [
-        "行业",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -84330,7 +85038,7 @@
     "id": "src-18ta8vg",
     "title": "HKEX Launches S&P 500 & HKEX Tech 100 Index in Partnership with S&P Dow Jones Indices",
     "summary": "HKEX Launches S&P 500 & HKEX Tech 100 Index in Partnership with S&P Dow Jones Indices",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-10-12T07:49:00.000Z",
     "importanceLevel": "中",
@@ -84351,7 +85059,7 @@
       "storyId": "story-1niexbl",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -84373,7 +85081,7 @@
     "id": "src-8ysyeg",
     "title": "HKEX to Introduce 12 Stock Option Classes with Weekly and Monthly Expiries",
     "summary": "HKEX to Introduce 12 Stock Option Classes with Weekly and Monthly Expiries",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-10-12T04:00:00.000Z",
     "importanceLevel": "中",
@@ -84394,7 +85102,7 @@
       "storyId": "story-1k6l23n",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -84641,7 +85349,7 @@
     "articleUrl": "https://www.cbd.int/doc/press/2026/pr-2026-10-12-global-biodiversity-report-en.pdf",
     "esgTopic": "合规与监管",
     "titleZh": "联合国秘书长将发布全球生物多样性承诺进展报告",
-    "summaryZh": "",
+    "summaryZh": "联合国秘书长将发布全球生物多样性承诺进展报告",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -85973,7 +86681,7 @@
     "id": "src-tvs8ne",
     "title": "Financial Institutions Near-Term Criteria to continue without end date",
     "summary": "In response to company feedback and to remain aligned with the broader SBTi framework, both the Financial Institutions Net-Zero Standard and the Near-Term Criteria will be available to financial institutions without a specific end date.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-10-08T00:00:00.000Z",
     "importanceLevel": "中",
@@ -85994,7 +86702,7 @@
       "storyId": "story-1bgehi5",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -87574,7 +88282,7 @@
     "articleUrl": "https://unglobalcompact.org/news/africa-business-and-human-rights-forum-concludes-dakar-call-stronger-action-human-rights-and",
     "esgTopic": "合规与监管",
     "titleZh": "非洲商业与人权论坛在达喀尔闭幕，呼吁在人权与环境方面采取更有力行动",
-    "summaryZh": "",
+    "summaryZh": "非洲商业与人权论坛在达喀尔闭幕",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -88350,7 +89058,7 @@
     "articleUrl": "http://kjs.mof.gov.cn/gongzuotongzhi/202609/t20260929_3998329.htm",
     "esgTopic": "合规与监管",
     "recommended": true,
-    "recommendReason": "气候准则应用指南连同电力、钢铁、水泥等9项行业指南同步征求意见，行业企业可据此预判自身披露口径与数据要求。",
+    "recommendReason": "气候准则应用指南连同电力、钢铁、水泥等9项行业指南征求意见，披露口径正从原则走向分行业操作细则。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 88,
@@ -90124,7 +90832,7 @@
     "id": "src-1lh1exe",
     "title": "HKEX Launches “A Place to Connect” Exhibition Celebrating 40 Years of Hong Kong’s Modern Stock Exchange",
     "summary": "HKEX Launches “A Place to Connect” Exhibition Celebrating 40 Years of Hong Kong’s Modern Stock Exchange",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-09-28T05:58:00.000Z",
     "importanceLevel": "中",
@@ -90145,7 +90853,7 @@
       "storyId": "story-f4lapv",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -91285,7 +91993,7 @@
     "id": "src-19p7knv",
     "title": "Companies of the UN Global Compact across Europe make tangible contributions to the Sustainable Development Goals but still lack operational actions to advance environmental goals",
     "summary": "Release of the first comprehensive analysis of the private sector’s contribution to the 2030 agenda On the occasion of the United Nations General Assembly, UN Global Compact Networks Bulgaria, Finland, France, Germany, Italy, the United Kingdom and Türkiye are releasing the second edition of the European Private Sector SDGs Stocktake. Drawing on 136 data points from 5,793 UN Global Compact participant companies across 21 European countries, the study makes it possible, for the first time, to estimate the private sector’s level of contribution to the Sustainable Development Goals.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-09-25T00:00:00.000Z",
     "importanceLevel": "中",
@@ -91306,7 +92014,7 @@
       "storyId": "story-183aso6",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -92169,7 +92877,7 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-leaders-summit-calls-business-leaders-turn-sustainability-ambition-action",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织领导人峰会呼吁商界领袖将可持续发展雄心转化为大规模行动",
-    "summaryZh": "",
+    "summaryZh": "联合国全球契约组织领导人峰会呼吁商界领袖将可持续发展雄心转化为大规模行动",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -92490,7 +93198,7 @@
     "link": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fkumi.consulting%2Finsights%2F5%2Daugust%2D2026%2Da%2Dturning%2Dpoint%2Dfor%2Dsupply%2Dchain%2Ddue%2Ddiligence%2Din%2Dchina%2F&rut=0b1ab9142ae84757557604cb3ccce1e4fede3b9f7a44752e8884e4b07999bdb2",
     "titleZh": "2026年8月5日：中国供应链尽职调查的转折点？",
     "summaryZh": "摘要：中国决定将责任商业联盟 (RBA)、Verité 和其他四个尽职调查和追溯组织置于反制裁制度之下，这给在中国进行供应链尽职调查的公司带来了不确定性。",
-    "recommendReason": "RBA、Verité等机构被纳入反制裁制度，使在华供应链尽职调查的委托方与工具选择出现合规不确定性，需结合官方清单核实。",
+    "recommendReason": "RBA、Verité等机构被纳入反制裁制度，在华供应链尽职调查的第三方工具与数据来源面临合规不确定性。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -93718,7 +94426,7 @@
     "link": "https://www.esgtoday.com/eu-publishes-final-revised-european-sustainability-reporting-standards-in-official-journal/",
     "titleZh": "欧盟在官方公报上发布最终修订版欧洲可持续发展报告标准",
     "summaryZh": "欧盟委员会已在欧盟官方公报发布最终修订版欧洲可持续发展报告标准（ESRS），适用于《企业可持续发展报告指令》（CSRD）覆盖的企业，并同时发布面向较小企业的自愿报告标准。",
-    "recommendReason": "最终修订版ESRS在官方公报发布并附小企业自愿标准，适用CSRD的企业需按定稿口径调整披露准备。",
+    "recommendReason": "最终修订版ESRS在官方公报发布并配套小企业自愿标准，CSRD覆盖企业的报告要求由此定型。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 91,
@@ -94402,7 +95110,7 @@
     "id": "src-2vxzy8",
     "title": "Dangote Calls on Africa to Keep its Capital at Home as Industrialization Takes Center Stage at Unstoppable Africa",
     "summary": "African business leaders call for a bigger share of the continent’s growth, with investment and local value creation high on the agenda. Africa must stop sending its capital abroad and start investing in its own industrial future, Aliko Dangote, President and CEO of Dangote Group, told global business leaders at Unstoppable Africa 2026, as he set out an ambitious vision for African industrialization backed by billions of dollars in investment, new refining capacity, and broader public ownership.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-09-21T00:00:00.000Z",
     "importanceLevel": "中",
@@ -94411,7 +95119,7 @@
     "articleUrl": "https://unglobalcompact.org/news/dangote-calls-africa-keep-its-capital-home-industrialization-takes-center-stage-unstoppable",
     "esgTopic": "合规与监管",
     "titleZh": "丹格特呼吁非洲将资本留在本土，工业化成为“不可阻挡的非洲”活动焦点",
-    "summaryZh": "",
+    "summaryZh": "丹格特呼吁非洲将资本留在本土",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -94423,7 +95131,7 @@
       "storyId": "story-60l1fv",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -94445,7 +95153,7 @@
     "id": "src-fg5ibh",
     "title": "UN Global Compact Launches Sustainable Procurement Implementation Framework to Help Companies Turn Commitments into Action",
     "summary": "The United Nations Global Compact today launched the Sustainable Procurement Implementation Framework, a practical global resource designed to help companies place sustainability at the core of procurement and translate sustainability commitments and requirements into day-to-day business practice. Launched during the High-Level Forum on Sustainable Procurement, held on the margins of the United Nations General Assembly, the Framework responds to a critical implementation challenge for companies operating across increasingly complex global value chains.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-09-21T00:00:00.000Z",
     "importanceLevel": "中",
@@ -94466,7 +95174,7 @@
       "storyId": "story-18x6v37",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -94488,7 +95196,7 @@
     "id": "src-v99grt",
     "title": "UN Global Compact, UNEP FI and WWF Strengthen Ocean Investment Protocol to Address Financial Risks and Unlock Sustainable Ocean Finance",
     "summary": "The United Nations Global Compact and the Sustainable Blue Economy Finance Initiative, hosted by the United Nations Environment Programme Finance Initiative (UNEP FI), in collaboration with the World Wide Fund for Nature’s Greening Financial Regulation Initiative (WWF GFRI), today published a revised edition of the Ocean Investment Protocol (OIP). The updated Protocol strengthens guidance for financial actors and, for the first time, introduces recommendations for central banks, financial regulators and supervisors.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-09-21T00:00:00.000Z",
     "importanceLevel": "中",
@@ -94509,7 +95217,7 @@
       "storyId": "story-1w3rc5z",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -94967,7 +95675,7 @@
     "id": "src-1mzcbrl",
     "title": "Africa Makes its Case for a Bigger Role on the Global Stage",
     "summary": "GABI’s Unstoppable Africa 2026 brings global leaders together on Africa’s push to capture more value from its resources, accelerate investment and strengthen its influence in global trade and decision-making. Africa is pushing for a bigger role in shaping the global economy, as business leaders, heads of state, investors, policymakers, and global partners converged in New York today to articulate the continent’s ambition in global trade, investment, and value creation.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-09-20T00:00:00.000Z",
     "importanceLevel": "中",
@@ -94976,7 +95684,7 @@
     "articleUrl": "https://unglobalcompact.org/news/africa-makes-its-case-bigger-role-global-stage",
     "esgTopic": "合规与监管",
     "titleZh": "非洲为其在全球舞台上发挥更大作用提出主张",
-    "summaryZh": "",
+    "summaryZh": "非洲为其在全球舞台上发挥更大作用提出主张",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -94988,7 +95696,7 @@
       "storyId": "story-1oorzb8",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -95010,7 +95718,7 @@
     "id": "src-1kjbrx4",
     "title": "UN Private Sector Forum calls for faster public-private action to deliver a clean, just and secure energy future",
     "summary": "CEOs, Heads of State and Government and United Nations leaders identify investment, infrastructure and policy priorities needed to accelerate the global energy transition Business, Government and UN leaders today called for stronger public-private cooperation to accelerate investment in clean energy, strengthen energy security and expand access to affordable power, as the 2026 United Nations Private Sector Forum concluded at UN Headquarters in New York.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-09-20T00:00:00.000Z",
     "importanceLevel": "中",
@@ -95019,7 +95727,7 @@
     "articleUrl": "https://unglobalcompact.org/news/un-private-sector-forum-calls-faster-public-private-action-deliver-clean-just-and-secure",
     "esgTopic": "合规与监管",
     "titleZh": "联合国私营部门论坛呼吁加快公私行动，以实现清洁、公正和安全的能源未来",
-    "summaryZh": "",
+    "summaryZh": "联合国私营部门论坛呼吁加快公私行动",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -95031,7 +95739,7 @@
       "storyId": "story-16ihyz3",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -95196,7 +95904,7 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbTdIUXhLZGxyeFgta0Y0YjFqMzVxOG1BMnl4am1pM1U2YnJaWXNiTUZ5OV9NVUZZN0pTYjkzZUU3ZG80ajBQQ0lnRmVRMGZlemdpQnJlUS1tUzV2aXdHc19WQ1I3LXJnbFl3djc5ZG80UHhFRkJlVjJPZ1V0bUZvOUNMNXd4Qlp5bVNxcGpFY0RfYWRsaWRCZVpuNFhnT0JONnNnOW13TFZEcDRfelo1R2lYS3dlaGYzTXF0QWlMVk1YN0JmWmRucDRn?oc=5",
     "titleZh": "从隐形到保护：国际劳工组织通过具有里程碑意义的平台工人保护措施",
     "summaryZh": "国际劳工组织（ILO）通过了针对平台工人的里程碑式保护措施。",
-    "recommendReason": "ILO通过平台工人保护措施，为平台经济用工的劳工权益风险管理提供新的国际参照，具体条款仍待核对文本。",
+    "recommendReason": "ILO通过平台工人保护措施，平台用工的人权与劳工风险管理将获得新的国际参照。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 79,
@@ -96234,7 +96942,7 @@
     "articleUrl": "https://www.sustainalytics.com/esg-news/news-details/2026/09/16/morningstar-survey--asset-owners-increase-u.s.-and-private-market-exposure-as-ai-risks-rise",
     "esgTopic": "合规与监管",
     "titleZh": "晨星调查：随着人工智能风险上升，资产所有者增加美国和私人市场的风险敞口",
-    "summaryZh": "",
+    "summaryZh": "晨星调查：随着人工智能风险上升",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -99450,7 +100158,7 @@
     "id": "src-163w77j",
     "title": "陈国忠同志参加解读《虹桥国际中央商务区建设“十五五”规划》市政府新闻发布会",
     "summary": "陈国忠同志参加解读《虹桥国际中央商务区建设“十五五”规划》市政府新闻发布会",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国上海",
     "publishedAt": "2026-09-02T00:00:00.000Z",
     "importanceLevel": "中",
@@ -99471,7 +100179,7 @@
       "storyId": "story-1m9n9ns",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国上海"
       ],
@@ -100496,7 +101204,7 @@
     "articleUrl": "https://fgw.sh.gov.cn/fgw_gzdt/20260827/aed401f9c55446abac322f3e0802f659.html",
     "esgTopic": "合规与监管",
     "titleZh": "减量提质不扰企！全市涉企行政检查工作交流会召开",
-    "summaryZh": "",
+    "summaryZh": "减量提质不扰企！",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -100585,7 +101293,7 @@
     "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1762",
     "titleZh": "委员会批准希腊 48 亿欧元的社会气候计划，以支持弱势家庭、交通用户和微型企业进行清洁转型",
     "summaryZh": "今天，欧盟委员会通过了希腊的社会气候计划。这是迄今为止在社会气候基金下通过的第五个也是最大的国家计划，该计划将利用排放配额收入推动清洁转型并支持弱势消费者和企业。",
-    "recommendReason": "希腊48亿欧元社会气候计划获批，展示排放配额收入如何用于弱势家庭与微企业转型，是观察社会气候基金分配逻辑的样本。",
+    "recommendReason": "希腊48亿欧元社会气候计划获批，展示排放配额收入如何定向支持弱势家庭与微型企业转型。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -101182,7 +101890,7 @@
     "id": "src-ip6ox2",
     "title": "HKEX Welcomes Mainland Insurance Funds to Invest in Hong Kong ETFs",
     "summary": "HKEX Welcomes Mainland Insurance Funds to Invest in Hong Kong ETFs",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-08-18T09:18:00.000Z",
     "importanceLevel": "中",
@@ -101203,7 +101911,7 @@
       "storyId": "story-akepwb",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -101844,7 +102552,7 @@
     "esgTopic": "合规与监管",
     "recommended": true,
     "aiDraft": false,
-    "recommendReason": "商务部将RBA、维泰等6家美国实体列入反制清单并禁止境内交易，直接影响企业选用国际尽职调查与审计工具的可行性。",
+    "recommendReason": "RBA、维泰等6家美国实体被列入反制清单，境内组织与其交易合作被禁，直接影响供应链审核服务采购。",
     "recommendBullets": [
       "6家美国实体列入反制清单，包括责任商业联盟（RBA）",
       "禁止境内组织、个人与其开展有关交易、合作等活动",
@@ -101894,7 +102602,7 @@
     "esgTopic": "合规与监管",
     "recommended": true,
     "aiDraft": false,
-    "recommendReason": "对美无人机及关键零部件、技术出口改为逐案从严审核且不适用许可便利，直接抬升相关企业出口合规与供应链审查成本。",
+    "recommendReason": "对美无人机及关键零部件出口改为逐案从严审核并取消许可便利，直接改变相关企业出口合规路径与交付预期。",
     "recommendBullets": [
       "对列入两用物项出口管制清单的无人机及其关键零部件、技术逐案从严审核",
       "不适用许可便利措施，自 2026-08-05 公布起实施",
@@ -101944,7 +102652,7 @@
     "esgTopic": "合规与监管",
     "recommended": true,
     "aiDraft": false,
-    "recommendReason": "反制对象指向协助FCC涉华措施的合规性测试公司，说明检测认证环节已成为中美监管博弈的直接落点，出口企业需重估认证路径。",
+    "recommendReason": "反制对象指向协助FCC涉华措施的合规性测试公司，说明检测认证环节正成为中美合规博弈的新风险点。",
     "recommendBullets": [
       "经国家反外国制裁工作协调机制批准，2026-08-05 起施行",
       "针对协助 FCC 涉华措施的美国合规性测试公司",
@@ -102215,7 +102923,7 @@
     "id": "src-crex2r",
     "title": "HKEX Launches 5-Year China Government Bond Futures",
     "summary": "HKEX Launches 5-Year China Government Bond Futures",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-08-03T03:42:00.000Z",
     "importanceLevel": "中",
@@ -102236,7 +102944,7 @@
       "storyId": "story-794h9q",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -102695,7 +103403,7 @@
     "id": "src-1tyhfv3",
     "title": "SBTi issues call for input to inform revision of Forest, Land and Agriculture Standard",
     "summary": "Forest, Land and Agriculture (FLAG) companies should continue setting targets under the current guidance, using the innovations available in the Corporate Net-Zero Standard V2 such as the updated absolute contraction approach and the best efforts framework.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-07-30T00:00:00.000Z",
     "importanceLevel": "中",
@@ -102716,7 +103424,7 @@
       "storyId": "story-1kiex95",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -103401,7 +104109,7 @@
     "id": "src-137s4qe",
     "title": "The SBTi announces Technical Council appointments for the new term",
     "summary": "The Science Based Targets initiative (SBTi) has completed the appointment process for the next cohort of its independent Technical Council, following an open, transparent and merit-based selection process conducted in accordance with its governance framework, internal policies and established governance best practice.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-07-21T00:00:00.000Z",
     "importanceLevel": "中",
@@ -103422,7 +104130,7 @@
       "storyId": "story-1lb5t54",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -103639,7 +104347,7 @@
     "id": "src-atl7pe",
     "title": "The SBTi launches second public consultation on updated draft Power Sector Net-Zero Standard",
     "summary": "The Science Based Targets initiative (SBTi) has published an updated draft of its Power Sector Net-Zero Standard for a second public consultation, inviting businesses and other interested stakeholders to provide input.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-07-15T00:00:00.000Z",
     "importanceLevel": "中",
@@ -103660,7 +104368,7 @@
       "storyId": "story-s43taa",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -103725,7 +104433,7 @@
     "id": "src-1intpr3",
     "title": "SBTi Services launches new service to help companies understand their readiness for the Corporate Net-Zero Standard Version 2.0",
     "summary": "The Readiness Assessment Service will provide a structured, evidence-based assessment and report that gives each company an accurate outline of where it stands and steps required to submit a target for validation under the new Standard.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-07-14T00:00:00.000Z",
     "importanceLevel": "中",
@@ -103746,7 +104454,7 @@
       "storyId": "story-sd0h0p",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -103768,7 +104476,7 @@
     "id": "src-sqjvjs",
     "title": "HKEX to Introduce 18 Stock Option Classes with Weekly and Monthly Expiries",
     "summary": "HKEX to Introduce 18 Stock Option Classes with Weekly and Monthly Expiries",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-07-13T03:34:00.000Z",
     "importanceLevel": "中",
@@ -103789,7 +104497,7 @@
       "storyId": "story-y1tryk",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -103811,7 +104519,7 @@
     "id": "src-1ksn4zu",
     "title": "HKEX Enhances Product Offering with Luxshare Precision Debut",
     "summary": "HKEX Enhances Product Offering with Luxshare Precision Debut",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-07-08T03:54:00.000Z",
     "importanceLevel": "中",
@@ -103832,7 +104540,7 @@
       "storyId": "story-18z2h59",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -103909,7 +104617,7 @@
     "id": "src-12asrm7",
     "title": "Industry Leaders Convene to Advance Hong Kong’s FIC Ecosystem",
     "summary": "Industry Leaders Convene to Advance Hong Kong’s FIC Ecosystem",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-07-07T09:10:00.000Z",
     "importanceLevel": "中",
@@ -103930,7 +104638,7 @@
       "storyId": "story-f71z7p",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -103952,7 +104660,7 @@
     "id": "src-24tyh8",
     "title": "HKEX, CIPS Sign MOU to Strengthen Hong Kong’s Offshore RMB Settlement Infrastructure",
     "summary": "HKEX, CIPS Sign MOU to Strengthen Hong Kong’s Offshore RMB Settlement Infrastructure",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-07-07T02:23:00.000Z",
     "importanceLevel": "中",
@@ -103973,7 +104681,7 @@
       "storyId": "story-pqx4m6",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -104148,7 +104856,7 @@
     "id": "src-1p6ai9r",
     "title": "HKEX Enters Into Data Licensing Agreement with ChinaBond Pricing Center to Support CGB Futures Launch",
     "summary": "HKEX Enters Into Data Licensing Agreement with ChinaBond Pricing Center to Support CGB Futures Launch",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-07-03T07:40:00.000Z",
     "importanceLevel": "中",
@@ -104169,7 +104877,7 @@
       "storyId": "story-r19h1n",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -104411,7 +105119,7 @@
     "id": "src-1i94sr3",
     "title": "HKEX Welcomes Listing of First ETF Tracking HKEX Tech 100 Index",
     "summary": "HKEX Welcomes Listing of First ETF Tracking HKEX Tech 100 Index",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-06-26T00:29:00.000Z",
     "importanceLevel": "中",
@@ -104432,7 +105140,7 @@
       "storyId": "story-n3peb0",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -104540,7 +105248,7 @@
     "id": "src-16lkdw",
     "title": "HKEX to Debut China Government Bond Futures on 3 August 2026",
     "summary": "HKEX to Debut China Government Bond Futures on 3 August 2026",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-06-18T08:31:00.000Z",
     "importanceLevel": "中",
@@ -104561,7 +105269,7 @@
       "storyId": "story-1jdz280",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -104583,7 +105291,7 @@
     "id": "src-q89cgt",
     "title": "HKEX and HKMA Launch Pilot Project to Enable Digital Payment Solution for Derivatives After-Hours Trading",
     "summary": "HKEX and HKMA Launch Pilot Project to Enable Digital Payment Solution for Derivatives After-Hours Trading",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-06-18T08:30:00.000Z",
     "importanceLevel": "中",
@@ -104604,7 +105312,7 @@
       "storyId": "story-1nznzbg",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -104626,7 +105334,7 @@
     "id": "src-1epwe3z",
     "title": "The SBTi releases Corporate Net-Zero Standard V2.0 to accelerate corporate climate action",
     "summary": "Flagship framework introduces a suite of options to reflect business reality while maintaining scientific rigor at its core.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-06-11T00:00:00.000Z",
     "importanceLevel": "中",
@@ -104647,7 +105355,7 @@
       "storyId": "story-dlgxf7",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -104669,7 +105377,7 @@
     "id": "src-rpklpg",
     "title": "HKEX Enhances Central Asia Market Connectivity with AIFC, Astana International Exchange MOUs",
     "summary": "HKEX Enhances Central Asia Market Connectivity with AIFC, Astana International Exchange MOUs",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-06-02T02:22:00.000Z",
     "importanceLevel": "中",
@@ -104690,7 +105398,7 @@
       "storyId": "story-13yu1bs",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -104841,7 +105549,7 @@
     "id": "src-1bdlgzs",
     "title": "HKEX Builds Commodities Team with New Appointment",
     "summary": "HKEX Builds Commodities Team with New Appointment",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-05-06T07:34:00.000Z",
     "importanceLevel": "中",
@@ -104862,7 +105570,7 @@
       "storyId": "story-167uk08",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -104970,7 +105678,7 @@
     "id": "src-1rwtyrh",
     "title": "HKEX to Introduce Weekly Expiries for 17 Stock Option Classes",
     "summary": "HKEX to Introduce Weekly Expiries for 17 Stock Option Classes",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-04-27T08:30:00.000Z",
     "importanceLevel": "中",
@@ -104991,7 +105699,7 @@
       "storyId": "story-pnw05",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -105056,7 +105764,7 @@
     "id": "src-9xmarr",
     "title": "HKEX Builds FIC Leadership Team with New Appointment",
     "summary": "HKEX Builds FIC Leadership Team with New Appointment",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-04-21T08:30:00.000Z",
     "importanceLevel": "中",
@@ -105077,7 +105785,7 @@
       "storyId": "story-19hbuq1",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -105142,7 +105850,7 @@
     "id": "src-1ycc9e4",
     "title": "Responsible Business Alliance and Global Electronics Association Publish GHG Emissions Reporting Guidance",
     "summary": "Responsible Business Alliance and Global Electronics Association Publish GHG Emissions Reporting Guidance",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-04-14T00:00:00.000Z",
     "importanceLevel": "中",
@@ -105163,7 +105871,7 @@
       "storyId": "story-14kzgp5",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -105228,7 +105936,7 @@
     "id": "src-vhsl8d",
     "title": "MATRADE and RBA Forge Collaboration to Advance Sustainable Trade",
     "summary": "MATRADE and RBA Forge Collaboration to Advance Sustainable Trade",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-03-31T00:00:00.000Z",
     "importanceLevel": "中",
@@ -105249,7 +105957,7 @@
       "storyId": "story-4cfzju",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -106432,7 +107140,7 @@
     "id": "src-1bh8wjn",
     "title": "RBA Launches Interoperable Data Exchange for Supply Chain Transparency",
     "summary": "RBA Launches Interoperable Data Exchange for Supply Chain Transparency",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2025-11-06T00:00:00.000Z",
     "importanceLevel": "中",
@@ -106453,7 +107161,7 @@
       "storyId": "story-1w9wb7b",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -106475,7 +107183,7 @@
     "id": "src-stilst",
     "title": "Securing Simplification While Delivering Impact With the Omnibus I: Industry Calls on EU for Legal Certainty",
     "summary": "Securing Simplification While Delivering Impact With the Omnibus I: Industry Calls on EU for Legal Certainty",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2025-11-06T00:00:00.000Z",
     "importanceLevel": "中",
@@ -106496,7 +107204,7 @@
       "storyId": "story-1oieuxs",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -106518,7 +107226,7 @@
     "id": "src-sxv8xl",
     "title": "RMI RMAP is First Scheme Recognized by European Commission for Conflict Minerals Regulation Compliance",
     "summary": "RMI RMAP is First Scheme Recognized by European Commission for Conflict Minerals Regulation Compliance",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2025-10-20T00:00:00.000Z",
     "importanceLevel": "中",
@@ -106539,7 +107247,7 @@
       "storyId": "story-j6ivat",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -106561,7 +107269,7 @@
     "id": "src-mga408",
     "title": "Social protection: Investing in reform and resilience",
     "summary": "Social protection: Investing in reform and resilience",
-    "contentType": "行业",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2025-10-16T00:00:00.000Z",
     "importanceLevel": "中",
@@ -106582,7 +107290,7 @@
       "storyId": "story-1287ho4",
       "heat": 0,
       "tags": [
-        "行业",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -106742,7 +107450,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX1BraW9yc0ZDOGxmX2hhbjhpZnI4V2w1aXRWY3BMU2F6OEh4ZFFRZGxkMEk3ZFRNNnktd1BUQXR4cEJIaTRvOW1sTFc1MmRaU2puRHhwVG1EQWFvVnhsZ3pmRjg1WlAxM3I5R1M4ZEVGS0pudDFkUEIwNm53dTNuY3JkTERHTGxLN1h2TllVNUNSOGFwZExDQTl0R0VYUnpVYVgyLWs3MmNfM2h5QmsyYU5YMjZYdGYwZ2NZNXpHRzZfX013NEpXbWR1Mjcxb0U?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "美国：特斯拉因钴供应链中涉嫌强迫劳动和漂绿行为被起诉 - 商业与人权中心",
-    "summaryZh": "",
+    "summaryZh": "美国：特斯拉因钴供应链中涉嫌强迫劳动和漂绿行为被起诉 - 商业与人权中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -106750,7 +107458,7 @@
       "score": 63,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-htvj08",
       "heat": 0,
       "tags": [
@@ -106776,7 +107484,7 @@
     "id": "src-18oitym",
     "title": "British Columbia, Catena-X, and the Responsible Business Alliance Join Hands for Interoperability Testing of the UN Transparency Protocol",
     "summary": "British Columbia, Catena-X, and the Responsible Business Alliance Join Hands for Interoperability Testing of the UN Transparency Protocol",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2025-07-29T00:00:00.000Z",
     "importanceLevel": "中",
@@ -106797,7 +107505,7 @@
       "storyId": "story-b5guum",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -106948,7 +107656,7 @@
     "id": "src-9bjohu",
     "title": "RBA Launches Chemical Platform to Support Risk-Based Due Diligence in Global Supply Chains",
     "summary": "RBA Launches Chemical Platform to Support Risk-Based Due Diligence in Global Supply Chains",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2025-06-03T00:00:00.000Z",
     "importanceLevel": "中",
@@ -106969,7 +107677,7 @@
       "storyId": "story-1w8p29p",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -107033,8 +107741,8 @@
   {
     "id": "src-vb3bvn",
     "title": "RMI Releases New Standard Suite for Social, Environmental, OHS and Governance Risks",
-    "summary": "RMI Releases New Standard Suite for Social, Environmental",
-    "contentType": "观点",
+    "summary": "RMI Releases New Standard Suite for Social",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2025-04-30T00:00:00.000Z",
     "importanceLevel": "中",
@@ -107043,7 +107751,7 @@
     "articleUrl": "https://www.responsiblebusiness.org/news/news/rmi-releases-new-standard-suite/",
     "esgTopic": "合规与监管",
     "titleZh": "RMI发布新的社会、环境、职业健康安全与治理风险标准套件",
-    "summaryZh": "",
+    "summaryZh": "RMI发布新的社会、环境、职业健康安全与治理风险标准套件",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -107055,7 +107763,7 @@
       "storyId": "story-nbov9v",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -107129,7 +107837,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRDZHUkxWeU4tU0h1WVhEa2FKbVJSYU9rZEZyQ0ZjMjRuZ25WdXp3azR2UDg4Vzk4Z0hkS0RJOTB4U1hxT3RrZDZHQnNJT1dRLWtXWXFaMlZyblV6Y2NXUGp3OFBYYWdZVXlocERpTWRfSG9HbHk0UV9yVDNiYXBpUkJZQTFRVndmN3c?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "联系KnowTheChain - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "联系KnowTheChain - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -107137,7 +107845,7 @@
       "score": 3,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-z34juq",
       "heat": 0,
       "tags": [
@@ -107215,7 +107923,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTXA4T1FTWXlid0tuaEcyZTU3a3VmeGM4RzJiY1N6YzF6VW93ekJ5MUhUcE54Rl9Gd0txb3FyVGlVWGczTGxYNnRGcDFZNkoyU29EVldNMjlVeUpzbXJNekR6OHNvbEw1WmtOaWNfTFNGOE9kb1dueEpTREMtZFhGZnoxeGlQS2dNWDhCWWtsN0JMWU1reUlkSlRZTkxFdnhtb0VDVERPMnpMTjN3YnF6b3g0cFdpcWVVZHl3RWstUUV5M3JKcEtkQW9jNUR4SE9EeUN1TElWb2wtOUVTbXc?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "中国：非政府组织报告指控比亚迪、宁德时代和亿纬锂能与使用维吾尔人强迫劳动有关 - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "中国：非政府组织报告指控比亚迪、宁德时代和亿纬锂能与使用维吾尔人强迫劳动有关 - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -107223,7 +107931,7 @@
       "score": 60,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-p7am80",
       "heat": 0,
       "tags": [
@@ -107430,7 +108138,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbjhaR0pMQzMtUzVOYlpnZy1iSHhGUlhEQWtBUHlpWWpHQVdiQWd0S3BsMC10M2NWdjYteVNIV28tRlc5WjFkdGhEQnl3ak1xOXI5YU5nRTZ2UFdWR0ZxM0ZRQXpSd3ZBS3ktVGRFc3F2TGNJWExKUGdXQ1FrVU81TW1yRXR5ZUtLblhrR1ZDRkxMUmQxeFNhS1JfREZIbTRhamw5UWVNcE5FZzNON3lPSW9PZlE?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "指导原则文本 - 商业与人权中心",
-    "summaryZh": "",
+    "summaryZh": "指导原则文本 - 商业与人权中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -107438,7 +108146,7 @@
       "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-f99kqb",
       "heat": 0,
       "tags": [
@@ -107636,7 +108344,7 @@
     "id": "src-yembgj",
     "title": "超百个“硬核”科技亮相！ 工业和信息化部启动高校科技成果转化专项路演",
     "summary": "超百个“硬核”科技亮相！",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2024-08-28T00:00:00.000Z",
     "importanceLevel": "中",
@@ -107645,7 +108353,7 @@
     "articleUrl": "https://www.miit.gov.cn/xwdt/spxw/art/2024/art_6becf5707562410ca2bb93a9d0abb2eb.html",
     "esgTopic": "合规与监管",
     "titleZh": "超百个“硬核”科技亮相！ 工业和信息化部启动高校科技成果转化专项路演",
-    "summaryZh": "",
+    "summaryZh": "超百个“硬核”科技亮相！",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -107657,7 +108365,7 @@
       "storyId": "story-49e5pq",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -107679,7 +108387,7 @@
     "id": "src-1uf668k",
     "title": "RBA Publishes Chemical Management Due Diligence Guide",
     "summary": "RBA Publishes Chemical Management Due Diligence Guide",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2024-08-06T00:00:00.000Z",
     "importanceLevel": "中",
@@ -107700,7 +108408,7 @@
       "storyId": "story-1itfclh",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -107739,7 +108447,7 @@
       "score": 65,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-kimxyj",
       "heat": 0,
       "tags": [
@@ -108023,7 +108731,7 @@
     "id": "src-8llkv1",
     "title": "2024年2月23日新闻发布会",
     "summary": "2024年2月23日新闻发布会",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2024-04-12T00:00:00.000Z",
     "importanceLevel": "中",
@@ -108044,7 +108752,7 @@
       "storyId": "story-r8x121",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -108066,7 +108774,7 @@
     "id": "src-oyrq32",
     "title": "2024年1月12日新闻发布会",
     "summary": "2024年1月12日新闻发布会",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2024-04-12T00:00:00.000Z",
     "importanceLevel": "中",
@@ -108087,7 +108795,7 @@
       "storyId": "story-r8x121",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -108109,7 +108817,7 @@
     "id": "src-8mv2e8",
     "title": "2021年9月24日新闻发布会",
     "summary": "2021年9月24日新闻发布会",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2024-04-12T00:00:00.000Z",
     "importanceLevel": "中",
@@ -108130,7 +108838,7 @@
       "storyId": "story-r8x121",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -108238,7 +108946,7 @@
     "id": "src-w81omj",
     "title": "2021年7月16日新闻发布会",
     "summary": "2021年7月16日新闻发布会",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2024-04-12T00:00:00.000Z",
     "importanceLevel": "中",
@@ -108259,7 +108967,7 @@
       "storyId": "story-r8x121",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -108333,7 +109041,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVnNuM0NxVlEybGs1Z1BvS1BrNkIzbjltZWxRT25GQlJWclhYd3RIUkNXUGpwZ3E2cG04dTZkal83dEZ5ejJXSXU3QzNQQU1UTWN1d1k2NUxpTEFwMlJ2UlZIdmUzNEQ3MERiMjE0ZU5ST210bTlCbWxhODI3aGhXeW54aGMydkdHdjM3STdJRXhmMVZGMU1MeU9KRThPZFBJWnpxTHdFSzVPSlk5MXlKU2JONGFVNGxPbWdxTjczNWNzOGw1Wm5nZTdTQTM5TjRYV0VfR1lwbmlUX2Y4VmVqeFZNQXkwQWNDdUZPajFDZlB5X1VURjc0UllR?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "企业法律责任项目大学研究员机会 - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "企业法律责任项目大学研究员机会 - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -108341,7 +109049,7 @@
       "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-yw6u9c",
       "heat": 0,
       "tags": [
@@ -109709,7 +110417,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yeE96WmlVX215cFlzckluOUZqRU9GV01TZFViTlJJc3p0dlUzRW5Cd2pveHBEemZ2MXN6eEtiVGVPdDQ5MGpJTHZLUmJvVndHVzJfTV9Pckt2V3M5ZElQd2k5ZFFDSkdTTUE?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "Pornhub - 商业与人权中心",
-    "summaryZh": "",
+    "summaryZh": "Pornhub - 商业与人权中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -109717,7 +110425,7 @@
       "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-y8ckwh",
       "heat": 0,
       "tags": [
@@ -110139,7 +110847,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcVN5OXNnZ3BHaU9rejVlYXdCcDQ0S3UyNjFOZEc0eVktd3JPYVRlVWlfMDhzaHJROTlZNFhHc1VEZ1dJVjZnc1VMbURPajNTTzhZckhqUlc1ZWV1a0hGQno4YjdOZmZySnRnY3Q4NWgteG56SE5JMXZRaXgtMFQ3NENXR0N2YUREZFVtbVhVeFFsZnNZWnZvcHdtdnpJRklndExvRE5QWXJkVFBU?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "印度尼西亚莫罗瓦利工业园（IMIP） - 项目简介 - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "印度尼西亚莫罗瓦利工业园（IMIP） - 项目简介 - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -110147,7 +110855,7 @@
       "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-xf6wym",
       "heat": 0,
       "tags": [
@@ -110182,7 +110890,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORk5HQm9rcHMtOWJTTGxOMlBMRWRsYXJmUGRIWXJiU1owYVh5RjVSeDNoX2xrVXFiNjNOWlVXcU9Xbkt2OGs0ck9OOEtwR1I5SENkcTQybjhoYmxOSkVhcURKUDBrcHZqQ19BU0p1aWh3ckFCSC1oZTN6M2M3WERycWxjVGRrQ0ZpakZwX3dpMmJrczdpeFRlMExBbTRoVGM1enl3SkIxTXhEQQ?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "乌干达和坦桑尼亚：东非原油管道（EACOP） - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "乌干达和坦桑尼亚：东非原油管道（EACOP） - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -110190,7 +110898,7 @@
       "score": 17,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-ekyuiv",
       "heat": 0,
       "tags": [
@@ -110397,7 +111105,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pRjhVQUFsQ1o2VW9WbXdDOEdzZndYdW5WRmNhMUo3ZG90ZzFzc1l1UFdSSll2SlZrdld3T0R0b0hONlNfLTVVTjlPLXFqUTc2aGhidC1sRThmR1V2NTZLRV9ZLWpiblk?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "SHEIN（Roadget Business Pte Ltd旗下） - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "SHEIN（Roadget Business Pte Ltd旗下） - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -110405,7 +111113,7 @@
       "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-1461l3r",
       "heat": 0,
       "tags": [
@@ -110655,7 +111363,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPX254QlRjNjlGXzRSa01hWFZJOXYzVjMzcWtXSUFrMkhibWR1cTEwdDZKaU9PSHRxSlA4YkEwd3BvUEZGMnRDS2hOTjJNamZJVENPZmNDYjVfeVlOYV8tNU52a3Vja3gtRVhTOFRzQ1B0RlhUeHV4Y3dpUHhJMzZvLThVclFaZ3Y4MFkxVmxLY09Kb3F6S2s1QUhYWHFBNWk2OGc4OFpNSHNKV0FOZ1FoUmo0SHVYakNkTlM5S3FweElIRU5LQkE2SVBIb1FjOW1Cdm5KeEVneTlhU2pfRndhUlUtN0JGOGI0SFBncjczbjRwN09CSkRidzZLOVVkcUMzck9VRUNHdDViWDFwZi1qaWlwX3RYclZ0bnE0?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "弥合差距：来自五年衡量公司解决强迫劳动努力的有效人权尽职调查证据 - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "弥合差距：来自五年衡量公司解决强迫劳动努力的有效人权尽职调查证据 - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -110663,7 +111371,7 @@
       "score": 38,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-1up9ijk",
       "heat": 0,
       "tags": [
@@ -110698,7 +111406,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUi1Xbi1RZ25SbDdabjNuLWlHVFRwTWM3ME56eE52WWI3bnk4SmxSRHdtTVoxb0kweXAtUUNvaC0xQkpGRlRGeUppOWpjVVp5U3NhNmZEeDB2blZTYTRCenJsR3lwd3Z5OXQ1TnZPZDBXdFg5RU0tbXFLbmFpYXJaUHFpTnd1ZjBwQnNGd1ZIZzN2N2hVTFhrVzdSTm85aEp1QnNxV3ZXNE91cVhSc21VTTNtQmxnNGZDR21JcVlTVlU4cG9mcU90T0FUWQ?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "麒麟就终止缅甸合资企业的仲裁发表声明 - 商业与人权中心",
-    "summaryZh": "",
+    "summaryZh": "麒麟就终止缅甸合资企业的仲裁发表声明 - 商业与人权中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -110706,7 +111414,7 @@
       "score": 34,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-iacdv3",
       "heat": 0,
       "tags": [
@@ -110861,7 +111569,7 @@
     "id": "src-1f576cf",
     "title": "Spain: Govt. adopts legislation obliging gig delivery firms to recognise riders as employees - Business and Human Rights Centre",
     "summary": "Spain: Govt.",
-    "contentType": "行业",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2021-11-04T21:17:39.000Z",
     "importanceLevel": "中",
@@ -110872,17 +111580,17 @@
     "titleZh": "西班牙：政府通过立法，要求零工配送公司承认骑手为雇员 - 商业与人权中心",
     "summaryZh": "西班牙政府通过立法，要求零工配送公司承认骑手为雇员。该措施针对的是配送平台与骑手之间的用工关系认定。",
     "recommended": true,
-    "recommendReason": "西班牙以立法强制配送平台承认骑手雇员身份，为平台用工定性和劳工尽职调查提供新的监管参照。",
+    "recommendReason": "西班牙以立法强制配送平台承认骑手雇员身份，为平台用工定性与供应链劳工合规提供新的监管参照。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 76,
       "scoreThreshold": 75,
       "scorePass": true,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-1en5n5o",
       "heat": 0,
       "tags": [
-        "行业",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -111214,7 +111922,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQN3FRVUVoOFJ1bzc4UUU0TDdZWl84Tm5ENjVEbDdZaC12bHhPeDZ2ckFHaWZuZlhoVzZzeVl1VmdVUEtDWXFTNGQ0bjFXTXdMS05DUG93MGZNck1BeFpWZjdsd0E0cWJMXzdFTkY2eDA?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "紫金矿业 - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "紫金矿业 - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -111222,7 +111930,7 @@
       "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-1b9cv2s",
       "heat": 0,
       "tags": [
@@ -111429,7 +112137,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUzhuS0gxOEtSbFpLdWlSVlRYcWlWRFhkc0JPbVJYUWFDUmZnWnlNNGZPZFc1VklmZ24xdVZaZFZ4NzlIOTd5RWJpcjlVTEVyZHJnODRmOWxOWVFaVnZFcjhPNG9lRy05T1BzMm9uZXZRUVZRR0lROWhnUlo0Y0U0NlU1ZGR1Z1Z4Y1dGcmRwU0pBV0ZRWmFwNlBCYS16bGtta095SmxZZUYzc1dBclhDRmYwNFlCSTZvMm9RS0hHSXJVMUEtYVN3MWVsZnEyakdpd0loVURkbm9mYXQ3bldpbkNIZGIxdmxEMXJwTHpmWHFOSEVqNWRxWA?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "英国最高法院在Okpabi案中阐明母公司对据称因子公司受到伤害的人员负有注意义务 - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "英国最高法院在Okpabi案中阐明母公司对据称因子公司受到伤害的人员负有注意义务 - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -111437,7 +112145,7 @@
       "score": 65,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-tuwrl7",
       "heat": 0,
       "tags": [
@@ -111644,7 +112352,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnNDQXpIUk9HMXE4U214N1JURmt1RHZqenNNd0U5aGZpdlpSVXJsamhMdks1YktHNlFxMUoxbFY2a0VBMHhSOGdBdC01eWZVMHhEOHZIdmNIbTdabkhLUFBURTZXR3hBVEZ6MlZBdDNMYTdaTDdpWTFYVXVFbWhfTXFnNjFLOHo1UUhoTEFMRURZOFIyaDhmX1d5Ti1HczkyV2xsbg?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "SLAPPs：关键资源 - 商业与人权中心",
-    "summaryZh": "",
+    "summaryZh": "SLAPPs：关键资源 - 商业与人权中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -111652,7 +112360,7 @@
       "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-qa9z3q",
       "heat": 0,
       "tags": [
@@ -112074,7 +112782,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pb1lBNnNzbGZSOTVpMzlwZTZrU3lHOFlXclBPUHlLWWJ0VUN2UzdkeGJDLU1wcjlOOFViaDZwa1pWaWxHRVBtemZQQmt2U3VsU1RzbEhONml0TUw0aHl2ZUdvbUxVM3d5Z2NvWTlhaWNvSXduTzFzenZNZw?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "Stradivarius（Inditex旗下品牌） - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "Stradivarius（Inditex旗下品牌） - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -112082,7 +112790,7 @@
       "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-qa9z3q",
       "heat": 0,
       "tags": [
@@ -112590,7 +113298,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hVURoLVdKWl84aXRFSE9STkhWc3BLY0NCOWNaWkhEZEE3WjIzSUxZNVBkbkphQjhrWl8xUWxna3NMUlM3dV93Nzkxazl2RlN3N1N4NkVNX18wMzAxWHVKdA?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "重大议题 - 商业与人权中心",
-    "summaryZh": "",
+    "summaryZh": "重大议题 - 商业与人权中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -112598,7 +113306,7 @@
       "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-qa9z3q",
       "heat": 0,
       "tags": [
@@ -112762,7 +113470,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb1hzenBpUEJqeFpCZWUzdVdaTnhMZmpxM1doWTZjX3VhOG9TZGNhQmVxaWJIQWE3VUpzMjNzZTR2dEh0OU5FcEtFblItdm9aU0ZFS3E1ZGl3dTBkZ0wzdkdMd2I3M1ZSMGRORjJJcjN0X0pFWjR3eFJIWFJNem1XVE1FVXVxUE1lZHc?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "商业与人权期刊 - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "商业与人权期刊 - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -112770,7 +113478,7 @@
       "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-qa9z3q",
       "heat": 0,
       "tags": [
@@ -112891,7 +113599,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRndzbkpPTllmNHJLdUtsTUZQOHlCdjE3T3VJdTVJWGkzM0V5bHZXOXJDbTREYkhfYjR0NW1WcTlSdXRtVzlwWV9KdFFyRmIyWDJ4cnQxaW9JOXFGenJicl9fMHlEMFlEMmNzQjVKRzMzNm13VUNiOUl6ZkN6VVhXZw?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "非洲彩虹矿业 - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "非洲彩虹矿业 - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -112899,7 +113607,7 @@
       "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-qa9z3q",
       "heat": 0,
       "tags": [
@@ -113321,7 +114029,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnRNeHFnR19yR3o0azkxaHlyR3VfVG9DYl94d1ZMZ3Y2ZXBCT2JJZzVNeUh4TXFQTXJyV3E0c19DeWVNazRqNzdQTXJNaGt3V3lJRFFmWGVSUmpqS2p4TERla2Jna1FzRHJZbTBrVG9ObGtZNkxnek13b0QxN3M2LVFLU1EtR09LR2pDRmh2Y3c2Nkx2QVgtVnVqcldZQm1NU19LM0U1dDFlSTdUajk4VkowYkh2R0gxTG1n?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "主要品牌卷入新疆以外强迫劳动报告 - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "主要品牌卷入新疆以外强迫劳动报告 - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -113329,7 +114037,7 @@
       "score": 56,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-79m7w3",
       "heat": 0,
       "tags": [
@@ -113364,7 +114072,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NZ3V0ektqQTZDekJDamtpX0d6bTNUcWJ5MTJqWE93Q0RQYXZOTnoxN1J3QWhMMW5uMDVuLTBIMEQweTZBRlp2TnJ2VHB0a2ZzNzRkWnNLUDVfNXpKYTh0V1ctUy1OdjA?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "Apple - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "Apple - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -113372,7 +114080,7 @@
       "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-qa9z3q",
       "heat": 0,
       "tags": [
@@ -113450,7 +114158,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORW91clhFNko1RF9WRWl2clQ1UkNoa2N4NXJtWHpiTFk3Q2xZUmJscHlhNjJmdG1zS09vNk5rbUc2UFp5QkliekpsOHBZWmpFU3BZajFQa2hOZHcwRWlHLWE1cHhXUzJ3Y2pBNkVJTGh5WDkta251RnFPSDRMcEZMY2RDQ1FPRzg5MTZ5T0x3TFRaMExBbmtldm9BMFd2YjNpOTdOb1pFMkU?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "孟加拉国消防与建筑安全协议 - 商业与人权中心",
-    "summaryZh": "",
+    "summaryZh": "孟加拉国消防与建筑安全协议 - 商业与人权中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -113458,7 +114166,7 @@
       "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-1g75op0",
       "heat": 0,
       "tags": [
