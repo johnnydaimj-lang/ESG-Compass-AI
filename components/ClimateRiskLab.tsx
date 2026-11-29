@@ -3,7 +3,8 @@
 import { useState } from "react";
 import { ArrowRight, ArrowUpRight, CloudRain, Flame, FlaskConical, RotateCcw } from "lucide-react";
 import { SCENARIO_CATALOG, calculateCarbon, calculateOperations, type ScenarioFamily } from "@/lib/climate-lab-model";
-import { sortClimateRiskCases, type ClimateCaseRisk, type ClimateCaseSort, type ClimateRiskCase } from "@/lib/climate-risk-cases";
+import { formatClimateCaseDate, sortClimateRiskCases, type ClimateCaseRisk, type ClimateCaseSort, type ClimateRiskCase } from "@/lib/climate-risk-cases";
+import CompanyLearning from "@/components/CompanyLearning";
 import ClimateHeatPanel from "@/components/ClimateHeatPanel";
 
 const RISKS: Record<ClimateCaseRisk, { label: string; conditions: string; chain: string[]; accounting: string }> = {
@@ -141,17 +142,17 @@ export default function ClimateRiskLab({ cases = [] }: { cases?: ClimateRiskCase
     </div>
 
     <section className="border-t border-line p-5 sm:p-6" aria-labelledby="case-title">
-      <div className="flex flex-wrap items-end justify-between gap-3"><div><h3 id="case-title" className="text-sm font-semibold text-ink">近五年企业影响与应对</h3><p className="mt-1 text-xs text-ink-faint">按事件日期滚动筛选 · 企业披露不等同于气候归因 · 当前为人工核验样本</p></div>
+      <div className="flex flex-wrap items-end justify-between gap-3"><div><h3 id="case-title" className="text-sm font-semibold text-ink">近五年企业影响与应对</h3><p className="mt-1 text-xs text-ink-faint">按事件日期滚动筛选 · 企业披露不等同于气候归因 · 当前为原文核对样本</p></div>
         <div className="flex flex-wrap gap-2"><label className="text-xs text-ink-soft">范围<select aria-label="案例范围" value={caseScope} onChange={(event) => { setCaseScope(event.target.value); setCaseLimit(6); }} className={inputClass}><option value="all">全部风险</option><option value="related">当前风险：{risk.label}</option></select></label><label className="text-xs text-ink-soft">类型<select aria-label="案例类型" value={kind} onChange={(event) => { setKind(event.target.value); setCaseLimit(6); }} className={inputClass}><option value="all">全部</option><option value="impact">风险影响</option><option value="adaptation">适应与恢复</option><option value="opportunity">商业机遇</option></select></label>
         <label className="text-xs text-ink-soft">排序<select aria-label="案例排序" value={sort} onChange={(event) => setSort(event.target.value as ClimateCaseSort)} className={inputClass}><option value="relevance">相关性</option><option value="impact">影响等级</option><option value="latest">最新</option></select></label></div>
       </div>
       <p className="mt-3 text-xs text-ink-faint" role="status">符合条件 {matching.length} 条 · 当前显示 {Math.min(caseLimit, matching.length)} 条 · 影响等级与相关性为编辑判断，不是模型评分</p>
-      <div className="mt-4 grid gap-3 sm:grid-cols-2">{matching.slice(0, caseLimit).map((item) => <a key={item.id} href={item.href} target="_blank" rel="noreferrer" className="rounded-lg border border-line p-4 hover:border-brand">
-        <div className="flex items-start justify-between gap-2"><span className="text-xs font-semibold text-brand-deep">{item.company} · {item.datePrecision === "year" ? item.occurredAt.slice(0, 4) : item.datePrecision === "month" ? item.occurredAt.slice(0, 7) : item.occurredAt}</span><ArrowUpRight size={14} className="shrink-0 text-brand-deep" /></div>
-        <h4 className="mt-2 text-sm font-semibold text-ink">{item.title}</h4><p className="mt-2 text-xs leading-relaxed text-ink-soft">{item.summary}</p>
+      <div className="mt-4 grid gap-3 sm:grid-cols-2">{matching.slice(0, caseLimit).map((item) => <article key={item.id} className="rounded-lg border border-line p-4 hover:border-brand">
+        <div className="flex items-start justify-between gap-2"><span className="text-xs font-semibold text-brand-deep">{item.company} · {formatClimateCaseDate(item)}</span><ArrowUpRight size={14} className="shrink-0 text-brand-deep" /></div>
+        <h4 className="mt-2 text-sm font-semibold text-ink"><a href={item.href} target="_blank" rel="noreferrer" className="underline decoration-transparent underline-offset-4 hover:decoration-current focus-visible:decoration-current">{item.title}<span className="sr-only">（阅读来源，新窗口打开）</span></a></h4><p className="mt-2 text-xs leading-relaxed text-ink-soft">{item.summary}</p>
         <p className="mt-3 text-xs font-medium text-brand-deep">{item.impactLabel}</p><p className="mt-1 text-[10px] leading-relaxed text-ink-faint">{item.sourceName} · {item.evidenceLabel}{item.disclosedAt ? ` · 披露 ${item.disclosedAt}` : ""} · {item.status ?? "企业披露"}</p>
-        {item.sourceLocator && <p className="mt-1 text-[10px] leading-relaxed text-ink-faint">证据定位：{item.sourceLocator}{item.verifiedAt ? ` · 人工核对 ${item.verifiedAt}` : ""}</p>}
-      </a>)}</div>
+        {item.sourceLocator && <p className="mt-1 text-[10px] leading-relaxed text-ink-faint">证据定位：{item.sourceLocator}{item.verifiedAt ? ` · 原文核对 ${item.verifiedAt}` : ""}</p>}
+      {item.learning && <CompanyLearning learning={item.learning} />}</article>)}</div>
       {matching.length > caseLimit && <button type="button" onClick={() => setCaseLimit(caseLimit + 6)} className="mt-4 rounded-md border border-line px-4 py-2 text-xs font-semibold text-brand-deep">再看 {Math.min(6, matching.length - caseLimit)} 条案例</button>}
       {matching.length === 0 && <p className="mt-4 rounded-md bg-paper p-4 text-xs text-ink-faint">当前没有符合该风险和类型的已核验案例；保留空缺，等待证据。</p>}
     </section>

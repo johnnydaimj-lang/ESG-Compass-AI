@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "contentId": "src-j4hrr3",
+      "primary": {
+        "publisher": "Environment Agency",
+        "host": "www.gov.uk",
+        "role": "regulator_notice",
+        "url": "https://www.gov.uk/government/news/essar-oil-fined-800000-for-exceeding-permit-limits-489-times",
+        "title": "Essar Oil fined £800,000 for exceeding permit limits 489 times",
+        "publishedOn": "2026-11-19",
+        "locator": "判决说明、Exceeding Limits、Further information",
+        "supportingExcerpt": "at least 489 times between 2018 and 2020"
+      },
+      "facts": [
+        "监管公告记载：Essar Oil (UK)因许可违规被罚80万英镑，另付73,473英镑诉讼费用；二者分别列示。",
+        "489次超限对应2018—2020年；2026年是认罪及判罚年份。公告还指出操作规程未执行、车辆碰撞排水管等管理问题。"
+      ],
+      "learning": {
+        "mechanism": "排放超限与现场管理失效，经监管调查转为刑事起诉和罚款；次数与长期控制缺陷比单次罚款更值得关注。",
+        "appliesWhen": "持排污许可、依赖污水处理或由承包商在排水设施附近作业的企业。",
+        "checks": [
+          "许可限值、监测记录与异常处置是否逐项对应，反复超限是否升级至管理层？",
+          "检维修操作偏离规程及车辆碰撞排水设施的风险，是否纳入承包商管理？"
+        ],
+        "caveat": "本案为英国特定许可下的已认罪判罚，不据此认定其他企业违法或直接套用罚款金额。"
+      },
+      "materialHash": "631e1d2327eced26fb7a28942535b7b68d6efbb86bdafb2f2d441077ac11b7d7",
+      "checkedOn": "2026-11-29",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "contentId": "src-r4wo5u",
+      "primary": {
+        "publisher": "Environment Agency",
+        "host": "www.gov.uk",
+        "role": "regulator_notice",
+        "url": "https://www.gov.uk/government/news/chemical-manufacturer-fined-more-than-100k-after-pollution",
+        "title": "Chemical manufacturer fined more than £100k after pollution",
+        "publishedOn": "2026-11-17",
+        "locator": "判罚段、现场检查及Chemical storage could have caused fire",
+        "supportingExcerpt": "While no impact on groundwater was identified"
+      },
+      "facts": [
+        "Prefere Resins UK于11月13日被罚103,850英镑，另有费用及附加费18,784.61英镑；公告11月17日发布。",
+        "2024年检修期间含酚废液排至土地，现场缺乏书面清洗程序且化学品储存不当；公告未认定地下水已受污染。"
+      ],
+      "learning": {
+        "mechanism": "检维修排液和储存程序缺口造成土地污染，并形成管理系统相关指控；没有测得地下水影响不等于排放行为合规。",
+        "appliesWhen": "涉及危险化学品、检修清洗或处于地下水保护区的生产设施。",
+        "checks": [
+          "临时软管、清洗废液的最终去向和收集设施，是否在检修许可中确认？",
+          "不相容化学品是否隔离，泄漏液是否可能越过围堰？"
+        ],
+        "caveat": "风险、已发现污染与尚未识别的影响须区分；不能把本案描述为已造成地下水污染或实际发生火灾。"
+      },
+      "materialHash": "c9f5f7157b8b3c731dfb784f71d971d49811047fa506b1bbc52336e54351886d",
+      "checkedOn": "2026-11-29",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "contentId": "src-1mc4acp",
+      "primary": {
+        "publisher": "Logitech",
+        "host": "news.logitech.com",
+        "role": "company_disclosure",
+        "url": "https://news.logitech.com/press-releases/news-details/2026/Logitech-Launches-Chain-Reaction-to-Accelerate-Supply-Chain-Decarbonization-towards-2030-Climate-Goals/default.aspx",
+        "title": "Logitech Launches Chain Reaction",
+        "publishedOn": "2026-10-23",
+        "locator": "Core Pillars of Chain Reaction；初始供应商范围与四项支持措施",
+        "supportingExcerpt": "Launching with an initial cohort of 17 key suppliers"
+      },
+      "facts": [
+        "罗技10月23日宣布Chain Reaction计划，首批覆盖17家关键供应商，提供绿电集中采购、工厂评估、技术支持和商业认可。",
+        "该计划支持2030年范围三减排目标；新闻稿中既有范围三减排进展，不是新计划已实现的减排成效。"
+      ],
+      "learning": {
+        "mechanism": "将采购影响力、能效评估和供应商能力建设结合，把范围三目标转为工厂层面的行动；实际效果仍需持续数据验证。",
+        "appliesWhen": "范围三占比较高，且能影响关键制造供应商采购及绩效评估的企业。",
+        "checks": [
+          "是否优先选择排放热点供应商，并核对其基线、能源数据和实施能力？",
+          "绿电凭证、节能项目及供应商绩效是否分别留存依据，避免重复计算减排？"
+        ],
+        "caveat": "计划启动和供应商数量不等于已验证减排量、成本节约或商业回报；企业宣传性判断保持归属。"
+      },
+      "materialHash": "a9dd485a57ec1e9a30325ae3a7472e6f0e404cfbd1302afaff30f1987ea6bf04",
+      "checkedOn": "2026-11-29",
+      "reviewMethod": "assistant_source_check"
+    }
+  ]
+}

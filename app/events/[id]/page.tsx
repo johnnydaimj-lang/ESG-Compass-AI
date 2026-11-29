@@ -13,6 +13,9 @@ import { getProgressForEvent, getPolicyRelationsForEvent } from "@/lib/event-pro
 import { isFeedEligible } from "@/lib/feed-policy";
 import { PolicySource, PolicyInsights } from "@/components/PolicyContext";
 import { sourceKey } from "@/lib/policy-context";
+import evidenceSnapshot from "@/data/research/company-event-evidence.json";
+import { resolveCompanyEvidence } from "@/lib/company-evidence";
+import CompanyEvidence from "@/components/CompanyEvidence";
 
 function formatPublishedAt(value: string): string {
   if (!/[T\s]/.test(value)) return value;
@@ -42,8 +45,9 @@ export default async function EventDetailPage({ params }: Props) {
   const progress = getProgressForEvent(item.id);
   const policyRelations = getPolicyRelationsForEvent(item.id);
   const isInterpretation = policyRelations.some((relation) => relation.isInterpretation);
+  const companyEvidence = resolveCompanyEvidence(evidenceSnapshot, item);
   const usedSources = new Set([getContentLink(item), ...policyRelations.flatMap(({ policy }) =>
-    [policy.document.url, ...policy.insights.map((insight) => getContentLink(insight.content))])]
+    [policy.document.url, ...policy.insights.map((insight) => getContentLink(insight.content))]), companyEvidence?.primary.url]
     .filter((url): url is string => !!url).map(sourceKey));
   const extraSources = (item.sourceRefs || []).filter((ref) => {
     const key = sourceKey(ref.sourceUrl);
@@ -77,7 +81,7 @@ export default async function EventDetailPage({ params }: Props) {
           <summary className="mb-3 cursor-pointer text-[12px] text-brand-deep">更多关联政策 · {policyRelations.length - 3}</summary>
           {policyRelations.slice(3).map((relation) => <PolicySource key={relation.matterId} policy={relation.policy} item={item} isInterpretation={relation.isInterpretation} />)}
         </details>}
-      </div> : <div className="mb-8 flex flex-wrap items-center gap-3 rounded-lg border border-line bg-surface px-5 py-4">
+      </div> : companyEvidence && sourceKey(companyEvidence.primary.url) === sourceKey(getContentLink(item)) ? null : <div className="mb-8 flex flex-wrap items-center gap-3 rounded-lg border border-line bg-surface px-5 py-4">
         <div className="text-[13px] text-ink-soft">来源：<span className="font-medium text-ink">{item.sourceName}</span></div>
         <a href={getContentLink(item)} target="_blank" rel="noreferrer" className="ml-auto inline-flex items-center gap-1.5 rounded-md border border-brand-line bg-brand-soft px-3 py-1.5 text-[12.5px] font-medium text-brand-deep transition-colors hover:bg-brand-line/50">
           阅读来源文章<ArrowUpRight size={13} />
@@ -89,6 +93,7 @@ export default async function EventDetailPage({ params }: Props) {
           {item.bodyZh?.trim() ? summarizeForHome(item.bodyZh, 600) : summarizeForHome(getHomeSummary(item), 600)}
         </p>
       </section>
+      {companyEvidence && <CompanyEvidence evidence={companyEvidence} />}
       {progress && <EventProgress matter={progress} currentId={item.id} />}
       {heatPoints.length > 1 && (
         <details className="mb-8 rounded-lg border border-line bg-surface px-5 py-4">
@@ -131,7 +136,7 @@ export default async function EventDetailPage({ params }: Props) {
         </section>
       )}
 
-      {(() => { return item.impactAnalysis ? <ImpactCard analysis={item.impactAnalysis} /> : null; })()}
+      {item.impactAnalysis && !companyEvidence ? <ImpactCard analysis={item.impactAnalysis} /> : null}
 
       {policyRelations.map((relation) => <PolicyInsights key={relation.matterId} policy={relation.policy} currentId={item.id} isInterpretation={relation.isInterpretation} />)}
 

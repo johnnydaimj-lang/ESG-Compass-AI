@@ -3,9 +3,23 @@ import test from "node:test";
 import {
   CLIMATE_RISK_CASES,
   sortClimateRiskCases,
+  formatClimateCaseDate,
   type ClimateCaseRisk,
   type ClimateRiskCase,
 } from "../lib/climate-risk-cases";
+import { COMPANY_CLIMATE_CASE_EXPANSION } from "../lib/company-climate-case-expansion";
+import { isCompanyLearning } from "../lib/company-learning";
+
+test("expanded cases preserve evidence, conditional learning and coarse date precision", () => {
+  for (const item of COMPANY_CLIMATE_CASE_EXPANSION) {
+    assert.ok(item.sourceLocator && item.verifiedAt && item.status && item.disclosedAt);
+    assert.ok(isCompanyLearning(item.learning));
+    assert.ok(item.occurredAt <= item.disclosedAt!);
+  }
+  const quarterly = COMPANY_CLIMATE_CASE_EXPANSION.find((item) => item.datePrecision === "quarter")!;
+  assert.equal(formatClimateCaseDate(quarterly), "2023年第3季度");
+  assert.equal(sortClimateRiskCases(COMPANY_CLIMATE_CASE_EXPANSION, null, "latest", new Date("2026-11-29")).length, 6);
+});
 
 test("case evidence does not force wildfire into heat or hurricanes into sea-level rise", () => {
   assert.ok(CLIMATE_RISK_CASES.every((item) => item.href.startsWith("https://") && item.evidenceLabel.length > 0));

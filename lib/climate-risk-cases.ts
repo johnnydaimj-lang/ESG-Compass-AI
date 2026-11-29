@@ -1,3 +1,6 @@
+import type { CompanyLearning } from "./company-learning";
+import { COMPANY_CLIMATE_CASE_EXPANSION } from "./company-climate-case-expansion";
+
 export type ClimateCaseRisk = "rain" | "heat" | "sea" | "carbon" | "technology" | "wildfire" | "drought" | "storm";
 
 export interface ClimateRiskCase {
@@ -16,12 +19,20 @@ export interface ClimateRiskCase {
   disclosedAt?: string;
   kind?: "impact" | "adaptation" | "opportunity";
   status?: string;
-  datePrecision?: "day" | "month" | "year";
+  datePrecision?: "day" | "month" | "quarter" | "year";
+  learning?: CompanyLearning;
   sourceLocator?: string;
   verifiedAt?: string;
 }
 
 export type ClimateCaseSort = "relevance" | "impact" | "latest";
+
+export function formatClimateCaseDate(item: ClimateRiskCase): string {
+  if (item.datePrecision === "year") return item.occurredAt.slice(0, 4);
+  if (item.datePrecision === "month") return item.occurredAt.slice(0, 7);
+  if (item.datePrecision === "quarter") return `${item.occurredAt.slice(0, 4)}年第${Math.ceil(Number(item.occurredAt.slice(5, 7)) / 3)}季度`;
+  return item.occurredAt;
+}
 
 export function sortClimateRiskCases(
   cases: ClimateRiskCase[],
@@ -46,6 +57,7 @@ export function sortClimateRiskCases(
 // Curated prototype cases use first-party company disclosures or regulatory filings.
 // Impact levels are editorial materiality bands, not cross-currency conversions.
 export const CLIMATE_RISK_CASES: ClimateRiskCase[] = [
+  ...COMPANY_CLIMATE_CASE_EXPANSION,
   {
       "id": "abbott-sturgis-flood-2022",
       "company": "Abbott",

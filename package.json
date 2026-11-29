@@ -14,6 +14,7 @@
     "pipeline": "tsx scripts/pipeline/run.ts",
     "evaluation:prepare": "tsx scripts/evaluation/prepare.ts",
     "evaluation:run": "tsx scripts/evaluation/run.ts",
+    "evidence:company-check": "tsx scripts/evaluation/company-evidence-audit.ts",
     "evaluation:preannotate": "tsx scripts/evaluation/preannotate.ts",
     "evaluation:supplement": "tsx scripts/evaluation/supplement.ts",
     "discovery:preview": "tsx scripts/evaluation/discovery-preview.ts",

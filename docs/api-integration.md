@@ -165,3 +165,5 @@ ContentItem.pipeline 新增可选 scoreStatus: scored | unavailable。unavailabl
 七个原搜狗主通道已改为 Google News RSS；国际机构使用英文检索、中国监管机构使用中文检索，不再需要搜狗 Cookie。保留来源 ID 与停用候选状态，取消搜狗自动回退；所有结果须过 ESG 范围、有效日期、去重、双次 LLM 评分及公开质量门槛。Google 条目按 T2 发现线索处理，不视为机构原文。每批最多 20 条，查询窗口 30 天；没有结果不会自动放宽查询到泛财经内容。官网原文溯源规则不变，Google 聚合链接未解析到原文时不推定原文已验证。
 
 2026-11-28：structureMaterial可选接收ReviewedFactEvidence，默认不猜测主体/发生日期。新增StructuredFact元数据为可选字段，旧快照兼容；source_supported仅原文支持，不是政策关联或正式发布授权。评测标签及模型环境保持本地隔离。
+
+2026-11-29：新增内部企业证据侧表和evidence:company-check命令，无公开API变更。材料hash覆盖ID、原始/中文标题摘要正文、链接及发布日期；核对方法明确为assistant_source_check，非专业gold。正文变化或证据失效需要重新核对，不允许只刷新哈希。未增信源、启用主题任务或改评分。

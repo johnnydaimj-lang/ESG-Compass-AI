@@ -353,3 +353,6 @@ StructuredFact新增可选extractionStatus、sourceAttribution、materialId、ev
 sourceAttribution记录现有来源署名/采集通道标签，不自动认证原始出版者；特别是Google检索配置名称不等于命中报道的媒体身份。发布者身份未知时不从机构查询词补齐。
 
 CLIMADA6.2.0基准由独立Python3.12运行，固定259包win-64显式锁；run-benchmark.ps1仅临时修改进程PATH，benchmark.py先在本地输出目录配置CLIMADA数据路径再导入。包内HDF5与脚本记录SHA256，独立公式插值核对输出。结果只写.local-tools，annualExpectedLoss=null，无网页/API连接，不将本地计算依赖打入Next构建。
+
+### 2026-11-29：企业证据侧表与渐进披露
+company-evidence.ts解析data/research/company-event-evidence.json，显式contentId+材料SHA256绑定；只对isFeedEligible内容展示。校验日期、角色、具体HTTPS地址、定位/摘录、单一匹配和完整学习提示，失败隐藏，不按主题/公司名/簇猜关系。CompanyEvidence为服务端详情组件，CompanyLearning使用原生details并供客户端实验室案例复用；链接与展开控件平级。替换已核对事件的旧ImpactCard，避免重复模板；不影响政策双向关联及进展。climate-risk-cases新增quarter精度和可选learning，6项历史扩充独立存放；不修改新闻快照或模型计算。evidence:company-check为离线完整性检查，审计写evaluation并保持部署排除。具体契约与边界见COMPANY_EVENT_EVIDENCE_PLAN.md。
