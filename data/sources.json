@@ -1,6 +1,19 @@
 {
   "sources": [
     {
+      "id": "eu-trade-sustainable",
+      "name": "欧盟贸易救济（可持续产品）",
+      "url": "https://tron.trade.ec.europa.eu/investigations/api/download/eucase/rss/ongoing",
+      "type": "rss",
+      "contentType": "政策",
+      "region": "欧盟",
+      "language": "en",
+      "enabled": true,
+      "keywords": ["sustainable aviation fuel", "biodiesel", "renewable hydrogen", "solar panels", "wind turbines", "battery electric vehicles"],
+      "recencyDays": 60,
+      "notes": "用户确认补齐可持续产品贸易合规。官方新立案RSS，仅按明确产品名称筛选；不使用SAF子串（会误匹配SAFE保障措施案号）。立案不等于倾销裁定或征税；RSS不覆盖全部后续程序进展，仍需核对公告。"
+    },
+    {
       "id": "eu-commission",
       "name": "欧盟委员会",
       "url": "https://ec.europa.eu/commission/presscorner/api/search?language=en&pageSize=50",

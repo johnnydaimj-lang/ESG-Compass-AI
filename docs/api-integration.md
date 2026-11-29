@@ -1,5 +1,7 @@
 # ESG Compass API 接入说明
 
+2026-11-29新增TRON官方可持续产品贸易立案RSS，来源ID eu-trade-sustainable；公开接口字段和质量门槛不变。AD768详情附官方公报C/2026/6262候选原文链接；未经显式关联不生成政策进展节点。保留RSS原始时区，公告日按11月27日，不将投诉日或调查期间当发布日期。
+
 2026-11-28 第三批离线/手动操作：discovery:shadow -- --live仅执行一次限量RSS网络样本，非定时采集和公开API；climate:climada-check默认检查本地，--online读取官方元数据，可用--release=v6.2.0固定版本避开latest API依赖。两者产物均为内部记录，不修改source开关、生产评分和发布快照，HTTP接口及前台能力不变。原文人工阅读记录与自动请求统计分开，不将搜索候选转换成已核验事件。
 
 2026-11-28 第二批离线命令：新增evaluation:supplement与discovery:preview；evaluation:preannotate支持--dataset，与evaluation:run共同处理独立补充集。补充来源和查询草案均不写sources/publication，不新增HTTP接口。新源未评分不可用状态不得转换为历史评分；主题查询编译不发请求、不排程，配置不支持启用或下调评分字段。详见EVALUATION_RUNBOOK.md、DISCOVERY_TASK_PLAN.md。

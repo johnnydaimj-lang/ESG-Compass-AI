@@ -1,5 +1,7 @@
 # ESG Compass v2 架构说明
 
+2026-11-29 TRON可持续贸易：eu-trade-sustainable复用RSS适配器、明确产品关键词和60日窗口，避免SAF子串误匹配SAFE保障措施案号。AD768原始RSS时间2026-11-26T23:00Z对应11月27日；中文补充核对EUR-Lex 52026XC06262，不改评分/精选。check-sustainable-trade.ts校验真实采集，enrich-saf-notice.ts补中文及公告链接；不自动推断政策关系/后续进展。日常pipeline自动采集该启用来源，仅覆盖feed中的新立案。
+
 2026-11-28 第三批：lib/discovery/shadow.ts与discovery:shadow实现仅内部手动试采，固定RSS地址、禁止跳转、20秒/2MB响应限制、429/503熔断、失败隔离、语言轮询及精确索引URL去重。source署名用RSS自定义数组保留属性，标题与片段去掉署名后再做规则初筛，所有候选为discovery_only且未评分/未核验。结果在部署排除的data/evaluation内，不能写publication。scripts/climate/check-climada-readiness.mjs只检查本机解释器、官方固定版本与源文件哈希；无安装、数据下载、引擎执行或接口变更。环境配方不等于已解算锁，见 [CLIMADA计划](CLIMADA_PROOF_OF_LIFE_PLAN.md)。
 
 2026-11-28 第二批实现：evaluation/supplement.ts基于有定位的真实源清单生成独立候选版本，保留原集与review，做开发/留出别名重叠拦截；无pipeline的新材料在快照重放中明确不可用。lib/discovery/task-plan.ts校验仅预览的disabled任务，限制提供商、时间/数量/字段并输出固定Google RSS URL，不接生产采集或调度。roundup-policy.ts以窄模式识别monthly/quarterly news summary及中文对应汇总，预筛与公共资格共同生效，不排除普通年度/周期研究报告。评测与预标注另存规则哈希；所有新数据仍在部署追踪已排除的data/evaluation内。
