@@ -97135,5 +97135,48 @@
     "sourceNames": [
       "国家能源局新闻动态"
     ]
+  },
+  {
+    "id": "story-5nek43",
+    "rootId": "src-mq9w6v",
+    "title": "New trade defence investigation initiated AD768",
+    "digest": "The following new trade defence investigation has been initiated on 27/11/2026: Case: AD768 Product: Sustainable aviation fuel (SAF) Countries concerned: People's Republic of China, Singapore Type: Initial Investigation",
+    "latest": "The following new trade defence investigation has been initiated on 27/11/2026: Case: AD768 Product: Sustainable aviation fuel (SAF) Countries concerned: People's Republic of China, Singapore Type: Initial Investigation",
+    "memberIds": [
+      "src-mq9w6v"
+    ],
+    "facts": [
+      {
+        "title": "New trade defence investigatio",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "欧盟贸易救济（可持续产品）",
+        "materialId": "src-mq9w6v",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "eu-trade-sustainable"
+    ],
+    "firstPublishedAt": "2026-11-26T23:00:00.000Z",
+    "latestPublishedAt": "2026-11-26T23:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-mq9w6v",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "欧盟贸易救济（可持续产品）"
+    ]
   }
 ]
