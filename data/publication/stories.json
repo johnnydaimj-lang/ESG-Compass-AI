@@ -69,6 +69,7 @@
       "src-yhhlxt",
       "src-1e04q5e",
       "src-kvpdm6",
+      "src-1dk7b28",
       "src-1kohl0d",
       "src-k9vqti",
       "src-6zx0xg",
@@ -295,6 +296,16 @@
         "occurredAt": null,
         "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
         "materialId": "src-kvpdm6",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "Giorgio Armani - Business and ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
+        "materialId": "src-1dk7b28",
         "extractionStatus": "unverified"
       },
       {
@@ -664,6 +675,11 @@
         "memberId": "src-kvpdm6",
         "relation": "SAME_STORY",
         "confidence": 0.8333333333333335
+      },
+      {
+        "memberId": "src-1dk7b28",
+        "relation": "SAME_STORY",
+        "confidence": 0.7715167498104595
       },
       {
         "memberId": "src-1kohl0d",
@@ -35129,6 +35145,7 @@
       "src-tlum5h",
       "src-re173b",
       "src-tq1oi",
+      "src-37j28j",
       "src-caowti",
       "src-2uw6ko"
     ],
@@ -35171,6 +35188,16 @@
         "occurredAt": null,
         "sourceAttribution": "IFRS / ISSB 新闻",
         "materialId": "src-tq1oi",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "November 2026 International Ac",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "IFRS / ISSB 新闻",
+        "materialId": "src-37j28j",
         "extractionStatus": "unverified"
       },
       {
@@ -35220,6 +35247,11 @@
         "memberId": "src-tq1oi",
         "relation": "SAME_STORY",
         "confidence": 0.7999999999999998
+      },
+      {
+        "memberId": "src-37j28j",
+        "relation": "SAME_STORY",
+        "confidence": 0.6390096504226938
       },
       {
         "memberId": "src-caowti",
@@ -49557,15 +49589,15 @@
   {
     "id": "story-g3kg9d",
     "rootId": "src-1d2cmry",
-    "title": "Financial Conduct Authority Primary Market Bulletin No 66",
-    "digest": "Our CEO Nicolai Tangen interviews leaders of some of the largest companies in the world. You will get to know the companies, their leaders and our role as an owner. Letter to the Financial Conduct Authority, 28 October 2026 We refer to the Financial Conduct Authority’s consultation GC26/6 (Primary Market Bulletin No. 66), published on 30 September 2026, on draft Technical Note 803.1 (TN 803.1), the proposed amendments to TN 801.4 and the proposed deletion of TN 802.3. We welcome the opportunity to contribute an investor perspective on how the “comply or explain” approach in Policy Statement PS26/19 should operate in practice. Norges Bank Investment Management (NBIM) is the investment management division of the Norwegian Central Bank (Norges Bank) and is responsible for investing the Norwegian Government Pension Fund Global. NBIM is a globally diversified investor with approximately NOK 22,700 billion under management, or 1,724 billion GBP. Of these, about GBP 90 billion was invested in the United Kingdom at end June 2026. As a long-term, global investor, we consider our returns over time to depend on sustainable development in economic, environmental and social terms, as well as on well-functioning, legitimate and efficient markets. We need consistent, comparable, reliable and decision-useful information from companies on sustainability-related risks and opportunities that are financially material to their business. We support the IFRS Sustainability Disclosure Standards (ISSB Standards) as the global baseline for such information, and we strongly support the UK’s adoption of UK SRS.",
-    "latest": "Our CEO Nicolai Tangen interviews leaders of some of the largest companies in the world. You will get to know the companies, their leaders and our role as an owner. Letter to the Financial Conduct Authority, 28 October 2026 We refer to the Financial Conduct Authority’s consultation GC26/6 (Primary Market Bulletin No. 66), published on 30 September 2026, on draft Technical Note 803.1 (TN 803.1), the proposed amendments to TN 801.4 and the proposed deletion of TN 802.3. We welcome the opportunity to contribute an investor perspective on how the “comply or explain” approach in Policy Statement PS26/19 should operate in practice. Norges Bank Investment Management (NBIM) is the investment management division of the Norwegian Central Bank (Norges Bank) and is responsible for investing the Norwegian Government Pension Fund Global. NBIM is a globally diversified investor with approximately NOK 22,700 billion under management, or 1,724 billion GBP. Of these, about GBP 90 billion was invested in the United Kingdom at end June 2026. As a long-term, global investor, we consider our returns over time to depend on sustainable development in economic, environmental and social terms, as well as on well-functioning, legitimate and efficient markets. We need consistent, comparable, reliable and decision-useful information from companies on sustainability-related risks and opportunities that are financially material to their business. We support the IFRS Sustainability Disclosure Standards (ISSB Standards) as the global baseline for such information, and we strongly support the UK’s adoption of UK SRS.",
+    "title": "英国金融行为监管局初级市场公报第66号",
+    "digest": "挪威银行投资管理公司（NBIM）就英国金融行为监管局（FCA）2026年9月30日发布的咨询文件GC26/6（初级市场公报第66号）提交信函，该咨询涉及技术说明803.1草案、对TN 801.4的拟议修订及拟删除TN 802.3。NBIM指出，政策声明PS26/19将全部英国SRS披露置于“遵守或解释”基础上，其回应聚焦技术说明如何限制该机制导致披露不完整和不可比的风险，并建议明确监管意图、先适用重要性和相称性、将“解释”限于特殊和过渡情形，同时鼓励FCA监督发行人使用情况并承诺审查。",
+    "latest": "挪威银行投资管理公司（NBIM）就英国金融行为监管局（FCA）2026年9月30日发布的咨询文件GC26/6（初级市场公报第66号）提交信函，该咨询涉及技术说明803.1草案、对TN 801.4的拟议修订及拟删除TN 802.3。NBIM指出，政策声明PS26/19将全部英国SRS披露置于“遵守或解释”基础上，其回应聚焦技术说明如何限制该机制导致披露不完整和不可比的风险，并建议明确监管意图、先适用重要性和相称性、将“解释”限于特殊和过渡情形，同时鼓励FCA监督发行人使用情况并承诺审查。",
     "memberIds": [
       "src-1d2cmry"
     ],
     "facts": [
       {
-        "title": "Financial Conduct Authority Pr",
+        "title": "英国金融行为监管局初级市场公报第66号",
         "subject": "",
         "action": "",
         "object": "",
@@ -49600,15 +49632,15 @@
   {
     "id": "story-1xkc0w1",
     "rootId": "src-1r6gl12",
-    "title": "EFRAG consultation on sustainability reporting standards for non-EU groups",
-    "digest": "Our CEO Nicolai Tangen interviews leaders of some of the largest companies in the world. You will get to know the companies, their leaders and our role as an owner. Letter to EFRAG, 30 October 2026. Norges Bank Investment Management (NBIM) is the investment management division of the Norwegian Central Bank (Norges Bank). We are responsible for investing the Norwegian Government Pension Fund Global. As of year-end 2025, we managed EUR 1.79 trillion in assets, invested in the shares of 7,201 companies across 67 countries. As a long-term, global investor, we believe our returns depend on sustainable development in economic, environmental and social terms. We appreciate the opportunity to respond to the consultation by the European Financial Reporting Advisory Group (EFRAG) on the ESRS-40a Exposure Draft. This response builds on our engagement throughout the simplification of the European Sustainability Reporting Standards (ESRS).[1] ESRS-40a will apply from financial year 2028 to non-EU groups with significant activity in the EU, setting out the sustainability information they must report under the Corporate Sustainability Reporting Directive (CSRD). Unlike the ESRS that apply to EU companies, it covers only companies’ impacts on people and the environment, not how sustainability matters affect the companies themselves (sustainability-related risks and opportunities). The CSRD does not require non-EU groups to report on the latter.[2] Many of our largest holdings are non-EU groups likely to fall within the scope of ESRS-40a. A growing number of them report, or will soon report, on sustainability-related risks and opportunities under the standards issued by the International Sustainability Standards Board (ISSB), known as the ISSB Standards, either directly or through local standards based on them. We have long supported the ISSB Standards as the global baseline for sustainability reporting, given their focus on information that is material to investors.",
-    "latest": "Our CEO Nicolai Tangen interviews leaders of some of the largest companies in the world. You will get to know the companies, their leaders and our role as an owner. Letter to EFRAG, 30 October 2026. Norges Bank Investment Management (NBIM) is the investment management division of the Norwegian Central Bank (Norges Bank). We are responsible for investing the Norwegian Government Pension Fund Global. As of year-end 2025, we managed EUR 1.79 trillion in assets, invested in the shares of 7,201 companies across 67 countries. As a long-term, global investor, we believe our returns depend on sustainable development in economic, environmental and social terms. We appreciate the opportunity to respond to the consultation by the European Financial Reporting Advisory Group (EFRAG) on the ESRS-40a Exposure Draft. This response builds on our engagement throughout the simplification of the European Sustainability Reporting Standards (ESRS).[1] ESRS-40a will apply from financial year 2028 to non-EU groups with significant activity in the EU, setting out the sustainability information they must report under the Corporate Sustainability Reporting Directive (CSRD). Unlike the ESRS that apply to EU companies, it covers only companies’ impacts on people and the environment, not how sustainability matters affect the companies themselves (sustainability-related risks and opportunities). The CSRD does not require non-EU groups to report on the latter.[2] Many of our largest holdings are non-EU groups likely to fall within the scope of ESRS-40a. A growing number of them report, or will soon report, on sustainability-related risks and opportunities under the standards issued by the International Sustainability Standards Board (ISSB), known as the ISSB Standards, either directly or through local standards based on them. We have long supported the ISSB Standards as the global baseline for sustainability reporting, given their focus on information that is material to investors.",
+    "title": "EFRAG 关于非欧盟集团可持续发展报告标准的咨询",
+    "digest": "挪威银行投资管理公司（NBIM）就EFRAG关于非欧盟集团可持续发展报告标准的咨询提交信函，该回应延续其在欧洲可持续发展报告标准（ESRS）简化过程中的参与。信函提到，ESRS-40a将自2028财年起适用于在欧盟有重要活动的非欧盟集团，规定其须披露的可持续信息。NBIM截至2025年底管理1.79万亿欧元资产，投资于67个国家的7,201家公司。",
+    "latest": "挪威银行投资管理公司（NBIM）就EFRAG关于非欧盟集团可持续发展报告标准的咨询提交信函，该回应延续其在欧洲可持续发展报告标准（ESRS）简化过程中的参与。信函提到，ESRS-40a将自2028财年起适用于在欧盟有重要活动的非欧盟集团，规定其须披露的可持续信息。NBIM截至2025年底管理1.79万亿欧元资产，投资于67个国家的7,201家公司。",
     "memberIds": [
       "src-1r6gl12"
     ],
     "facts": [
       {
-        "title": "EFRAG consultation on sustaina",
+        "title": "EFRAG 关于非欧盟集团可持续发展报告标准的咨询",
         "subject": "",
         "action": "",
         "object": "",
@@ -59381,6 +59413,92 @@
     "signalCount": 0,
     "sourceNames": [
       "中央网信办政策与要闻"
+    ]
+  },
+  {
+    "id": "story-1b4qlvu",
+    "rootId": "src-1icyti9",
+    "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "digest": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "latest": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "memberIds": [
+      "src-1icyti9"
+    ],
+    "facts": [
+      {
+        "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家能源局新闻动态",
+        "materialId": "src-1icyti9",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "nea-news"
+    ],
+    "firstPublishedAt": "2026-11-06T00:00:00.000Z",
+    "latestPublishedAt": "2026-11-06T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1icyti9",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "国家能源局新闻动态"
+    ]
+  },
+  {
+    "id": "story-hcmc38",
+    "rootId": "src-19ht721",
+    "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "digest": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "latest": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "memberIds": [
+      "src-19ht721"
+    ],
+    "facts": [
+      {
+        "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家能源局新闻动态",
+        "materialId": "src-19ht721",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "nea-news"
+    ],
+    "firstPublishedAt": "2026-11-06T00:00:00.000Z",
+    "latestPublishedAt": "2026-11-06T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-19ht721",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "国家能源局新闻动态"
     ]
   },
   {
@@ -70521,15 +70639,15 @@
   {
     "id": "story-1goiwar",
     "rootId": "src-6fr10f",
-    "title": "Response to CSA Consultation Paper 51-406 Modernizing the Regulation of Public Companies",
-    "digest": "Our CEO Nicolai Tangen interviews leaders of some of the largest companies in the world. You will get to know the companies, their leaders and our role as an owner. Letter to the Canadian Securities Administrators, 13 November 2026. We refer to the Canadian Securities Administrators (CSA)’s consultation on modernizing the regulation of public companies. We appreciate the opportunity to contribute our perspective. Norges Bank Investment Management (NBIM) is the investment management division of the Norwegian Central Bank that manages the Norwegian Government Pension Fund Global. We work to safeguard and build financial wealth for future generations.",
-    "latest": "Our CEO Nicolai Tangen interviews leaders of some of the largest companies in the world. You will get to know the companies, their leaders and our role as an owner. Letter to the Canadian Securities Administrators, 13 November 2026. We refer to the Canadian Securities Administrators (CSA)’s consultation on modernizing the regulation of public companies. We appreciate the opportunity to contribute our perspective. Norges Bank Investment Management (NBIM) is the investment management division of the Norwegian Central Bank that manages the Norwegian Government Pension Fund Global. We work to safeguard and build financial wealth for future generations.",
+    "title": "对 CSA 咨询文件 51-406《上市公司监管现代化》的回应",
+    "digest": "挪威银行投资管理公司（NBIM）就加拿大证券管理者（CSA）关于上市公司监管现代化的咨询提交信函，建议发布与国际可持续发展准则理事会（ISSB）标准对齐的路线图，用于报告具有财务重要性的可持续相关信息。该信函日期为2026年11月13日，NBIM在信中说明其作为挪威政府全球养老基金管理机构的身份。",
+    "latest": "挪威银行投资管理公司（NBIM）就加拿大证券管理者（CSA）关于上市公司监管现代化的咨询提交信函，建议发布与国际可持续发展准则理事会（ISSB）标准对齐的路线图，用于报告具有财务重要性的可持续相关信息。该信函日期为2026年11月13日，NBIM在信中说明其作为挪威政府全球养老基金管理机构的身份。",
     "memberIds": [
       "src-6fr10f"
     ],
     "facts": [
       {
-        "title": "Response to CSA Consultation P",
+        "title": "对 CSA 咨询文件 51-406《上市公司监管现代化》的回",
         "subject": "",
         "action": "",
         "object": "",
@@ -74870,15 +74988,15 @@
   {
     "id": "story-y2fvq1",
     "rootId": "src-1qom3md",
-    "title": "Integrating Sustainability Risks into Risk Appetite Setting for Banks: CRO Brief",
-    "digest": "This brief supports Chief Risk Officers in deciding which sustainability risks belong within the bank’s existing risk appetite framework, how they will be governed, and which limits and management actions are required. The guidance is based on industry research and insights from EY Luxembourg and the UNEP FI Risk Centre research group on risk appetite setting for sustainability risks and reflects practices across banks at different maturity levels.",
-    "latest": "This brief supports Chief Risk Officers in deciding which sustainability risks belong within the bank’s existing risk appetite framework, how they will be governed, and which limits and management actions are required. The guidance is based on industry research and insights from EY Luxembourg and the UNEP FI Risk Centre research group on risk appetite setting for sustainability risks and reflects practices across banks at different maturity levels.",
+    "title": "将可持续发展风险纳入银行风险偏好设定：CRO 简报",
+    "digest": "本简报支持首席风险官决定哪些可持续发展风险应纳入银行现有的风险偏好框架、这些风险将如何被治理，以及需要哪些限额和管理措施。该指南基于行业研究以及安永卢森堡和联合国环境规划署金融倡议风险中心研究小组关于可持续发展风险偏好设定的见解，并反映了不同成熟度水平银行的实践。",
+    "latest": "本简报支持首席风险官决定哪些可持续发展风险应纳入银行现有的风险偏好框架、这些风险将如何被治理，以及需要哪些限额和管理措施。该指南基于行业研究以及安永卢森堡和联合国环境规划署金融倡议风险中心研究小组关于可持续发展风险偏好设定的见解，并反映了不同成熟度水平银行的实践。",
     "memberIds": [
       "src-1qom3md"
     ],
     "facts": [
       {
-        "title": "Integrating Sustainability Ris",
+        "title": "将可持续发展风险纳入银行风险偏好设定：CRO 简报",
         "subject": "",
         "action": "",
         "object": "",
@@ -83147,15 +83265,15 @@
   {
     "id": "story-17h79x3",
     "rootId": "src-hmki74",
-    "title": "COP31: NZAOA calls for three shifts to turn commitments into implementation",
-    "digest": "The Net-Zero Asset Owner Alliance (NZAOA) welcomes the draft cover decision published by the COP31 Presidency on 19 November.",
-    "latest": "The Net-Zero Asset Owner Alliance (NZAOA) welcomes the draft cover decision published by the COP31 Presidency on 19 November.",
+    "title": "COP31：NZAOA呼吁实现三大转变，将承诺转化为实施",
+    "digest": "净零资产所有者联盟（NZAOA）欢迎COP31主席国于11月19日发布的封面决定草案。",
+    "latest": "净零资产所有者联盟（NZAOA）欢迎COP31主席国于11月19日发布的封面决定草案。",
     "memberIds": [
       "src-hmki74"
     ],
     "facts": [
       {
-        "title": "COP31: NZAOA calls for three s",
+        "title": "COP31：NZAOA呼吁实现三大转变，将承诺转化为实施",
         "subject": "",
         "action": "",
         "object": "",
@@ -85547,9 +85665,10 @@
     "rootId": "src-7qu6m3",
     "title": "上海打开绿色金融新窗口 仓储企业先补碳数据课 - 经济观察网",
     "digest": "上海打开绿色金融新窗口 仓储企业先补碳数据课 经济观察网",
-    "latest": "上海打开绿色金融新窗口 仓储企业先补碳数据课 经济观察网",
+    "latest": "上海打开绿色金融新窗口 仓储企业先补碳数据课    经济观察网",
     "memberIds": [
-      "src-7qu6m3"
+      "src-7qu6m3",
+      "src-1qe3u9l"
     ],
     "facts": [
       {
@@ -85560,6 +85679,16 @@
         "occurredAt": null,
         "sourceAttribution": "金融监管总局通知公告",
         "materialId": "src-7qu6m3",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "上海打开绿色金融新窗口 仓储企业先补碳数据课 - 经济观察网",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "金融监管总局通知公告（Google News 检索）",
+        "materialId": "src-1qe3u9l",
         "extractionStatus": "unverified"
       }
     ],
@@ -85574,6 +85703,11 @@
         "memberId": "src-7qu6m3",
         "relation": "SAME_OCCURRENCE",
         "confidence": 1
+      },
+      {
+        "memberId": "src-1qe3u9l",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1.0000000000000002
       }
     ],
     "heat6hAgo": 0,
@@ -85582,7 +85716,7 @@
     "badges": [],
     "signalCount": 0,
     "sourceNames": [
-      "金融监管总局通知公告"
+      "金融监管总局通知公告（Google News 检索）"
     ]
   },
   {
@@ -88547,15 +88681,15 @@
   {
     "id": "story-b8rfbz",
     "rootId": "src-v9ncfg",
-    "title": "SEC Proposal to Rescind Rule 14a-8 and Amend Rule 14a-4",
-    "digest": "Our CEO Nicolai Tangen interviews leaders of some of the largest companies in the world. You will get to know the companies, their leaders and our role as an owner. Letter to the U.S. Securities and Exchange Commission, 20 November 2026. We refer to the Securities and Exchange Commission (SEC)’s request for comment on its proposal to rescind Rule 14a-8 and to amend Rule 14a-4(c) (Release No. 34-106383; File No. S7-2026-32). Norges Bank Investment Management (NBIM) is the investment management division of the Norwegian Central Bank that manages the Norwegian Government Pension Fund Global. We work to safeguard and build financial wealth for future generations.",
-    "latest": "Our CEO Nicolai Tangen interviews leaders of some of the largest companies in the world. You will get to know the companies, their leaders and our role as an owner. Letter to the U.S. Securities and Exchange Commission, 20 November 2026. We refer to the Securities and Exchange Commission (SEC)’s request for comment on its proposal to rescind Rule 14a-8 and to amend Rule 14a-4(c) (Release No. 34-106383; File No. S7-2026-32). Norges Bank Investment Management (NBIM) is the investment management division of the Norwegian Central Bank that manages the Norwegian Government Pension Fund Global. We work to safeguard and build financial wealth for future generations.",
+    "title": "NBIM反对撤销SEC股东提案规则14a-8",
+    "digest": "NBIM在11月20日致SEC的信函中反对撤销Rule 14a-8，该信函网页11月23日发布。机构认为统一的股东提案渠道有助于行使股东权利、维护市场信心和长期价值，担忧州与公司程序分化增加成本和不确定性，建议针对性修订而非整体撤销。该文为投资者咨询意见，不是SEC已作出的最终决定。",
+    "latest": "NBIM在11月20日致SEC的信函中反对撤销Rule 14a-8，该信函网页11月23日发布。机构认为统一的股东提案渠道有助于行使股东权利、维护市场信心和长期价值，担忧州与公司程序分化增加成本和不确定性，建议针对性修订而非整体撤销。该文为投资者咨询意见，不是SEC已作出的最终决定。",
     "memberIds": [
       "src-v9ncfg"
     ],
     "facts": [
       {
-        "title": "SEC Proposal to Rescind Rule 1",
+        "title": "NBIM反对撤销SEC股东提案规则14a-8",
         "subject": "",
         "action": "",
         "object": "",
@@ -88977,15 +89111,15 @@
   {
     "id": "story-ijxirm",
     "rootId": "src-124tby5",
-    "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
-    "digest": "NVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board. The Board of Directors voted unanimously to reinstate Mr. Huang following a series of discussions and meetings with Mr. Huang, after which the Board was satisfied with respect to Mr. Huang’s candor and ability to lead NVIDIA. In the process of reaching its decision, the Board received input from senior levels of the United States government, and based on that input, the Board is confident that Mr. Huang’s reinstatement poses no national security risk. “The Board believes Jensen is the right person to lead NVIDIA, and that his reinstatement is in the best interests of our stockholders, employees, partners and customers,” said Harvey C. Jones, Chair of the Board. “We have every confidence in Jensen and look forward to working with him as he resumes his leadership of the Company. We are grateful to Colette Kress for her outstanding service as interim CEO, in addition to her continuing responsibilities as NVIDIA’s Chief Financial Officer.” Harvey Jones will remain as Board chair. “I am honored to return to NVIDIA and lead one of the most consequential technology companies in the world at the beginning of a new industrial revolution,” said Jensen Huang. “I take this responsibility with the greatest humility and renewed commitment. I want to thank the NVIDIA Board for its confidence and deliberation through this process. I am especially grateful to Harvey Jones for his leadership as Chair, and to Colette Kress and our executive staff for leading NVIDIA during this period. I am also deeply thankful to our employees, shareholders, leaders across the industry and partners around the world for their extraordinary support. Above all, I am grateful for the love and support of my family. I can’t wait to get back to work.” As previously announced, in light of recent reporting that Mr. Huang has been the target of a foreign intelligence effort, the Board formed a committee comprised solely of independent directors to investigate, and the committee retained independent counsel to assist it in that investigation. The Board reiterated that the committee’s investigation will proceed to conclusion. Mr. Huang fully supports the investigation and is committed to cooperating with it. The Board also recently formed a National Security and Export Control Committee comprised solely of independent directors to oversee trade compliance and national security risks. The committee is engaging counsel with experience in national security matters, and such counsel will be retaining advisors with expertise in national security matters. NVIDIA is commencing a search to fill a new position, Chief Compliance Officer, to oversee compliance across NVIDIA and report to the Nominating and Corporate Governance Committee. NVIDIA will continue to cooperate with ongoing government investigations and inquiries.",
-    "latest": "NVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board. The Board of Directors voted unanimously to reinstate Mr. Huang following a series of discussions and meetings with Mr. Huang, after which the Board was satisfied with respect to Mr. Huang’s candor and ability to lead NVIDIA. In the process of reaching its decision, the Board received input from senior levels of the United States government, and based on that input, the Board is confident that Mr. Huang’s reinstatement poses no national security risk. “The Board believes Jensen is the right person to lead NVIDIA, and that his reinstatement is in the best interests of our stockholders, employees, partners and customers,” said Harvey C. Jones, Chair of the Board. “We have every confidence in Jensen and look forward to working with him as he resumes his leadership of the Company. We are grateful to Colette Kress for her outstanding service as interim CEO, in addition to her continuing responsibilities as NVIDIA’s Chief Financial Officer.” Harvey Jones will remain as Board chair. “I am honored to return to NVIDIA and lead one of the most consequential technology companies in the world at the beginning of a new industrial revolution,” said Jensen Huang. “I take this responsibility with the greatest humility and renewed commitment. I want to thank the NVIDIA Board for its confidence and deliberation through this process. I am especially grateful to Harvey Jones for his leadership as Chair, and to Colette Kress and our executive staff for leading NVIDIA during this period. I am also deeply thankful to our employees, shareholders, leaders across the industry and partners around the world for their extraordinary support. Above all, I am grateful for the love and support of my family. I can’t wait to get back to work.” As previously announced, in light of recent reporting that Mr. Huang has been the target of a foreign intelligence effort, the Board formed a committee comprised solely of independent directors to investigate, and the committee retained independent counsel to assist it in that investigation. The Board reiterated that the committee’s investigation will proceed to conclusion. Mr. Huang fully supports the investigation and is committed to cooperating with it. The Board also recently formed a National Security and Export Control Committee comprised solely of independent directors to oversee trade compliance and national security risks. The committee is engaging counsel with experience in national security matters, and such counsel will be retaining advisors with expertise in national security matters. NVIDIA is commencing a search to fill a new position, Chief Compliance Officer, to oversee compliance across NVIDIA and report to the Nominating and Corporate Governance Committee. NVIDIA will continue to cooperate with ongoing government investigations and inquiries.",
+    "title": "英伟达董事会恢复黄仁勋总裁、首席执行官及董事会成员职务",
+    "digest": "英伟达董事会11月23日宣布恢复黄仁勋总裁、首席执行官及董事职务。董事会称已听取美国政府高层意见，并表示独立董事调查将继续；公司另设国家安全与出口管制委员会，启动首席合规官招聘。公告记录董事会决定及自身声明，未公布调查结论。",
+    "latest": "英伟达董事会11月23日宣布恢复黄仁勋总裁、首席执行官及董事职务。董事会称已听取美国政府高层意见，并表示独立董事调查将继续；公司另设国家安全与出口管制委员会，启动首席合规官招聘。公告记录董事会决定及自身声明，未公布调查结论。",
     "memberIds": [
       "src-124tby5"
     ],
     "facts": [
       {
-        "title": "NVIDIA Board Reinstates Jensen",
+        "title": "英伟达董事会恢复黄仁勋总裁、首席执行官及董事会成员职务",
         "subject": "",
         "action": "",
         "object": "",
@@ -90967,15 +91101,15 @@
   {
     "id": "story-hqqykr",
     "rootId": "src-69anuy",
-    "title": "Heightened Human Rights Diligence for Banks in Conflict Affected Areas",
-    "digest": "This guidance offers commercial banks practical support on how to implement heightened Human Rights Due Diligence (hHRDD) in corporate banking, particularly in corporate lending and project finance, focusing on the importance of strengthening systemic mechanisms to prevent financial flows from contributing to conflict.",
-    "latest": "This guidance offers commercial banks practical support on how to implement heightened Human Rights Due Diligence (hHRDD) in corporate banking, particularly in corporate lending and project finance, focusing on the importance of strengthening systemic mechanisms to prevent financial flows from contributing to conflict.",
+    "title": "银行在受冲突影响地区加强人权尽职调查",
+    "digest": "本指南为商业银行提供实务支持，说明如何在公司银行业务中实施强化的人权尽职调查（hHRDD），尤其是在公司贷款和项目融资方面，重点关注加强系统性机制以防止资金流动助长冲突的重要性。",
+    "latest": "本指南为商业银行提供实务支持，说明如何在公司银行业务中实施强化的人权尽职调查（hHRDD），尤其是在公司贷款和项目融资方面，重点关注加强系统性机制以防止资金流动助长冲突的重要性。",
     "memberIds": [
       "src-69anuy"
     ],
     "facts": [
       {
-        "title": "Heightened Human Rights Dilige",
+        "title": "银行在受冲突影响地区加强人权尽职调查",
         "subject": "",
         "action": "",
         "object": "",
@@ -92475,15 +92609,15 @@
   {
     "id": "story-1wjk7cr",
     "rootId": "src-1env7ew",
-    "title": "Transformational Finance for Climate: From theory of change to implementation – COP31 working paper",
-    "digest": "This working paper from the Transformational Finance for Climate Group provides a framework for countries to tailor to their national contexts to achieve “transformational finance”.",
-    "latest": "This working paper from the Transformational Finance for Climate Group provides a framework for countries to tailor to their national contexts to achieve “transformational finance”.",
+    "title": "气候转型融资：从变革理论到实施——COP31工作文件",
+    "digest": "这份来自气候转型融资小组的工作文件提供了一个框架，供各国根据本国国情加以调整，以实现“转型融资”。",
+    "latest": "这份来自气候转型融资小组的工作文件提供了一个框架，供各国根据本国国情加以调整，以实现“转型融资”。",
     "memberIds": [
       "src-1env7ew"
     ],
     "facts": [
       {
-        "title": "Transformational Finance for C",
+        "title": "气候转型融资：从变革理论到实施——COP31工作文件",
         "subject": "",
         "action": "",
         "object": "",
@@ -92518,15 +92652,15 @@
   {
     "id": "story-gglniw",
     "rootId": "src-11ddjtu",
-    "title": "Transformational Finance for Climate: From theory of change to implementation",
-    "digest": "The Transformational Finance for Climate Group has launched its new COP31 working paper as a consultation document, bringing together governments and public and private financial institutions to explore how climate finance can better support country-led pathways, address systemic barriers and unlock investment at scale.",
-    "latest": "The Transformational Finance for Climate Group has launched its new COP31 working paper as a consultation document, bringing together governments and public and private financial institutions to explore how climate finance can better support country-led pathways, address systemic barriers and unlock investment at scale.",
+    "title": "气候转型融资：从变革理论到实施",
+    "digest": "气候转型融资小组发布了其新的COP31工作文件作为磋商文件，汇集各国政府以及公共和私人金融机构，探讨气候融资如何更好地支持国家主导的路径、解决系统性障碍并大规模释放投资。",
+    "latest": "气候转型融资小组发布了其新的COP31工作文件作为磋商文件，汇集各国政府以及公共和私人金融机构，探讨气候融资如何更好地支持国家主导的路径、解决系统性障碍并大规模释放投资。",
     "memberIds": [
       "src-11ddjtu"
     ],
     "facts": [
       {
-        "title": "Transformational Finance for C",
+        "title": "气候转型融资：从变革理论到实施",
         "subject": "",
         "action": "",
         "object": "",
@@ -94147,8 +94281,8 @@
     "id": "story-140jitc",
     "rootId": "src-immyw1",
     "title": "银行间市场首批气温指数互换试点交易成功落地",
-    "digest": "近日，浦发银行、兴业银行、国泰海通证券、中金公司、东方证券和银河证券通过交易中心本币交易系统顺利完成首批挂钩长三角气温指数的互换试点交易。此次天气衍生品试点交易的落地，丰富了金融机构气候风险管理工具体系，为我国气候投融资市场高质量发展注入了全新动能。 近年来，全球气候变化加剧，对我国众多产业的生产经营稳定性带来现实挑战。气温指数互换作为重要的天气衍生工具，能够帮助气候敏感企业对冲气温波动带来的经营损益，稳定经营预期；为金融机构提供标准化气候风险对冲渠道，实现气候风险市场化定价，提升服务实体经济气候风险管理效能；同时填补银行间市场天气衍生品实践空白，健全气候风险市场化管理体系，助力实体经济提升气候适应能力。 下一步，交易中心将继续在中国人民银行领导下，携手上海市气象局，立足实体经济气候风险管理需求，持续完善天气衍生品产品体系，拓展覆盖区域范围与行业应用场景，推动扩大市场参与者队伍，促进金融与气象深度融合、协调发展，为做好金融“五篇大文章”与加快建设气候适应型社会提供有力金融支撑。",
-    "latest": "近日，浦发银行、兴业银行、国泰海通证券、中金公司、东方证券和银河证券通过交易中心本币交易系统顺利完成首批挂钩长三角气温指数的互换试点交易。此次天气衍生品试点交易的落地，丰富了金融机构气候风险管理工具体系，为我国气候投融资市场高质量发展注入了全新动能。 近年来，全球气候变化加剧，对我国众多产业的生产经营稳定性带来现实挑战。气温指数互换作为重要的天气衍生工具，能够帮助气候敏感企业对冲气温波动带来的经营损益，稳定经营预期；为金融机构提供标准化气候风险对冲渠道，实现气候风险市场化定价，提升服务实体经济气候风险管理效能；同时填补银行间市场天气衍生品实践空白，健全气候风险市场化管理体系，助力实体经济提升气候适应能力。 下一步，交易中心将继续在中国人民银行领导下，携手上海市气象局，立足实体经济气候风险管理需求，持续完善天气衍生品产品体系，拓展覆盖区域范围与行业应用场景，推动扩大市场参与者队伍，促进金融与气象深度融合、协调发展，为做好金融“五篇大文章”与加快建设气候适应型社会提供有力金融支撑。",
+    "digest": "浦发银行、兴业银行、国泰海通证券、中金公司、东方证券和银河证券通过交易中心本币交易系统完成首批挂钩长三角气温指数的互换试点交易。气温指数互换可帮助气候敏感企业对冲气温波动带来的经营损益，并为金融机构提供标准化气候风险对冲渠道。交易中心表示，下一步将在中国人民银行领导下携手上海市气象局，完善天气衍生品产品体系，拓展覆盖区域与行业应用场景，并扩大市场参与者队伍。",
+    "latest": "浦发银行、兴业银行、国泰海通证券、中金公司、东方证券和银河证券通过交易中心本币交易系统完成首批挂钩长三角气温指数的互换试点交易。气温指数互换可帮助气候敏感企业对冲气温波动带来的经营损益，并为金融机构提供标准化气候风险对冲渠道。交易中心表示，下一步将在中国人民银行领导下携手上海市气象局，完善天气衍生品产品体系，拓展覆盖区域与行业应用场景，并扩大市场参与者队伍。",
     "memberIds": [
       "src-immyw1"
     ],
@@ -94533,15 +94667,15 @@
   {
     "id": "story-126kjaf",
     "rootId": "src-18u5am1",
-    "title": "EU auditors call for stronger spending controls and transparency on NextGenerationEU green bonds",
-    "digest": "Audit finds reported green expenditure exceeded actual green spending by around 10% in examined projects IN BRIEFKEY TAKEAWAYSFAQs The European Court of Auditors has identified weaknesses in the controls governing expenditure financed through NextGenerationEU green bonds, of which €78.5 billion … Read the full press release →",
-    "latest": "Audit finds reported green expenditure exceeded actual green spending by around 10% in examined projects IN BRIEFKEY TAKEAWAYSFAQs The European Court of Auditors has identified weaknesses in the controls governing expenditure financed through NextGenerationEU green bonds, of which €78.5 billion … Read the full press release →",
+    "title": "欧盟审计机构呼吁加强对“下一代欧盟”绿色债券的支出控制和透明度",
+    "digest": "欧洲审计院11月25日发布的报告指出，欧盟委员会截至2025年底已发行785亿欧元“下一代欧盟”绿色债券，但成员国报告的绿色支出未在欧盟层面得到系统核验。在所审查项目中，报告的绿色支出比实际绿色支出高出约10%，部分支出无法追溯且包含非绿色投资。审计机构建议扩大报告支出与债券发行之间的缓冲额度，并更全面披露绿色债券发行的成本与收益；报告还指出该框架未要求完全符合欧盟分类法。",
+    "latest": "欧洲审计院11月25日发布的报告指出，欧盟委员会截至2025年底已发行785亿欧元“下一代欧盟”绿色债券，但成员国报告的绿色支出未在欧盟层面得到系统核验。在所审查项目中，报告的绿色支出比实际绿色支出高出约10%，部分支出无法追溯且包含非绿色投资。审计机构建议扩大报告支出与债券发行之间的缓冲额度，并更全面披露绿色债券发行的成本与收益；报告还指出该框架未要求完全符合欧盟分类法。",
     "memberIds": [
       "src-18u5am1"
     ],
     "facts": [
       {
-        "title": "EU auditors call for stronger ",
+        "title": "欧盟审计机构呼吁加强对“下一代欧盟”绿色债券的支出控制和透明",
         "subject": "",
         "action": "",
         "object": "",
@@ -94619,15 +94753,15 @@
   {
     "id": "story-1g934qb",
     "rootId": "src-mjhkh",
-    "title": "Integrating Sustainability Risks into Risk Appetite Setting for Banks",
-    "digest": "Sustainability risks are environmental and social conditions or events that can result in significant adverse impacts on financial institutions and their counterparties. A bank’s sustainability risk appetite defines the level and types of sustainability-related risks that the organization is willing to accept in pursuit of its strategy and business objectives.",
-    "latest": "Sustainability risks are environmental and social conditions or events that can result in significant adverse impacts on financial institutions and their counterparties. A bank’s sustainability risk appetite defines the level and types of sustainability-related risks that the organization is willing to accept in pursuit of its strategy and business objectives.",
+    "title": "将可持续性风险纳入银行风险偏好设定",
+    "digest": "可持续性风险是指可能对金融机构及其交易对手造成重大不利影响的环境和社会状况或事件。银行的可持线性风险偏好定义了该机构在追求其战略和业务目标时愿意接受的可持续性相关风险的水平与类型。",
+    "latest": "可持续性风险是指可能对金融机构及其交易对手造成重大不利影响的环境和社会状况或事件。银行的可持线性风险偏好定义了该机构在追求其战略和业务目标时愿意接受的可持续性相关风险的水平与类型。",
     "memberIds": [
       "src-mjhkh"
     ],
     "facts": [
       {
-        "title": "Integrating Sustainability Ris",
+        "title": "将可持续性风险纳入银行风险偏好设定",
         "subject": "",
         "action": "",
         "object": "",
@@ -94662,15 +94796,15 @@
   {
     "id": "story-17ozylq",
     "rootId": "src-1ubhqqd",
-    "title": "NZAOA opens new ‘observer’ pathway for asset owners; retains 1.5°C pledge",
-    "digest": "NZAOA’s updated Commitment Statement reaffirms signatories' support for the Paris Agreement goals and their contribution to global net-zero emissions by 2050, in line with the 1.5°C by 2100 objective.",
-    "latest": "NZAOA’s updated Commitment Statement reaffirms signatories' support for the Paris Agreement goals and their contribution to global net-zero emissions by 2050, in line with the 1.5°C by 2100 objective.",
+    "title": "净零资产所有者联盟（NZAOA）为资产所有者开辟新的“观察员”路径；保留1.5°C承诺",
+    "digest": "净零资产所有者联盟经成员投票批准改革，重申2050年全球净零和2100年1.5℃目标；新增观察员路径，给予最多三年成为正式签署方的准备期。签署方目标和进展可由联盟或符合相同最低要求、深度与质量标准的独立第三方复核。联盟强调支持实体经济减排，而非仅调整投资组合。",
+    "latest": "净零资产所有者联盟经成员投票批准改革，重申2050年全球净零和2100年1.5℃目标；新增观察员路径，给予最多三年成为正式签署方的准备期。签署方目标和进展可由联盟或符合相同最低要求、深度与质量标准的独立第三方复核。联盟强调支持实体经济减排，而非仅调整投资组合。",
     "memberIds": [
       "src-1ubhqqd"
     ],
     "facts": [
       {
-        "title": "NZAOA opens new ‘observer’ pat",
+        "title": "净零资产所有者联盟（NZAOA）为资产所有者开辟新的“观察员",
         "subject": "",
         "action": "",
         "object": "",
@@ -94748,15 +94882,15 @@
   {
     "id": "story-1qwzbel",
     "rootId": "src-kr0s9w",
-    "title": "Beyond Antalya: Sustaining momentum for climate action and finance",
-    "digest": "Debrief from COP31: from transformational finance and transition planning to adaptation and resilience, discover how UNEP FI is working with governments and financial institutions through the UNFCCC and Paris Agreement processes.",
-    "latest": "Debrief from COP31: from transformational finance and transition planning to adaptation and resilience, discover how UNEP FI is working with governments and financial institutions through the UNFCCC and Paris Agreement processes.",
+    "title": "超越安塔利亚：保持气候行动与融资的势头",
+    "digest": "COP31回顾：从转型融资与转型规划到适应与韧性，了解联合国环境规划署金融倡议（UNEP FI）如何通过《联合国气候变化框架公约》（UNFCCC）和《巴黎协定》进程与各国政府及金融机构合作。",
+    "latest": "COP31回顾：从转型融资与转型规划到适应与韧性，了解联合国环境规划署金融倡议（UNEP FI）如何通过《联合国气候变化框架公约》（UNFCCC）和《巴黎协定》进程与各国政府及金融机构合作。",
     "memberIds": [
       "src-kr0s9w"
     ],
     "facts": [
       {
-        "title": "Beyond Antalya: Sustaining mom",
+        "title": "超越安塔利亚：保持气候行动与融资的势头",
         "subject": "",
         "action": "",
         "object": "",
@@ -96000,15 +96134,15 @@
   {
     "id": "story-x0ch5z",
     "rootId": "src-6vhl8x",
-    "title": "李强主持召开国务院常务会议 听取推动高质量发展综合督查情况汇报 研究持续深化资本市场投融资综合改革工作 听取国家标准体系建设情况汇报 审议通过《生产安全事故隐患排查治理条例（草案）》",
-    "digest": "新华社北京11月27日电 国务院总理李强11月27日主持召开国务院常务会议，听取推动高质量发展综合督查情况汇报，研究持续深化资本市场投融资综合改革工作，听取国家标准体系建设情况汇报，审议通过《生产安全事故隐患排查治理条例（草案）》。 会议指出，要深入抓好督查发现问题整改，举一反三、以点带面推进问题解决，推动全年各项目标任务高质量完成。要积极吸纳各地提出的意见建议，在研究明年工作思路时统筹予以考虑，切实改进相关工作。要以督查整改为契机，抓好长效机制建设，调整完善不适应高质量发展要求的政策举措，优化实施方式，健全激励约束机制，打好政策组合拳。 会议指出，资本市场事关经济发展大局。要坚持目标导向、问题导向，坚持逆周期调节和改革攻坚两手抓，持续完善资本市场稳市机制，实施好存量政策，谋划出台增量政策，促进资本市场平稳健康发展。要推动上市公司加大分红回购力度，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。完善保险、企业年金、社保基金等中长期资金入市支持引导政策，不断壮大中长期投资力量。加强输入性风险防范应对。要通过深化改革增强资本市场高质量发展的内生动力，加快发展多层次资本市场。要依法强化资本市场全链条监管，坚决查处财务造假、违规减持等行为，有效保护投资者合法权益。",
-    "latest": "新华社北京11月27日电 国务院总理李强11月27日主持召开国务院常务会议，听取推动高质量发展综合督查情况汇报，研究持续深化资本市场投融资综合改革工作，听取国家标准体系建设情况汇报，审议通过《生产安全事故隐患排查治理条例（草案）》。 会议指出，要深入抓好督查发现问题整改，举一反三、以点带面推进问题解决，推动全年各项目标任务高质量完成。要积极吸纳各地提出的意见建议，在研究明年工作思路时统筹予以考虑，切实改进相关工作。要以督查整改为契机，抓好长效机制建设，调整完善不适应高质量发展要求的政策举措，优化实施方式，健全激励约束机制，打好政策组合拳。 会议指出，资本市场事关经济发展大局。要坚持目标导向、问题导向，坚持逆周期调节和改革攻坚两手抓，持续完善资本市场稳市机制，实施好存量政策，谋划出台增量政策，促进资本市场平稳健康发展。要推动上市公司加大分红回购力度，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障。完善保险、企业年金、社保基金等中长期资金入市支持引导政策，不断壮大中长期投资力量。加强输入性风险防范应对。要通过深化改革增强资本市场高质量发展的内生动力，加快发展多层次资本市场。要依法强化资本市场全链条监管，坚决查处财务造假、违规减持等行为，有效保护投资者合法权益。",
+    "title": "国务院常务会议审议通过生产安全事故隐患排查治理条例草案",
+    "digest": "国务院常务会议11月27日审议通过《生产安全事故隐患排查治理条例（草案）》，提出重点行业隐患整改销号闭环、重大事故隐患判定标准及部门监督管理等要求，强调压实各方面责任。会议同时提出依法查处财务造假、违规减持，保护投资者合法权益。本次为草案审议进展，不是条例正式公布施行。",
+    "latest": "国务院常务会议11月27日审议通过《生产安全事故隐患排查治理条例（草案）》，提出重点行业隐患整改销号闭环、重大事故隐患判定标准及部门监督管理等要求，强调压实各方面责任。会议同时提出依法查处财务造假、违规减持，保护投资者合法权益。本次为草案审议进展，不是条例正式公布施行。",
     "memberIds": [
       "src-6vhl8x"
     ],
     "facts": [
       {
-        "title": "李强主持召开国务院常务会议 听取推动高质量发展综合督查情况汇",
+        "title": "国务院常务会议审议通过生产安全事故隐患排查治理条例草案",
         "subject": "",
         "action": "",
         "object": "",
@@ -96038,6 +96172,92 @@
     "signalCount": 0,
     "sourceNames": [
       "通信管理局转载新华社（生产安全与治理限定）"
+    ]
+  },
+  {
+    "id": "story-5ih0c7",
+    "rootId": "src-11dmcvh",
+    "title": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
+    "digest": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
+    "latest": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
+    "memberIds": [
+      "src-11dmcvh"
+    ],
+    "facts": [
+      {
+        "title": "December 2026 International Ac",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "IFRS / ISSB 新闻",
+        "materialId": "src-11dmcvh",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ifrs-issb"
+    ],
+    "firstPublishedAt": "2026-11-27T00:00:00.000Z",
+    "latestPublishedAt": "2026-11-27T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-11dmcvh",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "IFRS / ISSB 新闻"
+    ]
+  },
+  {
+    "id": "story-upu17r",
+    "rootId": "src-jatb3",
+    "title": "李强主持召开国务院常务会议 听取推动高质量发展综合督查情况汇报 研究持续深化资本市场投融资综合改革工作 听取国家标准体系建设情况汇报 审议通过《生产安全事故隐患排查治理条例（草案）》",
+    "digest": "李强主持召开国务院常务会议 听取推动高质量发展综合督查情况汇报 研究持续深化资本市场投融资综合改革工作 听取国家标准体系建设情况汇报 审议通过《生产安全事故隐患排查治理条例（草案）》",
+    "latest": "李强主持召开国务院常务会议 听取推动高质量发展综合督查情况汇报 研究持续深化资本市场投融资综合改革工作 听取国家标准体系建设情况汇报 审议通过《生产安全事故隐患排查治理条例（草案）》",
+    "memberIds": [
+      "src-jatb3"
+    ],
+    "facts": [
+      {
+        "title": "李强主持召开国务院常务会议 听取推动高质量发展综合督查情况汇",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "上海市发展和改革委员会",
+        "materialId": "src-jatb3",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "shanghai-fgw"
+    ],
+    "firstPublishedAt": "2026-11-27T00:00:00.000Z",
+    "latestPublishedAt": "2026-11-27T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-jatb3",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "上海市发展和改革委员会"
     ]
   },
   {
