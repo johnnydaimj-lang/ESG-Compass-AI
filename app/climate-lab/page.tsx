@@ -26,7 +26,7 @@ export default function ClimateLabPage() {
       <section>
         <div className="text-[10px] font-semibold uppercase tracking-[0.14em] text-brand-deep">ESG Compass Labs · 产品实验</div>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight text-ink">气候风险实验室</h1>
-        <p className="mt-3 max-w-2xl text-[14px] leading-relaxed text-ink-soft">从一个虚拟项目出发，检查气候与转型情景如何通过可解释参数影响经营活动、现金流、资产价值和会计判断。</p>
+        <p className="mt-3 max-w-2xl text-[14px] leading-relaxed text-ink-soft">以企业的地点、业务与经营依赖为起点，探索不同情景下的风险、可能影响与应对，并整理报告准备底稿。</p>
       </section>
 
       <ClimateRiskLab cases={CLIMATE_RISK_CASES} />

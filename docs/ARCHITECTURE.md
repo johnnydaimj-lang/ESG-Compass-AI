@@ -364,3 +364,6 @@ SourceConfig.articleBodySelector与RSS.followArticleMetadata显式启用正文�
 
 ### 2026-11-30：文章日期归属
 collect.ts的boundDate仅在容器内唯一匹配文章URL时读日期；通用回退最多查四层单文父容器，遇多文停止。显式item选择器同样防宽容器污染。enrichArticleMetadata以最终刊发时间同步RawMaterial.id/content.id，防列表时间变化漂移。evidence:article-dates输出带快照hash的离线候选，无发布写入，不把URL相同或多日期判为新阶段。旧ID迁移需另行证据与引用兼容，详见ARTICLE_DATE_INTEGRITY_PLAN.md。
+
+### 2026-11-30：本地定性底稿契约
+lib/climate-workpaper.ts提供schemaVersion1/templateVersion qualitative-1的确定性生成及Markdown/CSV/JSON序列化；固定draft_unreviewed/qualitative_only，企业文本归属user_supplied_unverified，行关联企业证据ID和scenario-1原文来源。未知为待补充，无量化输入接口。ClimateWorkpaper内存维护三步状态、起始情景快照及企业输入；外部情景/风险/坐标变化不静默重绑，需显式采用。无企业写API、日志或持久化，离开触发浏览器未保存提示。下载CSV防公式前缀与引号注入；页面按文本呈现输入。结构化证据核验、对照情景和正式复核版本后续另做，CLIMADA仍独立离线。

@@ -6,6 +6,7 @@ import { SCENARIO_CATALOG, calculateCarbon, calculateOperations, type ScenarioFa
 import { formatClimateCaseDate, sortClimateRiskCases, type ClimateCaseRisk, type ClimateCaseSort, type ClimateRiskCase } from "@/lib/climate-risk-cases";
 import CompanyLearning from "@/components/CompanyLearning";
 import ClimateHeatPanel from "@/components/ClimateHeatPanel";
+import ClimateWorkpaper from "@/components/ClimateWorkpaper";
 
 const RISKS: Record<ClimateCaseRisk, { label: string; conditions: string; chain: string[]; accounting: string }> = {
   storm: { label: "风暴与强风", conditions: "按风速、阵风、重现期及建筑抗风能力分析。伴生洪水另行标注；龙卷风不能归作降雨或海平面上升。", chain: ["风暴与强风", "厂房、电网与交通暴露", "停运、修复与供应中断", "费用、资本开支与现金流"], accounting: "修复、资本化、保险补偿及潜在责任分别按事实判断，不能将全部恢复支出视为当期损失。" },
@@ -60,7 +61,7 @@ export default function ClimateRiskLab({ cases = [] }: { cases?: ClimateRiskCase
     <header className="border-b border-line p-5 sm:p-6">
       <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-deep"><FlaskConical size={15} />条件压力测试 · 研究原型</span>
       <h2 id="climate-lab-title" className="mt-2 text-xl font-semibold text-ink sm:text-2xl">气候风险如何进入财务报表？</h2>
-      <p className="mt-2 text-sm leading-relaxed text-ink-soft">选一个情景，检查项目的经营条件，再沿着影响链理解财务后果。</p>
+      <p className="mt-2 text-sm leading-relaxed text-ink-soft">选择情景，识别企业的经营依赖与风险，评估可能影响和应对，再整理为可复核的报告底稿。</p>
       <div className="mt-5 grid gap-4 sm:grid-cols-3">
         <fieldset><legend className="mb-1 text-xs text-ink-faint">1 · 选择情景体系</legend><div className="flex gap-1 rounded-md bg-paper p-1">
           {(Object.keys(SCENARIO_CATALOG) as ScenarioFamily[]).map((key) => <button key={key} type="button" aria-pressed={family === key} onClick={() => changeFamily(key)} className={`flex-1 rounded px-3 py-2 text-xs font-semibold focus-visible:outline-2 focus-visible:outline-brand ${family === key ? "bg-brand text-surface" : "text-ink-soft hover:bg-brand-soft"}`}>{SCENARIO_CATALOG[key].name}</button>)}
@@ -141,6 +142,7 @@ export default function ClimateRiskLab({ cases = [] }: { cases?: ClimateRiskCase
       </aside>
     </div>
 
+    <ClimateWorkpaper context={{ family, scenarioId: scenario.id, horizon, risk: risk.label, latitude: project.latitude, longitude: project.longitude }} />
     <section className="border-t border-line p-5 sm:p-6" aria-labelledby="case-title">
       <div className="flex flex-wrap items-end justify-between gap-3"><div><h3 id="case-title" className="text-sm font-semibold text-ink">近五年企业影响与应对</h3><p className="mt-1 text-xs text-ink-faint">按事件日期滚动筛选 · 企业披露不等同于气候归因 · 当前为原文核对样本</p></div>
         <div className="flex flex-wrap gap-2"><label className="text-xs text-ink-soft">范围<select aria-label="案例范围" value={caseScope} onChange={(event) => { setCaseScope(event.target.value); setCaseLimit(6); }} className={inputClass}><option value="all">全部风险</option><option value="related">当前风险：{risk.label}</option></select></label><label className="text-xs text-ink-soft">类型<select aria-label="案例类型" value={kind} onChange={(event) => { setKind(event.target.value); setCaseLimit(6); }} className={inputClass}><option value="all">全部</option><option value="impact">风险影响</option><option value="adaptation">适应与恢复</option><option value="opportunity">商业机遇</option></select></label>
