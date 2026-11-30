@@ -361,3 +361,6 @@ company-evidence.ts解析data/research/company-event-evidence.json，显式conte
 
 ### 2026-11-29：限定源补采及可回放上下文
 SourceConfig.articleBodySelector与RSS.followArticleMetadata显式启用正文补读；保留RSS原标题和明确日期，正文失败不回退伪成功。原文body用于本轮评分，快照content.body保留最多280字符原文主题上下文用于范围回放，非全文存档/官方身份凭证。摘要最多700字符；PubDate忽略大小写，无时区时间只归一化日历日。网页keywords在条数预算前筛选，RSS显式limit限制最多50。SourceScope补充具体治理、净零、天气工具词，仍需允许域名+ESG主题+实质依据；conference-policy保留安全立法实质行为。局部source-ids仅评分本批来源，翻译/摘要修复共用item-scope精确限制IDs，默认为原流程。上游审计分发通道仅产sourceRefs候选。验证与独立专业审查不混用，详见WEEKLY_REFERENCE_COVERAGE_AUDIT.md。
+
+### 2026-11-30：文章日期归属
+collect.ts的boundDate仅在容器内唯一匹配文章URL时读日期；通用回退最多查四层单文父容器，遇多文停止。显式item选择器同样防宽容器污染。enrichArticleMetadata以最终刊发时间同步RawMaterial.id/content.id，防列表时间变化漂移。evidence:article-dates输出带快照hash的离线候选，无发布写入，不把URL相同或多日期判为新阶段。旧ID迁移需另行证据与引用兼容，详见ARTICLE_DATE_INTEGRITY_PLAN.md。

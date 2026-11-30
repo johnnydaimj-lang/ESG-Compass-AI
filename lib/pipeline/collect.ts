@@ -300,6 +300,21 @@ export function extractWebpageMaterials(html: string, source: SourceConfig, allo
   const selectors = source.selectors;
   const candidates: Array<{ title: string; href: string; date: string | null; summary: string }> = [];
 
+  function linksIn(row: ReturnType<typeof $>): Set<string> {
+    return new Set(row.find("a[href]").addBack("a[href]").map((_, link) =>
+      resolveUrl($(link).attr("href") || "", source.url)).get()
+      .filter((url) => /^https?:/.test(url) && matchesSourceUrl(source, url)));
+  }
+
+  function boundDate(row: ReturnType<typeof $>, article: string): string | null {
+    const links = linksIn(row);
+    if (links.size !== 1 || !links.has(article)) return null;
+    const explicit = row.find("time,[datetime],.date,.time").first();
+    const context = row.clone();
+    context.find("a").remove();
+    return extractDate(`${explicit.attr("datetime") || ""} ${explicit.text()}`) || extractDate(context.text());
+  }
+
   if (selectors?.item) {
     $(selectors.item).each((_, node) => {
       const $node = $(node);
@@ -311,9 +326,10 @@ export function extractWebpageMaterials(html: string, source: SourceConfig, allo
       const href = $link.attr("href") || $title.attr("href") || "";
       const absolute = resolveUrl(href, source.url);
       if (!absolute.startsWith("http") || !matchesSourceUrl(source, absolute) || isExcludedArticleUrl(absolute, title)) return;
-      const date = extractDate(`${$date.attr("datetime") || ""} ${$date.text()}`)
-        || extractDate($node.text())
-        || extractDateFromUrl(absolute);
+      const ownLinks = linksIn($node);
+      const date = (ownLinks.size === 1 && ownLinks.has(absolute)
+        ? extractDate(`${$date.attr("datetime") || ""} ${$date.text()}`) || boundDate($node, absolute)
+        : null) || extractDateFromUrl(absolute);
       const summary = compactText($summary.text());
       if (title) candidates.push({ title: cleanListingTitle(title, date), href: absolute, date, summary });
     });
@@ -335,8 +351,13 @@ export function extractWebpageMaterials(html: string, source: SourceConfig, allo
       } catch {
         return;
       }
-      const contextText = `${$a.parent().text()} ${$a.parent().parent().text()}`;
-      const date = extractDate(contextText) || extractDateFromUrl(absolute);
+      let date: string | null = null;
+      let row = $a.parent();
+      for (let depth = 0; !date && row.length && depth < 4; depth += 1, row = row.parent()) {
+        if (linksIn(row).size > 1) break;
+        date = boundDate(row, absolute);
+      }
+      date ||= extractDateFromUrl(absolute);
       if (isExcludedArticleUrl(absolute, title)) return;
       candidates.push({ title: cleanListingTitle(title, date), href: absolute, date, summary: "" });
     });
@@ -520,11 +541,13 @@ async function enrichArticleMetadata(items: RawMaterial[], source: SourceConfig,
       if (!metadata.publishedAt && datedFeed && isPlausiblePublishedDate(item.publishedAt)) metadata.publishedAt = item.publishedAt;
       if (!metadata.publishedAt || !isPlausiblePublishedDate(metadata.publishedAt)) continue;
       item.publishedAt = metadata.publishedAt;
+      item.id = `src-${stableHash(`${source.id}:${item.articleUrl || item.title}:${item.publishedAt}`)}`;
       item.title = datedFeed ? item.title : metadata.title || item.title;
       item.summary = firstParagraph(metadata.summary || item.summary || item.title, 700);
       if (body) item.body = body;
       item.content = {
         ...item.content,
+        id: item.id,
         ...(body ? { body: sourceScopeExcerpt(body) } : {}),
         title: item.title,
         summary: item.summary,

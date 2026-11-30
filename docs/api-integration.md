@@ -171,3 +171,5 @@ ContentItem.pipeline 新增可选 scoreStatus: scored | unavailable。unavailabl
 2026-11-29：新增内部企业证据侧表和evidence:company-check命令，无公开API变更。材料hash覆盖ID、原始/中文标题摘要正文、链接及发布日期；核对方法明确为assistant_source_check，非专业gold。正文变化或证据失效需要重新核对，不允许只刷新哈希。未增信源、启用主题任务或改评分。
 
 2026-11-29覆盖补源：新增6个已验证限定通道，ECA官方滚动入口保持disabled；用户本轮明确授权补源。RSS可显式followArticleMetadata/articleBodySelector，保留feed日期及原标题；政府PubDate兼容。backfill:zh与fix:summaries支持--ids=id,id（空、重复、未知ID拒绝），trace:upstream增加EuropaWire审计稿来源。partial pipeline不重评其他来源待评项；公开API契约未变，30/>75/45规则未变。核验矩阵存data/research/weekly-reference-coverage-2026-11-29.json。
+
+2026-11-30：网页日期仅从单文容器/日期URL/原文元数据取得，未知不借相邻稿日期。补读后ID依最终日期稳定生成，历史ID不批量改写。新增evidence:article-dates离线核验命令，无公开API字段变更、不自动修正日期；迁移与口径见ARTICLE_DATE_INTEGRITY_PLAN.md。
