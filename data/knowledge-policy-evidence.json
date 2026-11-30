@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "scope": "首批议题参考快照；不代表全球完整法律覆盖，不写入新闻发布快照。核对方法为助手阅读官方来源，不是独立法律鉴证。",
+  "policies": [
+    {
+      "id": "sg-climate-reporting-timeline", "zoneId": "esg-disclosure", "region": "新加坡", "countryIds": ["sg"],
+      "title": "气候披露按公司类别与指标分期实施", "status": "current",
+      "summary": "上市公司从2025财年披露范围一、二排放；STI成分股另分期披露其他ISSB气候信息和范围三。",
+      "appliesTo": "SGX上市公司分为STI成分股及两档非STI公司；大型非上市公司另有范围与豁免。",
+      "timing": "2025财年起：所有上市公司范围一二及STI其他ISSB气候信息；2026财年起：STI范围三。其余批次和鉴证安排见官方时间表。",
+      "limitation": "不能将STI要求套用于所有上市公司；非STI、非上市公司及鉴证时间线须逐项查表。",
+      "issuer": "新加坡会计与企业管制局（ACRA）", "issuerHost": "www.acra.gov.sg", "sourceUrl": "https://www.acra.gov.sg/regulations/sustainability-reporting/requirements-timeline/",
+      "documentKind": "官方指引", "documentVersion": "Sustainability reporting and assurance requirements · 页面更新2026-07-27",
+      "reviewedOn": "2026-11-30", "evidenceLocator": "Who needs to report分类；When to report表中2025/2026行。页面更新时间不是法规发布日期。", "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "cn-sse-reporting-guide-2026", "zoneId": "esg-disclosure", "region": "中国", "countryIds": ["cn"],
+      "title": "上交所报告编制指南更新环境议题应用说明", "status": "guidance",
+      "summary": "2026年修订增加污染物排放、能源利用和水资源利用三项应用指南，并替代2025年版本。",
+      "appliesTo": "上交所上市公司报告编制参考；强制披露主体范围须另核第14号指引，不据此认定全部A股公司均强制披露。",
+      "timing": "上证函〔2026〕484号，2026-01-30发布并施行；页面路径中的日期不替代正文发文日期。",
+      "limitation": "此处仅核对上交所指南版本变化，不覆盖深交所、北交所或全国完整要求。",
+      "issuer": "上海证券交易所", "issuerHost": "www.sse.com.cn", "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/c_20260202_10807819.shtml",
+      "documentKind": "官方指引", "documentVersion": "上证函〔2026〕484号 / 2026年1月修订",
+      "publishedOn": "2026-01-30", "reviewedOn": "2026-11-30", "evidenceLocator": "文号、发布日期、生效日期、现行有效字段；发布通知说明新增三项指南及旧版本废止，附件链接另列。", "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "eu-omnibus-adoption-announcement", "zoneId": "esg-disclosure", "region": "欧盟", "countryIds": ["at", "be", "bg", "hr", "cy", "cz", "dk", "ee", "fi", "fr", "de", "gr", "hu", "ie", "it", "lv", "lt", "lu", "mt", "nl", "pl", "pt", "ro", "sk", "si", "es", "se"],
+      "title": "Omnibus I修订通过公告与适用核对入口", "status": "guidance",
+      "summary": "理事会公告确认可持续披露和尽职调查修订获最终批准，不能继续直接套用早期版本阈值。",
+      "appliesTo": "受CSRD与CS3D修订影响的企业；具体范围、过渡安排及成员国转置仍需对照法律文本和当地规定。",
+      "timing": "2026-02-24理事会发布通过公告；公告日期不自动等于各企业适用日期。",
+      "limitation": "本卡仅核对通过公告，不作27个成员国现行法或企业义务结论；旧阈值不作为当前默认值。",
+      "issuer": "欧盟理事会", "issuerHost": "www.consilium.europa.eu", "sourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/02/24/council-signs-off-simplification-of-sustainability-reporting-and-due-diligence-requirements-to-boost-eu-competitiveness/",
+      "documentKind": "官方公告", "documentVersion": "Council press release / Omnibus I / 24 February 2026",
+      "publishedOn": "2026-02-24", "reviewedOn": "2026-11-30", "evidenceLocator": "标题、首段final green light、CSRD/CS3D修订范围及Next steps；不以公告推定成员国完成转置。", "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "au-climate-reporting-cohorts", "zoneId": "esg-disclosure", "region": "澳大利亚", "countryIds": ["au"],
+      "title": "可持续报告分批适用范围", "status": "current",
+      "summary": "达到相关门槛的报告主体须分批编制可持续报告。",
+      "appliesTo": "负有公司法第2M章年度财务报告义务，并满足第292A条规模、排放或资产门槛的主体；不能仅凭在澳经营判断适用。",
+      "timing": "三批分别对应2025-01-01、2026-07-01、2027-07-01或之后开始的财年；需先判定所属批次。",
+      "limitation": "本卡仅核对适用入口与分批日期；具体门槛数值、豁免、报告内容和鉴证须继续查阅法条及RG 280。",
+      "issuer": "澳大利亚证券和投资委员会（ASIC）", "issuerHost": "www.asic.gov.au",
+      "sourceUrl": "https://www.asic.gov.au/regulatory-resources/sustainability-reporting/for-preparers-of-sustainability-reports/who-must-prepare-a-sustainability-report",
+      "documentKind": "官方指引", "documentVersion": "Who must prepare a sustainability report? · 2026-11-30读取版本",
+      "reviewedOn": "2026-11-30", "evidenceLocator": "Who is required to prepare a report?：s292A三类门槛及随后两段分批日期；Who is not required to prepare a report?列明例外。", "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "hk-climate-reporting-phases", "zoneId": "esg-disclosure", "region": "中国香港", "countryIds": ["hk"],
+      "title": "港交所气候披露分层要求", "status": "current",
+      "summary": "范围一、二排放与其他气候披露分别适用强制、不遵守就解释或自愿要求。",
+      "appliesTo": "主板与GEM发行人的范围一、二排放须披露；主板其他气候要求采取不遵守就解释，GEM相关要求属自愿；恒生综合大型股指数成分股另有强制安排。",
+      "timing": "2025-01-01或之后开始财年实施首阶段；2026-01-01或之后开始财年，大型股成分股气候要求强制适用。",
+      "limitation": "需按规则核对发行人身份、指数成分判定及实施宽免；本卡不是个别企业适用性结论。",
+      "issuer": "香港交易所", "issuerHost": "www.hkex.com.hk",
+      "sourceUrl": "https://www.hkex.com.hk/Listing/Sustainability/ESG-Academy/Rules-and-Regulations?sc_lang=en",
+      "documentKind": "官方指引", "documentVersion": "ESG Reporting Code · implementation timeline FAQ · 2026-11-30读取版本",
+      "reviewedOn": "2026-11-30", "evidenceLocator": "Frequently Asked Questions首问：(a)2025年起范围一二、主板与GEM差异；(b)2026年起大型股要求。页面另链主板及GEM Appendix C2。", "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "jp-sustainability-disclosure-draft", "zoneId": "esg-disclosure", "region": "日本", "countryIds": ["jp"],
+      "title": "可持续披露与鉴证配套政令、府令草案", "status": "proposed",
+      "summary": "金融厅公布配套草案，涉及披露对象、SSBJ标准指定与鉴证制度。",
+      "appliesTo": "草案涉及指定市场与市值条件下的特定提交者；对象及口径仍须按最终文本核实。",
+      "timing": "2026-11-13公布草案；页面提及母法相关规定2027-04-01实施，不能据此把配套草案当作已生效。",
+      "limitation": "仅确认本次草案的发布和内容范围，不宣称已通过、正在征求意见或确定企业首次报告期。",
+      "issuer": "日本金融厅（FSA）", "issuerHost": "www.fsa.go.jp",
+      "sourceUrl": "https://www.fsa.go.jp/news/r8/shouken/20261113/20261113.html",
+      "documentKind": "咨询文件", "documentVersion": "令和8年11月13日 政令・内閣府令案等",
+      "publishedOn": "2026-11-13", "reviewedOn": "2026-11-30", "evidenceLocator": "页面日期、标题案等及１．改正の概要：対象企業、サステナビリティ情報の開示、特定非財務情報監査証明業関係。", "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "br-cvm-disclosure-guidance", "zoneId": "esg-disclosure", "region": "巴西", "countryIds": ["br"],
+      "title": "CVM 193修订后的披露解释", "status": "guidance",
+      "summary": "CVM技术部门说明244号决议对193号决议的影响，涵盖适用范围和自愿披露等事项。",
+      "appliesTo": "涉及CVM 193框架的发行人与审计人员；具体义务须对照修订后的决议和通函。",
+      "timing": "2026-08-27发布CVM/SNC/SEP 2/2026解释文件。",
+      "limitation": "解释文件不等于新增普遍强制义务；本卡不推定所有巴西企业均须采用ISSB或仍适用旧时间表。",
+      "issuer": "巴西证券委员会（CVM）", "issuerHost": "www.gov.br",
+      "sourceUrl": "https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/areas-tecnicas-da-cvm-orientam-sobre-aplicacao-da-resolucao-cvm-244-que-alterou-a-resolucao-cvm-193/",
+      "documentKind": "官方指引", "documentVersion": "Ofício Circular CVM/SNC/SEP 2/2026 发布说明",
+      "publishedOn": "2026-08-27", "reviewedOn": "2026-11-30", "evidenceLocator": "ORIENTAÇÃO AO MERCADO：说明244修订193；主题清单包括适用范围、以往自愿采用、初次采用宽免及不提交报告理由；页面链接正式通函。", "reviewMethod": "assistant_source_check"
+    }
+  ],
+  "trends": [
+    { "id": "scope-and-version", "zoneId": "esg-disclosure", "title": "范围调整与内容细化同时发生", "summary": "欧盟修订聚焦减轻报告负担；上交所补充具体环境议题指南。对企业而言，既要核对是否适用，也要核对报告采用哪个版本，不能把各地变化概括成同一方向。", "evidenceIds": ["eu-omnibus-adoption-announcement", "cn-sse-reporting-guide-2026"] },
+    { "id": "phased-scope", "zoneId": "esg-disclosure", "title": "同一市场内也要按主体与财年分层判断", "summary": "澳大利亚按报告门槛与批次推进；香港区分发行人类别和大型股阶段。企业应先核对身份、业务边界与财年，再判断准备事项。", "evidenceIds": ["au-climate-reporting-cohorts", "hk-climate-reporting-phases"] },
+    { "id": "status-separation", "zoneId": "esg-disclosure", "title": "标准、配套草案与解释文件需要分开跟踪", "summary": "日本本次材料仍为配套草案；巴西本次材料解释既有规则修订。新增一篇报道或官方解释，不等于新义务已经生效。", "evidenceIds": ["jp-sustainability-disclosure-draft", "br-cvm-disclosure-guidance"] }
+  ]
+}

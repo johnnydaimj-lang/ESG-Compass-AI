@@ -2,6 +2,8 @@
 
 export const REGION_LABELS = ["全球", "欧盟", "美国", "英国", "新加坡", "日本", "韩国", "印度", "澳大利亚", "中国", "亚洲", "国际", "巴西", "加拿大"];
 
+import countryNames from "@/data/world-country-labels.json";
+
 export const REGION_COUNTRY_IDS: Record<string, string[]> = {
   全球: [],
   国际: [],
@@ -21,11 +23,21 @@ export const REGION_COUNTRY_IDS: Record<string, string[]> = {
   亚洲: ["cn", "hk", "in", "id", "jp", "kr", "my", "ph", "sg", "th", "vn", "tw"],
   巴西: ["br"],
   加拿大: ["ca"],
+  中国香港: ["hk"],
+  中国台湾: ["tw"],
+  新西兰: ["nz"],
+  南非: ["za"],
+  墨西哥: ["mx"],
+  马来西亚: ["my"],
+  印度尼西亚: ["id"],
+  瑞士: ["ch"],
 };
 
 export function normalizeRegion(value?: string): string {
   const v = String(value || "").trim();
   if (!v) return "全球";
+  if (v.includes("香港")) return "中国香港";
+  if (v.includes("台湾") || v.includes("台灣")) return "中国台湾";
   if (v.includes("欧盟") || /^eu\b/i.test(v)) return "欧盟";
   if (v.includes("美国")) return "美国";
   if (v.includes("英国") || /^uk\b/i.test(v)) return "英国";
@@ -43,4 +55,16 @@ export function normalizeRegion(value?: string): string {
 
 export function regionCountryIds(region: string): string[] {
   return REGION_COUNTRY_IDS[region] || [];
+}
+
+export function countryLabel(id: string): string {
+  if (id === "hk") return "中国香港";
+  if (id === "tw") return "中国台湾";
+  return (countryNames as Record<string, string>)[id] || id.toUpperCase();
+}
+
+// Prefer country-specific records to EU/Asia aggregates. This does not establish legal applicability.
+export function mapRegionForCountry(id: string, regions: readonly string[]): string {
+  const matches = regions.filter((region) => regionCountryIds(region).includes(id));
+  return matches.sort((a, b) => regionCountryIds(a).length - regionCountryIds(b).length || a.localeCompare(b))[0] || countryLabel(id);
 }

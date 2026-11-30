@@ -138,7 +138,7 @@ export default async function EventDetailPage({ params }: Props) {
 
       {item.impactAnalysis && !companyEvidence ? <ImpactCard analysis={item.impactAnalysis} /> : null}
 
-      {policyRelations.map((relation) => <PolicyInsights key={relation.matterId} policy={relation.policy} currentId={item.id} isInterpretation={relation.isInterpretation} />)}
+      {policyRelations.some((relation) => relation.policy.insights.some((insight) => insight.contentId !== item.id)) && <div id="related-policy-insights" className="scroll-mt-24">{policyRelations.map((relation) => <PolicyInsights key={relation.matterId} policy={relation.policy} currentId={item.id} isInterpretation={relation.isInterpretation} />)}</div>}
 
       {/* Zone affiliation */}
       {(() => {

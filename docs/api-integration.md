@@ -175,3 +175,5 @@ ContentItem.pipeline 新增可选 scoreStatus: scored | unavailable。unavailabl
 2026-11-30：网页日期仅从单文容器/日期URL/原文元数据取得，未知不借相邻稿日期。补读后ID依最终日期稳定生成，历史ID不批量改写。新增evidence:article-dates离线核验命令，无公开API字段变更、不自动修正日期；迁移与口径见ARTICLE_DATE_INTEGRITY_PLAN.md。
 
 2026-11-30企业气候定性底稿：新增浏览器内存三步编辑与Markdown/CSV/JSON下载，无公开或企业写API。工作包schemaVersion1/templateVersion qualitative-1恒为draft_unreviewed；依据为用户填写未核验，情景来源独立。企业资料不写日志/服务器/持久存储，情景变动须显式采用，不混入教学金额或离线CLIMADA数值。完整范围见CLIMATE_DISCLOSURE_WORKPAPER_SPEC.md。
+
+2026-11-30知识专区：新增版本1的本地知识证据侧表（非公开新闻API契约），包含region/countryIds、文档版本/角色/日期、核对方法/定位及限制；助手来源核对不等于独立法律审查。专区链接先进入事件详情；related-policy-insights仅有真实关联时渲染。未新增API、自动信源或任务，未写publication；全球原文补采仍按KNOWLEDGE_GLOBAL_UPGRADE_PLAN.md后续批次实施。

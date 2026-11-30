@@ -1,0 +1,71 @@
+import type { ContentItem } from "./contracts/content";
+import { isFeedEligible } from "./feed-policy";
+import { sourceKey } from "./policy-context";
+
+export interface KnowledgePolicy {
+  id: string; zoneId: string; region: string; countryIds: string[];
+  title: string; status: "current" | "proposed" | "guidance";
+  summary: string; appliesTo: string; timing: string; limitation: string;
+  issuer: string; issuerHost: string; sourceUrl: string;
+  documentKind: "官方指引" | "官方公告" | "咨询文件" | "法规原文";
+  documentVersion: string; publishedOn?: string; reviewedOn: string; evidenceLocator: string;
+  reviewMethod: "assistant_source_check";
+}
+export interface KnowledgeTrend { id: string; zoneId: string; title: string; summary: string; evidenceIds: string[] }
+export interface ResolvedKnowledgePolicy extends KnowledgePolicy { fresh: boolean }
+const text = (v: unknown): v is string => typeof v === "string" && !!v.trim();
+const object = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v);
+function date(v: unknown): v is string { return typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(v)) && new Date(v).toISOString().slice(0, 10) === v; }
+
+// Curated reference snapshots, not article score/cluster-derived legal classifications.
+export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: string) {
+  const policies: ResolvedKnowledgePolicy[] = [], trends: KnowledgeTrend[] = [];
+  if (!date(asOf) || !object(raw) || raw.version !== 1 || !Array.isArray(raw.policies) || !Array.isArray(raw.trends)) return { policies, trends };
+  const ids = new Set<string>();
+  for (const item of raw.policies) {
+    if (!object(item) || item.zoneId !== zoneId || !["id", "region", "title", "summary", "appliesTo", "timing", "limitation", "issuer", "issuerHost", "sourceUrl", "documentVersion", "evidenceLocator"].every((key) => text(item[key]))
+      || !["current", "proposed", "guidance"].includes(String(item.status)) || !["官方指引", "官方公告", "咨询文件", "法规原文"].includes(String(item.documentKind))
+      || !Array.isArray(item.countryIds) || !item.countryIds.length || !item.countryIds.every((id) => typeof id === "string" && /^[a-z]{2}$/.test(id))
+      || !date(item.reviewedOn) || item.reviewedOn > asOf || item.reviewMethod !== "assistant_source_check"
+      || (item.publishedOn !== undefined && (!date(item.publishedOn) || item.publishedOn > item.reviewedOn)) || ids.has(item.id as string)) continue;
+    const key = sourceKey(item.sourceUrl as string);
+    if (!key) continue;
+    const url = new URL(key);
+    if (url.protocol !== "https:" || url.hostname !== item.issuerHost || url.pathname === "/") continue;
+    // A proposal cannot be promoted to a present requirement by date or keyword matching.
+    if (item.status === "current" && item.documentKind === "咨询文件") continue;
+    ids.add(item.id as string);
+    policies.push({ ...(item as unknown as KnowledgePolicy), fresh: (Date.parse(asOf) - Date.parse(item.reviewedOn)) / 86400000 <= 60 });
+  }
+  const freshIds = new Set(policies.filter((item) => item.fresh).map((item) => item.id));
+  const trendIds = new Set<string>();
+  for (const item of raw.trends) {
+    if (!object(item) || item.zoneId !== zoneId || !text(item.id) || !text(item.title) || !text(item.summary) || trendIds.has(item.id)
+      || !Array.isArray(item.evidenceIds) || !item.evidenceIds.length || !item.evidenceIds.every((id) => freshIds.has(id))) continue;
+    trendIds.add(item.id); trends.push(item as unknown as KnowledgeTrend);
+  }
+  return { policies, trends };
+}
+
+export function knowledgeStatus(policy: ResolvedKnowledgePolicy) {
+  if (!policy.fresh) return "核对已过期 · 当前状态待复核";
+  return { current: "现行要求 · 核对范围内", proposed: "草案 / 拟议要求", guidance: "官方解释、指引与公告" }[policy.status];
+}
+
+// Topic matches are discovery only; they never become legal status or a progress entry.
+export function recentKnowledgeReports(items: readonly ContentItem[], asOf: string, limit = 6) {
+  if (!date(asOf)) return [];
+  const end = Date.parse(asOf), start = end - 89 * 86400000;
+  const urls = new Set<string>(), stories = new Set<string>();
+  return items.filter((item) => {
+    if (!isFeedEligible(item) || Number.isNaN(Date.parse(item.publishedAt))) return false;
+    const day = Date.parse(new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Shanghai" }).format(new Date(item.publishedAt)));
+    return day >= start && day <= end;
+  })
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.id.localeCompare(b.id))
+    .filter((item) => {
+      const url = sourceKey(item.articleUrl || item.sourceUrl), story = item.pipeline?.storyId;
+      if (!url || urls.has(url) || (story && stories.has(story))) return false;
+      urls.add(url); if (story) stories.add(story); return true;
+    }).slice(0, Math.max(0, Math.min(12, Math.floor(limit))));
+}

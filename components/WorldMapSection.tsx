@@ -1,292 +1,87 @@
-﻿"use client";
+"use client";
 
 import { useMemo, useState } from "react";
-import { AlertTriangle, ArrowUpRight, FileText, MapPin, MousePointerClick, RotateCcw } from "lucide-react";
+import { ArrowUpRight, RotateCcw } from "lucide-react";
 import world from "@svg-maps/world";
-import { normalizeRegion, regionCountryIds } from "@/lib/world-regions";
+import { countryLabel, mapRegionForCountry, normalizeRegion, regionCountryIds } from "@/lib/world-regions";
+import { knowledgeStatus, type ResolvedKnowledgePolicy } from "@/lib/knowledge-policy";
 import type { ZoneRegion } from "@/lib/zones-data";
 
-interface WorldLocation {
-  id: string;
-  name: string;
-  path: string;
-}
+interface WorldLocation { id: string; name: string; path: string }
+export interface LegacyMilestone { date: string; title: string; summary: string; region?: string }
+export interface ContentRegulationLink { region: string; title: string; href: string; sourceName?: string; publishedAt?: string }
 
-export interface LegacyMilestone {
-  date: string;
-  title: string;
-  summary: string;
-  region?: string;
-}
-
-export interface ContentRegulationLink {
-  region: string;
-  title: string;
-  href: string;
-  sourceName?: string;
-  publishedAt?: string;
-}
-
-function contentCount(region: ZoneRegion): number {
-  return (region.milestones?.length || 0) + (region.regulations?.length || 0);
-}
-
-export default function WorldMapSection({ regions, zoneName, fallbackMilestones, contentRegulations }: {
-  regions: ZoneRegion[];
-  zoneName: string;
-  fallbackMilestones?: LegacyMilestone[];
-  contentRegulations?: ContentRegulationLink[];
+export default function WorldMapSection({ regions, zoneName, contentRegulations = [], policies = [] }: {
+  regions: ZoneRegion[]; zoneName: string; fallbackMilestones?: LegacyMilestone[];
+  contentRegulations?: ContentRegulationLink[]; policies?: ResolvedKnowledgePolicy[];
 }) {
-  const groups = useMemo(() => {
-    const map = new Map<string, ZoneRegion>();
-    for (const region of regions) {
-      const key = normalizeRegion(region.name);
-      const existing = map.get(key);
-      if (existing) {
-        existing.milestones = [...(existing.milestones || []), ...(region.milestones || [])];
-        existing.regulations = [...(existing.regulations || []), ...(region.regulations || [])];
-      } else {
-        map.set(key, {
-          name: key,
-          milestones: [...(region.milestones || [])],
-          regulations: [...(region.regulations || [])],
-        });
-      }
-    }
-    if (map.size === 0 && fallbackMilestones?.length) {
-      const byRegion = new Map<string, ZoneRegion>();
-      for (const m of fallbackMilestones) {
-        const key = normalizeRegion(m.region);
-        if (!byRegion.has(key)) byRegion.set(key, { name: key, milestones: [], regulations: [] });
-        byRegion.get(key)!.milestones!.push({ date: m.date, title: m.title, summary: m.summary });
-      }
-      for (const [key, value] of byRegion) map.set(key, value);
-    }
-    for (const region of map.values()) {
-      region.milestones?.sort((a, b) => b.date.localeCompare(a.date));
-    }
-    return map;
-  }, [regions, fallbackMilestones]);
+  const [selected, setSelected] = useState("全球");
+  const [filter, setFilter] = useState("all");
+  const [limit, setLimit] = useState(4);
+  const knownRegions = useMemo(() => [...new Set([...policies.map((item) => item.region), ...regions.map((item) => normalizeRegion(item.name))])], [policies, regions]);
+  const countries = world.locations as WorldLocation[];
+  const options = [...new Set([...knownRegions, ...countries.map((item) => countryLabel(item.id))])].filter((name) => !["全球", "国际"].includes(name)).sort();
+  const covered = new Set(policies.filter((item) => item.fresh).flatMap((item) => item.countryIds));
+  const highlight = new Set([...regionCountryIds(selected), ...countries.filter((item) => countryLabel(item.id) === selected).map((item) => item.id)]);
+  const selectedCountry = countries.find((item) => countryLabel(item.id) === selected)?.id;
+  const directPolicies = policies.filter((item) => selected === "全球" || item.region === selected);
+  const selectedPolicies = policies.filter((item) => selected === "全球" || item.region === selected || (selectedCountry && item.countryIds.includes(selectedCountry)));
+  const shown = selectedPolicies.filter((item) => filter === "all" || (item.fresh && item.status === filter));
+  const documents = regions.filter((item) => selected === "全球" || normalizeRegion(item.name) === selected).flatMap((item) => item.regulations?.flatMap((rule) => rule.documents || []) || []);
+  const reports = contentRegulations.filter((item) => selected === "全球" || normalizeRegion(item.region) === selected);
+  function select(value: string) { setSelected(value); setLimit(4); }
 
-  const [selected, setSelected] = useState<string | null>(null);
-  const [hovered, setHovered] = useState<string | null>(null);
-  const active = hovered ?? selected;
-
-  function regionForCountry(id: string): string | null {
-    for (const region of groups.keys()) {
-      if (region === "全球" || region === "国际") continue;
-      if (regionCountryIds(region).includes(id)) return region;
-    }
-    return null;
-  }
-
-  const highlight = active ? new Set(regionCountryIds(active)) : new Set<string>();
-  const shown = active ? groups.get(active) : null;
-
-  return (
-    <section>
-      <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h2 className="mb-1 text-lg font-semibold text-ink">世界地图里程碑</h2>
-          <p className="flex items-center gap-1.5 text-[12px] text-ink-faint">
-            <MousePointerClick size={13} />
-            悬停或点击国家/地区，查看该地区的执法时间线、监管要求、关键文件与风险来源
-          </p>
-        </div>
-        {active && (
-          <button
-            type="button"
-            onClick={() => { setSelected(null); setHovered(null); }}
-            className="inline-flex items-center gap-1.5 rounded-md border border-line px-3 py-1.5 text-[12px] text-ink-soft transition-colors hover:border-brand-line hover:text-brand-deep"
-          >
-            <RotateCcw size={13} />回到地图
-          </button>
-        )}
-      </div>
-
-      <div className="mb-4 overflow-hidden rounded-lg border border-line bg-surface">
-        <svg viewBox={world.viewBox} className="h-auto w-full" role="group" aria-label={`${zoneName} 世界地图里程碑`}>
-          {(world.locations as WorldLocation[]).map((location) => {
-            const region = regionForCountry(location.id);
-            const isActive = highlight.has(location.id);
-            const regionData = region ? groups.get(region) : null;
-            const hasContent = Boolean(regionData && contentCount(regionData));
-            return (
-              <path
-                key={location.id}
-                d={location.path}
-                tabIndex={0}
-                role="button"
-                aria-label={region ? `${location.name}（${region}）` : location.name}
-                onMouseEnter={() => region && setHovered(region)}
-                onMouseLeave={() => setHovered(null)}
-                onFocus={() => region && setHovered(region)}
-                onBlur={() => setHovered(null)}
-                onClick={() => region && setSelected(region)}
-                onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); region && setSelected(region); } }}
-                className="cursor-pointer outline-none"
-                style={{
-                  fill: isActive ? "var(--color-brand)" : hasContent ? "var(--color-brand-soft)" : "var(--color-line)",
-                  stroke: "var(--color-surface)",
-                  strokeWidth: 0.6,
-                  transition: "fill 120ms ease",
-                }}
-              />
-            );
-          })}
-        </svg>
-      </div>
-
-      <div className="mb-5 flex flex-wrap gap-2">
-        {Array.from(groups.keys()).map((region) => {
-          const regionData = groups.get(region)!;
-          return (
-            <button
-              key={region}
-              type="button"
-              onClick={() => setSelected(region)}
-              className={`inline-flex items-center gap-1.5 rounded-md border px-3 py-1.5 text-[12px] font-medium transition-colors ${
-                active === region
-                  ? "border-brand-line bg-brand text-surface"
-                  : "border-line bg-surface text-ink-soft hover:border-brand-line hover:text-brand-deep"
-              }`}
-            >
-              <MapPin size={12} />
-              {region}
-              <span className="font-mono text-[10px] opacity-70">{contentCount(regionData)}</span>
-            </button>
-          );
+  return <section aria-labelledby="world-requirements-title">
+    <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
+      <div><h2 id="world-requirements-title" className="text-lg font-semibold text-ink">全球要求与政策状态</h2><p className="mt-1 text-xs leading-relaxed text-ink-faint">选择地区，区分现行要求、草案和官方指引。地图着色表示有近期核对资料，不表示监管强弱或没有风险。</p></div>
+      {selected !== "全球" && <button type="button" onClick={() => select("全球")} className="inline-flex items-center gap-1 text-xs text-brand-deep"><RotateCcw size={12} />查看全球</button>}
+    </div>
+    <div className="mb-3 overflow-hidden rounded-lg border border-line bg-surface">
+      <svg viewBox={world.viewBox} className="h-auto w-full" role="group" aria-label={`${zoneName} 全球资料覆盖地图`}>
+        {countries.map((location) => {
+          const region = mapRegionForCountry(location.id, knownRegions.filter((name) => regionCountryIds(name).length === 1));
+          const active = selected !== "全球" && highlight.has(location.id);
+          return <path key={location.id} d={location.path} tabIndex={location.id === countries[0].id ? 0 : -1} role="button" aria-pressed={active}
+            aria-label={`${countryLabel(location.id)}：${covered.has(location.id) ? "有已核对资料" : "资料待补充"}`}
+            onKeyDown={(event) => {
+              if (event.key === "Enter" || event.key === " ") { event.preventDefault(); select(region); }
+              if (["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp"].includes(event.key)) {
+                event.preventDefault();
+                const paths = Array.from(event.currentTarget.parentElement!.querySelectorAll("path"));
+                const next = (paths.indexOf(event.currentTarget) + (["ArrowRight", "ArrowDown"].includes(event.key) ? 1 : -1) + paths.length) % paths.length;
+                paths[next].focus();
+              }
+            }}
+            onClick={() => select(region)} className="cursor-pointer transition-colors hover:opacity-70"
+            style={{ fill: active ? "var(--color-brand)" : covered.has(location.id) ? "var(--color-brand-soft)" : "var(--color-line)", stroke: "var(--color-surface)", strokeWidth: 0.6 }}>
+            <title>{`${countryLabel(location.id)} · ${covered.has(location.id) ? "有已核对资料" : "资料待补充"}`}</title>
+          </path>;
         })}
-      </div>
-
-      {shown ? (
-        <div className="space-y-6">
-          {shown.milestones && shown.milestones.length > 0 ? (
-            <div>
-              <h3 className="mb-3 text-[13px] font-semibold tracking-wide text-ink">里程碑时间线 · {active}</h3>
-              <div className="relative pl-8 before:absolute before:left-3 before:top-1 before:h-[calc(100%-8px)] before:w-px before:bg-line-strong">
-                {shown.milestones.map((m, i) => (
-                  <div key={`${m.date}-${i}`} className="relative mb-6 last:mb-0">
-                    <div className="absolute -left-[22px] mt-1.5 h-3 w-3 rounded-full border-2 border-brand bg-surface" />
-                    <div className="mb-1 flex flex-wrap items-center gap-2">
-                      <time className="font-mono text-[12px] text-ink-faint">{m.date}</time>
-                      <span className="rounded bg-brand-soft px-1.5 py-0.5 text-[10px] font-medium text-brand-deep">{active}</span>
-                    </div>
-                    <h4 className="mb-1 text-[15px] font-semibold text-ink">{m.title}</h4>
-                    <p className="text-[13px] leading-relaxed text-ink-soft">{m.summary}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          ) : shown.regulations && shown.regulations.length > 0 ? null : (
-            <div className="rounded-lg border border-dashed border-line-strong bg-surface px-5 py-6 text-center text-[12.5px] text-ink-faint">
-              {active} 暂无内容
-            </div>
-          )}
-
-          {shown.regulations && shown.regulations.length > 0 && (
-            <div>
-              <h3 className="mb-3 text-[13px] font-semibold tracking-wide text-ink">监管要求 · {active}</h3>
-              <div className="space-y-3">
-                {shown.regulations.map((reg, i) => (
-                  <div key={`${reg.title}-${i}`} className="rounded-lg border border-line bg-surface p-4">
-                    <div className="mb-2 text-[14px] font-semibold text-ink">{reg.title}</div>
-                    <p className="mb-3 text-[12.5px] leading-relaxed text-ink-soft">{reg.obligation}</p>
-                    {(reg.appliesTo || reg.threshold || reg.timeline || reg.penalty) && (
-                      <dl className="mb-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
-                        {reg.appliesTo ? (
-                          <div>
-                            <dt className="text-[10px] font-semibold uppercase tracking-wide text-ink-faint">适用对象</dt>
-                            <dd className="mt-0.5 text-[12px] leading-relaxed text-ink-soft">{reg.appliesTo}</dd>
-                          </div>
-                        ) : null}
-                        {reg.threshold ? (
-                          <div>
-                            <dt className="text-[10px] font-semibold uppercase tracking-wide text-ink-faint">适用阈值</dt>
-                            <dd className="mt-0.5 text-[12px] leading-relaxed text-ink-soft">{reg.threshold}</dd>
-                          </div>
-                        ) : null}
-                        {reg.timeline ? (
-                          <div>
-                            <dt className="text-[10px] font-semibold uppercase tracking-wide text-ink-faint">时间表</dt>
-                            <dd className="mt-0.5 text-[12px] leading-relaxed text-ink-soft">{reg.timeline}</dd>
-                          </div>
-                        ) : null}
-                        {reg.penalty ? (
-                          <div>
-                            <dt className="text-[10px] font-semibold uppercase tracking-wide text-warn">违规后果</dt>
-                            <dd className="mt-0.5 text-[12px] leading-relaxed text-ink-soft">{reg.penalty}</dd>
-                          </div>
-                        ) : null}
-                      </dl>
-                    )}
-                    {reg.documents && reg.documents.length > 0 && (
-                      <div className="mb-3 space-y-1.5">
-                        {reg.documents.map((doc, j) => (
-                          <a key={`${doc.title}-${j}`} href={doc.sourceUrl} target="_blank" rel="noreferrer"
-                            className="group flex items-start justify-between gap-3 rounded-md border border-line bg-paper px-3 py-2 transition-colors hover:border-brand-line">
-                            <span className="flex min-w-0 items-start gap-2">
-                              <FileText size={13} className="mt-0.5 shrink-0 text-brand-deep" />
-                              <span className="min-w-0">
-                                <span className="block text-[12.5px] font-medium text-ink group-hover:text-brand-deep">{doc.title}</span>
-                                <span className="block text-[11px] text-ink-faint">{doc.issuer || ""}{doc.note ? ` · ${doc.note}` : ""}</span>
-                              </span>
-                            </span>
-                            <ArrowUpRight size={13} className="mt-1 shrink-0 text-ink-faint transition-colors group-hover:text-brand-deep" />
-                          </a>
-                        ))}
-                      </div>
-                    )}
-                    {reg.riskSources && reg.riskSources.length > 0 && (
-                      <div className="space-y-1.5">
-                        {reg.riskSources.map((risk, k) => (
-                          <div key={`${risk.title}-${k}`} className="flex items-start gap-2 rounded-md bg-risk-soft px-3 py-2">
-                            <AlertTriangle size={13} className="mt-0.5 shrink-0 text-risk" />
-                            <div className="min-w-0">
-                              <span className="text-[12px] font-medium text-ink">{risk.title}</span>
-                              <span className="block text-[12px] leading-relaxed text-ink-soft">{risk.risk}</span>
-                            </div>
-                          </div>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-                ))}
-              </div>
-            </div>
-          )}
-
-          {contentRegulations && contentRegulations.length > 0 && (() => {
-            const links = contentRegulations.filter((r) => {
-              const a = String(r.region || "");
-              const b = String(active || "");
-              return a === b || (a && b && (a.includes(b) || b.includes(a)));
-            });
-            if (links.length === 0) return null;
-            return (
-              <div>
-                <h3 className="mb-3 text-[13px] font-semibold tracking-wide text-ink">最新相关动态 · {active}</h3>
-                <div className="space-y-2">
-                  {links.map((r, i) => (
-                    <a key={`${r.title}-${i}`} href={r.href} target="_blank" rel="noreferrer"
-                      className="group flex items-start justify-between gap-3 rounded-md border border-line bg-paper px-3 py-2 transition-colors hover:border-brand-line">
-                      <span className="min-w-0">
-                        <span className="block text-[13px] font-medium text-ink group-hover:text-brand-deep">{r.title}</span>
-                        <span className="block text-[11px] text-ink-faint">{r.sourceName || ""}{r.publishedAt ? ` · ${String(r.publishedAt).slice(0, 10)}` : ""}</span>
-                      </span>
-                      <ArrowUpRight size={13} className="mt-1 shrink-0 text-ink-faint transition-colors group-hover:text-brand-deep" />
-                    </a>
-                  ))}
-                </div>
-              </div>
-            );
-          })()}
-        </div>
-      ) : (
-        <div className="rounded-lg border border-dashed border-line-strong bg-surface px-5 py-6 text-center text-[12.5px] text-ink-faint">
-          悬停或点击地图上的国家/地区，查看 {zoneName} 的执法时间线、监管要求、关键文件与风险来源
-        </div>
-      )}
-    </section>
-  );
+      </svg>
+    </div>
+    <p className="mb-4 text-[11px] leading-relaxed text-ink-faint">当前为分批建设的议题参考快照，尚未覆盖全球全部要求，也不代表所有地区已接通自动监测。可用下拉框选择地区；地图可用方向键浏览、回车选择。</p>
+    <div className="mb-4 grid gap-3 sm:grid-cols-2">
+      <label className="text-xs text-ink-soft">国家 / 地区<select aria-label="国家 / 地区" value={selected} onChange={(event) => select(event.target.value)} className="mt-1 w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink"><option>全球</option>{options.map((name) => <option key={name}>{name}</option>)}</select></label>
+      <label className="text-xs text-ink-soft">资料状态<select aria-label="资料状态" value={filter} onChange={(event) => { setFilter(event.target.value); setLimit(4); }} className="mt-1 w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink"><option value="all">全部核对资料</option><option value="current">现行要求</option><option value="proposed">草案 / 拟议要求</option><option value="guidance">官方解释、指引与公告</option></select></label>
+    </div>
+    {selected === "欧盟" && <p className="mb-3 text-xs text-ink-faint">欧盟共同制度与成员国补充要求需要分别核对；此选择不代表已覆盖每个成员国。</p>}
+    {selected !== "全球" && !directPolicies.length && selectedPolicies.length > 0 && <p className="mb-3 text-xs leading-relaxed text-ink-faint">该地区本地要求尚未完成核对。以下仅展示涉及它的地区共同框架，不代表本国已完成转置或覆盖全部本地要求。</p>}
+    <div aria-live="polite"><h3 className="text-sm font-semibold text-ink">{selected} · {shown.length} 项资料</h3>
+      {!shown.length && <p className="mt-3 rounded-lg border border-dashed border-line p-4 text-xs leading-relaxed text-ink-soft">{selectedPolicies.length ? "当前筛选下暂无已核对资料。草案及解释文件不会作为现行要求显示。" : "该地区当前要求尚待补充与核对；没有资料不代表没有披露义务。"}</p>}
+      <div className="mt-3 space-y-3">{shown.slice(0, limit).map((item) => <article key={item.id} id={`policy-${item.id}`} className="scroll-mt-20 rounded-lg border border-line bg-surface p-4">
+        <p className="text-[11px] font-medium text-brand-deep">{item.region} · {knowledgeStatus(item)}</p><h4 className="mt-1 text-sm font-semibold text-ink">{item.title}</h4>
+        <p className="mt-2 text-xs leading-relaxed text-ink-soft">{item.fresh ? item.summary : "此资料超过60天未重新核对，请先查阅原始文件确认当前状态。"}</p>
+        <p className="mt-2 text-[11px] text-ink-faint">核对截至 {item.reviewedOn} · {item.documentKind}{item.publishedOn ? ` · 原文发布 ${item.publishedOn}` : " · 原文发布日期未标注"}</p>
+        <a href={item.sourceUrl} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-brand-deep hover:underline">阅读发布机构原始页面<ArrowUpRight size={12} /></a>
+        <details className="mt-3 text-xs leading-relaxed text-ink-soft"><summary className="cursor-pointer font-semibold text-brand-deep">适用范围、时间与核对依据</summary><dl className="mt-3 space-y-2">
+          {item.fresh && <><div><dt className="font-semibold text-ink">适用对象</dt><dd>{item.appliesTo}</dd></div><div><dt className="font-semibold text-ink">时间与阶段</dt><dd>{item.timing}</dd></div></>}
+          <div><dt className="font-semibold text-ink">边界与待确认事项</dt><dd>{item.limitation}</dd></div>
+          <div><dt className="font-semibold text-ink">依据</dt><dd>{item.issuer} · {item.documentVersion}<br />{item.evidenceLocator}</dd></div>
+        </dl><p className="mt-2 text-ink-faint">已阅读官方来源，不代表独立法律鉴证或对本企业的适用性判断。</p></details>
+      </article>)}</div>
+      {shown.length > limit && <button type="button" onClick={() => setLimit(limit + 4)} className="mt-3 text-xs font-semibold text-brand-deep">查看更多资料（{shown.length - limit}）</button>}
+    </div>
+    {reports.length > 0 && <details className="mt-5 rounded-lg border border-line p-4"><summary className="cursor-pointer text-sm font-semibold text-ink">{selected} · 近期相关报道（{reports.length}）</summary><p className="mt-2 text-xs text-ink-faint">下列为已通过公开门槛的报道，主题匹配不等于法律适用或新增政策进展。具体政策的专家解读在其详情内查看。</p><ul className="mt-3 space-y-3">{reports.map((item) => <li key={item.href}><a href={item.href} className="text-sm text-brand-deep hover:underline">{item.title}</a><p className="mt-1 text-[11px] text-ink-faint">{item.sourceName} · 报道日期 {item.publishedAt?.slice(0, 10)}</p></li>)}</ul></details>}
+    {documents.length > 0 && <details className="mt-5 rounded-lg border border-line p-4"><summary className="cursor-pointer text-xs font-semibold text-ink-soft">早期收集的资料链接 · 当前状态待复核</summary><p className="mt-2 text-xs text-ink-faint">旧版阈值、时间表与里程碑尚未逐项重新核对，已不作为现行要求展示。以下仅保留参考入口。</p><ul className="mt-3 space-y-2">{documents.map((doc, index) => <li key={`${doc.sourceUrl}-${index}`}><a href={doc.sourceUrl} target="_blank" rel="noreferrer" className="text-xs text-brand-deep hover:underline">{doc.title} ↗</a></li>)}</ul></details>}
+  </section>;
 }

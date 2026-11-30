@@ -367,3 +367,6 @@ collect.ts的boundDate仅在容器内唯一匹配文章URL时读日期；通用�
 
 ### 2026-11-30：本地定性底稿契约
 lib/climate-workpaper.ts提供schemaVersion1/templateVersion qualitative-1的确定性生成及Markdown/CSV/JSON序列化；固定draft_unreviewed/qualitative_only，企业文本归属user_supplied_unverified，行关联企业证据ID和scenario-1原文来源。未知为待补充，无量化输入接口。ClimateWorkpaper内存维护三步状态、起始情景快照及企业输入；外部情景/风险/坐标变化不静默重绑，需显式采用。无企业写API、日志或持久化，离开触发浏览器未保存提示。下载CSV防公式前缀与引号注入；页面按文本呈现输入。结构化证据核验、对照情景和正式复核版本后续另做，CLIMADA仍独立离线。
+
+### 2026-11-30：知识证据侧表与全球地图
+knowledge-policy.ts解析data/knowledge-policy-evidence.json，校验具体HTTPS文档、人工填写发布者/承载域、版本、定位及核对日期；URL条件不代替编辑阅读。current/proposed/guidance独立，不从主题词或日期推断阶段。超过60天核对快照保留待复核入口，隐藏当前摘要并移出趋势依据，此门槛不是法规有效期。zones/[id]以上海日历日筛选近90天合格报道并按规范化URL/story去重；地图支持全部底图地区、键盘/选择框及欧盟共同框架与本地覆盖区分。旧Zone资料只留待复核链接。事件详情新增条件性解读锚点，无关联不渲染空容器。来源/评分/publication不变，详见KNOWLEDGE_GLOBAL_UPGRADE_PLAN.md。
