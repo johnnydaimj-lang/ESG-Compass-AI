@@ -88609,6 +88609,49 @@
     }
   },
   {
+    "id": "src-1re8435",
+    "title": "Our draft climate reporting roadmap consultation is now closed",
+    "summary": "The XRB said consultation on its draft climate reporting roadmap had closed and it was analysing submissions before deciding on a final roadmap. Stakeholders expressed differing views on the proposed transition period.",
+    "contentType": "政策",
+    "region": "新西兰",
+    "publishedAt": "2026-10-02T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "新西兰XRB（气候限定）",
+    "sourceUrl": "https://www.xrb.govt.nz/news/latest-news-xrb/",
+    "articleUrl": "https://www.xrb.govt.nz/news/roadmap-oct-2026/",
+    "esgTopic": "合规与监管",
+    "titleZh": "新西兰XRB气候报告路线图草案咨询结束，最终方案仍待决定",
+    "summaryZh": "新西兰外部报告委员会（XRB）在10月2日的公告中表示，气候报告路线图草案咨询已结束，正分析书面意见，最终路线图尚未确定。反馈对拟议的2033年强制实施时间存在分歧，部分参与者希望缩短过渡期；后续决定还需考虑相关立法与监管安排。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 47,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-oo19ip",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "新西兰"
+      ],
+      "fact": {
+        "title": "Our draft climate reporting ro",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "新西兰XRB（气候限定）",
+        "materialId": "src-1re8435",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@f33ea4a59a4f"
+    }
+  },
+  {
     "id": "src-1ay3rwm",
     "title": "Pause, pivot, or accelerate: SaaS in the age of agentic AI",
     "summary": "Agentic AI is reshaping the case for modernization in insurance. Leaders from Guidewire, Bessemer Venture Partners, and SAP discuss how insurers can respond, considering their existing commitments.",

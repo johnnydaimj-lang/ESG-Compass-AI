@@ -1,21 +1,21 @@
 {
   "pipelineVersion": "esg-v2.0.0",
-  "command": "npm run pipeline -- --mode=llm --source-ids=eu-trade-sustainable",
+  "command": "npm run pipeline -- --mode=llm --source-ids=xrb-nz-climate",
   "mode": "llm",
-  "startedAt": "2026-11-29T15:34:52.598Z",
-  "finishedAt": "2026-11-29T15:35:29.478Z",
-  "rawCount": 2671,
-  "passedPrefilter": 2663,
+  "startedAt": "2026-11-30T16:51:26.339Z",
+  "finishedAt": "2026-11-30T16:52:07.032Z",
+  "rawCount": 2672,
+  "passedPrefilter": 2664,
   "blockedPrefilter": 8,
   "unknownPrefilter": 1821,
-  "scoredCount": 2663,
+  "scoredCount": 2664,
   "selectedCount": 27,
-  "storyCount": 2014,
+  "storyCount": 2015,
   "hotStoryCount": 0,
-  "sourceCount": 92,
-  "incrementalCutoff": "2026-11-26T15:03:23.585Z",
+  "sourceCount": 93,
+  "incrementalCutoff": "2026-11-26T15:35:29.478Z",
   "incrementalScoredCount": 1,
-  "incrementalReusedCount": 2662,
+  "incrementalReusedCount": 2663,
   "warnings": [
     "未匹配到信源配置，已使用临时来源标识：谷歌",
     "未匹配到信源配置，已使用临时来源标识：挪威政府",
@@ -27,7 +27,10 @@
     "未匹配到信源配置，已使用临时来源标识：世界经济论坛（WEF）",
     "局部采集：仅刷新 eu-trade-sustainable，其他内容沿用发布快照；不代表全信源健康检查。",
     "llm 模式：两次独立评分均成功才可入选；缺配置或调用失败保留待评分，不回退启发式高分。待评内容不公开，后续运行重试。",
-    "增量评分：新/变更内容 1 条，沿用历史评分 2662 条（回看 72 小时）。"
+    "增量评分：新/变更内容 1 条，沿用历史评分 2662 条（回看 72 小时）。",
+    "局部采集：仅刷新 xrb-nz-climate，其他内容沿用发布快照；不代表全信源健康检查。",
+    "增量评分：新/变更内容 1 条，沿用历史评分 2663 条（回看 72 小时）。",
+    "本次仅合入XRB新增1条；既有2671条内容、2014个事项和旧评分原样保留。局部运行不代表其他来源已重新检查。"
   ],
   "sourceRuns": [
     {
@@ -42,21 +45,34 @@
       "warning": "",
       "channel": "rss",
       "fallbackUsed": false
+    },
+    {
+      "id": "xrb-nz-climate",
+      "name": "新西兰XRB（气候限定）",
+      "type": "webpage",
+      "lastFetchAt": "2026-11-30T16:51:26.339Z",
+      "state": "ok",
+      "count": 1,
+      "rawCount": 1,
+      "error": "",
+      "warning": "",
+      "channel": "webpage",
+      "fallbackUsed": false
     }
   ],
   "promptVersions": {
-    "prefilter": "prefilter@ba6e0952024d",
-    "rules-esg": "rules-esg@3f3615d4a93e",
-    "safety": "safety@2d129a6b0021",
-    "selection-score": "selection-score@673b740dda8b",
-    "recommend-reason": "recommend-reason@e0461b01bbdf",
-    "content-understanding": "content-understanding@58d130461dd1",
-    "structure": "structure@f226b52ea2ef",
-    "story-digest": "story-digest@fbe0fa394417",
-    "group-method": "group-method@29d067fe07ac",
-    "group-definitions": "group-definitions@0f3252d34ec5",
-    "group-pair": "group-pair@87e055ca10d1",
-    "group-batch": "group-batch@7596268800a9",
-    "group-signal": "group-signal@2a202fcd599f"
+    "prefilter": "prefilter@1480ae67b545",
+    "rules-esg": "rules-esg@cd243065fea9",
+    "safety": "safety@6a000aa6963d",
+    "selection-score": "selection-score@283496846a9b",
+    "recommend-reason": "recommend-reason@1bff1c82a53a",
+    "content-understanding": "content-understanding@2d3cca89c076",
+    "structure": "structure@9c1afbd17505",
+    "story-digest": "story-digest@b2a7b6b58182",
+    "group-method": "group-method@5865bb9d2b3d",
+    "group-definitions": "group-definitions@f234e1dc96ae",
+    "group-pair": "group-pair@2ef761650d48",
+    "group-batch": "group-batch@7e299a07b81d",
+    "group-signal": "group-signal@a8e37f0258ab"
   }
 }

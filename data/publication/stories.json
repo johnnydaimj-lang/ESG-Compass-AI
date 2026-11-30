@@ -97178,5 +97178,48 @@
     "sourceNames": [
       "欧盟贸易救济（可持续产品）"
     ]
+  },
+  {
+    "id": "story-oo19ip",
+    "rootId": "src-1re8435",
+    "title": "新西兰XRB气候报告路线图草案咨询结束，最终方案仍待决定",
+    "digest": "新西兰外部报告委员会（XRB）在10月2日的公告中表示，气候报告路线图草案咨询已结束，正分析书面意见，最终路线图尚未确定。反馈对拟议的2033年强制实施时间存在分歧，部分参与者希望缩短过渡期；后续决定还需考虑相关立法与监管安排。",
+    "latest": "新西兰外部报告委员会（XRB）在10月2日的公告中表示，气候报告路线图草案咨询已结束，正分析书面意见，最终路线图尚未确定。反馈对拟议的2033年强制实施时间存在分歧，部分参与者希望缩短过渡期；后续决定还需考虑相关立法与监管安排。",
+    "memberIds": [
+      "src-1re8435"
+    ],
+    "facts": [
+      {
+        "title": "Our draft climate reporting ro",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "新西兰XRB（气候限定）",
+        "materialId": "src-1re8435",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "xrb-nz-climate"
+    ],
+    "firstPublishedAt": "2026-10-02T00:00:00.000Z",
+    "latestPublishedAt": "2026-10-02T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1re8435",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "新西兰XRB（气候限定）"
+    ]
   }
 ]
