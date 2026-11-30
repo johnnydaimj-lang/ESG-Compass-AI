@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "purpose": "有界原文候选补采；名单仅约束网络目标，不授予文档官方身份、适用性或已核验关联。",
+  "publishers": [
+    { "id": "ec-finance", "name": "欧盟委员会金融部门", "region": "欧盟", "hosts": ["finance.ec.europa.eu"], "pathPrefixes": ["/"] },
+    { "id": "ec", "name": "欧盟委员会", "region": "欧盟", "hosts": ["ec.europa.eu", "commission.europa.eu"], "pathPrefixes": ["/"] },
+    { "id": "eu-council", "name": "欧盟理事会", "region": "欧盟", "hosts": ["www.consilium.europa.eu"], "pathPrefixes": ["/en/press/", "/en/policies/"] },
+    { "id": "ifrs", "name": "IFRS基金会", "region": "全球", "hosts": ["www.ifrs.org", "ifrs.org"], "pathPrefixes": ["/news-and-events/", "/projects/", "/issued-standards/", "/content/"] },
+    { "id": "tnfd", "name": "TNFD", "region": "全球", "hosts": ["tnfd.global"], "pathPrefixes": ["/"] },
+    { "id": "fsa-jp", "name": "日本金融厅", "region": "日本", "hosts": ["www.fsa.go.jp"], "pathPrefixes": ["/news/", "/en/news/"] },
+    { "id": "sebi-in", "name": "印度证券交易委员会", "region": "印度", "hosts": ["www.sebi.gov.in"], "pathPrefixes": ["/legal/", "/media-and-notifications/", "/reports-and-statistics/"] },
+    { "id": "xrb-nz", "name": "新西兰外部报告委员会", "region": "新西兰", "hosts": ["www.xrb.govt.nz"], "pathPrefixes": ["/news/", "/standards/", "/consultations/"] },
+    { "id": "asic-au", "name": "澳大利亚证券和投资委员会", "region": "澳大利亚", "hosts": ["www.asic.gov.au"], "pathPrefixes": ["/regulatory-resources/", "/about-asic/news-centre/"] },
+    { "id": "acra-sg", "name": "新加坡会计与企业管制局", "region": "新加坡", "hosts": ["www.acra.gov.sg"], "pathPrefixes": ["/regulations/", "/news-events/"] },
+    { "id": "cvm-br", "name": "巴西证券委员会", "region": "巴西", "hosts": ["www.gov.br"], "pathPrefixes": ["/cvm/"] }
+  ]
+}

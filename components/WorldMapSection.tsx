@@ -62,7 +62,7 @@ export default function WorldMapSection({ regions, zoneName, contentRegulations 
     <p className="mb-4 text-[11px] leading-relaxed text-ink-faint">当前为分批建设的议题参考快照，尚未覆盖全球全部要求，也不代表所有地区已接通自动监测。可用下拉框选择地区；地图可用方向键浏览、回车选择。</p>
     <div className="mb-4 grid gap-3 sm:grid-cols-2">
       <label className="text-xs text-ink-soft">国家 / 地区<select aria-label="国家 / 地区" value={selected} onChange={(event) => select(event.target.value)} className="mt-1 w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink"><option>全球</option>{options.map((name) => <option key={name}>{name}</option>)}</select></label>
-      <label className="text-xs text-ink-soft">资料状态<select aria-label="资料状态" value={filter} onChange={(event) => { setFilter(event.target.value); setLimit(4); }} className="mt-1 w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink"><option value="all">全部核对资料</option><option value="current">现行要求</option><option value="proposed">草案 / 拟议要求</option><option value="guidance">官方解释、指引与公告</option></select></label>
+      <label className="text-xs text-ink-soft">资料状态<select aria-label="资料状态" value={filter} onChange={(event) => { setFilter(event.target.value); setLimit(4); }} className="mt-1 w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink"><option value="all">全部核对资料</option><option value="current">现行要求</option><option value="proposed">草案 / 拟议要求</option><option value="adopted_future">已发布 / 待常规适用</option><option value="guidance">官方解释、指引与公告</option></select></label>
     </div>
     {selected === "欧盟" && <p className="mb-3 text-xs text-ink-faint">欧盟共同制度与成员国补充要求需要分别核对；此选择不代表已覆盖每个成员国。</p>}
     {selected !== "全球" && !directPolicies.length && selectedPolicies.length > 0 && <p className="mb-3 text-xs leading-relaxed text-ink-faint">该地区本地要求尚未完成核对。以下仅展示涉及它的地区共同框架，不代表本国已完成转置或覆盖全部本地要求。</p>}
@@ -70,7 +70,7 @@ export default function WorldMapSection({ regions, zoneName, contentRegulations 
       {!shown.length && <p className="mt-3 rounded-lg border border-dashed border-line p-4 text-xs leading-relaxed text-ink-soft">{selectedPolicies.length ? "当前筛选下暂无已核对资料。草案及解释文件不会作为现行要求显示。" : "该地区当前要求尚待补充与核对；没有资料不代表没有披露义务。"}</p>}
       <div className="mt-3 space-y-3">{shown.slice(0, limit).map((item) => <article key={item.id} id={`policy-${item.id}`} className="scroll-mt-20 rounded-lg border border-line bg-surface p-4">
         <p className="text-[11px] font-medium text-brand-deep">{item.region} · {knowledgeStatus(item)}</p><h4 className="mt-1 text-sm font-semibold text-ink">{item.title}</h4>
-        <p className="mt-2 text-xs leading-relaxed text-ink-soft">{item.fresh ? item.summary : "此资料超过60天未重新核对，请先查阅原始文件确认当前状态。"}</p>
+        <p className="mt-2 text-xs leading-relaxed text-ink-soft">{item.fresh ? item.summary : "此资料已到维护期限或适用核对节点，请先查阅原始文件确认当前状态。"}</p>
         <p className="mt-2 text-[11px] text-ink-faint">核对截至 {item.reviewedOn} · {item.documentKind}{item.publishedOn ? ` · 原文发布 ${item.publishedOn}` : " · 原文发布日期未标注"}</p>
         <a href={item.sourceUrl} target="_blank" rel="noreferrer" className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-brand-deep hover:underline">阅读发布机构原始页面<ArrowUpRight size={12} /></a>
         <details className="mt-3 text-xs leading-relaxed text-ink-soft"><summary className="cursor-pointer font-semibold text-brand-deep">适用范围、时间与核对依据</summary><dl className="mt-3 space-y-2">

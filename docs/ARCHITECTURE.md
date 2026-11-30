@@ -370,3 +370,6 @@ lib/climate-workpaper.ts提供schemaVersion1/templateVersion qualitative-1的确
 
 ### 2026-11-30：知识证据侧表与全球地图
 knowledge-policy.ts解析data/knowledge-policy-evidence.json，校验具体HTTPS文档、人工填写发布者/承载域、版本、定位及核对日期；URL条件不代替编辑阅读。current/proposed/guidance独立，不从主题词或日期推断阶段。超过60天核对快照保留待复核入口，隐藏当前摘要并移出趋势依据，此门槛不是法规有效期。zones/[id]以上海日历日筛选近90天合格报道并按规范化URL/story去重；地图支持全部底图地区、键盘/选择框及欧盟共同框架与本地覆盖区分。旧Zone资料只留待复核链接。事件详情新增条件性解读锚点，无关联不渲染空容器。来源/评分/publication不变，详见KNOWLEDGE_GLOBAL_UPGRADE_PLAN.md。
+
+### 2026-11-30：有界原文候选读取
+primary-source-registry约束11组具体HTTPS发布目标/路径，不授予官方身份。primary-sources.ts仅候选去重与HTML读取：去重键/请求URL分开保留斜杠；15秒/2MB、禁止跳转、429/503熔断、正文/挑战页检查；保存指纹和280字符片段，无刊发日则null。evidence:primary-sources从sourceRefs和复用policyRelationsForEvent的明确关联补采，知识参考另标来源；默认无网络，报告写部署排除的evaluation，所有结果unverified/pending_review/not_scored，无发布写入。source:pilot复跑固定disabled地区配方，剔除栏目索引。knowledge-policy新增adopted_future/effectiveOn/applicationStartsOn，待适用节点到达只要求复核，不自动晋升法律阶段。详见PRIMARY_SOURCE_REVIEW_PLAN.md。

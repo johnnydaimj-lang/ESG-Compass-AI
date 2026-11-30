@@ -3,6 +3,18 @@
   "scope": "首批议题参考快照；不代表全球完整法律覆盖，不写入新闻发布快照。核对方法为助手阅读官方来源，不是独立法律鉴证。",
   "policies": [
     {
+      "id": "nz-cs1-amendment-2026", "zoneId": "esg-disclosure", "region": "新西兰", "countryIds": ["nz"],
+      "title": "NZ CS 1气候披露2026修订：生效日与适用期分开", "status": "adopted_future",
+      "summary": "已发布修订涉及温室气体排放来源排除说明等内容；法律生效与财年常规适用并非同一天，提前采用另有条件。",
+      "appliesTo": "适用NZ CS 1的报告主体；本文件不用于判定哪些企业本身属于法定报告范围。",
+      "timing": "2026-11-02刊宪，2026-12-01生效；常规适用于2027-01-01或之后开始的会计期间，提前采用须满足0.5—0.6条件并披露。",
+      "limitation": "不把生效日当成所有企业的报告起始日，也不推定企业已经提前采用；具体排放排除口径须阅读修订全文。",
+      "issuer": "新西兰外部报告委员会（XRB）", "issuerHost": "www.xrb.govt.nz", "sourceUrl": "https://www.xrb.govt.nz/dmsdocument/6250/",
+      "documentKind": "法规原文", "documentVersion": "XRB 2026/64 · Amendments to NZ CS 1 Climate-related Disclosures 2026",
+      "publishedOn": "2026-11-02", "effectiveOn": "2026-12-01", "applicationStartsOn": "2027-01-01", "reviewedOn": "2026-11-30",
+      "evidenceLocator": "PDF第1页刊宪与生效说明；第2页Commencement及Application 0.5—0.6，mandatory date为2027-01-01；第3页B1—B9排除说明。", "reviewMethod": "assistant_source_check"
+    },
+    {
       "id": "sg-climate-reporting-timeline", "zoneId": "esg-disclosure", "region": "新加坡", "countryIds": ["sg"],
       "title": "气候披露按公司类别与指标分期实施", "status": "current",
       "summary": "上市公司从2025财年披露范围一、二排放；STI成分股另分期披露其他ISSB气候信息和范围三。",

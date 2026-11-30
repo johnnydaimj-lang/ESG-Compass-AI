@@ -13,7 +13,7 @@ const asOf = "2026-11-30";
 
 test("reviewed reference roles remain distinct and trends name their evidence", () => {
   const result = resolveKnowledgeEvidence(seed, "esg-disclosure", asOf);
-  assert.equal(result.policies.length, 7);
+  assert.equal(result.policies.length, seed.policies.length);
   assert.equal(result.policies.filter((item) => item.status === "current").length, 3);
   assert.equal(result.trends.length, 3);
   assert.ok(knowledgeStatus(result.policies.find((item) => item.id.startsWith("jp-"))!).includes("草案"));
@@ -27,8 +27,8 @@ test("unverified, contradictory, future-dated or imprecise original links fail c
 });
 test("expired checks stop presenting current requirements or supporting trend conclusions", () => {
   const result = resolveKnowledgeEvidence(seed, "esg-disclosure", "2027-02-01");
-  assert.equal(result.policies.length, 7);
-  assert.ok(result.policies.every((item) => !item.fresh && knowledgeStatus(item).includes("待复核")));
+  assert.equal(result.policies.length, seed.policies.length);
+  assert.ok(result.policies.every((item) => !item.fresh && knowledgeStatus(item).includes("复核")));
   assert.equal(result.trends.length, 0);
 });
 test("map server markup uses single-text SVG titles and explicit accessible selection controls", () => {
@@ -38,7 +38,14 @@ test("map server markup uses single-text SVG titles and explicit accessible sele
   assert.equal(titles.length, 256);
   assert.ok(titles.every((title) => !title.includes("<")));
   assert.ok(html.includes('aria-label="国家 / 地区"') && html.includes('aria-label="资料状态"'));
-  assert.ok(html.includes("全球 · 7 项资料") || html.includes("全球<!-- --> · <!-- -->7"));
+  assert.ok(html.includes(`全球 · ${seed.policies.length} 项资料`) || html.includes(`全球<!-- --> · <!-- -->${seed.policies.length}`));
+});
+test("issued future-period standards do not become current automatically at the application date", () => {
+  const before = resolveKnowledgeEvidence(seed, "esg-disclosure", asOf).policies.find((item) => item.id === "nz-cs1-amendment-2026")!;
+  assert.equal(before.status, "adopted_future"); assert.equal(before.fresh, true);
+  assert.equal(before.effectiveOn, "2026-12-01"); assert.equal(before.applicationStartsOn, "2027-01-01");
+  const due = resolveKnowledgeEvidence(seed, "esg-disclosure", "2027-01-01").policies.find((item) => item.id === before.id)!;
+  assert.equal(due.status, "adopted_future"); assert.equal(due.fresh, false);
 });
 test("country-specific regions take priority without conflating Hong Kong or Taiwan with mainland rules", () => {
   assert.equal(normalizeRegion("中国香港"), "中国香港");

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "status": "manual_pilot_only",
+  "sources": [
+    {
+      "id": "fsa-japan-esg",
+      "name": "日本金融厅（ESG限定）",
+      "url": "https://www.fsa.go.jp/en/rss.html",
+      "rssUrl": "https://www.fsa.go.jp/fsaEnNewsList_rss2.xml",
+      "type": "rss",
+      "contentType": "政策",
+      "region": "日本",
+      "language": "en",
+      "enabled": false,
+      "limit": 8,
+      "recencyDays": 90,
+      "keywords": [
+        "sustainab",
+        "climate",
+        "ESG",
+        "human rights",
+        "transition finance",
+        "corporate governance"
+      ],
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "www.fsa.go.jp"
+        ]
+      },
+      "notes": "未启用正式采集；先验证具体文章、ESG范围和日期，索引或空结果不算有效事件通道。"
+    },
+    {
+      "id": "sebi-india-esg",
+      "name": "印度SEBI（ESG限定）",
+      "url": "https://www.sebi.gov.in/rss.html",
+      "rssUrl": "https://www.sebi.gov.in/sebirss.xml",
+      "type": "rss",
+      "contentType": "政策",
+      "region": "印度",
+      "language": "en",
+      "enabled": false,
+      "limit": 8,
+      "recencyDays": 90,
+      "keywords": [
+        "sustainab",
+        "climate",
+        "ESG",
+        "BRSR",
+        "green bond",
+        "corporate governance"
+      ],
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "www.sebi.gov.in"
+        ]
+      },
+      "notes": "未启用正式采集；先验证具体文章、ESG范围和日期，索引或空结果不算有效事件通道。"
+    },
+    {
+      "id": "xrb-nz-climate",
+      "name": "新西兰XRB（气候限定）",
+      "url": "https://www.xrb.govt.nz/news/latest-news-xrb/",
+      "type": "webpage",
+      "contentType": "政策",
+      "region": "新西兰",
+      "language": "en",
+      "enabled": false,
+      "limit": 5,
+      "maxArticleFetches": 5,
+      "recencyDays": 90,
+      "followArticleMetadata": true,
+      "articleBodySelector": "main",
+      "linkPatterns": [
+        "/news/"
+      ],
+      "keywords": [
+        "climate",
+        "sustainab"
+      ],
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "www.xrb.govt.nz"
+        ]
+      },
+      "notes": "未启用正式采集；先验证具体文章、ESG范围和日期，索引或空结果不算有效事件通道。"
+    }
+  ]
+}

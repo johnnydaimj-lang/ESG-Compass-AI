@@ -16,6 +16,8 @@
     "evaluation:run": "tsx scripts/evaluation/run.ts",
     "evidence:company-check": "tsx scripts/evaluation/company-evidence-audit.ts",
     "evidence:article-dates": "tsx scripts/evaluation/article-date-audit.ts",
+    "evidence:primary-sources": "tsx scripts/evaluation/primary-source-review.ts",
+    "source:pilot": "tsx scripts/evaluation/official-source-pilot.ts",
     "evaluation:preannotate": "tsx scripts/evaluation/preannotate.ts",
     "evaluation:supplement": "tsx scripts/evaluation/supplement.ts",
     "discovery:preview": "tsx scripts/evaluation/discovery-preview.ts",

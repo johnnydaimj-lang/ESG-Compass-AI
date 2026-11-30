@@ -4,11 +4,12 @@ import { sourceKey } from "./policy-context";
 
 export interface KnowledgePolicy {
   id: string; zoneId: string; region: string; countryIds: string[];
-  title: string; status: "current" | "proposed" | "guidance";
+  title: string; status: "current" | "proposed" | "guidance" | "adopted_future";
   summary: string; appliesTo: string; timing: string; limitation: string;
   issuer: string; issuerHost: string; sourceUrl: string;
   documentKind: "官方指引" | "官方公告" | "咨询文件" | "法规原文";
   documentVersion: string; publishedOn?: string; reviewedOn: string; evidenceLocator: string;
+  effectiveOn?: string; applicationStartsOn?: string;
   reviewMethod: "assistant_source_check";
 }
 export interface KnowledgeTrend { id: string; zoneId: string; title: string; summary: string; evidenceIds: string[] }
@@ -24,10 +25,12 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
   const ids = new Set<string>();
   for (const item of raw.policies) {
     if (!object(item) || item.zoneId !== zoneId || !["id", "region", "title", "summary", "appliesTo", "timing", "limitation", "issuer", "issuerHost", "sourceUrl", "documentVersion", "evidenceLocator"].every((key) => text(item[key]))
-      || !["current", "proposed", "guidance"].includes(String(item.status)) || !["官方指引", "官方公告", "咨询文件", "法规原文"].includes(String(item.documentKind))
+      || !["current", "proposed", "guidance", "adopted_future"].includes(String(item.status)) || !["官方指引", "官方公告", "咨询文件", "法规原文"].includes(String(item.documentKind))
       || !Array.isArray(item.countryIds) || !item.countryIds.length || !item.countryIds.every((id) => typeof id === "string" && /^[a-z]{2}$/.test(id))
       || !date(item.reviewedOn) || item.reviewedOn > asOf || item.reviewMethod !== "assistant_source_check"
       || (item.publishedOn !== undefined && (!date(item.publishedOn) || item.publishedOn > item.reviewedOn)) || ids.has(item.id as string)) continue;
+    if ((item.effectiveOn !== undefined && !date(item.effectiveOn)) || (item.applicationStartsOn !== undefined && !date(item.applicationStartsOn))) continue;
+    if (item.status === "adopted_future" && (!date(item.applicationStartsOn) || item.applicationStartsOn <= item.reviewedOn || item.documentKind === "咨询文件")) continue;
     const key = sourceKey(item.sourceUrl as string);
     if (!key) continue;
     const url = new URL(key);
@@ -35,7 +38,8 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
     // A proposal cannot be promoted to a present requirement by date or keyword matching.
     if (item.status === "current" && item.documentKind === "咨询文件") continue;
     ids.add(item.id as string);
-    policies.push({ ...(item as unknown as KnowledgePolicy), fresh: (Date.parse(asOf) - Date.parse(item.reviewedOn)) / 86400000 <= 60 });
+    policies.push({ ...(item as unknown as KnowledgePolicy), fresh: (Date.parse(asOf) - Date.parse(item.reviewedOn)) / 86400000 <= 60
+      && !(item.status === "adopted_future" && String(item.applicationStartsOn) <= asOf) });
   }
   const freshIds = new Set(policies.filter((item) => item.fresh).map((item) => item.id));
   const trendIds = new Set<string>();
@@ -48,8 +52,9 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
 }
 
 export function knowledgeStatus(policy: ResolvedKnowledgePolicy) {
+  if (policy.status === "adopted_future" && !policy.fresh && policy.applicationStartsOn) return "适用节点待复核 · 不自动转为现行要求";
   if (!policy.fresh) return "核对已过期 · 当前状态待复核";
-  return { current: "现行要求 · 核对范围内", proposed: "草案 / 拟议要求", guidance: "官方解释、指引与公告" }[policy.status];
+  return { current: "现行要求 · 核对范围内", proposed: "草案 / 拟议要求", guidance: "官方解释、指引与公告", adopted_future: "已发布 · 待常规适用" }[policy.status];
 }
 
 // Topic matches are discovery only; they never become legal status or a progress entry.
