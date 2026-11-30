@@ -373,3 +373,6 @@ knowledge-policy.ts解析data/knowledge-policy-evidence.json，校验具体HTTPS
 
 ### 2026-11-30：有界原文候选读取
 primary-source-registry约束11组具体HTTPS发布目标/路径，不授予官方身份。primary-sources.ts仅候选去重与HTML读取：去重键/请求URL分开保留斜杠；15秒/2MB、禁止跳转、429/503熔断、正文/挑战页检查；保存指纹和280字符片段，无刊发日则null。evidence:primary-sources从sourceRefs和复用policyRelationsForEvent的明确关联补采，知识参考另标来源；默认无网络，报告写部署排除的evaluation，所有结果unverified/pending_review/not_scored，无发布写入。source:pilot复跑固定disabled地区配方，剔除栏目索引。knowledge-policy新增adopted_future/effectiveOn/applicationStartsOn，待适用节点到达只要求复核，不自动晋升法律阶段。详见PRIMARY_SOURCE_REVIEW_PLAN.md。
+
+### 2026-12-01：显式议题引用与证据演进
+KnowledgePolicy.additionalZoneIds提供人工明确的跨专区成员，保持单一ID/文档/版本；evolution逐节点验证同机构具体HTTPS、发生/核验时点、定位和受支持阶段，逆序展示，不从日期或话题生成。WorldMapSection按需展开。collect.ts支持单文标题:scope且拒多文容器；英文日期只清理开头，修复标题漏采。XRB单文配方保持disabled，正式源不变；source:assess-original最多2篇，仅显式--score调用既有双评分，预先校验版本，仅写evaluation且不启用来源。详见KNOWLEDGE_TOPIC_FOLLOWUP_PLAN.md。

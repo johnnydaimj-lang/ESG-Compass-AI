@@ -26,7 +26,7 @@ async function main() {
         collected: items.length, scoped: scoped.length, candidateArticles: articles.map((item) => ({ title: item.title, url: item.articleUrl, publishedAt: item.publishedAt })), excludedIndexes: scoped.length - articles.length });
     } catch (error) { results.push({ sourceId: source.id, region: source.region, status: "fetch_failed", error: error instanceof Error ? error.message : "Unknown failure" }); }
   }
-  const report = { checkedAt: new Date().toISOString(), mode: "manual_pilot_only", sources: results, enabledSources: 0, publicationWrites: 0, scoringCalls: 0 };
+  const report = { checkedAt: new Date().toISOString(), mode: "manual_pilot_only", sources: results, sourceEnableWrites: 0, publicationWrites: 0, scoringCalls: 0 };
   mkdirSync("data/evaluation/official-source-pilots", { recursive: true });
   const path = `data/evaluation/official-source-pilots/${report.checkedAt.replace(/[:.]/g, "-")}.json`;
   writeFileSync(path, JSON.stringify(report, null, 2) + "\n"); console.log(JSON.stringify({ ...report, report: path }, null, 2));

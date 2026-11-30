@@ -9,7 +9,7 @@ import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import WorldMapSection from "../components/WorldMapSection";
 const seed = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
-const asOf = "2026-11-30";
+const asOf = "2026-12-01";
 
 test("reviewed reference roles remain distinct and trends name their evidence", () => {
   const result = resolveKnowledgeEvidence(seed, "esg-disclosure", asOf);
@@ -20,10 +20,29 @@ test("reviewed reference roles remain distinct and trends name their evidence", 
   assert.deepEqual(resolveKnowledgeEvidence(seed, "unknown", asOf), { policies: [], trends: [] });
 });
 test("unverified, contradictory, future-dated or imprecise original links fail closed", () => {
-  for (const patch of [{ reviewedOn: "2026-12-01" }, { reviewedOn: "2026-02-30" }, { sourceUrl: "https://www.asic.gov.au/" }, { issuerHost: "example.com" }, { reviewMethod: "domain_match" }, { status: "current", documentKind: "咨询文件" }]) {
+  for (const patch of [{ reviewedOn: "2026-12-02" }, { reviewedOn: "2026-02-30" }, { sourceUrl: "https://www.asic.gov.au/" }, { issuerHost: "example.com" }, { reviewMethod: "domain_match" }, { status: "current", documentKind: "咨询文件" }]) {
     const result = resolveKnowledgeEvidence({ version: 1, policies: [{ ...seed.policies[3], ...patch }], trends: [] }, "esg-disclosure", asOf);
     assert.equal(result.policies.length, 0);
   }
+});
+test("explicitly shared documents retain one identity and unrelated topics gain no automatic membership", () => {
+  const disclosure = resolveKnowledgeEvidence(seed, "esg-disclosure", asOf);
+  const climate = resolveKnowledgeEvidence(seed, "climate-risk", asOf);
+  assert.equal(climate.policies.length, 4); assert.equal(climate.trends.length, 2);
+  assert.equal(climate.policies[0].id, disclosure.policies[0].id);
+  assert.equal(climate.policies[0].sourceUrl, disclosure.policies[0].sourceUrl);
+  assert.equal(resolveKnowledgeEvidence(seed, "biodiversity", asOf).policies.length, 0);
+});
+test("document evolution requires reviewed precise evidence and never infers commencement as a new node", () => {
+  const record = seed.policies.find((item: { id: string }) => item.id === "nz-cs1-amendment-2026");
+  const data = { version: 1, policies: [{ ...record, evolution: [...record.evolution,
+    { ...record.evolution[0], id: "wrong-host", issuerHost: "example.com" },
+    { ...record.evolution[0], id: "future", occurredOn: "2026-12-02" },
+    { ...record.evolution[0], id: "no-locator", evidenceLocator: "" },
+    { ...record.evolution[0], id: "clock", stage: "date_arrived" }] }], trends: [] };
+  const result = resolveKnowledgeEvidence(data, "climate-risk", asOf).policies[0];
+  assert.deepEqual(result.evolution?.map((item) => item.stage), ["issued", "consultation_closed"]);
+  assert.equal(result.evolution?.length, 2);
 });
 test("expired checks stop presenting current requirements or supporting trend conclusions", () => {
   const result = resolveKnowledgeEvidence(seed, "esg-disclosure", "2027-02-01");
@@ -60,8 +79,8 @@ test("recent reports preserve public gates, deduplicate tracking URLs and exclud
   const item = { ...eligible, id: "one", articleUrl: "https://example.com/article?utm_source=one", publishedAt: "2026-11-29T00:00:00.000Z", pipeline: { ...eligible.pipeline!, storyId: "one" } };
   const result = recentKnowledgeReports([item,
     { ...item, id: "tracking-copy", articleUrl: "https://example.com/article?utm_source=two" },
-    { ...item, id: "future", publishedAt: "2026-12-01T00:00:00Z" },
-    { ...item, id: "future-shanghai-day", publishedAt: "2026-11-30T16:00:00Z" },
+    { ...item, id: "future", publishedAt: "2026-12-02T00:00:00Z" },
+    { ...item, id: "future-shanghai-day", publishedAt: "2026-12-01T16:00:00Z" },
     { ...item, id: "old", publishedAt: "2026-01-01T00:00:00Z" },
     { ...item, id: "low-score", pipeline: { ...item.pipeline, score: 29 } }], asOf);
   assert.deepEqual(result.map((record) => record.id), ["one"]);

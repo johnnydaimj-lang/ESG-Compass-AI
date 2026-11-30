@@ -73,7 +73,7 @@
       "followArticleMetadata": true,
       "articleBodySelector": "main",
       "linkPatterns": [
-        "/news/"
+        "/news/(?!latest-news-xrb/?$|climate-alerts/?$|xrb-update/?$|accounting-alerts/?$|audit-and-assurance-alerts/?$|speeches/?$)[^/?#]+/?$"
       ],
       "keywords": [
         "climate",
@@ -85,7 +85,13 @@
           "www.xrb.govt.nz"
         ]
       },
-      "notes": "未启用正式采集；先验证具体文章、ESG范围和日期，索引或空结果不算有效事件通道。"
+      "notes": "未启用正式采集；先验证具体文章、ESG范围和日期，索引或空结果不算有效事件通道。",
+      "selectors": {
+        "item": "td",
+        "title": ":scope",
+        "link": "a[href*=\"/news/\"]",
+        "date": "p"
+      }
     }
   ]
 }

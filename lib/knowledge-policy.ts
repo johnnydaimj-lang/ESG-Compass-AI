@@ -4,6 +4,7 @@ import { sourceKey } from "./policy-context";
 
 export interface KnowledgePolicy {
   id: string; zoneId: string; region: string; countryIds: string[];
+  additionalZoneIds?: string[];
   title: string; status: "current" | "proposed" | "guidance" | "adopted_future";
   summary: string; appliesTo: string; timing: string; limitation: string;
   issuer: string; issuerHost: string; sourceUrl: string;
@@ -11,7 +12,9 @@ export interface KnowledgePolicy {
   documentVersion: string; publishedOn?: string; reviewedOn: string; evidenceLocator: string;
   effectiveOn?: string; applicationStartsOn?: string;
   reviewMethod: "assistant_source_check";
+  evolution?: KnowledgeEvolution[];
 }
+export interface KnowledgeEvolution { id: string; occurredOn: string; stage: "consultation_closed" | "issued"; change: string; sourceUrl: string; issuerHost: string; reviewedOn: string; evidenceLocator: string }
 export interface KnowledgeTrend { id: string; zoneId: string; title: string; summary: string; evidenceIds: string[] }
 export interface ResolvedKnowledgePolicy extends KnowledgePolicy { fresh: boolean }
 const text = (v: unknown): v is string => typeof v === "string" && !!v.trim();
@@ -24,7 +27,9 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
   if (!date(asOf) || !object(raw) || raw.version !== 1 || !Array.isArray(raw.policies) || !Array.isArray(raw.trends)) return { policies, trends };
   const ids = new Set<string>();
   for (const item of raw.policies) {
-    if (!object(item) || item.zoneId !== zoneId || !["id", "region", "title", "summary", "appliesTo", "timing", "limitation", "issuer", "issuerHost", "sourceUrl", "documentVersion", "evidenceLocator"].every((key) => text(item[key]))
+    if (!object(item) || (item.zoneId !== zoneId && !(Array.isArray(item.additionalZoneIds) && item.additionalZoneIds.includes(zoneId)))
+      || (item.additionalZoneIds !== undefined && (!Array.isArray(item.additionalZoneIds) || !item.additionalZoneIds.every(text)))
+      || !["id", "region", "title", "summary", "appliesTo", "timing", "limitation", "issuer", "issuerHost", "sourceUrl", "documentVersion", "evidenceLocator"].every((key) => text(item[key]))
       || !["current", "proposed", "guidance", "adopted_future"].includes(String(item.status)) || !["官方指引", "官方公告", "咨询文件", "法规原文"].includes(String(item.documentKind))
       || !Array.isArray(item.countryIds) || !item.countryIds.length || !item.countryIds.every((id) => typeof id === "string" && /^[a-z]{2}$/.test(id))
       || !date(item.reviewedOn) || item.reviewedOn > asOf || item.reviewMethod !== "assistant_source_check"
@@ -37,8 +42,19 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
     if (url.protocol !== "https:" || url.hostname !== item.issuerHost || url.pathname === "/") continue;
     // A proposal cannot be promoted to a present requirement by date or keyword matching.
     if (item.status === "current" && item.documentKind === "咨询文件") continue;
+    const evolution: KnowledgeEvolution[] = [], stepIds = new Set<string>();
+    for (const step of Array.isArray(item.evolution) ? item.evolution : []) {
+      if (!object(step) || !text(step.id) || stepIds.has(step.id) || !["consultation_closed", "issued"].includes(String(step.stage))
+        || !text(step.change) || !text(step.evidenceLocator) || !date(step.occurredOn) || !date(step.reviewedOn)
+        || step.occurredOn > step.reviewedOn || step.reviewedOn > asOf || step.reviewedOn > item.reviewedOn || step.issuerHost !== item.issuerHost || !text(step.sourceUrl)) continue;
+      const stepKey = sourceKey(step.sourceUrl); if (!stepKey) continue;
+      const stepUrl = new URL(stepKey);
+      if (stepUrl.protocol !== "https:" || stepUrl.hostname !== step.issuerHost || stepUrl.pathname === "/") continue;
+      stepIds.add(step.id); evolution.push(step as unknown as KnowledgeEvolution);
+    }
+    evolution.sort((a, b) => b.occurredOn.localeCompare(a.occurredOn) || a.id.localeCompare(b.id));
     ids.add(item.id as string);
-    policies.push({ ...(item as unknown as KnowledgePolicy), fresh: (Date.parse(asOf) - Date.parse(item.reviewedOn)) / 86400000 <= 60
+    policies.push({ ...(item as unknown as KnowledgePolicy), evolution, fresh: (Date.parse(asOf) - Date.parse(item.reviewedOn)) / 86400000 <= 60
       && !(item.status === "adopted_future" && String(item.applicationStartsOn) <= asOf) });
   }
   const freshIds = new Set(policies.filter((item) => item.fresh).map((item) => item.id));

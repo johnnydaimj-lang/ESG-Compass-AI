@@ -203,7 +203,7 @@ function cleanListingTitle(title: string, date: string | null): string {
   let cleaned = title.trim();
   if (date) {
     cleaned = cleaned.replace(
-      new RegExp(`^.{0,180}?\\b\\d{1,2}\\s+(?:${monthPattern}),?\\s+20\\d{2}\\s+`, "i"),
+      new RegExp(`^\\s*\\d{1,2}\\s+(?:${monthPattern}),?\\s+20\\d{2}\\s+`, "i"),
       "",
     );
   }
@@ -319,7 +319,7 @@ export function extractWebpageMaterials(html: string, source: SourceConfig, allo
     $(selectors.item).each((_, node) => {
       const $node = $(node);
       const $link = selectors.link === ":scope" ? $node : $node.find(selectors.link || "a").first();
-      const $title = $node.find(selectors.title || "a,h1,h2,h3,h4").first();
+      const $title = selectors.title === ":scope" ? $node : $node.find(selectors.title || "a,h1,h2,h3,h4").first();
       const $date = $node.find(selectors.date || "time,[datetime],.date,.time").first();
       const $summary = $node.find(selectors.summary || "p").first();
       const title = compactText($title.attr("data-title") || $title.attr("title") || $title.text() || $link.text());
@@ -327,6 +327,7 @@ export function extractWebpageMaterials(html: string, source: SourceConfig, allo
       const absolute = resolveUrl(href, source.url);
       if (!absolute.startsWith("http") || !matchesSourceUrl(source, absolute) || isExcludedArticleUrl(absolute, title)) return;
       const ownLinks = linksIn($node);
+      if (selectors.title === ":scope" && (ownLinks.size !== 1 || !ownLinks.has(absolute))) return;
       const date = (ownLinks.size === 1 && ownLinks.has(absolute)
         ? extractDate(`${$date.attr("datetime") || ""} ${$date.text()}`) || boundDate($node, absolute)
         : null) || extractDateFromUrl(absolute);

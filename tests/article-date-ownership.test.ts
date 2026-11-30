@@ -30,6 +30,18 @@ test("an effective date inside the headline cannot impersonate a publication dat
   assert.equal(extractWebpageMaterials(html, source, true)[0].publishedAt, "");
 });
 
+test("a row title preceding an English date survives filtering while the generic read link is not the headline", () => {
+  const html = '<table><tr><td>Our draft climate reporting roadmap consultation is now closed<p>2 October 2026</p><a href="/article/roadmap">Read article</a></td><td>Climate Alert <a href="/article/index">Browse</a></td></tr></table>';
+  const items = extractWebpageMaterials(html, { ...source, keywords: ["climate"], selectors: { item: "td", title: ":scope", link: "a", date: "p" } });
+  assert.equal(items.length, 1); assert.match(items[0].title, /^Our draft climate reporting roadmap/);
+  assert.equal(items[0].publishedAt.slice(0, 10), "2026-10-02");
+});
+
+test("whole-row titles cannot borrow a topic from another linked article even with a dated URL", () => {
+  const html = '<td><a href="/article/2026/10/02/one">Read article</a><a href="/article/two">Climate reporting standard</a><p>2 October 2026</p></td>';
+  assert.equal(extractWebpageMaterials(html, { ...source, keywords: ["climate"], selectors: { item: "td", title: ":scope", link: "a", date: "p" } }).length, 0);
+});
+
 test("the enriched publication date determines stable IDs across changing listing dates", async () => {
   let base = "", listDate = "2026-11-26";
   const server = createServer((req, res) => {
