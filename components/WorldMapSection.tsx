@@ -28,7 +28,7 @@ export default function WorldMapSection({ regions, zoneName, contentRegulations 
   const selectedPolicies = policies.filter((item) => selected === "全球" || item.region === selected || (selectedCountry && item.countryIds.includes(selectedCountry)));
   const shown = selectedPolicies.filter((item) => filter === "all" || (item.fresh && item.status === filter));
   const documents = regions.filter((item) => selected === "全球" || normalizeRegion(item.name) === selected).flatMap((item) => item.regulations?.flatMap((rule) => rule.documents || []) || []);
-  const reports = contentRegulations.filter((item) => selected === "全球" || normalizeRegion(item.region) === selected);
+  const reports = contentRegulations.filter((item) => selected === "全球" || normalizeRegion(item.region) === selected).slice(0, 12);
   function select(value: string) { setSelected(value); setLimit(4); }
 
   return <section aria-labelledby="world-requirements-title">

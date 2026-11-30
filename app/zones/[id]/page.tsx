@@ -24,8 +24,9 @@ export default async function ZoneDetailPage({ params }: Props) {
   const matters = getProgressForZone(zone.id);
   const asOf = publicationDate(new Date().toISOString());
   const reference = resolveKnowledgeEvidence(evidence, zone.id, asOf);
-  const reports = recentKnowledgeReports(getRegulationsForZone(zone.id, 100), asOf, 12);
-  const contentRegulations = reports.map((c) => ({
+  const regionalReports = recentKnowledgeReports(getRegulationsForZone(zone.id, 100), asOf, 100);
+  const reports = regionalReports.slice(0, 12);
+  const contentRegulations = regionalReports.map((c) => ({
     region: c.region,
     title: getHomeTitle(c),
     href: `/events/${encodeURIComponent(c.id)}`,

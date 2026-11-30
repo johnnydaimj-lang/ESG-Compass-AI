@@ -376,3 +376,6 @@ primary-source-registry约束11组具体HTTPS发布目标/路径，不授予官�
 
 ### 2026-12-01：显式议题引用与证据演进
 KnowledgePolicy.additionalZoneIds提供人工明确的跨专区成员，保持单一ID/文档/版本；evolution逐节点验证同机构具体HTTPS、发生/核验时点、定位和受支持阶段，逆序展示，不从日期或话题生成。WorldMapSection按需展开。collect.ts支持单文标题:scope且拒多文容器；英文日期只清理开头，修复标题漏采。XRB单文配方保持disabled，正式源不变；source:assess-original最多2篇，仅显式--score调用既有双评分，预先校验版本，仅写evaluation且不启用来源。详见KNOWLEDGE_TOPIC_FOLLOWUP_PLAN.md。
+
+### 2026-12-01：经批准的官方来源与局部发布
+sources.json增加enabled的xrb-nz-climate（来源范围/单文提取/原文补读沿已核验配方），独立pilot仍disabled。正式llm source-ids运行只处理新原文，翻译/摘要修复限制本批ID。原管线会重建历史字段，发布使用生产HEAD基线的隔离结果，仅合并新材料/新事项和实际来源状态，旧内容/分数/事项、日报/热点/热度保持。合并报告记录oldMissing=0/oldChanged=0，不发布工作区其他改动。知识地区候选上限100，地图地区筛选先于12条截断，主列表仍12/6。详见KNOWLEDGE_TOPIC_FOLLOWUP_PLAN.md。

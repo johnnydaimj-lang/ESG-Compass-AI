@@ -1845,6 +1845,41 @@
         "requireTopicInTitle": true
       },
       "notes": "用户2026-11-29覆盖核对授权。公开分发ECA审计新闻稿，不冒充审计院官网；审计院原始报告PDF另行核验。保留新闻稿分发日期，不冒充报告发布日期。"
+    },
+    {
+      "id": "xrb-nz-climate",
+      "name": "新西兰XRB（气候限定）",
+      "url": "https://www.xrb.govt.nz/news/latest-news-xrb/",
+      "type": "webpage",
+      "contentType": "政策",
+      "region": "新西兰",
+      "language": "en",
+      "enabled": true,
+      "limit": 5,
+      "maxArticleFetches": 5,
+      "recencyDays": 90,
+      "followArticleMetadata": true,
+      "articleBodySelector": "main",
+      "linkPatterns": [
+        "/news/(?!latest-news-xrb/?$|climate-alerts/?$|xrb-update/?$|accounting-alerts/?$|audit-and-assurance-alerts/?$|speeches/?$)[^/?#]+/?$"
+      ],
+      "keywords": [
+        "climate",
+        "sustainab"
+      ],
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "www.xrb.govt.nz"
+        ]
+      },
+      "notes": "用户2026-12-01明确批准正式启用。仅XRB气候/可持续文章，单文标题日期绑定并补读原文；排除栏目索引，最多5篇/5次补读、90天窗口。仍经既有预筛、双评分、完整中文摘要、聚类和公开门槛；不把咨询结束推定为新法通过。",
+      "selectors": {
+        "item": "td",
+        "title": ":scope",
+        "link": "a[href*=\"/news/\"]",
+        "date": "p"
+      }
     }
   ]
 }

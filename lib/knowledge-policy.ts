@@ -88,5 +88,5 @@ export function recentKnowledgeReports(items: readonly ContentItem[], asOf: stri
       const url = sourceKey(item.articleUrl || item.sourceUrl), story = item.pipeline?.storyId;
       if (!url || urls.has(url) || (story && stories.has(story))) return false;
       urls.add(url); if (story) stories.add(story); return true;
-    }).slice(0, Math.max(0, Math.min(12, Math.floor(limit))));
+    }).slice(0, Math.max(0, Math.min(100, Math.floor(limit))));
 }

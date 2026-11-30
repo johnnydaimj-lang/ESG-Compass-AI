@@ -85,3 +85,11 @@ test("recent reports preserve public gates, deduplicate tracking URLs and exclud
     { ...item, id: "low-score", pipeline: { ...item.pipeline, score: 29 } }], asOf);
   assert.deepEqual(result.map((record) => record.id), ["one"]);
 });
+
+test("bounded regional candidates retain older local articles beyond the global twelve-report preview", () => {
+  const contents = JSON.parse(readFileSync("data/publication/contents.json", "utf8")) as ContentItem[];
+  const original = contents.find((item) => isFeedEligible(item))!;
+  const items = Array.from({ length: 15 }, (_, index) => ({ ...original, id: `regional-${index}`, region: index === 14 ? "新西兰" : "欧盟", articleUrl: `https://example.com/${index}`, publishedAt: `2026-11-${String(30 - index).padStart(2, "0")}T00:00:00Z`, pipeline: { ...original.pipeline!, storyId: `regional-${index}` } }));
+  assert.equal(recentKnowledgeReports(items, asOf, 12).some((item) => item.region === "新西兰"), false);
+  assert.equal(recentKnowledgeReports(items, asOf, 100).filter((item) => item.region === "新西兰").length, 1);
+});

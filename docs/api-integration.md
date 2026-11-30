@@ -181,3 +181,5 @@ ContentItem.pipeline 新增可选 scoreStatus: scored | unavailable。unavailabl
 2026-11-30补采批：新增evidence:primary-sources（默认离线；--fetch、--reference-seeds、--max=1..6）和source:pilot（固定disabled配方）；无公共写API、正式信源切换或自动调度。原文抓取成功不授予身份/关联/评分，报告只写evaluation。知识参考契约扩展adopted_future及可选effectiveOn/applicationStartsOn；PDF核对支持人工参考，自动补采本批仅HTML，其他类型明确返回待处理。回归及边界见PRIMARY_SOURCE_REVIEW_PLAN.md。
 
 2026-12-01专区批：知识参考可选additionalZoneIds/evolution，须显式核验；无公共新闻API或关联写入。title选择器:scope读取唯一文章容器。XRB准入配方已修复但正式启用待用户单独确认，sources.json未改；试采报告sourceEnableWrites表示本次启用写入数。新增source:assess-original [--score]，固定disabled XRB配方/最多2篇，只写evaluation，不以评分条件代替完整公开资格。见KNOWLEDGE_TOPIC_FOLLOWUP_PLAN.md。
+
+2026-12-01明确批准后：XRB官方气候来源正式enabled，已运行一次source-ids局部llm采集；新稿src-1re8435通过公开资格、分数47不精选，原始日期不刷新。未新增定时任务或API，其他来源核验日期不刷新。地区相关报道从最多100条合格候选中先选地区再截12条；公开门槛不变。发布从独立审计快照合并，未覆盖其他未提交工作，详见KNOWLEDGE_TOPIC_FOLLOWUP_PLAN.md。

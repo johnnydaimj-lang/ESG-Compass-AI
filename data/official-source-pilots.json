@@ -85,7 +85,7 @@
           "www.xrb.govt.nz"
         ]
       },
-      "notes": "未启用正式采集；先验证具体文章、ESG范围和日期，索引或空结果不算有效事件通道。",
+      "notes": "独立手动试验配方保持disabled，不自行运行或启用生产。用户2026-12-01已单独批准XRB通道加入正式sources.json；本配方的enabled=false不代表正式来源关闭。",
       "selectors": {
         "item": "td",
         "title": ":scope",
