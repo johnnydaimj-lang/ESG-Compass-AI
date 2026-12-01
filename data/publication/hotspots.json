@@ -1,1 +1,206 @@
-[]
+[
+  {
+    "id": "story-wh7ovu",
+    "rootId": "src-6xzi11",
+    "title": "习近平对人民法院工作作出重要指示",
+    "digest": "习近平对人民法院工作作出重要指示",
+    "latest": "习近平对法治宣传教育工作作出重要指示",
+    "memberIds": [
+      "src-6xzi11",
+      "src-1w8ruls",
+      "src-1pi1l5b",
+      "src-zxh5se",
+      "src-18ps7hh",
+      "src-1ie6fva",
+      "src-1jsz45r"
+    ],
+    "facts": [
+      {
+        "title": "习近平对人民法院工作作出重要指示",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-6xzi11",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "习近平对党内法规工作作出重要指示",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-1w8ruls",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "习近平对党内法规工作作出重要指示",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家能源局新闻动态",
+        "materialId": "src-1pi1l5b",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "习近平对党内法规工作作出重要指示",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家能源局新闻动态",
+        "materialId": "src-zxh5se",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "习近平对党内法规工作作出重要指示",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-18ps7hh",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "习近平对法治宣传教育工作作出重要指示",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-1ie6fva",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "习近平对法治宣传教育工作作出重要指示",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-1jsz45r",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "fujian-gxt",
+      "cac-policy",
+      "nea-news"
+    ],
+    "firstPublishedAt": "2026-11-18T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-01T00:00:00.000Z",
+    "heat": 1.4,
+    "relations": [
+      {
+        "memberId": "src-6xzi11",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      },
+      {
+        "memberId": "src-1w8ruls",
+        "relation": "SAME_STORY",
+        "confidence": 0.6666666666666666
+      },
+      {
+        "memberId": "src-1pi1l5b",
+        "relation": "SAME_STORY",
+        "confidence": 0.6666666666666666
+      },
+      {
+        "memberId": "src-zxh5se",
+        "relation": "SAME_STORY",
+        "confidence": 0.6666666666666666
+      },
+      {
+        "memberId": "src-18ps7hh",
+        "relation": "SAME_STORY",
+        "confidence": 0.6666666666666666
+      },
+      {
+        "memberId": "src-1ie6fva",
+        "relation": "SAME_STORY",
+        "confidence": 0.6262242910851494
+      },
+      {
+        "memberId": "src-1jsz45r",
+        "relation": "SAME_STORY",
+        "confidence": 0.6262242910851494
+      }
+    ],
+    "heat6hAgo": 1.7,
+    "trend": "down",
+    "trendPct": -17.6,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "福建省工业和信息化厅",
+      "中央网信办政策与要闻",
+      "国家能源局新闻动态"
+    ]
+  },
+  {
+    "id": "story-avf0w8",
+    "rootId": "src-nzo2nz",
+    "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+    "digest": "习近平向联合国教科文组织第21届非遗大会致贺信",
+    "latest": "习近平向联合国教科文组织第21届非遗大会致贺信",
+    "memberIds": [
+      "src-nzo2nz",
+      "src-1etwf8"
+    ],
+    "facts": [
+      {
+        "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-nzo2nz",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "习近平向联合国教科文组织第21届非遗大会致贺信",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-1etwf8",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cac-policy",
+      "fujian-gxt"
+    ],
+    "firstPublishedAt": "2026-11-30T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-01T00:00:00.000Z",
+    "heat": 1.4,
+    "relations": [
+      {
+        "memberId": "src-nzo2nz",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      },
+      {
+        "memberId": "src-1etwf8",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 0.9999999999999998
+      }
+    ],
+    "heat6hAgo": 1.7,
+    "trend": "down",
+    "trendPct": -17.6,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中央网信办政策与要闻",
+      "福建省工业和信息化厅"
+    ]
+  }
+]
