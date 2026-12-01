@@ -1,6 +1,7 @@
 import type { ContentItem } from "./contracts/content";
 import { isFeedEligible } from "./feed-policy";
 import { sourceKey } from "./policy-context";
+import { normalizeRegion, validChinaJurisdiction } from "./world-regions";
 
 export interface KnowledgePolicy {
   id: string; zoneId: string; region: string; countryIds: string[];
@@ -14,7 +15,7 @@ export interface KnowledgePolicy {
   reviewMethod: "assistant_source_check";
   evolution?: KnowledgeEvolution[];
 }
-export interface KnowledgeEvolution { id: string; occurredOn: string; stage: "consultation_closed" | "issued"; change: string; sourceUrl: string; issuerHost: string; reviewedOn: string; evidenceLocator: string }
+export interface KnowledgeEvolution { id: string; occurredOn: string; stage: "consultation_closed" | "issued" | "amended"; change: string; sourceUrl: string; issuerHost: string; reviewedOn: string; evidenceLocator: string }
 export interface KnowledgeTrend { id: string; zoneId: string; title: string; summary: string; evidenceIds: string[] }
 export interface ResolvedKnowledgePolicy extends KnowledgePolicy { fresh: boolean }
 const text = (v: unknown): v is string => typeof v === "string" && !!v.trim();
@@ -34,6 +35,7 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
       || !Array.isArray(item.countryIds) || !item.countryIds.length || !item.countryIds.every((id) => typeof id === "string" && /^[a-z]{2}$/.test(id))
       || !date(item.reviewedOn) || item.reviewedOn > asOf || item.reviewMethod !== "assistant_source_check"
       || (item.publishedOn !== undefined && (!date(item.publishedOn) || item.publishedOn > item.reviewedOn)) || ids.has(item.id as string)) continue;
+    if (!validChinaJurisdiction(item.region as string, item.countryIds as string[])) continue;
     if ((item.effectiveOn !== undefined && !date(item.effectiveOn)) || (item.applicationStartsOn !== undefined && !date(item.applicationStartsOn))) continue;
     if (item.status === "adopted_future" && (!date(item.applicationStartsOn) || item.applicationStartsOn <= item.reviewedOn || item.documentKind === "咨询文件")) continue;
     const key = sourceKey(item.sourceUrl as string);
@@ -44,7 +46,7 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
     if (item.status === "current" && item.documentKind === "咨询文件") continue;
     const evolution: KnowledgeEvolution[] = [], stepIds = new Set<string>();
     for (const step of Array.isArray(item.evolution) ? item.evolution : []) {
-      if (!object(step) || !text(step.id) || stepIds.has(step.id) || !["consultation_closed", "issued"].includes(String(step.stage))
+      if (!object(step) || !text(step.id) || stepIds.has(step.id) || !["consultation_closed", "issued", "amended"].includes(String(step.stage))
         || !text(step.change) || !text(step.evidenceLocator) || !date(step.occurredOn) || !date(step.reviewedOn)
         || step.occurredOn > step.reviewedOn || step.reviewedOn > asOf || step.reviewedOn > item.reviewedOn || step.issuerHost !== item.issuerHost || !text(step.sourceUrl)) continue;
       const stepKey = sourceKey(step.sourceUrl); if (!stepKey) continue;
@@ -54,7 +56,7 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
     }
     evolution.sort((a, b) => b.occurredOn.localeCompare(a.occurredOn) || a.id.localeCompare(b.id));
     ids.add(item.id as string);
-    policies.push({ ...(item as unknown as KnowledgePolicy), evolution, fresh: (Date.parse(asOf) - Date.parse(item.reviewedOn)) / 86400000 <= 60
+    policies.push({ ...(item as unknown as KnowledgePolicy), region: normalizeRegion(item.region as string), evolution, fresh: (Date.parse(asOf) - Date.parse(item.reviewedOn)) / 86400000 <= 60
       && !(item.status === "adopted_future" && String(item.applicationStartsOn) <= asOf) });
   }
   const freshIds = new Set(policies.filter((item) => item.fresh).map((item) => item.id));

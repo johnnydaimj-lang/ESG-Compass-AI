@@ -8,8 +8,11 @@ import { isFeedEligible } from "../lib/feed-policy";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import WorldMapSection from "../components/WorldMapSection";
-const seed = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
 const asOf = "2026-12-01";
+// Historical acceptance cases use the evidence known on that day; newer
+// reviewed additions are covered by knowledge-browser.test.ts at their date.
+const allEvidence = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
+const seed = { ...allEvidence, policies: allEvidence.policies.filter((item: { reviewedOn: string }) => item.reviewedOn <= asOf) };
 
 test("reviewed reference roles remain distinct and trends name their evidence", () => {
   const result = resolveKnowledgeEvidence(seed, "esg-disclosure", asOf);

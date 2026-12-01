@@ -80,7 +80,7 @@
     {
       "id": "cn-sse-reporting-guide-2026",
       "zoneId": "esg-disclosure",
-      "region": "中国",
+      "region": "中国大陆",
       "countryIds": [
         "cn"
       ],
@@ -243,6 +243,97 @@
       "publishedOn": "2026-08-27",
       "reviewedOn": "2026-11-30",
       "evidenceLocator": "ORIENTAÇÃO AO MERCADO：说明244修订193；主题清单包括适用范围、以往自愿采用、初次采用宽免及不提交报告理由；页面链接正式通函。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "cn-sse-sustainability-rule-14",
+      "zoneId": "esg-disclosure",
+      "additionalZoneIds": [
+        "climate-risk"
+      ],
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "title": "上交所第14号指引：先核对强制披露主体",
+      "status": "current",
+      "summary": "规则区分指定指数样本及境内外同时上市公司与其他自愿披露公司；披露主体应识别财务重要性和影响重要性，按相应要求组织报告。",
+      "appliesTo": "整个报告期持续纳入上证180、科创50的样本公司，以及境内外同时上市的上交所上市公司；其他上交所上市公司自愿披露。",
+      "timing": "2024-04-12发布，2024-05-01施行；第4条规定会计年度结束后4个月内经董事会审议披露，且不早于年报。具体年度安排仍须核对后续通知。",
+      "limitation": "仅核对上交所本规则；不外推到全部A股企业、非上市企业或中国香港、中国澳门、中国台湾。是否满足指数持续纳入条件需逐企业确认。",
+      "issuer": "上海证券交易所",
+      "issuerHost": "www.sse.com.cn",
+      "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/c_20250516_10779150.shtml",
+      "documentKind": "法规原文",
+      "documentVersion": "上证发〔2024〕33号 / 第14号指引（试行）",
+      "publishedOn": "2024-04-12",
+      "effectiveOn": "2024-05-01",
+      "evidenceLocator": "官方规则页标注发布日期、生效日及现行有效；下载该页附件428e7f14e15e4b42ae71a5bb01647460.docx，核对第3条主体、第4条时限、第5条重要性及第三章第20—23条气候相关事项。",
+      "reviewedOn": "2026-12-02",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "tw-twse-sustainability-rules-2026",
+      "zoneId": "esg-disclosure",
+      "additionalZoneIds": [
+        "climate-risk"
+      ],
+      "region": "中国台湾",
+      "countryIds": [
+        "tw"
+      ],
+      "title": "台湾证交所永续报告办法：报告、气候专章与分期盘查",
+      "status": "current",
+      "summary": "上市公司依办法编报中文永续报告，采用GRI并披露重大议题；气候专章、温室气体盘查与确信分阶段安排，已适用永续揭露准则者另有衔接条款。",
+      "appliesTo": "台湾证券交易所上市公司；行业、资本额及已采用永续揭露准则的情况影响具体内容和衔接，不直接适用于所有上柜或非上市企业。",
+      "timing": "中文规则标注2026-05-18修订；第5条原则上每年8月31日前申报。第4-1条按行业、资本额区分个体/合并盘查、确信和减碳计划时程，须分别核对。",
+      "limitation": "本记录以2026年中文现行版为准；英文页仍提示2025-05-05旧版及新译文待更新。修正日期不伪装为原文发布日期，也不把所有批次视为同日适用。",
+      "issuer": "台湾证券交易所",
+      "issuerHost": "twse-regulation.twse.com.tw",
+      "sourceUrl": "https://twse-regulation.twse.com.tw/TW/law/DAT0201.aspx?FLCODE=FL075209",
+      "documentKind": "法规原文",
+      "documentVersion": "上市公司编制与申报永续报告书作业办法 / 2026-05-18中文修订版",
+      "evidenceLocator": "中文规则库标题及115年05月18日修正日期；第2—3条报告/GRI与风险评估，第4及4-1条行业和分期安排及衔接，第5条申报期限；英文版本提示另核。",
+      "reviewedOn": "2026-12-02",
+      "reviewMethod": "assistant_source_check",
+      "evolution": [
+        {
+          "id": "tw-twse-2026-amendment",
+          "occurredOn": "2026-05-18",
+          "stage": "amended",
+          "change": "官方中文规则库标注本次修订日期；现行内容包含行业指标、气候信息和永续揭露准则衔接，不能使用尚未更新的英文旧版代替。",
+          "sourceUrl": "https://twse-regulation.twse.com.tw/TW/law/DAT0201.aspx?FLCODE=FL075209",
+          "issuerHost": "twse-regulation.twse.com.tw",
+          "reviewedOn": "2026-12-02",
+          "evidenceLocator": "中文标题下修正日期115年05月18日；对照英文页2026.05.18修订、English version coming soon及2025.05.05旧英文版本提示。"
+        }
+      ]
+    },
+    {
+      "id": "uk-fca-ps26-19-uk-srs",
+      "zoneId": "esg-disclosure",
+      "additionalZoneIds": [
+        "climate-risk"
+      ],
+      "region": "英国",
+      "countryIds": [
+        "gb"
+      ],
+      "title": "英国FCA：UK SRS新披露规则从2027财年分期适用",
+      "status": "adopted_future",
+      "summary": "FCA已公布以UK SRS为基础的遵守或解释规则，覆盖S1、S2并设置过渡宽免；2026年发布规则不等于所有企业2026年已按新规报告。",
+      "appliesTo": "政策声明列明的商业公司、过渡类别、非股本/无表决权股份、二次上市及存托凭证等发行人类别；须按具体上市类别判断。",
+      "timing": "2026-09-30发布PS26/19，适用于2027-01-01起开始的会计期间，首批2028年报告；范围三可宽免1年、S1广义可持续信息可宽免2年，须遵守条件。",
+      "limitation": "与截至核对日的TCFD要求区分；不套用于全部英国企业或所有金融机构，也不因2027年日期到达自动改为已完成适用核对。",
+      "issuer": "英国金融行为监管局（FCA）",
+      "issuerHost": "www.fca.org.uk",
+      "sourceUrl": "https://www.fca.org.uk/publications/policy-statements/ps26-19-aligning-listed-issuers-sustainability-disclosures-international-standards",
+      "documentKind": "官方公告",
+      "documentVersion": "PS26/19 · 2026-09-30政策声明",
+      "publishedOn": "2026-09-30",
+      "applicationStartsOn": "2027-01-01",
+      "evidenceLocator": "政策声明页的Policy statement published/First published、Who this is for及Next steps；FCA reporting-requirements页September 2026 update和Listed companies段交叉核对。",
+      "reviewedOn": "2026-12-02",
       "reviewMethod": "assistant_source_check"
     }
   ],

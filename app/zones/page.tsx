@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { getAllZones } from "@/lib/zones-store";
-import { createRegulationLookup } from "@/lib/regulations";
 import { getAllContents } from "@/lib/esg-data";
 import { isFeedEligible } from "@/lib/feed-policy";
 import { recentCutoffDate, zoneMatches } from "@/lib/zones-data";
 import LinkPending from "@/components/LinkPending";
+import { resolveKnowledgeEvidence } from "@/lib/knowledge-policy";
+import { publicationDate } from "@/lib/event-progress";
+import evidence from "@/data/knowledge-policy-evidence.json";
 
 export const dynamic = "force-dynamic";
 
@@ -14,7 +16,7 @@ export default function ZonesPage() {
   const allContents = getAllContents();
   const cutoff = recentCutoffDate(30);
   const recentContents = allContents.filter((item) => item.publishedAt >= cutoff && isFeedEligible(item));
-  const regulationsForZone = createRegulationLookup(allContents);
+  const asOf = publicationDate(new Date().toISOString());
 
   return (
     <div className="space-y-10">
@@ -28,7 +30,8 @@ export default function ZonesPage() {
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {zones.map((zone) => {
           const recentEvents = recentContents.filter((item) => zoneMatches(zone, item));
-          const regCount = regulationsForZone(zone.id, 50).filter((r) => r.publishedAt >= cutoff).length;
+          const verified = resolveKnowledgeEvidence(evidence, zone.id, asOf).policies.filter((item) => item.fresh);
+          const regionCount = new Set(verified.map((item) => item.region)).size;
           return (
             <Link key={zone.id} href={`/zones/${zone.id}`}
               className="group relative flex flex-col rounded-lg border border-line bg-surface p-6 transition-all hover:-translate-y-0.5 hover:border-brand-line hover:shadow-md">
@@ -38,13 +41,13 @@ export default function ZonesPage() {
                 <ArrowRight size={16} className="text-ink-faint transition-colors group-hover:text-brand-deep" />
               </div>
               <p className="mb-4 flex-1 text-[13px] leading-relaxed text-ink-soft">{zone.description}</p>
-              <div className="flex items-center gap-3 text-[12px] text-ink-faint">
-                <span className="rounded bg-paper px-2 py-1">近 1 个月 {recentEvents.length} 条核心事件</span>
-                {regCount > 0 && (
+              <div className="flex flex-wrap items-center gap-2 text-xs text-ink-soft">
+                <span className="rounded bg-paper px-2 py-1">近 30 天 {recentEvents.length} 条相关事件</span>
+                {verified.length > 0 ? (
                   <span className="inline-flex items-center gap-1 rounded bg-brand-soft px-2 py-1 text-brand-deep">
-                    <BookOpen size={11} />近 1 个月 {regCount} 项法规标准
+                    <BookOpen size={11} />已核对 {regionCount} 地区 · {verified.length} 项资料
                   </span>
-                )}
+                ) : <span>地区要求待核对</span>}
               </div>
             </Link>
           );

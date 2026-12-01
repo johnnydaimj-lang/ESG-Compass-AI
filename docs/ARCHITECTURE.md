@@ -386,3 +386,8 @@ sources.json增加enabled的xrb-nz-climate（来源范围/单文提取/原文补
 `lib/home-feed.ts` 在服务端投影首页卡片和最小专区数据，排除正文、影响分析、抽取证据及提示词版本。保留搜索/质量门槛所需字段，精简前后行为对照测试。地图通过 `data/world-map-asset.json` 引用带内容哈希的同源 SVG sprite，几何不进入 hydration 数据或客户端 JS，指纹资源独立长期缓存；构建脚本、完整许可与来源随仓库保存。`esg-data` 按 publication-store 快照身份建立去重/ID 索引，文件替换即失效，返回数组不共享；专区索引在一次渲染内复用候选过滤、文本和排序。原生 loading/useLinkStatus 承担等待反馈，无自建路由或新的持久派生政策缓存。详细证据、测试及既有构建警告见 [性能复核](PERFORMANCE_REVIEW_2026-12-02.md)。
 
 打包边界补充：outputFileTracingExcludes统一排除.env、Git元数据、文档/测试、微信运行态令牌和锁；必需头像仍纳入。微信状态路由的本地NFT依赖792→711，敏感配置依赖归零；上游动态文件追踪警告仍在，不能把排除生效等同于根因警告已消失。线上使用部署环境变量，本地配置读取行为保持。
+
+
+## 2026-12-02 知识专区浏览与辖区隔离
+
+`knowledge-browser.ts`集中地区选择与时间线派生，`WorldMapSection`维护共享筛选/视图，`KnowledgePolicyCard`复用适用范围与来源展开。保留指纹SVG缓存，避免重新打包几何；地图滚动缩放不阻塞页面滚动。world-regions采用明确别名、四个中国地区与独立编码；knowledge-policy拒绝辖区/编码矛盾及混合中国标签，统一大陆显示名，不重写原始新闻。evolution允许人工核对的amended；发布日期/同日同原文修订去重，不合并不同阶段，更不从生效日、报告期或报道日期构造节点。覆盖计数来自fresh参考资料，欧盟按共同制度计一个地区。上交所附件、台湾中文现行版本及FCA原文逐项核对，知识参考增加不改变采集信源或新闻评分。设计、证据定位、覆盖缺口及验证见 [本轮方案](KNOWLEDGE_BROWSER_UPGRADE_2026-12-02.md)。

@@ -183,3 +183,8 @@ ContentItem.pipeline 新增可选 scoreStatus: scored | unavailable。unavailabl
 2026-12-01专区批：知识参考可选additionalZoneIds/evolution，须显式核验；无公共新闻API或关联写入。title选择器:scope读取唯一文章容器。XRB准入配方已修复但正式启用待用户单独确认，sources.json未改；试采报告sourceEnableWrites表示本次启用写入数。新增source:assess-original [--score]，固定disabled XRB配方/最多2篇，只写evaluation，不以评分条件代替完整公开资格。见KNOWLEDGE_TOPIC_FOLLOWUP_PLAN.md。
 
 2026-12-01明确批准后：XRB官方气候来源正式enabled，已运行一次source-ids局部llm采集；新稿src-1re8435通过公开资格、分数47不精选，原始日期不刷新。未新增定时任务或API，其他来源核验日期不刷新。地区相关报道从最多100条合格候选中先选地区再截12条；公开门槛不变。发布从独立审计快照合并，未覆盖其他未提交工作，详见KNOWLEDGE_TOPIC_FOLLOWUP_PLAN.md。
+
+
+## 2026-12-02 知识参考内部契约
+
+本轮未改公开新闻API、评分/精选或sources配置。知识参考解析新增evolution.stage=amended（明确修订日），仍要求官方具体页面、日期、issuerHost及人工核对定位；只在内部知识浏览派生时间线，不能混入新闻时间线。四个中国地区使用cn/hk/mo/tw独立归属校验，历史单值“中国”仅作大陆显示兼容；混合标签/错误编码拒绝，其他地区不借用其政策。新闻主题匹配不证明法律适用，参考资料覆盖不代表自动监测接通；无原文、旧译文、未来适用与日期缺失按 [浏览方案](KNOWLEDGE_BROWSER_UPGRADE_2026-12-02.md)处理。
