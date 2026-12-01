@@ -7,7 +7,11 @@ const nextConfig: NextConfig = {
     "/api/v1/public/climate-risk": ["./data/climate/heat-snapshot.json"],
   },
   outputFileTracingExcludes: {
-    "/**": ["./data/evaluation/**/*", "./scripts/evaluation/**/*", "./.local-tools/**/*"],
+    "/**": [
+      "./data/evaluation/**/*", "./scripts/evaluation/**/*", "./.local-tools/**/*",
+      "./.env*", "./**/.env*", "./.git/**/*", "./docs/**/*", "./tests/**/*",
+      "./data/wechat/state/**/*", "./data/wechat/locks/**/*",
+    ],
     "/api/v1/public/climate-risk": ["./data/climate/evidence/**/*"],
   },
   async headers() {
