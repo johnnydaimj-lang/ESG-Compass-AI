@@ -110,6 +110,9 @@ export interface ContentItem {
   summary: string;
   titleZh?: string;
   summaryZh?: string;
+  leadZh?: string;
+  detailSummaryZh?: string;
+  readingCopyBasis?: string;
   body?: string;
   bodyZh?: string;
   sourceRefs?: SourceRef[];

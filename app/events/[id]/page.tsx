@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, MapPin, BookOpen, Star, Flame } from "lucide-react";
-import { getContentById, getContentLink, getHomeSummary, getHomeTitle, summarizeForHome } from "@/lib/esg-data";
+import { getContentById, getContentLink, getHomeTitle } from "@/lib/esg-data";
+import { getEventSummary } from "@/lib/reading-copy";
 import { getZonesByEventId, getZonesForContent } from "@/lib/zones-store";
 import { getRecommendReason } from "@/lib/recommendation";
 import { readHeatHistory } from "@/lib/publication-store";
@@ -88,9 +89,9 @@ export default async function EventDetailPage({ params }: Props) {
         </a>
       </div>}
       <section className="mb-8">
-        <h2 className="mb-2 text-[13px] font-semibold tracking-wide text-ink-faint uppercase">摘要</h2>
-        <p className="text-[14.5px] leading-relaxed text-ink">
-          {item.bodyZh?.trim() ? summarizeForHome(item.bodyZh, 600) : summarizeForHome(getHomeSummary(item), 600)}
+        <h2 className="mb-2 text-[13px] font-semibold tracking-wide text-ink-faint uppercase">事件摘要</h2>
+        <p className="whitespace-pre-line text-[14.5px] leading-relaxed text-ink">
+          {getEventSummary(item)}
         </p>
       </section>
       {companyEvidence && <CompanyEvidence evidence={companyEvidence} />}

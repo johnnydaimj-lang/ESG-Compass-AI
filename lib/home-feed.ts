@@ -1,5 +1,6 @@
 import type { ContentItem } from "./contracts/content";
 import type { Zone } from "./zones-data";
+import { getCurrentReadingLead } from "./reading-copy";
 
 export type HomeZone = Pick<Zone, "id" | "name" | "eventIds">;
 
@@ -18,6 +19,8 @@ export function toHomeFeedItem(item: ContentItem): ContentItem {
   ) as Pick<ContentItem, (typeof HOME_FIELDS)[number]>;
   if (card.titleZh === card.title) delete card.titleZh;
   if (card.summaryZh === card.summary) delete card.summaryZh;
+  const lead = getCurrentReadingLead(item);
+  if (lead) card.leadZh = lead;
   if (item.pipeline) {
     const { fact: _fact, promptVersion: _promptVersion, ...pipeline } = item.pipeline;
     card.pipeline = pipeline;

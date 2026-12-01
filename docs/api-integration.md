@@ -188,3 +188,8 @@ ContentItem.pipeline 新增可选 scoreStatus: scored | unavailable。unavailabl
 ## 2026-12-02 知识参考内部契约
 
 本轮未改公开新闻API、评分/精选或sources配置。知识参考解析新增evolution.stage=amended（明确修订日），仍要求官方具体页面、日期、issuerHost及人工核对定位；只在内部知识浏览派生时间线，不能混入新闻时间线。四个中国地区使用cn/hk/mo/tw独立归属校验，历史单值“中国”仅作大陆显示兼容；混合标签/错误编码拒绝，其他地区不借用其政策。新闻主题匹配不证明法律适用，参考资料覆盖不代表自动监测接通；无原文、旧译文、未来适用与日期缺失按 [浏览方案](KNOWLEDGE_BROWSER_UPGRADE_2026-12-02.md)处理。
+
+
+## 2026-12-02 阅读文案内部字段
+
+公开新闻API既有summary/summaryZh/displaySummary和includeBody行为未改；可选leadZh/detailSummaryZh/readingCopyBasis用于内部阅读分层，不直接透传API。首页只接收已验证独立导读，详情不把bodyZh前缀当摘要；legacy/index摘要仍<=300并维持原公开门槛。新文案CLI为npm run fix:summaries -- --reading-copy --ids=<最多4个已公开ID>，默认不启用，只对指定材料单请求生成并复用有效缓存，不改范围外内容、日报或评分；失败保留原内容。一次隔离试验返回1700输入/570输出/2270总token（两条、未发布），格式通过不等于专业复核通过。详见 [实现与验证](READING_LAYERS_AND_AIHOT_REVIEW_2026-12-02.md)。

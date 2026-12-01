@@ -36,7 +36,7 @@ Do not revert an update because one source fails. Preserve the last valid data a
 - Summaries and recommendation reasons use third-person editorial voice.
 - Reject summaries that repeat the title, expose editorial voice, or comment on their own completeness.
 - Do not automatically enable candidate sources or change `data/sources.json` without user approval.
-- Keep published summaries complete, accurate, and at most 300 Chinese characters.
+- Keep legacy/index summaries (`summaryZh`) complete, accurate, and at most 300 Chinese characters. Home leads are at most 200; independent event-detail summaries are at most 600. Never use a clipped source-body prefix as the detail summary or inflate sparse material to reach a target length.
 - Apply issuer-document and interpretation provenance rules throughout the product; see `docs/POLICY_SOURCE_AND_INSIGHT_PLAN.md`.
 - Source tier, score, channel, domain, topic match, and story membership do not prove issuer identity, legal applicability, independent corroboration, or a new policy milestone.
 - Keep verified issuer documents distinct from source articles and attributed interpretations. Only evidence-backed, explicitly reviewed links may appear as official documents or related insights; hide unsupported associations.

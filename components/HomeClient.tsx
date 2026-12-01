@@ -18,8 +18,6 @@ import {
 import {
   getContentLink,
   getHomeTitle,
-  getHomeSummary,
-  summarizeForHome,
   type ContentItem,
   type ContentType,
 } from "@/lib/esg-data-client";
@@ -39,6 +37,7 @@ import type { HomeZone } from "@/lib/home-feed";
 import type { HeatHistory, StoryCluster } from "@/lib/contracts/pipeline";
 import HeatSparkline from "@/components/HeatSparkline";
 import LinkPending from "@/components/LinkPending";
+import { getHomeLead } from "@/lib/reading-copy";
 
 export interface InitialHomeFilters {
   query: string;
@@ -244,6 +243,7 @@ function FeedItem({
   const sourceCount = Math.max(totalSourceCount(item), storySourceCount);
   const reason = item.recommended ? getRecommendReason(item) : null;
   const eventTime = formatEventTime(item.publishedAt);
+  const lead = item.leadZh || getHomeLead(item);
 
   return (
     <article className="group relative bg-surface transition-colors hover:bg-brand-soft/20">
@@ -290,9 +290,9 @@ function FeedItem({
         <h2 className="text-[15px] font-semibold leading-snug text-ink transition-colors group-hover:text-brand-deep sm:text-[17px]">
           {getHomeTitle(item)}
         </h2>
-        <p className="mt-1.5 line-clamp-2 text-[12.5px] leading-relaxed text-ink-soft sm:line-clamp-3 sm:text-[13px]">
-          {summarizeForHome(getHomeSummary(item), 300)}
-        </p>
+        {lead && <p aria-label="事件导读" className="mt-1.5 text-[12.5px] leading-relaxed text-ink-soft sm:text-[13px]">
+          {lead}
+        </p>}
 
         {reason && (
           <p className="mt-2 flex items-start gap-1.5 text-[11.5px] leading-relaxed text-brand-deep">

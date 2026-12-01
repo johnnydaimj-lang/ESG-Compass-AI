@@ -1,7 +1,7 @@
 // 发布前摘要质量修复：抓取原文正文，重写标题复述、缺失或截断的摘要。
 
 import type { ContentItem } from "@/lib/contracts/content";
-import { parseItemScope, validateItemScope } from "@/lib/pipeline/item-scope";
+import { parseReadingCopyScope } from "@/lib/pipeline/item-scope";
 import { closeArticleBrowser, fetchArticleContent } from "@/lib/pipeline/article-content";
 import { buildDailyReport } from "@/lib/pipeline/daily";
 import { getLlmConfig } from "@/lib/pipeline/llm";
@@ -15,6 +15,7 @@ import {
   toThirdPersonVoice,
 } from "@/lib/pipeline/summary-quality";
 import { cleanSummaryText } from "@/lib/pipeline/text";
+import { getCurrentReadingLead, getCurrentReadingDetail, parseGeneratedReadingCopy, readingCopyBasis, type GeneratedReadingCopy } from "@/lib/reading-copy";
 import {
   readPublishedContents,
   readStories,
@@ -104,19 +105,22 @@ async function attachArticleContent(items: SummaryRepair[]): Promise<void> {
   await Promise.all(Array.from({ length: Math.min(6, items.length) }, worker));
 }
 
-async function rewriteSummaries(items: SummaryRepair[]): Promise<Map<string, string>> {
-  const output = new Map<string, string>();
+type SummaryRewrite = Pick<GeneratedReadingCopy, "summaryZh"> & Partial<Omit<GeneratedReadingCopy, "summaryZh">>;
+
+async function rewriteSummaries(items: SummaryRepair[], readingCopyMode = false): Promise<Map<string, SummaryRewrite>> {
+  const output = new Map<string, SummaryRewrite>();
   const config = getLlmConfig();
   if (!config || items.length === 0) return output;
   const llmConfig = config;
-  const system = promptText("summary-rewrite", { siteName: "ESG Compass" });
+  const system = promptText(readingCopyMode ? "reading-copy" : "summary-rewrite", { siteName: "ESG Compass" });
   const batches: SummaryRepair[][] = [];
   for (let index = 0; index < items.length; index += 4) {
     batches.push(items.slice(index, index + 4));
   }
 
   async function requestBatch(batch: SummaryRepair[]): Promise<void> {
-    for (let attempt = 1; attempt <= 3; attempt += 1) {
+    const attempts = readingCopyMode ? 1 : 3;
+    for (let attempt = 1; attempt <= attempts; attempt += 1) {
       try {
         const res = await fetch(`${llmConfig.baseUrl.replace(/\/+$/, "")}/chat/completions`, {
           method: "POST",
@@ -124,6 +128,7 @@ async function rewriteSummaries(items: SummaryRepair[]): Promise<Map<string, str
           body: JSON.stringify({
             model: llmConfig.model,
             temperature: 0,
+            ...(readingCopyMode ? { max_tokens: 6000 } : {}),
             response_format: { type: "json_object" },
             messages: [
               {
@@ -152,21 +157,24 @@ async function rewriteSummaries(items: SummaryRepair[]): Promise<Map<string, str
         const text = data.choices?.[0]?.message?.content || "";
         const json = text.match(/\{[\s\S]*\}/)?.[0];
         if (!json) throw new Error("LLM returned no JSON");
-        const parsed = JSON.parse(json) as { items?: Array<{ id?: unknown; summaryZh?: unknown }> };
+        const parsed = JSON.parse(json) as { items?: Array<{ id?: unknown; summaryZh?: unknown; leadZh?: unknown; detailSummaryZh?: unknown }> };
         for (const entry of parsed.items || []) {
           const id = String(entry.id || "");
           const repair = batch.find((candidate) => candidate.item.id === id);
           if (!repair) continue;
-          const summary = ensureSentenceEnding(cleanSummaryText(entry.summaryZh));
           const title = repair.item.titleZh || repair.item.title;
-          if (id && isUsableGeneratedSummary(title, summary)) {
-            output.set(id, summary);
+          if (readingCopyMode) {
+            const copy = parseGeneratedReadingCopy(title, entry);
+            if (id && copy) output.set(id, copy);
+          } else {
+            const summary = ensureSentenceEnding(cleanSummaryText(entry.summaryZh));
+            if (id && isUsableGeneratedSummary(title, summary)) output.set(id, { summaryZh: summary });
           }
         }
         if (batch.some((candidate) => output.has(candidate.item.id))) return;
         throw new Error("LLM returned no usable summaries");
       } catch {
-        if (attempt < 3) await new Promise((resolve) => setTimeout(resolve, attempt * 1_000));
+        if (attempt < attempts) await new Promise((resolve) => setTimeout(resolve, attempt * 1_000));
       }
     }
   }
@@ -180,7 +188,7 @@ async function rewriteSummaries(items: SummaryRepair[]): Promise<Map<string, str
   }
 
   await runBatches(batches, 2);
-  const retries = items
+  const retries = readingCopyMode ? [] : items
     .filter((candidate) => !output.has(candidate.item.id)
       && (candidate.articleText.length >= 120
         || hasEditorialFirstPerson(candidate.item.summaryZh)
@@ -199,13 +207,16 @@ function syncRecommendReason(item: ContentItem): void {
 
 async function main() {
   const contents = readPublishedContents();
-  const requestedIds = parseItemScope(process.argv.slice(2));
-  validateItemScope(requestedIds, contents);
+  const { readingCopyMode, requestedIds } = parseReadingCopyScope(process.argv.slice(2), contents);
   let fixed = 0;
   let repaired = 0;
   const rewriteCandidates: SummaryRepair[] = [];
   for (const item of contents) {
     if (requestedIds && !requestedIds.has(item.id)) continue;
+    if (readingCopyMode) {
+      if (!getCurrentReadingLead(item) || !getCurrentReadingDetail(item)) rewriteCandidates.push({ item, articleText: "" });
+      continue;
+    }
     const repair = REPAIRS[item.id];
     if (repair) {
       Object.assign(item, repair);
@@ -233,11 +244,12 @@ async function main() {
   }
   await attachArticleContent(rewriteCandidates);
   await closeArticleBrowser();
-  const rewritten = await rewriteSummaries(rewriteCandidates);
+  const rewritten = await rewriteSummaries(rewriteCandidates, readingCopyMode);
   let unresolved = 0;
   for (const { item } of rewriteCandidates) {
-    const summary = rewritten.get(item.id);
-    if (!summary) {
+    const copy = rewritten.get(item.id);
+    if (!copy) {
+      if (readingCopyMode) { unresolved += 1; continue; }
       const title = item.titleZh || item.title;
       const fallback = stripMetaSummaryCommentary(toThirdPersonVoice(item.summaryZh));
       if ((hasEditorialFirstPerson(item.summaryZh) || hasMetaSummaryCommentary(item.summaryZh))
@@ -252,12 +264,21 @@ async function main() {
       }
       continue;
     }
-    item.summaryZh = summary;
-    if (item.recommended) syncRecommendReason(item);
+    if (!readingCopyMode) item.summaryZh = copy.summaryZh;
+    if (copy.leadZh && copy.detailSummaryZh) {
+      item.leadZh = copy.leadZh;
+      item.detailSummaryZh = copy.detailSummaryZh;
+      item.readingCopyBasis = readingCopyBasis(item);
+    } else {
+      delete item.leadZh;
+      delete item.detailSummaryZh;
+      delete item.readingCopyBasis;
+    }
+    if (!readingCopyMode && item.recommended) syncRecommendReason(item);
     fixed += 1;
   }
-  writePublishedContents(contents);
-  writeDaily(buildDailyReport(contents, readStories(), new Date()));
+  if (!readingCopyMode || fixed > 0) writePublishedContents(contents);
+  if (!readingCopyMode) writeDaily(buildDailyReport(contents, readStories(), new Date()));
   process.stdout.write(
     `summaries fixed: repaired=${repaired} fixed=${fixed} unresolved=${unresolved} `
     + `candidates=${rewriteCandidates.length} items=${contents.length}\n`,

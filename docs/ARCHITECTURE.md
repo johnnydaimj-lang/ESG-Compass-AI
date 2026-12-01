@@ -391,3 +391,8 @@ sources.json增加enabled的xrb-nz-climate（来源范围/单文提取/原文补
 ## 2026-12-02 知识专区浏览与辖区隔离
 
 `knowledge-browser.ts`集中地区选择与时间线派生，`WorldMapSection`维护共享筛选/视图，`KnowledgePolicyCard`复用适用范围与来源展开。保留指纹SVG缓存，避免重新打包几何；地图滚动缩放不阻塞页面滚动。world-regions采用明确别名、四个中国地区与独立编码；knowledge-policy拒绝辖区/编码矛盾及混合中国标签，统一大陆显示名，不重写原始新闻。evolution允许人工核对的amended；发布日期/同日同原文修订去重，不合并不同阶段，更不从生效日、报告期或报道日期构造节点。覆盖计数来自fresh参考资料，欧盟按共同制度计一个地区。上交所附件、台湾中文现行版本及FCA原文逐项核对，知识参考增加不改变采集信源或新闻评分。设计、证据定位、覆盖缺口及验证见 [本轮方案](KNOWLEDGE_BROWSER_UPGRADE_2026-12-02.md)。
+
+
+## 2026-12-02 阅读文案与成本边界
+
+ContentItem新增可选leadZh/detailSummaryZh/readingCopyBasis，reading-copy.ts负责显示选择、长度/文风、限定与材料变化失效。basis仅缓存标识，不证明事实；首页仅传仍匹配材料的独立导读，历史关键句直接复用现有摘要计算，不重复传每条相同前缀；详情与basis不进入首页。原summaryZh<=300兼容搜索、公开资格与旧API；正文不用于摘要替身。fix-summaries默认流程/提示词保持；新reading-copy模式须--reading-copy及最多4个已公开ID，单请求输出上限6000、不追试，未变文案复用，仅写目标3个字段，不改标题/旧摘要/推荐/评分/日报。原文获取、HTML排版本身不等于LLM翻译；AIHOT回执与分块恢复未移植。证据、试验token与局限见 [核对记录](READING_LAYERS_AND_AIHOT_REVIEW_2026-12-02.md)。
