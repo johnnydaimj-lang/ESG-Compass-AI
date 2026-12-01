@@ -32,6 +32,17 @@ test("the publication store never falls back to legacy data/contents.json", asyn
     const future = new Date(Date.now() + 2000);
     utimesSync(snapshotPath, future, future);
     assert.deepEqual(store.readPublishedContents(), [{ id: "updated-snapshot" }]);
+
+    const { getAllContents, getContentById } = await import("../lib/esg-data");
+    assert.equal(getContentById("updated-snapshot")?.id, "updated-snapshot");
+    const callerArray = getAllContents();
+    callerArray.length = 0;
+    assert.equal(getAllContents().length, 1);
+    writeFileSync(snapshotPath, JSON.stringify([{ id: "replacement" }, { id: "replacement" }]), "utf8");
+    utimesSync(snapshotPath, new Date(future.getTime() + 2000), new Date(future.getTime() + 2000));
+    assert.equal(getAllContents().length, 1);
+    assert.equal(getContentById("updated-snapshot"), undefined);
+    assert.equal(getContentById("replacement")?.id, "replacement");
   } finally {
     process.chdir(previous);
     rmSync(dir, { recursive: true, force: true });

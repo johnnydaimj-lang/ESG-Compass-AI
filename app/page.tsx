@@ -3,6 +3,7 @@ import { getAllZones } from "@/lib/zones-store";
 import { readHeatHistory, readHotspots } from "@/lib/publication-store";
 import { contentTypeFromSlug, queryContents } from "@/lib/publication-query";
 import { isFeedEligible } from "@/lib/feed-policy";
+import { toHomeFeedItem, toHomeZone } from "@/lib/home-feed";
 import HomeClient, { type InitialHomeFilters } from "@/components/HomeClient";
 
 export const dynamic = "force-dynamic";
@@ -36,8 +37,8 @@ export default async function HomePage({ searchParams }: Props) {
 
   return (
     <HomeClient
-      contents={contents}
-      zones={zones}
+      contents={contents.map(toHomeFeedItem)}
+      zones={zones.map(toHomeZone)}
       initialFilters={initialFilters}
       hotspots={hotspots}
       heatHistory={heatHistory}

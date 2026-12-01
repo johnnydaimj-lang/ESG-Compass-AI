@@ -35,9 +35,10 @@ import {
   storyKey,
 } from "@/lib/feed-policy";
 import { getRecommendReason } from "@/lib/recommendation";
-import type { Zone } from "@/lib/zones-data";
+import type { HomeZone } from "@/lib/home-feed";
 import type { HeatHistory, StoryCluster } from "@/lib/contracts/pipeline";
 import HeatSparkline from "@/components/HeatSparkline";
+import LinkPending from "@/components/LinkPending";
 
 export interface InitialHomeFilters {
   query: string;
@@ -48,7 +49,7 @@ export interface InitialHomeFilters {
 
 interface Props {
   contents: ContentItem[];
-  zones: Zone[];
+  zones: HomeZone[];
   initialFilters: InitialHomeFilters;
   hotspots?: StoryCluster[];
   heatHistory?: HeatHistory | null;
@@ -235,7 +236,7 @@ function FeedItem({
   storySourceCount = 0,
 }: {
   item: ContentItem;
-  zones: Zone[];
+  zones: HomeZone[];
   isHotspot: boolean;
   storySourceCount?: number;
 }) {
@@ -246,7 +247,8 @@ function FeedItem({
 
   return (
     <article className="group relative bg-surface transition-colors hover:bg-brand-soft/20">
-      <Link href={`/events/${item.id}`} className="block px-3 py-4 pr-14 sm:px-5 sm:py-5 sm:pr-16">
+      <Link href={`/events/${item.id}`} className="relative block px-3 py-4 pr-14 sm:px-5 sm:py-5 sm:pr-16">
+        <LinkPending />
         <div className="mb-2 flex flex-wrap items-center gap-1.5 text-[11px] font-medium">
           <span className={`rounded px-1.5 py-0.5 ${TYPE_COLORS[item.contentType]}`}>
             {item.contentType}

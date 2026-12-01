@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { CalendarDays, Layers3, Newspaper } from "lucide-react";
+import LinkPending from "./LinkPending";
 
 const PRIMARY_LINKS = [
   { href: "/", label: "ESG快讯", icon: Newspaper },
@@ -29,13 +30,14 @@ export default function SiteNav() {
               href={link.href}
               aria-current={active ? "page" : undefined}
               className={
-                "rounded-md px-2.5 py-1.5 text-[13px] font-medium transition-colors lg:px-3 " +
+                "relative rounded-md px-2.5 py-1.5 text-[13px] font-medium transition-colors lg:px-3 " +
                 (active
                   ? "bg-brand-soft text-brand-deep"
                   : "text-ink-soft hover:bg-brand-soft/70 hover:text-brand-deep")
               }
             >
               {link.label}
+              <LinkPending />
             </Link>
           );
         })}
@@ -61,7 +63,7 @@ export default function SiteNav() {
                 href={link.href}
                 aria-current={active ? "page" : undefined}
                 className={
-                  "flex min-w-0 flex-col items-center justify-center gap-1 text-[11px] font-medium transition-colors " +
+                  "relative flex min-w-0 flex-col items-center justify-center gap-1 text-[11px] font-medium transition-colors " +
                   (active ? "text-brand-deep" : "text-ink-faint hover:text-ink-soft")
                 }
               >
@@ -74,6 +76,7 @@ export default function SiteNav() {
                   <Icon size={17} strokeWidth={active ? 2.2 : 1.8} />
                 </span>
                 <span className="truncate px-1">{link.label}</span>
+                <LinkPending />
               </Link>
             );
           })}

@@ -34,10 +34,28 @@ export function loadContents(): ContentItem[] {
   }
 }
 
+// publication-store replaces the snapshot array when its file changes. Index
+// by that identity so repeated server readers share the work without a TTL.
+let indexedSnapshot: ContentItem[] | undefined;
+let indexedContents: ContentItem[] = [];
+let contentsById = new Map<string, ContentItem>();
+
+function refreshContentIndex(): void {
+  const snapshot = loadContents();
+  if (snapshot !== indexedSnapshot) {
+    indexedContents = dedupeContents(snapshot);
+    contentsById = new Map(indexedContents.map((item) => [item.id, item]));
+    indexedSnapshot = snapshot;
+  }
+}
+
 export function getAllContents(): ContentItem[] {
-  return dedupeContents(loadContents());
+  refreshContentIndex();
+  // Retain the old API's fresh array so callers cannot mutate the shared index.
+  return indexedContents.slice();
 }
 
 export function getContentById(id: string): ContentItem | undefined {
-  return getAllContents().find((item) => item.id === id);
+  refreshContentIndex();
+  return contentsById.get(id);
 }

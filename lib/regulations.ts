@@ -17,19 +17,19 @@ function isRegulation(item: ContentItem): boolean {
   return REGULATION_TYPES.has(item.contentType);
 }
 
-function sortByDateDesc(items: ContentItem[]): ContentItem[] {
-  return items.slice().sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+// One request can query several topics without repeating eligibility checks,
+// text construction and sorting for each card. No persistent derived cache.
+export function createRegulationLookup(contents: readonly ContentItem[]) {
+  const candidates = contents.filter((item) => isFeedEligible(item) && isRegulation(item))
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
+    .map((item) => ({ item, text: contentText(item) }));
+  return (zoneId: string, limit = 8): ContentItem[] => {
+    const keywords = getZoneKeywords(zoneId).map((keyword) => keyword.toLowerCase());
+    return candidates.filter(({ text }) => keywords.some((keyword) => text.includes(keyword)))
+      .slice(0, limit).map(({ item }) => item);
+  };
 }
 
 export function getRegulationsForZone(zoneId: string, limit = 8): ContentItem[] {
-  const keywords = getZoneKeywords(zoneId);
-  if (!keywords.length) return [];
-  const all = getAllContents();
-  return sortByDateDesc(
-    all.filter((item) =>
-      isFeedEligible(item) &&
-      isRegulation(item) &&
-      keywords.some((k) => contentText(item).includes(k.toLowerCase()))
-    )
-  ).slice(0, limit);
+  return createRegulationLookup(getAllContents())(zoneId, limit);
 }

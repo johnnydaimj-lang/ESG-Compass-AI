@@ -2,12 +2,12 @@
 
 import { useMemo, useState } from "react";
 import { ArrowUpRight, RotateCcw } from "lucide-react";
-import world from "@svg-maps/world";
+import world from "@/data/world-map-asset.json";
 import { countryLabel, mapRegionForCountry, normalizeRegion, regionCountryIds } from "@/lib/world-regions";
 import { knowledgeStatus, type ResolvedKnowledgePolicy } from "@/lib/knowledge-policy";
 import type { ZoneRegion } from "@/lib/zones-data";
 
-interface WorldLocation { id: string; name: string; path: string }
+const countries = world.countryIds.map((id) => ({ id }));
 export interface LegacyMilestone { date: string; title: string; summary: string; region?: string }
 export interface ContentRegulationLink { region: string; title: string; href: string; sourceName?: string; publishedAt?: string }
 
@@ -19,7 +19,6 @@ export default function WorldMapSection({ regions, zoneName, contentRegulations 
   const [filter, setFilter] = useState("all");
   const [limit, setLimit] = useState(4);
   const knownRegions = useMemo(() => [...new Set([...policies.map((item) => item.region), ...regions.map((item) => normalizeRegion(item.name))])], [policies, regions]);
-  const countries = world.locations as WorldLocation[];
   const options = [...new Set([...knownRegions, ...countries.map((item) => countryLabel(item.id))])].filter((name) => !["全球", "国际"].includes(name)).sort();
   const covered = new Set(policies.filter((item) => item.fresh).flatMap((item) => item.countryIds));
   const highlight = new Set([...regionCountryIds(selected), ...countries.filter((item) => countryLabel(item.id) === selected).map((item) => item.id)]);
@@ -41,13 +40,13 @@ export default function WorldMapSection({ regions, zoneName, contentRegulations 
         {countries.map((location) => {
           const region = mapRegionForCountry(location.id, knownRegions.filter((name) => regionCountryIds(name).length === 1));
           const active = selected !== "全球" && highlight.has(location.id);
-          return <path key={location.id} d={location.path} tabIndex={location.id === countries[0].id ? 0 : -1} role="button" aria-pressed={active}
+          return <use key={location.id} href={`${world.src}#country-${location.id}`} tabIndex={location.id === countries[0].id ? 0 : -1} role="button" aria-pressed={active}
             aria-label={`${countryLabel(location.id)}：${covered.has(location.id) ? "有已核对资料" : "资料待补充"}`}
             onKeyDown={(event) => {
               if (event.key === "Enter" || event.key === " ") { event.preventDefault(); select(region); }
               if (["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp"].includes(event.key)) {
                 event.preventDefault();
-                const paths = Array.from(event.currentTarget.parentElement!.querySelectorAll("path"));
+                const paths = Array.from(event.currentTarget.parentElement!.querySelectorAll("use"));
                 const next = (paths.indexOf(event.currentTarget) + (["ArrowRight", "ArrowDown"].includes(event.key) ? 1 : -1) + paths.length) % paths.length;
                 paths[next].focus();
               }
@@ -55,7 +54,7 @@ export default function WorldMapSection({ regions, zoneName, contentRegulations 
             onClick={() => select(region)} className="cursor-pointer transition-colors hover:opacity-70"
             style={{ fill: active ? "var(--color-brand)" : covered.has(location.id) ? "var(--color-brand-soft)" : "var(--color-line)", stroke: "var(--color-surface)", strokeWidth: 0.6 }}>
             <title>{`${countryLabel(location.id)} · ${covered.has(location.id) ? "有已核对资料" : "资料待补充"}`}</title>
-          </path>;
+          </use>;
         })}
       </svg>
     </div>

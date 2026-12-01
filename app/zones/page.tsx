@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { getAllZones } from "@/lib/zones-store";
-import { getRegulationsForZone } from "@/lib/regulations";
+import { createRegulationLookup } from "@/lib/regulations";
 import { getAllContents } from "@/lib/esg-data";
 import { isFeedEligible } from "@/lib/feed-policy";
 import { recentCutoffDate, zoneMatches } from "@/lib/zones-data";
+import LinkPending from "@/components/LinkPending";
 
 export const dynamic = "force-dynamic";
 
@@ -12,6 +13,8 @@ export default function ZonesPage() {
   const zones = getAllZones();
   const allContents = getAllContents();
   const cutoff = recentCutoffDate(30);
+  const recentContents = allContents.filter((item) => item.publishedAt >= cutoff && isFeedEligible(item));
+  const regulationsForZone = createRegulationLookup(allContents);
 
   return (
     <div className="space-y-10">
@@ -24,13 +27,12 @@ export default function ZonesPage() {
 
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {zones.map((zone) => {
-          const recentEvents = allContents.filter(
-            (c) => c.publishedAt >= cutoff && isFeedEligible(c) && zoneMatches(zone, c)
-          );
-          const regCount = getRegulationsForZone(zone.id, 50).filter((r) => r.publishedAt >= cutoff).length;
+          const recentEvents = recentContents.filter((item) => zoneMatches(zone, item));
+          const regCount = regulationsForZone(zone.id, 50).filter((r) => r.publishedAt >= cutoff).length;
           return (
             <Link key={zone.id} href={`/zones/${zone.id}`}
-              className="group flex flex-col rounded-lg border border-line bg-surface p-6 transition-all hover:-translate-y-0.5 hover:border-brand-line hover:shadow-md">
+              className="group relative flex flex-col rounded-lg border border-line bg-surface p-6 transition-all hover:-translate-y-0.5 hover:border-brand-line hover:shadow-md">
+              <LinkPending />
               <div className="mb-3 flex items-center justify-between">
                 <h2 className="text-lg font-semibold text-ink group-hover:text-brand-deep">{zone.name}</h2>
                 <ArrowRight size={16} className="text-ink-faint transition-colors group-hover:text-brand-deep" />

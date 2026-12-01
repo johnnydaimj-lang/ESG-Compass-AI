@@ -379,3 +379,8 @@ KnowledgePolicy.additionalZoneIds提供人工明确的跨专区成员，保持�
 
 ### 2026-12-01：经批准的官方来源与局部发布
 sources.json增加enabled的xrb-nz-climate（来源范围/单文提取/原文补读沿已核验配方），独立pilot仍disabled。正式llm source-ids运行只处理新原文，翻译/摘要修复限制本批ID。原管线会重建历史字段，发布使用生产HEAD基线的隔离结果，仅合并新材料/新事项和实际来源状态，旧内容/分数/事项、日报/热点/热度保持。合并报告记录oldMissing=0/oldChanged=0，不发布工作区其他改动。知识地区候选上限100，地图地区筛选先于12条截断，主列表仍12/6。详见KNOWLEDGE_TOPIC_FOLLOWUP_PLAN.md。
+
+
+## 2026-12-02 阅读路径性能优化
+
+`lib/home-feed.ts` 在服务端投影首页卡片和最小专区数据，排除正文、影响分析、抽取证据及提示词版本。保留搜索/质量门槛所需字段，精简前后行为对照测试。地图通过 `data/world-map-asset.json` 引用带内容哈希的同源 SVG sprite，几何不进入 hydration 数据或客户端 JS，指纹资源独立长期缓存；构建脚本、完整许可与来源随仓库保存。`esg-data` 按 publication-store 快照身份建立去重/ID 索引，文件替换即失效，返回数组不共享；专区索引在一次渲染内复用候选过滤、文本和排序。原生 loading/useLinkStatus 承担等待反馈，无自建路由或新的持久派生政策缓存。详细证据、测试及既有构建警告见 [性能复核](PERFORMANCE_REVIEW_2026-12-02.md)。
