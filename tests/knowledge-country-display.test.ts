@@ -41,7 +41,7 @@ test("China navigation groups geometry and evidence while preserving document ap
 });
 
 test("map has one China control containing each of its four shapes exactly once", () => {
-  const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: [], zoneName: "ESG信息披露", policies }));
+  const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: [], zoneName: "ESG信息披露", policies, selected: "全球", onRegionChange: () => {} }));
   assert.equal([...html.matchAll(/data-map-country="cn"/g)].length, 1);
   assert.equal([...html.matchAll(/data-map-country="(?:hk|mo|tw)"/g)].length, 0);
   assert.equal([...html.matchAll(/<option>中国<\/option>/g)].length, 1);

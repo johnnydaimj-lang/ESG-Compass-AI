@@ -677,5 +677,198 @@
         "nz-cs1-amendment-2026"
       ]
     }
+  ],
+  "regionalInsights": [
+    {
+      "id": "nz-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure",
+        "climate-risk"
+      ],
+      "region": "新西兰",
+      "title": "生效日、适用财年与提前采用分别判断",
+      "summary": "NZ CS 1本次修订已正式发布，但法律生效与会计期间适用并非同一天。阅读重点是区分常规适用期间、提前采用条件及排放来源排除说明，不能因文件已生效就认定所有企业已按新版本报告。",
+      "evidenceIds": [
+        "nz-cs1-amendment-2026"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "sg-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure",
+        "climate-risk"
+      ],
+      "region": "新加坡",
+      "title": "公司类别与排放范围分别分期",
+      "summary": "新加坡已核对时间表区分所有上市公司的范围一、二排放与STI成分股的其他ISSB气候信息和范围三要求。企业身份、指标范围和报告财年须一起判断，不能把STI安排直接套用于其他公司。",
+      "evidenceIds": [
+        "sg-climate-reporting-timeline"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "cn-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure"
+      ],
+      "region": "中国大陆",
+      "title": "先判断报告主体，再看重要性与应用指南",
+      "summary": "上交所规则对强制披露主体和自愿披露主体作区分，并要求识别财务重要性与影响重要性；2026年指南进一步细化环境议题。这里反映的是上交所样本，不能外推为全部A股或全国企业的统一要求。",
+      "evidenceIds": [
+        "cn-sse-reporting-guide-2026",
+        "cn-sse-sustainability-rule-14"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "cn-climate-characteristics",
+      "zoneIds": [
+        "climate-risk"
+      ],
+      "region": "中国大陆",
+      "title": "披露主体与重要性判断是起点",
+      "summary": "上交所第14号指引先区分披露主体，再要求识别财务重要性和影响重要性。披露规则的适用不能代替项目气候风险评估，本材料也不覆盖全国全部企业或其他交易所的具体安排。",
+      "evidenceIds": [
+        "cn-sse-sustainability-rule-14"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "eu-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure"
+      ],
+      "region": "欧盟",
+      "title": "修订公告与企业实际适用要求分开读",
+      "summary": "本次已核对的是可持续披露及尽职调查修订获批的理事会公告。企业需继续核对修订后法条、适用期间及成员国实施情况，不能沿用旧阈值，也不能把获批公告当作所有成员国和企业的完整现行要求。",
+      "evidenceIds": [
+        "eu-omnibus-adoption-announcement"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "au-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure",
+        "climate-risk"
+      ],
+      "region": "澳大利亚",
+      "title": "按主体门槛与财年批次确定披露起点",
+      "summary": "澳大利亚这一安排以公司法年度财务报告义务及规模、排放或资产条件判定主体，并分三批实施。企业应先核对是否在范围内，再确定批次及财年开始日，不能仅凭在澳经营判断必须披露。当前依据主要覆盖适用范围，报告内容和鉴证要求仍须另查。",
+      "evidenceIds": [
+        "au-climate-reporting-cohorts"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "hk-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure",
+        "climate-risk"
+      ],
+      "region": "中国香港",
+      "title": "发行人类别、指标与宽免条件共同决定要求",
+      "summary": "香港气候披露将范围一、二排放与其他气候信息分别处理，并按发行人类别及阶段区分强制、不遵守就解释或自愿要求。阅读时须核对大型股身份和实施宽免，不能把同一阶段的安排视为对所有发行人完全一致。",
+      "evidenceIds": [
+        "hk-climate-reporting-phases"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "jp-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure"
+      ],
+      "region": "日本",
+      "title": "配套草案须与已通过规则分开跟踪",
+      "summary": "本次材料涉及披露对象、SSBJ标准指定与鉴证制度的配套草案。它能够说明拟议制度的关注点，但不构成企业首次报告期或现行义务的确定结论；母法实施日期也不能替代配套草案的正式通过。",
+      "evidenceIds": [
+        "jp-sustainability-disclosure-draft"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "br-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure"
+      ],
+      "region": "巴西",
+      "title": "先识别修订后的适用范围与自愿安排",
+      "summary": "本次CVM技术解释针对244号决议对193号决议的修订影响，涉及适用范围与自愿披露。阅读重点是区分解释文件、修订规则及具体主体，不能据此认定所有巴西企业均须采用ISSB，或继续照搬旧时间表。",
+      "evidenceIds": [
+        "br-cvm-disclosure-guidance"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "tw-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure",
+        "climate-risk"
+      ],
+      "region": "中国台湾",
+      "title": "永续报告、气候专章、盘查与确信分层衔接",
+      "summary": "当前中文办法将GRI重大议题报告与气候专章、温室气体盘查及确信分阶段安排。企业须按行业、资本额和适用准则核对衔接条款；本次采用2026年中文版本，不能把旧英文译本或不同批次当作同一要求。",
+      "evidenceIds": [
+        "tw-twse-sustainability-rules-2026"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "uk-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure",
+        "climate-risk"
+      ],
+      "region": "英国",
+      "title": "新规则的适用期间与过渡宽免分开准备",
+      "summary": "FCA已发布以UK SRS为基础的遵守或解释安排，但其适用会计期间与发布年份不同，S1广义可持续信息和范围三另有过渡宽免。企业需区分现有TCFD安排、新规则适用范围及宽免条件，不能推定全部英国企业已进入同一阶段。",
+      "evidenceIds": [
+        "uk-fca-ps26-19-uk-srs"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "uk-supply-chain-characteristics",
+      "zoneIds": [
+        "labor-human-rights",
+        "sustainable-supply-chain"
+      ],
+      "region": "英国",
+      "title": "年度声明关注供应链行动及治理审批",
+      "summary": "现代奴隶制法第54条要求符合条件的商业组织准备年度声明，并对公司声明的批准、签署及公开作安排。适用仍取决于英国经营联系和营业额条件，本次未核对门槛实施法规的全部细节，不能仅凭供应链存在英国客户作结论。",
+      "evidenceIds": [
+        "uk-modern-slavery-section54"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "eu-rating-characteristics",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "region": "欧盟",
+      "title": "评级服务提供方与被评级企业角色不同",
+      "summary": "官方说明聚焦评级提供方的独立性、方法透明和监督安排。普通被评级企业与评级服务提供方的角色不能混同；具体范围、过渡路径及配套法案仍须继续核对，这份制度说明不替代逐条适用判断。",
+      "evidenceIds": [
+        "eu-esg-rating-official-overview"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "eu-circular-characteristics",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "region": "欧盟",
+      "title": "分期措施与产品组授权要求分别追踪",
+      "summary": "包装法规的实施公告区分首阶段与后续措施，ESPR说明则强调框架与具体产品授权法案的关系。企业须按包装类型、产品组及条款时间核对，不能把框架生效理解为所有产品义务已经同时落地。",
+      "evidenceIds": [
+        "eu-ppwr-application-announcement",
+        "eu-espr-uba-guidance"
+      ],
+      "reviewedOn": "2026-12-03"
+    }
   ]
 }

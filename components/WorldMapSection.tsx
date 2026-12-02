@@ -11,11 +11,11 @@ import KnowledgePolicyCard from "./KnowledgePolicyCard";
 
 const countries = world.countryIds.filter((id) => !["hk", "mo", "tw"].includes(id))
   .map((id) => ({ id, name: countryLabel(id), shapes: id === "cn" ? [...CHINA_MAP_IDS] : [id] }));
-export default function WorldMapSection({ regions, zoneName, policies = [] }: {
+export default function WorldMapSection({ regions, zoneName, policies = [], selected, onRegionChange }: {
   regions: Pick<ZoneRegion, "name">[]; zoneName: string;
   policies?: ResolvedKnowledgePolicy[];
+  selected: string; onRegionChange: (region: string) => void;
 }) {
-  const [selected, setSelected] = useState("全球");
   const [filter, setFilter] = useState("all");
   const [view, setView] = useState<"map" | "timeline">("map");
   const [zoom, setZoom] = useState(1);
@@ -35,7 +35,7 @@ export default function WorldMapSection({ regions, zoneName, policies = [] }: {
   const timeline = knowledgeTimeline(shown);
   const datedIds = new Set(timeline.map((entry) => entry.policy.id));
   const undated = shown.filter((item) => !datedIds.has(item.id)).length;
-  function select(value: string) { setSelected(value); setLimit(3); }
+  function select(value: string) { onRegionChange(value); setLimit(3); }
 
   return <section aria-labelledby="world-requirements-title">
     <div className="flex flex-wrap items-start justify-between gap-4">

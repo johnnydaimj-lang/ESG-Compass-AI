@@ -67,7 +67,7 @@ test("new evidence is reviewed in full, correctly versioned and stays outside un
 });
 
 test("map-first markup retains direct selection, accessible view toggle and small payload", () => {
-  const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: [], zoneName: "ESG 信息披露", policies }));
+  const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: [], zoneName: "ESG 信息披露", policies, selected: "全球", onRegionChange: () => {} }));
   for (const region of CHINA_REGIONS) assert.ok(!html.includes(`<option>${region}</option>`));
   assert.equal([...html.matchAll(/<option>中国<\/option>/g)].length, 1);
   assert.ok(html.indexOf('aria-label="国家 / 地区"') < html.indexOf('aria-label="ESG 信息披露 全球资料覆盖地图"'));

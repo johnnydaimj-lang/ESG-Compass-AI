@@ -45,7 +45,7 @@ test("global reference guidance does not become local law, jurisdiction coverage
 
 test("current UI exposes migrated cards without the old link dump or false country coverage", () => {
   const oldRegions = [{ name: "欧盟", regulations: [{ documents: [{ title: "尚未核实的旧资料", sourceUrl: "https://example.com/stale" }] }] }];
-  const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: oldRegions, zoneName: "生物多样性", policies: resolve("biodiversity") }));
+  const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: oldRegions, zoneName: "生物多样性", policies: resolve("biodiversity"), selected: "全球", onRegionChange: () => {} }));
   assert.ok(html.includes("TNFD自然相关披露建议"));
   assert.ok(html.includes("已核对 2 项全球参考"));
   assert.ok(!html.includes("早期收集的资料链接"));

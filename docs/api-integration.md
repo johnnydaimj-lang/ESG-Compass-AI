@@ -198,3 +198,8 @@ ContentItem.pipeline 新增可选 scoreStatus: scored | unavailable。unavailabl
 ## 2026-12-02 知识参考契约
 
 内部knowledge-policy-evidence v1允许且仅允许region=全球/status=guidance/documentKind=官方指引的countryIds为空；全球记录不允许使用国家ID。知识列表国家覆盖使用knowledgeRegionCount；全球参考独立计资料数，不视为当地法律适用。WorldMapSection地区属性收窄至name，不再传旧法规文档及阈值。无新闻API、评分、信源启用或发布数据变更。迁移账本与核对边界见[迁移核查](LEGACY_KNOWLEDGE_MIGRATION_2026-12-02.md)。
+
+
+## 2026-12-03 地区解读内部字段
+
+knowledge-policy-evidence.json v1新增可选regionalInsights集合：id、zoneIds[]、region、title、summary、evidenceIds[]、reviewedOn。每条为编辑说明，非发布机构原话；明确跨议题复用必须列zoneIds且在每个议题找到全部同地区fresh依据。resolveRegionalInsights独立解析，既有resolveKnowledgeEvidence返回结构不变，非法/跨地区/未来/过期资料不传入客户端。Web地图受控selected/onRegionChange由KnowledgeTopicBrowser管理，地区变化驱动解读，不调用LLM。公共新闻API、发布快照和来源启用不变。

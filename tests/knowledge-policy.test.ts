@@ -55,7 +55,7 @@ test("expired checks stop presenting current requirements or supporting trend co
 });
 test("map server markup uses single-text SVG titles and explicit accessible selection controls", () => {
   const policies = resolveKnowledgeEvidence(seed, "esg-disclosure", asOf).policies;
-  const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: [], zoneName: "ESG 信息披露", policies }));
+  const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: [], zoneName: "ESG 信息披露", policies, selected: "全球", onRegionChange: () => {} }));
   const titles = [...html.matchAll(/<title>(.*?)<\/title>/g)].map((match) => match[1]);
   assert.equal(titles.length, 253);
   assert.ok(Buffer.byteLength(html) < 200_000, "map geometry must not return to server markup or hydration data");

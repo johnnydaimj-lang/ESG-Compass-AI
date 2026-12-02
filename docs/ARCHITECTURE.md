@@ -413,3 +413,10 @@ ZoneDetailPage服务端保留近期报道门槛/日期过滤，移除向WorldMap
 ## 2026-12-03 中国展示分组与中文标注
 
 world-regions区分regionDisplayName/countryLabel展示与normalizeRegion/validChinaJurisdiction证据适用。中国统一入口映射cn/hk/mo/tw，selectKnowledgePolicies仅对明确“中国”选择聚合四地有效记录，仍先校验地区与ID一致性。knowledgeRegionCount按展示分组去重，本次披露样本10降至8，资料仍11项。WorldMapSection用单一g交互组承载四个原有use图形，余项仍各一组：253个交互组、256个原始几何引用；共享填色、标题、焦点和点击，键盘在g之间移动。补齐go/ju及6个um岛屿中文标签，未知名称不再展示代码。底图SVG和缓存指纹未变，本次核对名称、分组、图形引用完整性和联动，不把通用底图宣称为已经审图的标准地图；不自行补画国界。适用边界与真实演进证据不变。
+
+
+## 2026-12-03 地区阅读状态与解释证据
+
+KnowledgeTopicBrowser持有唯一selected地区状态，WorldMapSection改为受控selected/onRegionChange；地图、下拉、资料及下方解读同步，地图/时间线切换不改变地区。原topic-trends锚点保留，移到地图与近期动态之间。服务端解析regionalInsights后只传有效记录，近期报道仍在服务端。knowledge-regional-insights.ts校验显式zoneIds、非未来有效复核日期、同地区证据与当议题fresh资料；所有evidenceIds均须存在且资料复核不得晚于解读复核。跨地区、过期或来源更新后未重核的解读隐藏。全球对比仅全球状态显示；无本地解读时只提示缺口及已有共同框架链接。countryIdForRegion统一地图与解读的国家映射。增加14条有界编辑说明，未自动获取或生成解读，不变更新闻评分/事件发布或法律状态。
+
+验收：隔离快照221项测试、生产构建通过，390px/1440px验证澳洲/日本/中国/法国联动、官方原文、全球比较隐藏、共同框架边界、空态及跨议题隔离；无页面异常或溢出。近期动态标题明示全球范围，保持服务端报道列表。

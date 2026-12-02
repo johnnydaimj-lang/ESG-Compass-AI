@@ -81,6 +81,10 @@ export function countryLabel(id: string): string {
   return (countryNames as Record<string, string>)[id] || "未命名地区";
 }
 
+export function countryIdForRegion(region: string): string | undefined {
+  return Object.keys(countryNames).find((id) => countryLabel(id) === region);
+}
+
 export function validChinaJurisdiction(region: string, countryIds: readonly string[]): boolean {
   const normalized = normalizeRegion(region);
   if (!(CHINA_REGIONS as readonly string[]).includes(normalized)) {
