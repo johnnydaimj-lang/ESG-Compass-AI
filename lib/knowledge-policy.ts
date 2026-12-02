@@ -32,7 +32,9 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
       || (item.additionalZoneIds !== undefined && (!Array.isArray(item.additionalZoneIds) || !item.additionalZoneIds.every(text)))
       || !["id", "region", "title", "summary", "appliesTo", "timing", "limitation", "issuer", "issuerHost", "sourceUrl", "documentVersion", "evidenceLocator"].every((key) => text(item[key]))
       || !["current", "proposed", "guidance", "adopted_future"].includes(String(item.status)) || !["官方指引", "官方公告", "咨询文件", "法规原文"].includes(String(item.documentKind))
-      || !Array.isArray(item.countryIds) || !item.countryIds.length || !item.countryIds.every((id) => typeof id === "string" && /^[a-z]{2}$/.test(id))
+      || !Array.isArray(item.countryIds) || !item.countryIds.every((id) => typeof id === "string" && /^[a-z]{2}$/.test(id))
+      || (!item.countryIds.length && !(item.region === "全球" && item.status === "guidance" && item.documentKind === "官方指引"))
+      || (item.region === "全球" && item.countryIds.length > 0)
       || !date(item.reviewedOn) || item.reviewedOn > asOf || item.reviewMethod !== "assistant_source_check"
       || (item.publishedOn !== undefined && (!date(item.publishedOn) || item.publishedOn > item.reviewedOn)) || ids.has(item.id as string)) continue;
     if (!validChinaJurisdiction(item.region as string, item.countryIds as string[])) continue;
@@ -72,7 +74,12 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
 export function knowledgeStatus(policy: ResolvedKnowledgePolicy) {
   if (policy.status === "adopted_future" && !policy.fresh && policy.applicationStartsOn) return "适用节点待复核 · 不自动转为现行要求";
   if (!policy.fresh) return "核对已过期 · 当前状态待复核";
-  return { current: "现行要求 · 核对范围内", proposed: "草案 / 拟议要求", guidance: "官方解释、指引与公告", adopted_future: "已发布 · 待常规适用" }[policy.status];
+  if (policy.region === "全球") return "全球参考框架 / 工具";
+  return { current: "现行要求 · 核对范围内", proposed: "草案 / 拟议要求", guidance: "指引、框架与官方说明", adopted_future: "已发布 · 待常规适用" }[policy.status];
+}
+
+export function knowledgeRegionCount(policies: readonly ResolvedKnowledgePolicy[]) {
+  return new Set(policies.filter((item) => item.fresh && item.countryIds.length > 0).map((item) => normalizeRegion(item.region))).size;
 }
 
 // Topic matches are discovery only; they never become legal status or a progress entry.

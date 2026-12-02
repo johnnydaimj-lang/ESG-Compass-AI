@@ -396,3 +396,8 @@ sources.json增加enabled的xrb-nz-climate（来源范围/单文提取/原文补
 ## 2026-12-02 阅读文案与成本边界
 
 ContentItem新增可选leadZh/detailSummaryZh/readingCopyBasis，reading-copy.ts负责显示选择、长度/文风、限定与材料变化失效。basis仅缓存标识，不证明事实；首页仅传仍匹配材料的独立导读，历史关键句直接复用现有摘要计算，不重复传每条相同前缀；详情与basis不进入首页。原summaryZh<=300兼容搜索、公开资格与旧API；正文不用于摘要替身。fix-summaries默认流程/提示词保持；新reading-copy模式须--reading-copy及最多4个已公开ID，单请求输出上限6000、不追试，未变文案复用，仅写目标3个字段，不改标题/旧摘要/推荐/评分/日报。原文获取、HTML排版本身不等于LLM翻译；AIHOT回执与分块恢复未移植。证据、试验token与局限见 [核对记录](READING_LAYERS_AND_AIHOT_REVIEW_2026-12-02.md)。
+
+
+## 2026-12-02 旧知识链接退役
+
+WorldMapSection移除documents聚合和LegacyMilestone遗留属性，服务端仅序列化地区name；旧regulations/documents保留研究源但不进入客户端。10项官方核对材料进入knowledge-policy-evidence.json，完整43 URL/57处去向存于data/research/legacy-knowledge-link-audit.json。resolveKnowledgeEvidence只允许全球+guidance+官方指引使用空countryIds，全球记录不得带国家ID；knowledgeRegionCount复用近期、非空国家范围去重，全球参考不影响国家着色或覆盖数。沿用60天复核、现行/草案隔离与精确日期时间线；不依据网站访问成功推定法规现行。详见[迁移核查](LEGACY_KNOWLEDGE_MIGRATION_2026-12-02.md)。

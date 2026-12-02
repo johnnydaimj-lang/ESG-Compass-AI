@@ -1,0 +1,681 @@
+{
+  "version": 1,
+  "reviewedOn": "2026-12-02",
+  "reviewMethod": "assistant_source_check",
+  "scope": "全量入口去重和用途审计；仅migrated项完成所列官方正文核对。其余为发现/版本/抓取待核对，未宣称全部网页已阅读或失效。原记录仍保存在data/zones.json及lib/zones-data.ts默认资料中，公共页面不再读取或序列化regulations/documents。",
+  "placementCount": 57,
+  "uniqueUrlCount": 43,
+  "counts": {
+    "covered_topic_pending_original": 1,
+    "version_review_pending": 12,
+    "research_only": 16,
+    "migrated": 10,
+    "fetch_pending": 4
+  },
+  "entries": [
+    {
+      "sourceUrl": "https://eur-lex.europa.eu/eli/dir/2022/2464/oj",
+      "placements": [
+        {
+          "zoneId": "esg-disclosure",
+          "region": "欧盟",
+          "legacyRule": "CSRD/ESRS 可持续披露义务（Directive (EU) 2022/2464）",
+          "title": "CSRD 指令原文"
+        },
+        {
+          "zoneId": "climate-risk",
+          "region": "欧盟",
+          "legacyRule": "CSRD/ESRS E1 气候披露",
+          "title": "CSRD 指令原文"
+        }
+      ],
+      "disposition": "covered_topic_pending_original",
+      "evidenceId": "eu-omnibus-adoption-announcement",
+      "reason": "议题已有新修订通过公告；原始CSRD文本不等于当前合并版本，保留研究记录，不声称已核对该原文或取代全套法律。"
+    },
+    {
+      "sourceUrl": "https://www.sec.gov/rules/final/2024/33-11275.pdf",
+      "placements": [
+        {
+          "zoneId": "esg-disclosure",
+          "region": "美国",
+          "legacyRule": "SEC 气候披露规则（2024）",
+          "title": "SEC 规则原文"
+        }
+      ],
+      "disposition": "version_review_pending",
+      "reason": "保留法规/执法原始线索；当前修订、过渡期、实施与适用条件尚未完成逐项核对，不沿用旧版状态或阈值。"
+    },
+    {
+      "sourceUrl": "https://www.google.com/search?q=site%3Asse.com.cn%20%E5%8F%AF%E6%8C%81%E7%BB%AD%E5%8F%91%E5%B1%95%E6%8A%A5%E5%91%8A%E6%8C%87%E5%BC%95",
+      "placements": [
+        {
+          "zoneId": "esg-disclosure",
+          "region": "中国",
+          "legacyRule": "交易所可持续发展报告指引",
+          "title": "上交所官网检索"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "搜索结果入口不是文件证据，不进入公共资料卡。"
+    },
+    {
+      "sourceUrl": "https://www.szse.cn/lawrules/",
+      "placements": [
+        {
+          "zoneId": "esg-disclosure",
+          "region": "中国",
+          "legacyRule": "交易所可持续发展报告指引",
+          "title": "深交所官网检索"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "机构栏目、政策库或准则导航只用于发现具体文件，不能证明特定现行要求。"
+    },
+    {
+      "sourceUrl": "https://www.google.com/search?q=site%3Amof.gov.cn%20%E4%BC%81%E4%B8%9A%E5%8F%AF%E6%8C%81%E7%BB%AD%E6%8A%AB%E9%9C%B2%E5%87%86%E5%88%99",
+      "placements": [
+        {
+          "zoneId": "esg-disclosure",
+          "region": "中国",
+          "legacyRule": "财政部可持续披露基本准则（试行）",
+          "title": "财政部官网检索"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "搜索结果入口不是文件证据，不进入公共资料卡。"
+    },
+    {
+      "sourceUrl": "https://www.mas.gov.sg/development/sustainable-finance",
+      "placements": [
+        {
+          "zoneId": "esg-disclosure",
+          "region": "新加坡",
+          "legacyRule": "MAS/SGX ISSB 披露路线图",
+          "title": "MAS 可持续金融页"
+        },
+        {
+          "zoneId": "green-finance",
+          "region": "新加坡",
+          "legacyRule": "新加坡-亚洲可持续分类目录",
+          "title": "MAS 可持续金融页"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "机构栏目、政策库或准则导航只用于发现具体文件，不能证明特定现行要求。"
+    },
+    {
+      "sourceUrl": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/",
+      "placements": [
+        {
+          "zoneId": "esg-disclosure",
+          "region": "全球",
+          "legacyRule": "IFRS S1/S2 可持续披露准则",
+          "title": "IFRS 可持续准则导航页"
+        },
+        {
+          "zoneId": "climate-risk",
+          "region": "全球",
+          "legacyRule": "IFRS S2 气候相关披露",
+          "title": "IFRS 可持续准则导航页"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "机构栏目、政策库或准则导航只用于发现具体文件，不能证明特定现行要求。"
+    },
+    {
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2024/3005/oj",
+      "placements": [
+        {
+          "zoneId": "esg-rating",
+          "region": "欧盟",
+          "legacyRule": "ESG 评级活动监管条例（Regulation (EU) 2024/3005）",
+          "title": "条例原文"
+        }
+      ],
+      "disposition": "migrated",
+      "evidenceId": "eu-esg-rating-official-overview",
+      "targetSourceUrl": "https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/esg-rating-activities_en",
+      "reason": "已阅读发布机构材料；迁入参考/说明卡，不复制旧版法律状态、阈值或时间表。"
+    },
+    {
+      "sourceUrl": "https://www.google.com/search?q=site%3Asec.gov%20ESG%20rating%20regulation",
+      "placements": [
+        {
+          "zoneId": "esg-rating",
+          "region": "美国",
+          "legacyRule": "SEC 对 ESG 评级与数据产品的监管讨论",
+          "title": "SEC 官网"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "搜索结果入口不是文件证据，不进入公共资料卡。"
+    },
+    {
+      "sourceUrl": "https://www.google.com/search?q=site%3Asac.net.cn%20ESG%20%E8%AF%84%E7%BA%A7%E8%87%AA%E5%BE%8B%E8%A7%84%E5%88%99",
+      "placements": [
+        {
+          "zoneId": "esg-rating",
+          "region": "中国",
+          "legacyRule": "中国 ESG 评级自律规范",
+          "title": "中国证券业协会官网"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "搜索结果入口不是文件证据，不进入公共资料卡。"
+    },
+    {
+      "sourceUrl": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD690.pdf",
+      "placements": [
+        {
+          "zoneId": "esg-rating",
+          "region": "全球",
+          "legacyRule": "IOSCO ESG 评级与数据产品建议",
+          "title": "IOSCO 报告"
+        }
+      ],
+      "disposition": "fetch_pending",
+      "reason": "本次工具未能读取正文；无法确认不等于链接失效。保留原入口，暂不迁入公共资料。"
+    },
+    {
+      "sourceUrl": "https://eur-lex.europa.eu/eli/dir/2024/1760/oj",
+      "placements": [
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "欧盟",
+          "legacyRule": "CSDDD 价值链尽责调查（Directive (EU) 2024/1760）",
+          "title": "CSDDD 条例原文"
+        },
+        {
+          "zoneId": "labor-human-rights",
+          "region": "欧盟",
+          "legacyRule": "CSDDD 人权尽责调查（Directive (EU) 2024/1760）",
+          "title": "CSDDD 原文"
+        }
+      ],
+      "disposition": "version_review_pending",
+      "reason": "保留法规/执法原始线索；当前修订、过渡期、实施与适用条件尚未完成逐项核对，不沿用旧版状态或阈值。"
+    },
+    {
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2023/956/oj",
+      "placements": [
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "欧盟",
+          "legacyRule": "CBAM 碳边境调节（Regulation (EU) 2023/956）",
+          "title": "CBAM 条例原文"
+        },
+        {
+          "zoneId": "climate-risk",
+          "region": "欧盟",
+          "legacyRule": "CBAM 碳边境调节（Regulation (EU) 2023/956）",
+          "title": "CBAM 条例原文"
+        }
+      ],
+      "disposition": "version_review_pending",
+      "reason": "保留法规/执法原始线索；当前修订、过渡期、实施与适用条件尚未完成逐项核对，不沿用旧版状态或阈值。"
+    },
+    {
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2024/3015/oj",
+      "placements": [
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "欧盟",
+          "legacyRule": "欧盟《禁止强迫劳动产品条例》（Regulation (EU) 2024/3015）",
+          "title": "条例原文与适用时间表"
+        },
+        {
+          "zoneId": "labor-human-rights",
+          "region": "欧盟",
+          "legacyRule": "欧盟《禁止强迫劳动产品条例》（Regulation (EU) 2024/3015）",
+          "title": "条例原文与适用时间表"
+        }
+      ],
+      "disposition": "version_review_pending",
+      "reason": "保留法规/执法原始线索；当前修订、过渡期、实施与适用条件尚未完成逐项核对，不沿用旧版状态或阈值。"
+    },
+    {
+      "sourceUrl": "https://www.cbp.gov/trade/forced-labor/uflpa",
+      "placements": [
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "美国",
+          "legacyRule": "UFLPA 强迫劳动推定（2021）",
+          "title": "UFLPA 执法指引"
+        },
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "美国",
+          "legacyRule": "涉疆实体与进口限制",
+          "title": "UFLPA 实体清单"
+        },
+        {
+          "zoneId": "labor-human-rights",
+          "region": "美国",
+          "legacyRule": "UFLPA 强迫劳动推定（2021）",
+          "title": "UFLPA 执法指引"
+        }
+      ],
+      "disposition": "version_review_pending",
+      "reason": "保留法规/执法原始线索；当前修订、过渡期、实施与适用条件尚未完成逐项核对，不沿用旧版状态或阈值。"
+    },
+    {
+      "sourceUrl": "https://www.gov.cn/zhengce/zhengceku/",
+      "placements": [
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "中国",
+          "legacyRule": "两用物项出口管制条例（2024）",
+          "title": "官方政策文件库"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "机构栏目、政策库或准则导航只用于发现具体文件，不能证明特定现行要求。"
+    },
+    {
+      "sourceUrl": "https://www.mofcom.gov.cn/zwgk/zcfb/",
+      "placements": [
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "中国",
+          "legacyRule": "反制清单与不可靠实体清单",
+          "title": "商务部公告检索"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "机构栏目、政策库或准则导航只用于发现具体文件，不能证明特定现行要求。"
+    },
+    {
+      "sourceUrl": "https://www.legislation.gov.uk/ukpga/2015/30/section/54",
+      "placements": [
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "英国",
+          "legacyRule": "Modern Slavery Act 2015（第 54 条）",
+          "title": "法案第 54 条原文"
+        },
+        {
+          "zoneId": "labor-human-rights",
+          "region": "英国",
+          "legacyRule": "Modern Slavery Act 2015（第 54 条）",
+          "title": "法案第 54 条原文"
+        }
+      ],
+      "disposition": "migrated",
+      "evidenceId": "uk-modern-slavery-section54",
+      "targetSourceUrl": "https://www.legislation.gov.uk/ukpga/2015/30/section/54",
+      "reason": "已阅读修订正文；仅迁入已核对条款与适用边界。"
+    },
+    {
+      "sourceUrl": "https://laws-lois.justice.gc.ca/eng/acts/F-9.6/",
+      "placements": [
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "加拿大",
+          "legacyRule": "Fighting Against Forced Labour and Child Labour in Supply Chains Act (2023)",
+          "title": "法案原文"
+        },
+        {
+          "zoneId": "labor-human-rights",
+          "region": "加拿大",
+          "legacyRule": "Fighting Against Forced Labour and Child Labour in Supply Chains Act (2023)",
+          "title": "法案原文"
+        }
+      ],
+      "disposition": "fetch_pending",
+      "reason": "本次工具未能读取正文；无法确认不等于链接失效。保留原入口，暂不迁入公共资料。"
+    },
+    {
+      "sourceUrl": "https://www.legislation.gov.au/Details/C2018A00153",
+      "placements": [
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "澳大利亚",
+          "legacyRule": "Modern Slavery Act 2018 (Cth)",
+          "title": "法案原文"
+        },
+        {
+          "zoneId": "labor-human-rights",
+          "region": "澳大利亚",
+          "legacyRule": "Modern Slavery Act 2018 (Cth)",
+          "title": "法案原文"
+        }
+      ],
+      "disposition": "version_review_pending",
+      "reason": "保留法规/执法原始线索；当前修订、过渡期、实施与适用条件尚未完成逐项核对，不沿用旧版状态或阈值。"
+    },
+    {
+      "sourceUrl": "https://www.meti.go.jp/press/2022/09/20220913001/20220913001.html",
+      "placements": [
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "日本",
+          "legacyRule": "供应链人权尽责调查指南（2022）",
+          "title": "指南发布页"
+        },
+        {
+          "zoneId": "labor-human-rights",
+          "region": "日本",
+          "legacyRule": "供应链人权尽责调查指南（2022）",
+          "title": "指南发布页"
+        }
+      ],
+      "disposition": "fetch_pending",
+      "reason": "本次工具未能读取正文；无法确认不等于链接失效。保留原入口，暂不迁入公共资料。"
+    },
+    {
+      "sourceUrl": "https://www.ohchr.org/en/publications/reference-publications/guiding-principles-business-and-human-rights",
+      "placements": [
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "全球",
+          "legacyRule": "UN Guiding Principles on Business and Human Rights",
+          "title": "UNGP 原文"
+        },
+        {
+          "zoneId": "labor-human-rights",
+          "region": "全球",
+          "legacyRule": "UN Guiding Principles on Business and Human Rights",
+          "title": "UNGP 原文"
+        }
+      ],
+      "disposition": "fetch_pending",
+      "reason": "本次工具未能读取正文；无法确认不等于链接失效。保留原入口，暂不迁入公共资料。"
+    },
+    {
+      "sourceUrl": "https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-business-conduct_3449b1b4-en.html",
+      "placements": [
+        {
+          "zoneId": "sustainable-supply-chain",
+          "region": "全球",
+          "legacyRule": "OECD Due Diligence Guidance for Responsible Business Conduct",
+          "title": "指南原文"
+        }
+      ],
+      "disposition": "migrated",
+      "evidenceId": "oecd-rbc-due-diligence-2018",
+      "targetSourceUrl": "https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-business-conduct_15f5f4b3-en.html",
+      "reason": "已阅读发布机构材料；迁入参考/说明卡，不复制旧版法律状态、阈值或时间表。"
+    },
+    {
+      "sourceUrl": "https://www.gov.cn/zhengce/",
+      "placements": [
+        {
+          "zoneId": "labor-human-rights",
+          "region": "中国",
+          "legacyRule": "中国境内劳动合规基线",
+          "title": "劳动法律法规检索"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "机构栏目、政策库或准则导航只用于发现具体文件，不能证明特定现行要求。"
+    },
+    {
+      "sourceUrl": "https://www.ilo.org/declaration/thedeclaration/textdeclaration/lang--en/index.htm",
+      "placements": [
+        {
+          "zoneId": "labor-human-rights",
+          "region": "全球",
+          "legacyRule": "ILO 核心劳工公约",
+          "title": "ILO 宣言原文"
+        }
+      ],
+      "disposition": "migrated",
+      "evidenceId": "ilo-fundamental-principles-2022",
+      "targetSourceUrl": "https://www.ilo.org/sites/default/files/2024-04/ILO_1998_Declaration_EN.pdf",
+      "reason": "已阅读发布机构材料；迁入参考/说明卡，不复制旧版法律状态、阈值或时间表。"
+    },
+    {
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2020/852/oj",
+      "placements": [
+        {
+          "zoneId": "green-finance",
+          "region": "欧盟",
+          "legacyRule": "EU Taxonomy（Regulation (EU) 2020/852）",
+          "title": "分类目录条例原文"
+        }
+      ],
+      "disposition": "version_review_pending",
+      "reason": "保留法规/执法原始线索；当前修订、过渡期、实施与适用条件尚未完成逐项核对，不沿用旧版状态或阈值。"
+    },
+    {
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2019/2088/oj",
+      "placements": [
+        {
+          "zoneId": "green-finance",
+          "region": "欧盟",
+          "legacyRule": "SFDR（Regulation (EU) 2019/2088）",
+          "title": "SFDR 条例原文"
+        }
+      ],
+      "disposition": "version_review_pending",
+      "reason": "保留法规/执法原始线索；当前修订、过渡期、实施与适用条件尚未完成逐项核对，不沿用旧版状态或阈值。"
+    },
+    {
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2023/2631/oj",
+      "placements": [
+        {
+          "zoneId": "green-finance",
+          "region": "欧盟",
+          "legacyRule": "EUGBS（Regulation (EU) 2023/2631）",
+          "title": "EUGBS 条例原文"
+        }
+      ],
+      "disposition": "version_review_pending",
+      "reason": "保留法规/执法原始线索；当前修订、过渡期、实施与适用条件尚未完成逐项核对，不沿用旧版状态或阈值。"
+    },
+    {
+      "sourceUrl": "https://www.google.com/search?q=site%3Apbc.gov.cn%20%E7%BB%BF%E8%89%B2%E5%80%BA%E5%88%B8%E6%94%AF%E6%8C%81%E9%A1%B9%E7%9B%AE%E7%9B%AE%E5%BD%95",
+      "placements": [
+        {
+          "zoneId": "green-finance",
+          "region": "中国",
+          "legacyRule": "绿色债券支持项目目录（2021 年版）",
+          "title": "人民银行官网检索"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "搜索结果入口不是文件证据，不进入公共资料卡。"
+    },
+    {
+      "sourceUrl": "https://www.google.com/search?q=site%3Apbc.gov.cn%20%E8%BD%AC%E5%9E%8B%E9%87%91%E8%9E%8D%20%E7%A2%B3%E5%87%8F%E6%8E%92%E6%94%AF%E6%8C%81%E5%B7%A5%E5%85%B7",
+      "placements": [
+        {
+          "zoneId": "green-finance",
+          "region": "中国",
+          "legacyRule": "转型金融与碳减排支持工具",
+          "title": "人民银行官网"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "搜索结果入口不是文件证据，不进入公共资料卡。"
+    },
+    {
+      "sourceUrl": "https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/green-bond-principles-gbp/",
+      "placements": [
+        {
+          "zoneId": "green-finance",
+          "region": "全球",
+          "legacyRule": "ICMA Green Bond Principles",
+          "title": "ICMA 绿色债券原则"
+        }
+      ],
+      "disposition": "migrated",
+      "evidenceId": "icma-green-bond-principles-2025",
+      "targetSourceUrl": "https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/green-bond-principles-gbp/",
+      "reason": "已阅读发布机构材料；迁入参考/说明卡，不复制旧版法律状态、阈值或时间表。"
+    },
+    {
+      "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB253",
+      "placements": [
+        {
+          "zoneId": "climate-risk",
+          "region": "美国",
+          "legacyRule": "加州气候披露法案（SB 253 / SB 261）",
+          "title": "SB 253 立法信息"
+        }
+      ],
+      "disposition": "version_review_pending",
+      "reason": "保留法规/执法原始线索；当前修订、过渡期、实施与适用条件尚未完成逐项核对，不沿用旧版状态或阈值。"
+    },
+    {
+      "sourceUrl": "https://www.google.com/search?q=site%3Amee.gov.cn%20%E7%A2%B3%E6%8E%92%E6%94%BE%E6%9D%83%E4%BA%A4%E6%98%93%20%E7%94%9F%E7%89%A9%E5%A4%9A%E6%A0%B7%E6%80%A7%E4%BF%9D%E6%8A%A4",
+      "placements": [
+        {
+          "zoneId": "climate-risk",
+          "region": "中国",
+          "legacyRule": "全国碳排放权交易市场",
+          "title": "生态环境部官网检索"
+        },
+        {
+          "zoneId": "biodiversity",
+          "region": "中国",
+          "legacyRule": "中国生物多样性保护战略与行动计划",
+          "title": "生态环境部官网检索"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "搜索结果入口不是文件证据，不进入公共资料卡。"
+    },
+    {
+      "sourceUrl": "https://www.google.com/search?q=site%3Anfra.gov.cn%20%E6%B0%94%E5%80%99%E9%A3%8E%E9%99%A9%E7%AE%A1%E7%90%86",
+      "placements": [
+        {
+          "zoneId": "climate-risk",
+          "region": "中国",
+          "legacyRule": "金融机构气候风险管理指引",
+          "title": "国家金融监督管理总局"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "搜索结果入口不是文件证据，不进入公共资料卡。"
+    },
+    {
+      "sourceUrl": "https://www.ngfs.net/ngfs-scenarios-portal/",
+      "placements": [
+        {
+          "zoneId": "climate-risk",
+          "region": "全球",
+          "legacyRule": "NGFS 气候情景",
+          "title": "NGFS 情景门户"
+        }
+      ],
+      "disposition": "migrated",
+      "evidenceId": "ngfs-scenarios-reference",
+      "targetSourceUrl": "https://www.ngfs.net/ngfs-scenarios-portal/",
+      "reason": "已阅读发布机构材料；迁入参考/说明卡，不复制旧版法律状态、阈值或时间表。"
+    },
+    {
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2023/1115/oj",
+      "placements": [
+        {
+          "zoneId": "biodiversity",
+          "region": "欧盟",
+          "legacyRule": "欧盟零毁林法规（EUDR, Regulation (EU) 2023/1115）",
+          "title": "EUDR 条例原文"
+        }
+      ],
+      "disposition": "version_review_pending",
+      "reason": "保留法规/执法原始线索；当前修订、过渡期、实施与适用条件尚未完成逐项核对，不沿用旧版状态或阈值。"
+    },
+    {
+      "sourceUrl": "https://www.cbd.int/gbf",
+      "placements": [
+        {
+          "zoneId": "biodiversity",
+          "region": "全球",
+          "legacyRule": "昆明-蒙特利尔全球生物多样性框架（GBF）",
+          "title": "GBF 官方页面"
+        }
+      ],
+      "disposition": "migrated",
+      "evidenceId": "cbd-global-biodiversity-framework",
+      "targetSourceUrl": "https://www.cbd.int/gbf",
+      "reason": "已阅读发布机构材料；迁入参考/说明卡，不复制旧版法律状态、阈值或时间表。"
+    },
+    {
+      "sourceUrl": "https://tnfd.global/publication/nature-related-risk-management-and-disclosure-framework/",
+      "placements": [
+        {
+          "zoneId": "biodiversity",
+          "region": "全球",
+          "legacyRule": "TNFD 自然相关风险管理与披露框架",
+          "title": "TNFD 框架文件"
+        }
+      ],
+      "disposition": "migrated",
+      "evidenceId": "tnfd-recommendations-2026",
+      "targetSourceUrl": "https://tnfd.global/publication/recommendations-of-the-taskforce-on-nature-related-financial-disclosures/",
+      "reason": "已阅读发布机构材料；迁入参考/说明卡，不复制旧版法律状态、阈值或时间表。"
+    },
+    {
+      "sourceUrl": "https://www.google.com/search?q=site%3Atnfd.global%20nature-related%20disclosure%20framework",
+      "placements": [
+        {
+          "zoneId": "biodiversity",
+          "region": "英国",
+          "legacyRule": "英国可持续披露框架中的自然披露",
+          "title": "TNFD 官网"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "搜索结果入口不是文件证据，不进入公共资料卡。"
+    },
+    {
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2023/1542/oj",
+      "placements": [
+        {
+          "zoneId": "circular-economy",
+          "region": "欧盟",
+          "legacyRule": "欧盟电池法规（Regulation (EU) 2023/1542）",
+          "title": "电池法规原文"
+        }
+      ],
+      "disposition": "version_review_pending",
+      "reason": "保留法规/执法原始线索；当前修订、过渡期、实施与适用条件尚未完成逐项核对，不沿用旧版状态或阈值。"
+    },
+    {
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2024/1781/oj",
+      "placements": [
+        {
+          "zoneId": "circular-economy",
+          "region": "欧盟",
+          "legacyRule": "ESPR 生态设计可持续产品法规（Regulation (EU) 2024/1781）",
+          "title": "ESPR 法规原文"
+        }
+      ],
+      "disposition": "migrated",
+      "evidenceId": "eu-espr-uba-guidance",
+      "targetSourceUrl": "https://www.umweltbundesamt.de/en/topics/economics-consumption/products/ecodesign/ecodesign-for-sustainable-products-regulation",
+      "reason": "已阅读发布机构材料；迁入参考/说明卡，不复制旧版法律状态、阈值或时间表。"
+    },
+    {
+      "sourceUrl": "https://eur-lex.europa.eu/eli/reg/2025/40/oj",
+      "placements": [
+        {
+          "zoneId": "circular-economy",
+          "region": "欧盟",
+          "legacyRule": "PPWR 包装与包装废弃物法规（Regulation (EU) 2025/40）",
+          "title": "PPWR 法规原文"
+        }
+      ],
+      "disposition": "migrated",
+      "evidenceId": "eu-ppwr-application-announcement",
+      "targetSourceUrl": "https://environment.ec.europa.eu/news/new-eu-rules-packaging-enter-application-2026-08-11_en",
+      "reason": "已阅读发布机构材料；迁入参考/说明卡，不复制旧版法律状态、阈值或时间表。"
+    },
+    {
+      "sourceUrl": "https://www.google.com/search?q=site%3Amiit.gov.cn%20%E5%8A%A8%E5%8A%9B%E7%94%B5%E6%B1%A0%20%E7%BB%BC%E5%90%88%E5%88%A9%E7%94%A8",
+      "placements": [
+        {
+          "zoneId": "circular-economy",
+          "region": "中国",
+          "legacyRule": "新能源汽车动力电池综合利用管理要求",
+          "title": "工业和信息化部官网检索"
+        }
+      ],
+      "disposition": "research_only",
+      "reason": "搜索结果入口不是文件证据，不进入公共资料卡。"
+    }
+  ]
+}

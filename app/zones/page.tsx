@@ -5,7 +5,7 @@ import { getAllContents } from "@/lib/esg-data";
 import { isFeedEligible } from "@/lib/feed-policy";
 import { recentCutoffDate, zoneMatches } from "@/lib/zones-data";
 import LinkPending from "@/components/LinkPending";
-import { resolveKnowledgeEvidence } from "@/lib/knowledge-policy";
+import { knowledgeRegionCount, resolveKnowledgeEvidence } from "@/lib/knowledge-policy";
 import { publicationDate } from "@/lib/event-progress";
 import evidence from "@/data/knowledge-policy-evidence.json";
 
@@ -31,7 +31,7 @@ export default function ZonesPage() {
         {zones.map((zone) => {
           const recentEvents = recentContents.filter((item) => zoneMatches(zone, item));
           const verified = resolveKnowledgeEvidence(evidence, zone.id, asOf).policies.filter((item) => item.fresh);
-          const regionCount = new Set(verified.map((item) => item.region)).size;
+          const regionCount = knowledgeRegionCount(verified);
           return (
             <Link key={zone.id} href={`/zones/${zone.id}`}
               className="group relative flex flex-col rounded-lg border border-line bg-surface p-6 transition-all hover:-translate-y-0.5 hover:border-brand-line hover:shadow-md">
@@ -45,7 +45,7 @@ export default function ZonesPage() {
                 <span className="rounded bg-paper px-2 py-1">近 30 天 {recentEvents.length} 条相关事件</span>
                 {verified.length > 0 ? (
                   <span className="inline-flex items-center gap-1 rounded bg-brand-soft px-2 py-1 text-brand-deep">
-                    <BookOpen size={11} />已核对 {regionCount} 地区 · {verified.length} 项资料
+                    <BookOpen size={11} />{regionCount ? `已核对 ${regionCount} 地区 · ${verified.length} 项资料` : `已核对 ${verified.length} 项全球参考`}
                   </span>
                 ) : <span>地区要求待核对</span>}
               </div>

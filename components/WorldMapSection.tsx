@@ -5,17 +5,16 @@ import Link from "next/link";
 import { Map, ListTree, Minus, Plus, RotateCcw } from "lucide-react";
 import world from "@/data/world-map-asset.json";
 import { CHINA_REGIONS, countryLabel, mapRegionForCountry, normalizeRegion, regionCountryIds } from "@/lib/world-regions";
-import { knowledgeStatus, type ResolvedKnowledgePolicy } from "@/lib/knowledge-policy";
+import { knowledgeRegionCount, knowledgeStatus, type ResolvedKnowledgePolicy } from "@/lib/knowledge-policy";
 import { knowledgeTimeline, selectKnowledgePolicies } from "@/lib/knowledge-browser";
 import type { ZoneRegion } from "@/lib/zones-data";
 import KnowledgePolicyCard from "./KnowledgePolicyCard";
 
 const countries = world.countryIds.map((id) => ({ id, name: countryLabel(id) }));
-export interface LegacyMilestone { date: string; title: string; summary: string; region?: string }
 export interface ContentRegulationLink { region: string; title: string; href: string; sourceName?: string; publishedAt?: string }
 
 export default function WorldMapSection({ regions, zoneName, contentRegulations = [], policies = [] }: {
-  regions: ZoneRegion[]; zoneName: string; fallbackMilestones?: LegacyMilestone[];
+  regions: Pick<ZoneRegion, "name">[]; zoneName: string;
   contentRegulations?: ContentRegulationLink[]; policies?: ResolvedKnowledgePolicy[];
 }) {
   const [selected, setSelected] = useState("全球");
@@ -29,7 +28,7 @@ export default function WorldMapSection({ regions, zoneName, contentRegulations 
     .filter((name) => !["全球", "国际", ...CHINA_REGIONS].includes(name)).sort();
   const freshPolicies = policies.filter((item) => item.fresh);
   const covered = new Set(freshPolicies.flatMap((item) => item.countryIds));
-  const coveredRegions = new Set(freshPolicies.map((item) => normalizeRegion(item.region))).size;
+  const coveredRegions = knowledgeRegionCount(freshPolicies);
   const highlight = new Set([...regionCountryIds(selected), ...countries.filter((item) => item.name === selected).map((item) => item.id)]);
   const selectedCountry = countries.find((item) => item.name === selected)?.id;
   const selectedPolicies = selectKnowledgePolicies(policies, selected, selectedCountry);
@@ -38,8 +37,6 @@ export default function WorldMapSection({ regions, zoneName, contentRegulations 
   const timeline = knowledgeTimeline(shown);
   const datedIds = new Set(timeline.map((entry) => entry.policy.id));
   const undated = shown.filter((item) => !datedIds.has(item.id)).length;
-  const documents = regions.filter((item) => selected === "全球" || normalizeRegion(item.name) === selected)
-    .flatMap((item) => item.regulations?.flatMap((rule) => rule.documents || []) || []);
   const reports = contentRegulations.filter((item) => selected === "全球" || normalizeRegion(item.region) === selected).slice(0, 12);
   function select(value: string) { setSelected(value); setLimit(4); }
 
@@ -65,12 +62,12 @@ export default function WorldMapSection({ regions, zoneName, contentRegulations 
       </label>
       <label className="text-xs font-medium text-ink-soft">资料状态
         <select aria-label="资料状态" value={filter} onChange={(event) => { setFilter(event.target.value); setLimit(4); }} className="mt-2 min-h-11 w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink">
-          <option value="all">全部核对资料</option><option value="current">现行要求</option><option value="proposed">草案 / 拟议要求</option><option value="adopted_future">已发布 / 待常规适用</option><option value="guidance">官方解释、指引与公告</option>
+          <option value="all">全部核对资料</option><option value="current">现行要求</option><option value="proposed">草案 / 拟议要求</option><option value="adopted_future">已发布 / 待常规适用</option><option value="guidance">指引、框架与官方说明</option>
         </select>
       </label>
     </div>
     <div className="mb-4 flex flex-wrap items-center justify-between gap-3 text-xs text-ink-soft">
-      <p>已核对 {coveredRegions} 个国家 / 地区 · {freshPolicies.length} 项资料</p>
+      <p>{coveredRegions ? `已核对 ${coveredRegions} 个国家 / 地区 · ${freshPolicies.length} 项资料` : freshPolicies.length ? `已核对 ${freshPolicies.length} 项全球参考 · 地区要求待补充` : "暂无近期核对资料 · 地区要求待补充"}</p>
       {selected !== "全球" && <button type="button" onClick={() => select("全球")} className="inline-flex min-h-9 items-center gap-1 font-medium text-brand-deep"><RotateCcw size={13} />查看全球</button>}
     </div>
     {selected === "欧盟" && <p className="mb-4 text-xs leading-relaxed text-ink-soft">欧盟共同制度与成员国补充要求需要分别核对；此选择不代表已覆盖每个成员国。</p>}
@@ -132,6 +129,5 @@ export default function WorldMapSection({ regions, zoneName, contentRegulations 
 
     <p className="mt-6 text-xs leading-relaxed text-ink-soft">当前为分批建设的议题参考快照，尚未覆盖全球全部要求，也不代表所有地区已接通自动监测。覆盖数量按已核对的国家 / 地区计，欧盟共同制度计一项地区覆盖。</p>
     {reports.length > 0 && <details className="mt-5 border-t border-line pt-4"><summary className="cursor-pointer text-sm font-semibold text-ink">{selected} · 近期相关报道（{reports.length}）</summary><p className="mt-2 text-xs leading-relaxed text-ink-soft">报道已通过公开门槛，主题匹配不等于法律适用或新增政策进展。具体政策的专家解读在其详情内查看。</p><ul className="mt-3 space-y-3">{reports.map((item) => <li key={item.href}><Link href={item.href} className="text-sm text-brand-deep hover:underline">{item.title}</Link><p className="mt-1 text-xs text-ink-soft">{normalizeRegion(item.region)} · {item.sourceName} · 报道日期 {item.publishedAt?.slice(0, 10)}</p></li>)}</ul></details>}
-    {documents.length > 0 && <details className="mt-5 border-t border-line pt-4"><summary className="cursor-pointer text-xs font-semibold text-ink-soft">早期收集的资料链接 · 当前状态待复核</summary><p className="mt-2 text-xs leading-relaxed text-ink-soft">旧版阈值、时间表与里程碑不作为现行要求展示，以下仅保留参考入口。</p><ul className="mt-3 space-y-2">{documents.map((doc, index) => <li key={`${doc.sourceUrl}-${index}`}><a href={doc.sourceUrl} target="_blank" rel="noreferrer" className="text-xs text-brand-deep hover:underline">{doc.title} ↗</a></li>)}</ul></details>}
   </section>;
 }

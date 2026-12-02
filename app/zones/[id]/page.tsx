@@ -49,7 +49,7 @@ export default async function ZoneDetailPage({ params }: Props) {
       </div>
       </header>
 
-      <div id="topic-world" className="scroll-mt-24"><WorldMapSection regions={zone.regions || []} zoneName={zone.name} contentRegulations={contentRegulations} policies={reference.policies} /></div>
+      <div id="topic-world" className="scroll-mt-24"><WorldMapSection regions={(zone.regions || []).map(({ name }) => ({ name }))} zoneName={zone.name} contentRegulations={contentRegulations} policies={reference.policies} /></div>
 
       <section id="topic-trends" className="scroll-mt-24 border-t border-line pt-8" aria-labelledby="topic-trends-title">
         <h2 id="topic-trends-title" className="text-lg font-semibold text-ink">议题趋势 · 从已核对样本看变化</h2>

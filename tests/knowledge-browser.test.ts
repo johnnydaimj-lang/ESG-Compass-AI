@@ -56,10 +56,10 @@ test("timeline uses exact reviewed events, deduplicates publication and never ad
 });
 
 test("new evidence is reviewed in full, correctly versioned and stays outside unrelated topics", () => {
-  assert.equal(policies.length, evidence.policies.length);
+  assert.equal(policies.length, evidence.policies.filter((item: { zoneId: string; additionalZoneIds?: string[] }) => item.zoneId === "esg-disclosure" || item.additionalZoneIds?.includes("esg-disclosure")).length);
   assert.equal(policies.length, 11);
-  assert.equal(resolveKnowledgeEvidence(evidence, "climate-risk", "2026-12-02").policies.length, 7);
-  assert.equal(resolveKnowledgeEvidence(evidence, "biodiversity", "2026-12-02").policies.length, 0);
+  assert.equal(resolveKnowledgeEvidence(evidence, "climate-risk", "2026-12-02").policies.length, 8);
+  assert.equal(resolveKnowledgeEvidence(evidence, "biodiversity", "2026-12-02").policies.length, 2);
   const uk = policies.find((item) => item.id === "uk-fca-ps26-19-uk-srs")!;
   assert.equal(uk.status, "adopted_future");
   assert.equal(uk.applicationStartsOn, "2027-01-01");

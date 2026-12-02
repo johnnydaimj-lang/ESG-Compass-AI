@@ -193,3 +193,8 @@ ContentItem.pipeline 新增可选 scoreStatus: scored | unavailable。unavailabl
 ## 2026-12-02 阅读文案内部字段
 
 公开新闻API既有summary/summaryZh/displaySummary和includeBody行为未改；可选leadZh/detailSummaryZh/readingCopyBasis用于内部阅读分层，不直接透传API。首页只接收已验证独立导读，详情不把bodyZh前缀当摘要；legacy/index摘要仍<=300并维持原公开门槛。新文案CLI为npm run fix:summaries -- --reading-copy --ids=<最多4个已公开ID>，默认不启用，只对指定材料单请求生成并复用有效缓存，不改范围外内容、日报或评分；失败保留原内容。一次隔离试验返回1700输入/570输出/2270总token（两条、未发布），格式通过不等于专业复核通过。详见 [实现与验证](READING_LAYERS_AND_AIHOT_REVIEW_2026-12-02.md)。
+
+
+## 2026-12-02 知识参考契约
+
+内部knowledge-policy-evidence v1允许且仅允许region=全球/status=guidance/documentKind=官方指引的countryIds为空；全球记录不允许使用国家ID。知识列表国家覆盖使用knowledgeRegionCount；全球参考独立计资料数，不视为当地法律适用。WorldMapSection地区属性收窄至name，不再传旧法规文档及阈值。无新闻API、评分、信源启用或发布数据变更。迁移账本与核对边界见[迁移核查](LEGACY_KNOWLEDGE_MIGRATION_2026-12-02.md)。
