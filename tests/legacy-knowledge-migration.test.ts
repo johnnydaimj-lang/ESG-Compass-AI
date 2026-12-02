@@ -28,7 +28,7 @@ test("every old link placement has an explicit disposition and migrated evidence
 });
 
 test("global reference guidance does not become local law, jurisdiction coverage or invented progress", () => {
-  const nature = resolve("biodiversity");
+  const nature = resolve("biodiversity").filter((item) => item.region === "全球");
   assert.equal(nature.length, 2);
   assert.equal(knowledgeRegionCount(nature), 0);
   assert.ok(nature.every((item) => item.countryIds.length === 0 && knowledgeStatus(item) === "全球参考框架 / 工具"));
@@ -47,8 +47,8 @@ test("current UI exposes migrated cards without the old link dump or false count
   const oldRegions = [{ name: "欧盟", regulations: [{ documents: [{ title: "尚未核实的旧资料", sourceUrl: "https://example.com/stale" }] }] }];
   const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: oldRegions, zoneName: "生物多样性", policies: resolve("biodiversity"), selected: "全球", onRegionChange: () => {} }));
   assert.ok(html.includes("TNFD自然相关披露建议"));
-  assert.ok(html.includes("已核对 2 项全球参考"));
+  assert.ok(html.includes("已核对 1 个国家 / 地区 · 3 项资料"));
   assert.ok(!html.includes("早期收集的资料链接"));
-  assert.ok(!html.includes("已核对 1 个国家"));
+  assert.ok(html.includes("第2号——生物多样性") && html.includes("草案 / 拟议"));
   assert.ok(!html.includes("尚未核实的旧资料") && !html.includes("https://example.com/stale"));
 });

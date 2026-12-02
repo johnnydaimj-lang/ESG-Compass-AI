@@ -36,7 +36,7 @@ test("local policies never bleed across the four Chinese jurisdictions", () => {
     assert.ok(selected.every((item) => item.region === region && item.countryIds.length === 1 && item.countryIds[0] === code));
   }
   assert.equal(selectKnowledgePolicies(policies, "中国澳门", "mo").length, 0);
-  assert.equal(selectKnowledgePolicies(policies, "中国大陆", "cn").length, 2);
+  assert.equal(selectKnowledgePolicies(policies, "中国大陆", "cn").length, 8);
   assert.equal(selectKnowledgePolicies(policies, "中国台湾", "tw").length, 1);
   assert.ok(selectKnowledgePolicies(policies, "法国", "fr").some((item) => item.region === "欧盟"));
 });
@@ -57,9 +57,9 @@ test("timeline uses exact reviewed events, deduplicates publication and never ad
 
 test("new evidence is reviewed in full, correctly versioned and stays outside unrelated topics", () => {
   assert.equal(policies.length, evidence.policies.filter((item: { zoneId: string; additionalZoneIds?: string[] }) => item.zoneId === "esg-disclosure" || item.additionalZoneIds?.includes("esg-disclosure")).length);
-  assert.equal(policies.length, 24);
-  assert.equal(resolveKnowledgeEvidence(evidence, "climate-risk", "2026-12-03").policies.length, 8);
-  assert.equal(resolveKnowledgeEvidence(evidence, "biodiversity", "2026-12-02").policies.length, 2);
+  assert.equal(policies.length, 30);
+  assert.equal(resolveKnowledgeEvidence(evidence, "climate-risk", "2026-12-03").policies.length, 10);
+  assert.equal(resolveKnowledgeEvidence(evidence, "biodiversity", "2026-12-03").policies.length, 3);
   const uk = policies.find((item) => item.id === "uk-fca-ps26-19-uk-srs")!;
   assert.equal(uk.status, "adopted_future");
   assert.equal(uk.applicationStartsOn, "2027-01-01");

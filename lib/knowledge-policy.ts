@@ -13,8 +13,10 @@ export interface KnowledgePolicy {
   documentVersion: string; publishedOn?: string; reviewedOn: string; evidenceLocator: string;
   effectiveOn?: string; applicationStartsOn?: string;
   reviewMethod: "assistant_source_check";
+  officialReadings?: KnowledgeOfficialReading[];
   evolution?: KnowledgeEvolution[];
 }
+export interface KnowledgeOfficialReading { title: string; sourceUrl: string; issuerHost: string; reviewedOn: string; evidenceLocator: string }
 export interface KnowledgeEvolution { id: string; occurredOn: string; stage: "consultation_closed" | "issued" | "amended"; change: string; sourceUrl: string; issuerHost: string; reviewedOn: string; evidenceLocator: string }
 export interface KnowledgeTrend { id: string; zoneId: string; title: string; summary: string; evidenceIds: string[] }
 export interface ResolvedKnowledgePolicy extends KnowledgePolicy { fresh: boolean }
@@ -57,8 +59,18 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
       stepIds.add(step.id); evolution.push(step as unknown as KnowledgeEvolution);
     }
     evolution.sort((a, b) => b.occurredOn.localeCompare(a.occurredOn) || a.id.localeCompare(b.id));
+    const officialReadings: KnowledgeOfficialReading[] = [], readingUrls = new Set<string>();
+    for (const reading of Array.isArray(item.officialReadings) ? item.officialReadings : []) {
+      if (!object(reading) || !text(reading.title) || !text(reading.evidenceLocator) || !text(reading.sourceUrl)
+        || reading.issuerHost !== item.issuerHost || !date(reading.reviewedOn) || reading.reviewedOn > item.reviewedOn
+        || (Date.parse(asOf) - Date.parse(reading.reviewedOn)) / 86400000 > 60) continue;
+      const readingKey = sourceKey(reading.sourceUrl); if (!readingKey || readingKey === key || readingUrls.has(readingKey)) continue;
+      const readingUrl = new URL(readingKey);
+      if (readingUrl.protocol !== "https:" || readingUrl.hostname !== reading.issuerHost || readingUrl.pathname === "/") continue;
+      readingUrls.add(readingKey); officialReadings.push(reading as unknown as KnowledgeOfficialReading);
+    }
     ids.add(item.id as string);
-    policies.push({ ...(item as unknown as KnowledgePolicy), region: normalizeRegion(item.region as string), evolution, fresh: (Date.parse(asOf) - Date.parse(item.reviewedOn)) / 86400000 <= 60
+    policies.push({ ...(item as unknown as KnowledgePolicy), region: normalizeRegion(item.region as string), evolution, officialReadings, fresh: (Date.parse(asOf) - Date.parse(item.reviewedOn)) / 86400000 <= 60
       && !(item.status === "adopted_future" && String(item.applicationStartsOn) <= asOf) });
   }
   const freshIds = new Set(policies.filter((item) => item.fresh).map((item) => item.id));

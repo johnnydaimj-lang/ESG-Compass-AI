@@ -18,6 +18,12 @@ export default function KnowledgePolicyCard({ item }: { item: ResolvedKnowledgeP
           <div><dt className="font-semibold text-ink">适用边界</dt><dd>{item.limitation}</dd></div>
           <div><dt className="font-semibold text-ink">核对记录</dt><dd>{item.reviewedOn} · {item.documentKind}{item.publishedOn ? ` · 原文发布 ${item.publishedOn}` : ""}<br />{item.issuer} · {item.documentVersion}<br />{item.evidenceLocator}</dd></div>
         </dl>
+        {item.fresh && !!item.officialReadings?.length && <div className="mt-4">
+          <p className="font-semibold text-ink">配套官方解读</p>
+          <ul className="mt-2 space-y-2">{item.officialReadings.map((reading) => <li key={reading.sourceUrl}>
+            <a href={reading.sourceUrl} target="_blank" rel="noreferrer" className="text-brand-deep underline-offset-4 hover:underline">{reading.title} ↗</a>
+          </li>)}</ul>
+        </div>}
         {!!item.evolution?.length && <div className="mt-4">
           <p className="font-semibold text-ink">文件演进</p>
           <ol className="mt-2 space-y-3">{item.evolution.map((step) => <li key={step.id}>

@@ -30,7 +30,7 @@ test("China navigation groups geometry and evidence while preserving document ap
   }
   for (const region of CHINA_REGIONS) assert.equal(regionDisplayName(region), "中国");
   const grouped = selectKnowledgePolicies(policies, "中国", "cn");
-  assert.equal(grouped.length, 4);
+  assert.equal(grouped.length, 10);
   assert.deepEqual(new Set(grouped.map((item) => item.region)), new Set(["中国大陆", "中国香港", "中国台湾"]));
   assert.equal(knowledgeRegionCount(grouped), 1);
   assert.equal(knowledgeRegionCount(policies), 14);

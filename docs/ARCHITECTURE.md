@@ -425,3 +425,8 @@ KnowledgeTopicBrowser持有唯一selected地区状态，WorldMapSection改为受
 ## 2026-12-03 总览状态与知识维护链路
 
 KnowledgeTopicBrowser由selected控制全球/地区两态；服务端近期动态通过ReactNode slot传入，只在全球挂载，导航同步隐藏，无孤立锚点。WorldMapSection全球显示全部资料/日期节点在max-height滚动容器，国家模式保留紧凑分页，回全球重置all。覆盖说明改为短明文，移除开发过程和时间线解释。knowledge-policy-evidence新增13项、更新新加坡分期/鉴证及6地解读、重写三条全球观察，保留提案/路线图/暂停执法边界。历史验收改用真实2026-12-01 fixture，当前测试与新基线分开。knowledge-monitor按公开门槛/关键词生成版本哈希待核队列，重复运行保留审阅状态，英文/中文原文变化形成新待办；reviewTargets只作线索。scripts/knowledge/inventory读取IFRS官方索引并保存导航缺口，不创建法律覆盖；失败保留已有文件。日更自动化追加核查步骤，新增本对话月度任务，未改pipeline、来源启用和新闻评分；知识变更单独测试提交发布。详见[维护规范](KNOWLEDGE_DISCLOSURE_MAINTENANCE.md)。
+
+
+## 2026-12-03 官方配套解读与财政部依据
+
+KnowledgePolicy增加可选officialReadings，含title/sourceUrl/issuerHost/reviewedOn/evidenceLocator。仅人工明确关联、同原发布机构host的精确HTTPS链接通过；拒绝首页、自链、重复、空定位、无效/晚于父文核查日期或超过60天的解读。解析覆盖原始字段以防未核链接透传。新字段不参与法律状态、主题归属、覆盖数及时间线推断；KnowledgePolicyCard仅在有效父文的原生details里显示配套官方解读。财政部6项依据及2份解读纳入，气候和生物多样性通过显式additionalZoneIds复用，中国解读及离线覆盖台账同步更新。
