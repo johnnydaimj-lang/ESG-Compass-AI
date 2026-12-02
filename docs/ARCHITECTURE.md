@@ -401,3 +401,10 @@ ContentItem新增可选leadZh/detailSummaryZh/readingCopyBasis，reading-copy.ts
 ## 2026-12-02 旧知识链接退役
 
 WorldMapSection移除documents聚合和LegacyMilestone遗留属性，服务端仅序列化地区name；旧regulations/documents保留研究源但不进入客户端。10项官方核对材料进入knowledge-policy-evidence.json，完整43 URL/57处去向存于data/research/legacy-knowledge-link-audit.json。resolveKnowledgeEvidence只允许全球+guidance+官方指引使用空countryIds，全球记录不得带国家ID；knowledgeRegionCount复用近期、非空国家范围去重，全球参考不影响国家着色或覆盖数。沿用60天复核、现行/草案隔离与精确日期时间线；不依据网站访问成功推定法规现行。详见[迁移核查](LEGACY_KNOWLEDGE_MIGRATION_2026-12-02.md)。
+
+
+## 2026-12-02 知识页面渐进披露
+
+ZoneDetailPage服务端保留近期报道门槛/日期过滤，移除向WorldMapSection重复传送的contentRegulations及相关客户端列表；事项href去锚点与报告事件href比对去重。近期动态先于趋势观察，native details承载补充说明、趋势依据和更多报道，无新增客户端状态。WorldMapSection沿用map/timeline两态及共享筛选，默认/每批3项；图例与单一浏览说明替换重复段落。KnowledgePolicyCard合并适用依据和演进，原文链接保持独立，状态和到期提示在折叠外，未截断摘要或修改事实。资料/来源/API契约、地图资产缓存、地区隔离、版本核对及新闻发布快照不变。
+
+验收：隔离快照216项测试与生产构建通过；390px/1440px覆盖8个议题，验证原文入口、键盘展开依据、状态筛选、地图缩放/键盘、中国四地区隔离和真实演进日期，无页面异常或横向溢出。信息披露页样本默认可见文字由2929降至654字符（排除select/SVG和未展开details，约78%；不是全站统计）。界面机械检测无命中；无额外AI调用。
