@@ -1,5 +1,435 @@
 [
   {
+    "id": "src-3kwavg",
+    "title": "HKEX Completes Tokenised Carbon Credit Pilot on Core Climate",
+    "summary": "HKEX Completes Tokenised Carbon Credit Pilot on Core Climate",
+    "contentType": "政策",
+    "region": "香港",
+    "publishedAt": "2026-12-02T04:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "香港交易所新闻稿",
+    "sourceUrl": "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=en",
+    "articleUrl": "https://www.hkex.com.hk/News/News-Release/2026/261202news?sc_lang=en",
+    "esgTopic": "合规与监管",
+    "titleZh": "香港交易所完成Core Climate平台代币化碳信用试点",
+    "summaryZh": "香港交易所完成Core Climate平台代币化碳信用试点",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 41,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-ino00u",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "香港"
+      ],
+      "fact": {
+        "title": "HKEX Completes Tokenised Carbo",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "香港交易所新闻稿",
+        "materialId": "src-3kwavg",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-18wf9xy",
+    "title": "With agroforestry, refugee families rehabilitate degraded landscape in Bangladesh camp",
+    "summary": "With agroforestry, refugee families rehabilitate degraded landscape in Bangladesh camp",
+    "contentType": "观点",
+    "region": "亚洲",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "Eco-Business（亚洲 ESG 新闻）",
+    "sourceUrl": "https://www.eco-business.com/news/",
+    "articleUrl": "https://www.eco-business.com/news/with-agroforestry-refugee-families-rehabilitate-degraded-landscape-in-bangladesh-camp/",
+    "esgTopic": "合规与监管",
+    "titleZh": "借助农林业，难民家庭修复孟加拉国营地的退化景观",
+    "summaryZh": "借助农林业，难民家庭修复孟加拉国营地的退化景观",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 20,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-xctq3t",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "亚洲"
+      ],
+      "fact": {
+        "title": "With agroforestry, refugee fam",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Eco-Business（亚洲 ESG 新闻）",
+        "materialId": "src-18wf9xy",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-w1m8xn",
+    "title": "How Overlooking Mine Closure Threatens the Energy Transition",
+    "summary": "How Overlooking Mine Closure Threatens the Energy Transition",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "BCG 可持续发展洞察",
+    "sourceUrl": "https://www.bcg.com/publications",
+    "articleUrl": "https://www.bcg.com/publications/2026/mine-closure-costs-miners-underestimate",
+    "esgTopic": "合规与监管",
+    "titleZh": "忽视矿山关闭如何威胁能源转型",
+    "summaryZh": "忽视矿山关闭如何威胁能源转型",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 16,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-vqddqg",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "How Overlooking Mine Closure T",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "BCG 可持续发展洞察",
+        "materialId": "src-w1m8xn",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-x1far7",
+    "title": "财政部将于12月在香港发行90亿元人民币国债",
+    "summary": "财政部将于12月在香港发行90亿元人民币国债",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "财政部政策发布",
+    "sourceUrl": "https://www.mof.gov.cn/zhengwuxinxi/",
+    "articleUrl": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202612/t20261202_4005754.htm",
+    "esgTopic": "合规与监管",
+    "titleZh": "财政部将于12月在香港发行90亿元人民币国债",
+    "summaryZh": "财政部将于12月在香港发行90亿元人民币国债",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 10,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1nntnqy",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "财政部将于12月在香港发行90亿元人民币国债",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-x1far7",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1khxva0",
+    "title": "上海市人民政府办公厅印发《关于优化上海市信用修复制度的实施方案》的通知",
+    "summary": "上海市人民政府办公厅印发《关于优化上海市信用修复制度的实施方案》的通知",
+    "contentType": "政策",
+    "region": "中国上海",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "上海市发展和改革委员会",
+    "sourceUrl": "https://fgw.sh.gov.cn/",
+    "articleUrl": "https://www.shanghai.gov.cn/zhengce/detail?businessId=76c12b579f2d4ebfb9dcdccb2f20673a&siteId=0001",
+    "esgTopic": "合规与监管",
+    "titleZh": "上海市人民政府办公厅印发《关于优化上海市信用修复制度的实施方案》的通知",
+    "summaryZh": "上海市人民政府办公厅印发《关于优化上海市信用修复制度的实施方案》，自2026年12月1日起施行，有效期至2031年11月30日，2024年7月印发的相关工作方案同时废止。方案采用市、区信用部门统筹受理转办、失信信息认定单位协同认定的模式，认定单位收到转办信息后应在3个工作日内反馈认定意见，情况复杂最长不超过5个工作日。信用主体可通过“一网通办（随申办）”信用修复“一件事”专栏提交申请，认定单位应在收到申请之日起2个工作日内决定是否受理，并在受理后5个工作日内出具认定意见。方案还提出推广行政处罚决定书与信用修复权益告知书“两书同达”，并建立健全破产重整企业信用修复机制。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 60,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-72ra2c",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国上海"
+      ],
+      "fact": {
+        "title": "上海市人民政府办公厅印发《关于优化上海市信用修复制度的实施方",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "上海市发展和改革委员会",
+        "materialId": "src-1khxva0",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-17wgh9p",
+    "title": "福建省工业和信息化厅关于邦丽达（福建）新材料股份有限公司高吸水性树脂迁扩建项目（20万吨/年）节能报告的审查意见",
+    "summary": "福建省工业和信息化厅关于邦丽达（福建）新材料股份有限公司高吸水性树脂迁扩建项目（20万吨/年）节能报告的审查意见",
+    "contentType": "政策",
+    "region": "中国福建",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "福建省工业和信息化厅",
+    "sourceUrl": "https://gxt.fujian.gov.cn/",
+    "articleUrl": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/bszn/202612/t20261202_7257364.htm",
+    "esgTopic": "合规与监管",
+    "titleZh": "福建省工业和信息化厅关于邦丽达（福建）新材料股份有限公司高吸水性树脂迁扩建项目（20万吨/年）节能报告的审查意见",
+    "summaryZh": "福建省工业和信息化厅对邦丽达（福建）新材料股份有限公司高吸水性树脂迁扩建项目（20万吨/年）节能报告出具审查意见，项目备案总投资6.4亿元，拟于2030年5月建成投产。项目迁建2条年产2.5万吨并新建2条年产7.5万吨生产线，达产后形成年产20万吨高吸水性树脂（聚丙烯酸钠）产能。项目达产后新增年综合能源消费量51754.26吨标准煤（当量值）、61047.39吨标准煤（等价值），新增年碳排放量130973.54吨二氧化碳，单位产品综合能耗265.74千克标准煤/吨。新增综合能源消费量将纳入泉州市“十五五”期间能源消费统计范围，审查意见自印发之日起2年内有效。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 33,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-vqh6j4",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国福建"
+      ],
+      "fact": {
+        "title": "福建省工业和信息化厅关于邦丽达（福建）新材料股份有限公司高吸",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-17wgh9p",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-fvdrh8",
+    "title": "福建省工业和信息化厅关于福建侨新锂业有限公司年产富锂材料20万吨、年选120万吨锂辉石矿项目节能报告的审查意见",
+    "summary": "福建省工业和信息化厅关于福建侨新锂业有限公司年产富锂材料20万吨、年选120万吨锂辉石矿项目节能报告的审查意见",
+    "contentType": "政策",
+    "region": "中国福建",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "福建省工业和信息化厅",
+    "sourceUrl": "https://gxt.fujian.gov.cn/",
+    "articleUrl": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/bszn/202612/t20261202_7257361.htm",
+    "esgTopic": "合规与监管",
+    "titleZh": "福建省工业和信息化厅关于福建侨新锂业有限公司年产富锂材料20万吨、年选120万吨锂辉石矿项目节能报告的审查意见",
+    "summaryZh": "福建省工业和信息化厅关于福建侨新锂业有限公司年产富锂材料20万吨、年选120万吨锂辉石矿项目节能报告的审查意见",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 20,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1a54r5b",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国福建"
+      ],
+      "fact": {
+        "title": "福建省工业和信息化厅关于福建侨新锂业有限公司年产富锂材料20",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-fvdrh8",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1v3t1ya",
+    "title": "福建省工业和信息化厅关于福州华兆光电生产线智能化制造升级改造项目节能报告的审查意见",
+    "summary": "福建省工业和信息化厅关于福州华兆光电生产线智能化制造升级改造项目节能报告的审查意见",
+    "contentType": "政策",
+    "region": "中国福建",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "福建省工业和信息化厅",
+    "sourceUrl": "https://gxt.fujian.gov.cn/",
+    "articleUrl": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/bszn/202612/t20261202_7257352.htm",
+    "esgTopic": "合规与监管",
+    "titleZh": "福建省工业和信息化厅关于福州华兆光电生产线智能化制造升级改造项目节能报告的审查意见",
+    "summaryZh": "福建省工业和信息化厅关于福州华兆光电生产线智能化制造升级改造项目节能报告的审查意见",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 25,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1vq9zxm",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国福建"
+      ],
+      "fact": {
+        "title": "福建省工业和信息化厅关于福州华兆光电生产线智能化制造升级改造",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-1v3t1ya",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-s19gl3",
+    "title": "习近平复信“读懂中国之友”",
+    "summary": "习近平复信“读懂中国之友”",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "中央网信办政策与要闻",
+    "sourceUrl": "https://www.cac.gov.cn/",
+    "articleUrl": "https://www.cac.gov.cn/2026-12/02/c_1797970264172508.htm",
+    "esgTopic": "合规与监管",
+    "titleZh": "习近平复信“读懂中国之友”",
+    "summaryZh": "习近平复信“读懂中国之友”",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 4,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-10ubcri",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "习近平复信“读懂中国之友”",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-s19gl3",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-2pv437",
+    "title": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整改",
+    "summary": "下一步，广汉生态环境局将对该企业深入调查，对违法违规行为坚决严肃查处",
+    "contentType": "观点",
+    "region": "中国",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "中国能源报·生态环保（限定 ESG）",
+    "sourceUrl": "https://www.cnenergynews.cn/sthb",
+    "articleUrl": "https://www.cnenergynews.cn/article/4UGHfHfb0rT",
+    "esgTopic": "合规与监管",
+    "titleZh": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整改",
+    "summaryZh": "广汉生态环境局经排查确认，广汉市辖区范围内的四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。此前12月1日，网络反映广汉市与成都市青白江区交界区域存在异味扰民问题，广汉市政府责成广汉生态环境局成立工作组开展全面排查调查。广汉生态环境局表示，下一步将对该企业深入调查，对违法违规行为坚决严肃查处，相关情况及时向社会公布。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 52,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-10c3y8z",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中国能源报·生态环保（限定 ESG）",
+        "materialId": "src-2pv437",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-1v3huol",
     "title": "Eiffel Acquires U.S. Sustainable Infrastructure Investment Platform GDEV Management",
     "summary": "Paris-based sustainability and impact-focused asset manager Eiffel Investment Group announced Tuesday the acquisition of GDEV",
@@ -17,7 +447,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -29,7 +459,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Eiffel Acquires U.S. Sustainab",
+        "title": "Eiffel收购美国可持续基础设施投资平台GDEV Mana",
         "subject": "",
         "action": "",
         "object": "",
@@ -60,7 +490,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 30,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -72,7 +502,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Mars Signs 15-Year California ",
+        "title": "玛氏签署15年加州可再生能源协议，以扩大价值链清洁能源",
         "subject": "",
         "action": "",
         "object": "",
@@ -115,7 +545,7 @@
         "全球"
       ],
       "fact": {
-        "title": "$10.5 Trillion Asset Owner All",
+        "title": "10.5万亿美元资产所有者联盟保留净零投资组合承诺",
         "subject": "",
         "action": "",
         "object": "",
@@ -146,7 +576,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 50,
+      "score": 47,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -158,7 +588,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Climate change has made powerf",
+        "title": "气候变化使强厄尔尼诺现象‘可能性增加6.5倍’",
         "subject": "",
         "action": "",
         "object": "",
@@ -189,7 +619,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 53,
+      "score": 50,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -201,7 +631,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Global heating makes current E",
+        "title": "研究发现全球变暖使当前厄尔尼诺现象发生的可能性增加六倍且更强",
         "subject": "",
         "action": "",
         "object": "",
@@ -227,12 +657,12 @@
     "articleUrl": "https://www.esgtoday.com/ifs-launches-new-solution-to-track-sustainability-data-for-csrd-issb-reporting/?utm_source=rss&utm_medium=rss&utm_campaign=ifs-launches-new-solution-to-track-sustainability-data-for-csrd-issb-reporting",
     "esgTopic": "合规与监管",
     "titleZh": "IFS推出新解决方案，管理CSRD和ISSB报告的可持续发展数据",
-    "summaryZh": "工业软件提供商IFS今日宣布推出IFS Horizon，一个新的企业可持续发展",
+    "summaryZh": "工业软件提供商IFS今日宣布推出IFS Horizon",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 25,
+      "score": 26,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -244,13 +674,99 @@
         "全球"
       ],
       "fact": {
-        "title": "IFS Launches New Solution to M",
+        "title": "IFS推出新解决方案，管理CSRD和ISSB报告的可持续发展",
         "subject": "",
         "action": "",
         "object": "",
         "occurredAt": null,
         "sourceAttribution": "ESG Today（全球 ESG 新闻）",
         "materialId": "src-1t68afk",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-13sd5lu",
+    "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+    "summary": "Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.",
+    "contentType": "政策",
+    "region": "全球",
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "联合国新闻",
+    "sourceUrl": "https://news.un.org/en/",
+    "articleUrl": "https://news.un.org/feed/view/en/story/2026/12/1168913",
+    "esgTopic": "合规与监管",
+    "titleZh": "联合国水事会议临近，世界最深湖泊发出警示性气候信号",
+    "summaryZh": "在距西伯利亚数千英里之外的纽约联合国总部，参观者正被带入贝加尔湖的世界——这是地球上最深的湖泊，拥有全球约20%的湖泊淡水。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 13,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-1hgu3qa",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "World’s deepest lake sends tel",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "联合国新闻",
+        "materialId": "src-13sd5lu",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1rxs6sh",
+    "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
+    "summary": "UN Secretary-General António Guterres on Tuesday strongly condemned an arson attack by Israeli settlers on a church in the Palestinian village of Taybeh and a separate attack on another church near the village of Aboud, in the occupied West Bank.",
+    "contentType": "政策",
+    "region": "全球",
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "联合国新闻",
+    "sourceUrl": "https://news.un.org/en/",
+    "articleUrl": "https://news.un.org/feed/view/en/story/2026/12/1168914",
+    "esgTopic": "合规与监管",
+    "titleZh": "世界新闻简讯：古特雷斯谴责西岸教堂袭击事件、首批埃博拉疫苗试验剂量已接种、也门水危机",
+    "summaryZh": "联合国秘书长安东尼奥·古特雷斯周二强烈谴责以色列定居者纵火袭击巴勒斯坦村庄泰贝赫的一座教堂，以及在被占领的西岸阿布德村附近对另一座教堂的另一起袭击。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 15,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-h3dc8o",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "World News in Brief: Guterres ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "联合国新闻",
+        "materialId": "src-1rxs6sh",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -275,7 +791,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 30,
+      "score": 38,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -287,7 +803,7 @@
         "全球"
       ],
       "fact": {
-        "title": "IKEA Invests in Mattress Recyc",
+        "title": "宜家投资床垫回收平台RetourMat",
         "subject": "",
         "action": "",
         "object": "",
@@ -315,10 +831,10 @@
     "titleZh": "欧盟达成协议，将CBAM碳税范围扩大一倍以上至2650亿欧元进口",
     "summaryZh": "欧洲议会与欧盟成员国就强化碳边境调节机制（CBAM）达成临时协议，将新增417种下游产品，使CBAM覆盖的年度进口商品价值翻倍以上至2650亿欧元。新增产品以钢铁和铝含量高的工业供应链产品为主，预计自2028年初起纳入。协议还包含打击滥用行为、鼓励电力进口脱碳、特殊情况下临时豁免及防范线上平台规避等条款，但仍需欧洲议会和理事会正式通过。",
     "recommended": true,
-    "recommendReason": "欧盟就CBAM扩容达成协议，覆盖进口额升至2650亿欧元，意味着更多品类的出口商将被纳入碳成本核算，需关注最终立法文本中的品类范围与实施时间表。",
+    "recommendReason": "CBAM新增417种下游产品、覆盖进口额翻倍至2650亿欧元，2028年起钢铁铝密集型供应链企业需提前核算隐含碳成本。",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 83,
+      "score": 85,
       "scoreThreshold": 75,
       "scorePass": true,
       "sourceTier": "T1_5",
@@ -330,7 +846,7 @@
         "全球"
       ],
       "fact": {
-        "title": "EU Reaches Deal to More Than D",
+        "title": "欧盟达成协议，将CBAM碳税范围扩大一倍以上至2650亿欧元",
         "subject": "",
         "action": "",
         "object": "",
@@ -373,7 +889,7 @@
         "英国"
       ],
       "fact": {
-        "title": "Wessex Water fined £1 million ",
+        "title": "Wessex Water因鱼类死亡事件被罚款100万英镑",
         "subject": "",
         "action": "",
         "object": "",
@@ -399,12 +915,12 @@
     "articleUrl": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR202",
     "esgTopic": "合规与监管",
     "titleZh": "Elisa Ng新演讲：在AFA执行研讨会上的演讲",
-    "summaryZh": "",
+    "summaryZh": "Elisa Ng新演讲：在AFA执行研讨会上的演讲",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -416,7 +932,7 @@
         "香港"
       ],
       "fact": {
-        "title": "New speech by Elisa Ng: Speech",
+        "title": "Elisa Ng新演讲：在AFA执行研讨会上的演讲",
         "subject": "",
         "action": "",
         "object": "",
@@ -448,7 +964,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 57,
+      "score": 53,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -460,7 +976,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Hong Kong Exchange Listing Fra",
+        "title": "香港交易所上市框架竞争力评估",
         "subject": "",
         "action": "",
         "object": "",
@@ -491,7 +1007,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 25,
+      "score": 30,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -503,7 +1019,7 @@
         "英国"
       ],
       "fact": {
-        "title": "Transparency data: Environment",
+        "title": "透明度数据：环境署对民事处罚的使用",
         "subject": "",
         "action": "",
         "object": "",
@@ -534,7 +1050,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -620,7 +1136,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -663,7 +1179,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 22,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -706,7 +1222,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -749,7 +1265,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 22,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -792,7 +1308,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 23,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -835,7 +1351,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -878,7 +1394,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -921,7 +1437,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 65,
+      "score": 68,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -933,7 +1449,7 @@
         "欧盟"
       ],
       "fact": {
-        "title": "Commission welcomes political ",
+        "title": "委员会欢迎就加强碳边境调节机制达成政治协议",
         "subject": "",
         "action": "",
         "object": "",
@@ -976,7 +1492,7 @@
         "亚洲"
       ],
       "fact": {
-        "title": "Experts debate future of mega-",
+        "title": "尼泊尔致命洪灾后专家激辩巨型水坝的未来",
         "subject": "",
         "action": "",
         "object": "",
@@ -1007,7 +1523,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1019,7 +1535,7 @@
         "全球"
       ],
       "fact": {
-        "title": "25 Days of Prudential Solvency",
+        "title": "审慎偿付能力25天",
         "subject": "",
         "action": "",
         "object": "",
@@ -1093,7 +1609,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 67,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1136,7 +1652,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1179,7 +1695,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1222,7 +1738,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1260,12 +1776,12 @@
     "articleUrl": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
     "esgTopic": "合规与监管",
     "titleZh": "关于征求《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿...",
-    "summaryZh": "财政部与生态环境部联合起草《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》，面向有关单位组织征求意见，反馈截止日期为2026年12月18日，意见材料需反馈至财政部会计司并注明联系人及联系方式。该征求意见稿旨在规范企业生物多样性相关信息披露，推进我国可持续披露准则体系建设。",
+    "summaryZh": "财政部与生态环境部联合起草《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》，现公开征求意见，反馈须于2026年12月18日前提交至财政部会计司，并注明联系人及联系方式。该文件旨在规范企业生物多样性相关信息披露，推进我国可持续披露准则体系建设。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 65,
+      "score": 70,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1308,7 +1824,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1351,7 +1867,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1394,7 +1910,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1437,7 +1953,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1466,7 +1982,7 @@
     "id": "src-vavmgr",
     "title": "关于2026年记账式贴现（七十八期）国债发行工作有关事宜的通知",
     "summary": "关于2026年记账式贴现（七十八期）国债发行工作有关事宜的通知",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-12-01T00:00:00.000Z",
     "importanceLevel": "中",
@@ -1480,14 +1996,14 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 1,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-1nj282x",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -1523,7 +2039,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 42,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1566,7 +2082,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1609,7 +2125,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1652,7 +2168,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1695,7 +2211,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1738,7 +2254,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1824,7 +2340,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1867,7 +2383,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1910,7 +2426,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1958,7 +2474,7 @@
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-wh7ovu",
-      "heat": 1.4,
+      "heat": 0,
       "tags": [
         "政策",
         "合规与监管",
@@ -1996,12 +2512,12 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-avf0w8",
-      "heat": 1.4,
+      "heat": 0,
       "tags": [
         "政策",
         "合规与监管",
@@ -2077,12 +2593,12 @@
     "articleUrl": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gfxwj/202612/t20261201_7256968.htm",
     "esgTopic": "合规与监管",
     "titleZh": "福建省工业和信息化厅等八部门关于印发《福建省服务型制造创新发展行动计划（2026—2028年）》的通知",
-    "summaryZh": "福建省工业和信息化厅等八部门关于印发《福建省服务型制造创新发展行动计划（2026—2028年）》的通知",
+    "summaryZh": "福建省工业和信息化厅等八部门印发《福建省服务型制造创新发展行动计划（2026—2028年）》，提出到2028年新增培育30家省级以上工业设计中心、30个服务型制造融合应用典型场景及一批龙头企业和领军品牌。行动计划围绕工业设计、个性化定制、总集成总承包、全生命周期管理、供应链管理、检验检测、共享平台、智改数转、节能环保、生产性金融服务等十类模式部署任务，并明确自印发之日起施行，有效期至2028年12月31日。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 27,
+      "score": 34,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2125,7 +2641,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 3,
+      "score": 1,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2211,7 +2727,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 3,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2254,7 +2770,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2297,7 +2813,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2340,7 +2856,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2383,7 +2899,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2426,7 +2942,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2438,7 +2954,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Four UN agencies join forces t",
+        "title": "四个联合国机构联手加强全球数据服务",
         "subject": "",
         "action": "",
         "object": "",
@@ -2464,12 +2980,12 @@
     "articleUrl": "https://www.cbd.int/doc/press/2026/pr-2026-12-01-uncdf-en.pdf",
     "esgTopic": "合规与监管",
     "titleZh": "资发基金与生物多样性公约秘书处加强伙伴关系，为地方生物多样性行动融资",
-    "summaryZh": "资发基金与生物多样性公约秘书处加强伙伴关系，为地方生物多样性行动融资",
+    "summaryZh": "资发基金与生物多样性公约秘书处加强伙伴关系",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2481,13 +2997,142 @@
         "全球"
       ],
       "fact": {
-        "title": "UNCDF and Convention on Biolog",
+        "title": "资发基金与生物多样性公约秘书处加强伙伴关系，为地方生物多样性",
         "subject": "",
         "action": "",
         "object": "",
         "occurredAt": null,
         "sourceAttribution": "联合国生物多样性公约（CBD）新闻",
         "materialId": "src-179wd1",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1c9krwb",
+    "title": "习近平对法治宣传教育工作作出重要指示",
+    "summary": "习近平对法治宣传教育工作作出重要指示",
+    "contentType": "政策",
+    "region": "中国福建",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "福建省工业和信息化厅",
+    "sourceUrl": "https://gxt.fujian.gov.cn/",
+    "articleUrl": "https://gxt.fujian.gov.cn/gnllm/tt/202612/t20261201_7256918.htm",
+    "esgTopic": "合规与监管",
+    "titleZh": "习近平对法治宣传教育工作作出重要指示",
+    "summaryZh": "习近平对法治宣传教育工作作出重要指示",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 8,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-wh7ovu",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国福建"
+      ],
+      "fact": {
+        "title": "习近平对法治宣传教育工作作出重要指示",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-1c9krwb",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-b1qsyb",
+    "title": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
+    "summary": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
+    "contentType": "政策",
+    "region": "中国福建",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "福建省工业和信息化厅",
+    "sourceUrl": "https://gxt.fujian.gov.cn/",
+    "articleUrl": "https://gxt.fujian.gov.cn/zwgk/xw/tpxw/202612/t20261201_7256921.htm",
+    "esgTopic": "合规与监管",
+    "titleZh": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
+    "summaryZh": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 10,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1vk48gh",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国福建"
+      ],
+      "fact": {
+        "title": "习近平：使互联网成为思想引领、道德培育、文化传承的重要阵地",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-b1qsyb",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-b9hlx9",
+    "title": "全省首座27万立方米超大容积LNG储罐外罐墙体完成施工",
+    "summary": "全省首座27万立方米超大容积LNG储罐外罐墙体完成施工",
+    "contentType": "政策",
+    "region": "中国福建",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "福建省工业和信息化厅",
+    "sourceUrl": "https://gxt.fujian.gov.cn/",
+    "articleUrl": "https://gxt.fujian.gov.cn/zwgk/xw/tpxw/202612/t20261201_7256923.htm",
+    "esgTopic": "合规与监管",
+    "titleZh": "全省首座27万立方米超大容积LNG储罐外罐墙体完成施工",
+    "summaryZh": "全省首座27万立方米超大容积LNG储罐外罐墙体完成施工",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 15,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-3lksci",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国福建"
+      ],
+      "fact": {
+        "title": "全省首座27万立方米超大容积LNG储罐外罐墙体完成施工",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-b9hlx9",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -2512,7 +3157,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 50,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2524,7 +3169,7 @@
         "欧盟"
       ],
       "fact": {
-        "title": "New trade defence investigatio",
+        "title": "启动新的贸易防御调查R883",
         "subject": "",
         "action": "",
         "object": "",
@@ -2555,7 +3200,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 60,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2567,7 +3212,7 @@
         "欧盟"
       ],
       "fact": {
-        "title": "New trade defence investigatio",
+        "title": "启动新的贸易防御调查R884",
         "subject": "",
         "action": "",
         "object": "",
@@ -2641,7 +3286,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 43,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2684,7 +3329,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 28,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2727,7 +3372,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2739,7 +3384,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Agentic supply chain: A new op",
+        "title": "代理式供应链：动荡世界中的新运营模式",
         "subject": "",
         "action": "",
         "object": "",
@@ -2782,13 +3427,99 @@
         "全球"
       ],
       "fact": {
-        "title": "The outlook for packaging dema",
+        "title": "北美包装需求展望：来自杂货业的经验",
         "subject": "",
         "action": "",
         "object": "",
         "occurredAt": null,
         "sourceAttribution": "麦肯锡可持续发展洞察",
         "materialId": "src-t9xrgo",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-19nf1rk",
+    "title": "Fixing the AI bottleneck: Get more value from the compute you already have",
+    "summary": "Smarter allocation of compute could be worth $68 billion of additional economic value.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-11-30T16:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "麦肯锡可持续发展洞察",
+    "sourceUrl": "https://www.mckinsey.com/rss",
+    "articleUrl": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/fixing-the-ai-bottleneck-get-more-value-from-the-compute-you-already-have",
+    "esgTopic": "合规与监管",
+    "titleZh": "解决人工智能瓶颈：从现有算力中获取更多价值",
+    "summaryZh": "更智能的算力分配可能带来价值680亿美元的额外经济价值。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 10,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-5ice8o",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Fixing the AI bottleneck: Get ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-19nf1rk",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-19jpeq2",
+    "title": "How federal leaders can help unlock US defense manufacturing",
+    "summary": "A survey of 150 US defense suppliers reveals how government and industry can work together to achieve the production levels required to meet surging demand.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-11-30T16:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "麦肯锡可持续发展洞察",
+    "sourceUrl": "https://www.mckinsey.com/rss",
+    "articleUrl": "https://www.mckinsey.com/industries/public-sector/our-insights/how-federal-leaders-can-help-unlock-us-defense-manufacturing",
+    "esgTopic": "合规与监管",
+    "titleZh": "联邦领导人如何帮助释放美国国防制造业潜力",
+    "summaryZh": "一项对150家美国国防供应商的调查揭示了政府与产业界如何携手合作，以实现满足激增需求所需的生产水平。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 21,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-1hvg0ya",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "How federal leaders can help u",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-19jpeq2",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -2813,7 +3544,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 42,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2853,7 +3584,7 @@
     "titleZh": "审计师：850 亿美元欧盟绿色债券计划中的可持续投资“被严重夸大”",
     "summaryZh": "欧洲审计院（ECA）认定，欧盟委员会785亿欧元NextGenerationEU绿色债券计划所报告的绿色支出“被严重夸大”，其抽查的七个成员国报告的合格绿色支出约高估10%。审计院指出，委员会完全依赖成员国报告，未核实相关措施实施后是否只包含具有气候或环境影响的投资。截至2025年底，该绿色债券发行额仅达修订后2,136亿欧元目标的37%。审计院建议加强保证绿色债券仅资助绿色支出，并报告发行绿色债券相较常规欧盟债券的成本与收益。",
     "recommended": true,
-    "recommendReason": "欧洲审计院抽查七国发现合格绿色支出高估约10%，且委员会完全依赖成员国报告而未核实，暴露绿色债券资金追踪的核验缺口。",
+    "recommendReason": "欧洲审计院抽查发现七国绿色支出高估约10%，且发行额仅达目标37%，暴露绿色债券资金追踪与核验机制的缺口。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -2899,7 +3630,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 36,
+      "score": 48,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2942,7 +3673,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 30,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2980,12 +3711,12 @@
     "articleUrl": "https://www.esgtoday.com/ark-capture-raises-5-9-million-to-scale-industrial-carbon-capture-technology/?utm_source=rss&utm_medium=rss&utm_campaign=ark-capture-raises-5-9-million-to-scale-industrial-carbon-capture-technology",
     "esgTopic": "合规与监管",
     "titleZh": "ARK Capture 融资 590 万美元，以扩大工业碳捕集技术规模",
-    "summaryZh": "工业碳捕集技术初创公司 ARK Capture Solutions 宣布已筹集 540 万欧元",
+    "summaryZh": "比利时工业碳捕集初创公司ARK Capture Solutions完成540万欧元（约590万美元）种子轮融资，资金将用于把针对低浓度烟气的碳捕集技术从试点推进至工业规模部署。公司成立于2024年，其无溶剂全电混合技术面向钢铁、玻璃、石化和发电等难减排行业，目标处理二氧化碳浓度4%至15%的工业烟气。ARK称已完成可行性、预FEED和FEED等初期工程研究，正推进首批商业装置交付；本轮由Aperam Ventures领投，Wallonie Entreprendre、Noshaq等现有股东及Encevo、VITO等新股东参与。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 27,
+      "score": 32,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3028,7 +3759,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 68,
+      "score": 65,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3071,7 +3802,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 60,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3114,7 +3845,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3157,7 +3888,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3183,6 +3914,49 @@
     }
   },
   {
+    "id": "src-1w6s7fd",
+    "title": "思瑞浦连续三年荣获上交所信息披露\"A\"级评价，两项案例入选中上协2026年上市公司可持续发展年度案例 - 财富号",
+    "summary": "思瑞浦连续三年荣获上交所信息披露\"A\"级评价，两项案例入选中上协2026年上市公司可持续发展年度案例 财富号",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-11-30T09:17:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "上交所公告与规则（Google News 检索）",
+    "sourceUrl": "https://news.google.com/rss/search?q=%E4%B8%8A%E4%BA%A4%E6%89%80%20%E5%8F%AF%E6%8C%81%E7%BB%AD%20%E6%8A%AB%E9%9C%B2%20%E8%A7%84%E5%88%99%20when%3A30d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+    "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yMnpiZW5ySEZpMEhNMTJ2SWZUZzNXNlM1RkVQYlJJYmlra1h5TTRiUk1ZYXM0d1cxWmdRZklzU0RkVDZJTTNaYXo5Sko2emF0LU5yaG55eGxHUE1QN1B3cWYtZ0J3X2RGbTdZ?oc=5",
+    "esgTopic": "合规与监管",
+    "titleZh": "思瑞浦连续三年荣获上交所信息披露\"A\"级评价，两项案例入选中上协2026年上市公司可持续发展年度案例 - 财富号",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 13,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-8y5xl8",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "思瑞浦连续三年荣获上交所信息披露\"A\"级评价，两项案例入选中",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "上交所公告与规则（Google News 检索）",
+        "materialId": "src-1w6s7fd",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-1nc99rx",
     "title": "“It would change my life”: Remedy, reparations and justice for migrant workers in Saudi Arabia’s renewable energy industry - Business and Human Rights Centre",
     "summary": "“It would change my life”: Remedy, reparations and justice for migrant workers in Saudi Arabia’s renewable energy industry Business and Human Rights Centre",
@@ -3195,7 +3969,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWEJ4SWFBX2JmdVpKUk5KeHJYQ2t5RU9zRnJ0QV9VSDg2LURMWXNvVml6YWFGdkZTeUllTENTcGpyeDdUUThXYVVIeF8xblFyODd4YVhNNkluOWpaYTBXbTdyVEo5Qmswa19md0lsZXhvRUhjeTFjcHBhTmtMdWxva1lPb01kMzJHdEhZWlpmdy0zY1AzLVBremNHN1hBS2djS3NidTNGVjRDenF6SXplNXFNU2RfMXR5WUxGeEhOSDR3YzlOQkxFV2ZpWTNzQ0JuTXRCSEFLM3ZFaGNLQUp0Z1U2NUdxNzg?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "“这会改变我的人生”：沙特阿拉伯可再生能源行业移民工人的救济、赔偿与正义 - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "“这会改变我的人生”：沙特阿拉伯可再生能源行业移民工人的救济、赔偿与正义 - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -3203,7 +3977,7 @@
       "score": 52,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-bmqsxo",
       "heat": 0,
       "tags": [
@@ -3243,7 +4017,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 0,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3286,7 +4060,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3372,7 +4146,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3415,7 +4189,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 2,
+      "score": 0,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3501,7 +4275,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 0,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3716,7 +4490,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3807,7 +4581,7 @@
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-avf0w8",
-      "heat": 1.4,
+      "heat": 0,
       "tags": [
         "政策",
         "合规与监管",
@@ -3888,7 +4662,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3974,7 +4748,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 52,
+      "score": 60,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4017,7 +4791,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 22,
+      "score": 26,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4060,7 +4834,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 36,
+      "score": 50,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4103,7 +4877,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4146,7 +4920,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4232,7 +5006,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4318,7 +5092,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 1,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4361,7 +5135,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4404,12 +5178,12 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-wh7ovu",
-      "heat": 1.4,
+      "heat": 0,
       "tags": [
         "政策",
         "合规与监管",
@@ -4447,7 +5221,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4533,7 +5307,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4576,7 +5350,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4619,7 +5393,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 1,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4662,7 +5436,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4705,7 +5479,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4748,7 +5522,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4791,7 +5565,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 14,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -4834,7 +5608,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -4877,7 +5651,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -4975,7 +5749,7 @@
         "全球"
       ],
       "fact": {
-        "title": "How cash optimization can make",
+        "title": "现金优化如何让AI实现自我回本",
         "subject": "",
         "action": "",
         "object": "",
@@ -5006,7 +5780,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 17,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5049,7 +5823,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5092,7 +5866,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5135,7 +5909,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 22,
+      "score": 38,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -5178,7 +5952,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5221,7 +5995,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5264,7 +6038,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5393,7 +6167,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5479,7 +6253,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5565,7 +6339,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5608,7 +6382,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5651,7 +6425,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5694,7 +6468,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5780,7 +6554,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5866,7 +6640,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5935,6 +6709,49 @@
     }
   },
   {
+    "id": "src-1lb68lb",
+    "title": "Corporate Governance – UK To Introduce Mandatory Human Rights Due Diligence Regime - Legal 500",
+    "summary": "Corporate Governance – UK To Introduce Mandatory Human Rights Due Diligence Regime Legal 500",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-11-27T19:51:44.000Z",
+    "importanceLevel": "中",
+    "sourceName": "DLA Piper 洞察（Google News 检索）",
+    "sourceUrl": "https://news.google.com/rss/search?q=%22DLA+Piper%22+%28ESG+OR+sustainability+OR+%22climate+risk%22+OR+%22human+rights%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+    "articleUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM0UxWHRUMDR5d19NVGpDRzRjRkREa3BiOXd4WmxMUThPcENvZHZEZDJtMzFNbU1jN1AzS0FBUVF5YlFLdXQxVVF2WklpR21valVZanBpM3lreV9zSzJ5ZG5XV1NHcUhFVWVnTFMzRVZucFVJVHRaTWZ2ZjNJWHdxNG1FT2s3bjYzXzgxeXBobURSbmc1VFVRcVBkYTZuRFZEeU9uNDY4aUtBNG0ydWtxR1l4YWZjTC1XVGp2aElZb0ZPSjlDVEROVUZONmYwRlNCZUtvVHVVM0dzYmdPRzZWS0tySUktZw?oc=5",
+    "esgTopic": "合规与监管",
+    "titleZh": "公司治理——英国将引入强制性人权尽职调查制度 - Legal 500",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 23,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-18sns7k",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Corporate Governance – UK To I",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "DLA Piper 洞察（Google News 检索）",
+        "materialId": "src-1lb68lb",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-bemap8",
     "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
     "summary": "Sinking land and rising seas could expose more than seven million people living in Africa’s coastal “megacities” to flooding by… The post ‘Sinking’ African megacities will expose seven million people to flooding by 2050 appeared first on Carbon Brief .",
@@ -5952,7 +6769,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 51,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -6253,7 +7070,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -6425,7 +7242,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -6769,7 +7586,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -6812,7 +7629,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -6855,7 +7672,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 14,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -6898,7 +7715,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -6941,7 +7758,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -7199,7 +8016,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 44,
+      "score": 38,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -7242,7 +8059,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 23,
+      "score": 37,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -7285,7 +8102,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -7328,7 +8145,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 37,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -7543,7 +8360,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -7586,7 +8403,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 27,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -7630,7 +8447,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 67,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -7673,7 +8490,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 46,
+      "score": 30,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -7802,7 +8619,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 35,
+      "score": 36,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -7814,7 +8631,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Beyond ESG Compliance: Materia",
+        "title": "超越ESG合规：中小企业在可持续发展披露中的重要性、相称性与",
         "subject": "",
         "action": "",
         "object": "",
@@ -7828,9 +8645,52 @@
     }
   },
   {
+    "id": "src-11dmcvh",
+    "title": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
+    "summary": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
+    "contentType": "政策",
+    "region": "全球",
+    "publishedAt": "2026-11-27T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "IFRS / ISSB 新闻",
+    "sourceUrl": "https://www.ifrs.org/news-and-events/news/",
+    "articleUrl": "https://www.ifrs.org/content/ifrs/home/news-and-events/calendar/2026/december/international-accounting-standards-board.html",
+    "esgTopic": "合规与监管",
+    "titleZh": "2026年12月国际会计准则理事会会议议程和会议文件现已发布",
+    "summaryZh": "2026年12月国际会计准则理事会会议议程和会议文件现已发布",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 13,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-5ih0c7",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "December 2026 International Ac",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "IFRS / ISSB 新闻",
+        "materialId": "src-11dmcvh",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-mq9w6v",
     "title": "New trade defence investigation initiated AD768",
-    "summary": "The following new trade defence investigation has been initiated on 27/11/2026: Case: AD768 Product: Sustainable aviation fuel (SAF) Countries concerned: Singapore, People's Republic of China Type: Initial Investigation",
+    "summary": "The following new trade defence investigation has been initiated on 27/11/2026: Case: AD768 Product: Sustainable aviation fuel (SAF) Countries concerned: People's Republic of China, Singapore Type: Initial Investigation",
     "contentType": "政策",
     "region": "欧盟",
     "publishedAt": "2026-11-26T23:00:00.000Z",
@@ -7845,7 +8705,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 52,
+      "score": 45,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -8275,7 +9135,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 36,
+      "score": 46,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -8318,7 +9178,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 26,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -8404,7 +9264,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -8447,7 +9307,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 63,
+      "score": 75,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -8490,7 +9350,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 22,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -8533,7 +9393,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 56,
+      "score": 46,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -8662,7 +9522,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -8920,7 +9780,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -9608,7 +10468,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 3,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -9656,7 +10516,7 @@
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-wh7ovu",
-      "heat": 1.4,
+      "heat": 0,
       "tags": [
         "政策",
         "合规与监管",
@@ -10339,7 +11199,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -10382,7 +11242,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -10597,7 +11457,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 45,
+      "score": 27,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -10812,7 +11672,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -10898,7 +11758,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -11075,7 +11935,7 @@
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-wh7ovu",
-      "heat": 1.4,
+      "heat": 0,
       "tags": [
         "政策",
         "合规与监管",
@@ -11371,7 +12231,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -11414,7 +12274,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -11457,7 +12317,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 1,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -11486,7 +12346,7 @@
     "id": "src-immyw1",
     "title": "银行间市场首批气温指数互换试点交易成功落地",
     "summary": "近日，浦发银行、兴业银行、国泰海通证券、中金公司、东方证券和银河证券通过交易中心本币交易系统顺利完成首批挂钩长三角气温指数的互换试点交易。此次天气衍生品试点交易的落地，丰富了金融机构气候风险管理工具体系，为我国气候投融资市场高质量发展注入了全新动能。 近年来，全球气候变化加剧，对我国众多产业的生产经营稳定性带来现实挑战。气温指数互换作为重要的天气衍生工具，能够帮助气候敏感企业对冲气温波动带来的经营损益，稳定经营预期；为金融机构提供标准化气候风险对冲渠道，实现气候风险市场化定价，提升服务实体经济气候风险管理效能；同时填补银行间市场天气衍生品实践空白，健全气候风险市场化管理体系，助力实体经济提升气候适应能力。 下一步，交易中心将继续在中国人民银行领导下，携手上海市气象局，立足实体经济气候风险管理需求，持续完善天气衍生品产品体系，拓展覆盖区域范围与行业应用场景，推动扩大市场参与者队伍，促进金融与气象深度融合、协调发展，为做好金融“五篇大文章”与加快建设气候适应型社会提供有力金融支撑。",
-    "contentType": "行业",
+    "contentType": "政策",
     "region": "中国",
     "publishedAt": "2026-11-26T00:00:00.000Z",
     "importanceLevel": "中",
@@ -11508,7 +12368,7 @@
       "storyId": "story-140jitc",
       "heat": 0,
       "tags": [
-        "行业",
+        "政策",
         "合规与监管",
         "中国"
       ],
@@ -11759,7 +12619,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 19,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -11974,7 +12834,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 32,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -12571,12 +13431,12 @@
     "articleUrl": "https://www.unepfi.org/themes/climate-change/transformational-finance-for-climate-from-theory-of-change-to-implementation-cop31-working-paper/",
     "esgTopic": "合规与监管",
     "titleZh": "气候转型融资：从变革理论到实施——COP31工作文件",
-    "summaryZh": "气候转型融资小组在COP31工作文件中提出一套供各国按本国情况调整的“转型融资”框架，目标是将资金流与气候目标及可持续发展目标以长期、系统且可持续的方式对齐。文件就各国如何识别和克服结构性障碍、依托现有国家自主贡献和国家适应计划提供指引，并建议制定政策以推动低排放、公正且有韧性发展战略的大规模实施与融资，同时让私营部门尽早参与设计可投资方案。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 27,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -12619,7 +13479,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -13049,7 +13909,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 45,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -13608,7 +14468,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -13823,7 +14683,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -14172,7 +15032,7 @@
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-wh7ovu",
-      "heat": 1.4,
+      "heat": 0,
       "tags": [
         "政策",
         "合规与监管",
@@ -14468,12 +15328,12 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-wh7ovu",
-      "heat": 1.4,
+      "heat": 0,
       "tags": [
         "政策",
         "合规与监管",
@@ -14726,7 +15586,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -14769,7 +15629,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 23,
+      "score": 17,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -14941,7 +15801,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 62,
+      "score": 67,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -15113,7 +15973,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 23,
+      "score": 26,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -15242,7 +16102,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -15715,7 +16575,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -16231,7 +17091,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -16274,7 +17134,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -16575,7 +17435,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -16661,7 +17521,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -16747,7 +17607,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -16790,7 +17650,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 55,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -16959,7 +17819,7 @@
     "titleZh": "Cop31破裂：气候谈判为何分崩离析？- 最新消息",
     "summaryZh": "在Cop31气候峰会上，各国17年来首次未能达成一项基石性协议。此次谈判由土耳其和澳大利亚共同主持，本意是达成一项协议，为气候行动注入紧迫性，并为脆弱国家提供资金支持。然而，由于在化石燃料以及对受气候危机影响国家的支持问题上陷入僵局，该协议最终未能达成。",
     "recommended": true,
-    "recommendReason": "各国17年来首次未达成基石性协议，僵局集中在化石燃料与脆弱国家资金支持，为判断后续气候谈判走向提供关键节点。",
+    "recommendReason": "COP31十七年来首次未达成基石性协议，化石燃料与脆弱国家资金分歧导致谈判破裂，直接影响后续气候融资与减排路径预期。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 85,
@@ -17048,7 +17908,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 27,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -17091,7 +17951,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -17134,7 +17994,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 17,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -17177,7 +18037,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -17220,7 +18080,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -17368,50 +18228,6 @@
         "occurredAt": null,
         "sourceAttribution": "卫报气候专题（限定 ESG）",
         "materialId": "src-s2zbgp",
-        "extractionStatus": "unverified"
-      },
-      "pipelineVersion": "esg-v2.0.0",
-      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
-  },
-  {
-    "id": "src-124tby5",
-    "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
-    "summary": "NVIDIA (NASDAQ: NVDA) today announced that effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer and as a member of the Board. The Board of Directors voted unanimously to reinstate Mr. Huang following a series of discussions and meetings with Mr. Huang, after which the Board was satisfied with respect to Mr. Huang’s candor and ability to lead NVIDIA. In the process of reaching its decision, the Board received input from senior levels of the United States government, and based on that input, the Board is confident that Mr. Huang’s reinstatement poses no national security risk.",
-    "contentType": "行业",
-    "region": "美国",
-    "publishedAt": "2026-11-23T13:55:00.000Z",
-    "importanceLevel": "中",
-    "sourceName": "NVIDIA 公司治理公告（限定 ESG）",
-    "sourceUrl": "https://nvidianews.nvidia.com/releases.xml",
-    "articleUrl": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-    "esgTopic": "合规与监管",
-    "body": "a foreign intelligence effort, the Board formed a committee comprised solely of independent directors to investigate, and the committee retained independent counsel to assist it in that investigation.",
-    "titleZh": "英伟达董事会恢复黄仁勋总裁、首席执行官及董事会成员职务",
-    "summaryZh": "英伟达董事会11月23日宣布恢复黄仁勋总裁、首席执行官及董事职务。董事会称已听取美国政府高层意见，并表示独立董事调查将继续；公司另设国家安全与出口管制委员会，启动首席合规官招聘。公告记录董事会决定及自身声明，未公布调查结论。",
-    "recommended": false,
-    "recommendReason": "",
-    "pipeline": {
-      "scoreStatus": "scored",
-      "score": 26,
-      "scoreThreshold": 75,
-      "scorePass": false,
-      "sourceTier": "T1_5",
-      "storyId": "story-ijxirm",
-      "heat": 0,
-      "tags": [
-        "行业",
-        "合规与监管",
-        "美国"
-      ],
-      "fact": {
-        "title": "英伟达董事会恢复黄仁勋总裁、首席执行官及董事会成员职务",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "NVIDIA 公司治理公告（限定 ESG）",
-        "materialId": "src-124tby5",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -17949,13 +18765,13 @@
     "body": "mpany-specific procedures would add costs, complexity and uncertainty, and make shareholder rights more challenging to exercise in practice.",
     "titleZh": "美国证券交易委员会关于废除第14a-8条规则并修订第14a-4条规则的提案",
     "summaryZh": "挪威银行投资管理公司（NBIM）在致美国证券交易委员会（SEC）的意见函中表示，不支持废除第14a-8条规则，并反对拟议对第14a-4(c)条的修订。NBIM认为，第14a-8条自1942年以来提供了统一、可预期的股东提案进入委托书材料的途径，废除该规则可能因各州和公司程序分化而增加成本与不确定性。NBIM建议改为针对性修订，以回应SEC对无关或微观管理类提案的关切，同时保留股东提交提案的渠道。",
-    "recommended": true,
-    "recommendReason": "NBIM以1942年以来统一可预期的提案渠道为由反对废除14a-8，并提示州与公司程序分化将增加成本，是股东提案规则之争的具体立场。",
+    "recommended": false,
+    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 81,
+      "score": 73,
       "scoreThreshold": 75,
-      "scorePass": true,
+      "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-r1za0x",
       "heat": 0,
@@ -18208,7 +19024,7 @@
     "titleZh": "欧盟与英国同意自2028年起连接碳市场",
     "summaryZh": "欧盟委员会与英国政府宣布达成协议，将双方的排放交易体系连接起来。",
     "recommended": true,
-    "recommendReason": "欧盟与英国排放交易体系自2028年起连接，碳价与配额跨市场联动将直接影响企业履约成本和碳资产配置。",
+    "recommendReason": "欧盟与英国碳市场2028年起连接，跨境碳价与配额互认将改变两地履约成本和企业碳资产配置逻辑。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 85,
@@ -18297,7 +19113,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -18340,7 +19156,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 33,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -18598,7 +19414,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -19415,7 +20231,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -19716,7 +20532,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -19759,7 +20575,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -20619,7 +21435,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -20662,7 +21478,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -20705,7 +21521,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -20748,7 +21564,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 32,
+      "score": 43,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -20791,7 +21607,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 17,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -20834,7 +21650,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -21393,7 +22209,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -21436,7 +22252,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -21479,7 +22295,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -21522,7 +22338,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -21565,7 +22381,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -22425,7 +23241,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 31,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -22592,7 +23408,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ubkJVa0FsSzA4U01YNEtBekUwcXNfTTR2d3ZhbExVTE5YYVhHcEtLWWVXcVYzOU5oMUhfUkJYUGVGcXBNdUNmbG9LRUFfVUJFRDdfalMxTzk?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "上海打开绿色金融新窗口 仓储企业先补碳数据课 - 经济观察网",
-    "summaryZh": "",
+    "summaryZh": "上海打开绿色金融新窗口 仓储企业先补碳数据课 - 经济观察网",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -22769,7 +23585,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 56,
+      "score": 55,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -23242,7 +24058,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -23285,7 +24101,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -23715,7 +24531,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 7,
+      "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -24360,7 +25176,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -24446,7 +25262,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 19,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -24489,7 +25305,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -24575,7 +25391,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -24790,7 +25606,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -25306,7 +26122,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -25349,7 +26165,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -25822,7 +26638,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -26037,7 +26853,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 22,
+      "score": 17,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -26123,7 +26939,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -26904,7 +27720,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -27119,7 +27935,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -27205,7 +28021,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 26,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -27248,7 +28064,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -27334,7 +28150,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -28194,7 +29010,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -28237,7 +29053,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -28280,7 +29096,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -29104,7 +29920,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -29921,7 +30737,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 48,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -30480,7 +31296,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -30614,7 +31430,7 @@
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-wh7ovu",
-      "heat": 1.4,
+      "heat": 0,
       "tags": [
         "政策",
         "合规与监管",
@@ -31340,7 +32156,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -31383,7 +32199,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -31426,7 +32242,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -31469,7 +32285,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 25,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -31899,7 +32715,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 35,
+      "score": 27,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -31985,7 +32801,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 24,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -32587,7 +33403,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 72,
+      "score": 40,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -33361,7 +34177,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -33404,7 +34220,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 43,
+      "score": 50,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -33662,7 +34478,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 67,
+      "score": 72,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -34261,7 +35077,7 @@
     "titleZh": "商务部 科技部公告2026年第48号 就修订《中国禁止出口限制出口技术目录》公开征求意见并对相关技术出口实施临时登记管理",
     "summaryZh": "商务部、科技部拟修订《中国禁止出口限制出口技术目录》，就人工智能、生物医药、光伏三个领域40项技术公开征求意见，并同步对相关技术实施出口前登记管理。人工智能领域涉及大模型、智能体、算力集群等23项技术，已通过开源、发表论文等方式进入公共领域的技术不纳入管理；生物医药领域涉及细胞和基因治疗、小核酸药等5项技术，不涉及所有权转让的对外授权模式适用自动许可等便利措施；光伏领域涉及多晶硅、硅片、电池制造等12项技术。自公告发布之日起至目录正式修订实施之日止，出口附件所列技术前须在商务部业务系统统一平台登记，已开始但尚未完成的出口也在登记范围内。",
     "recommended": true,
-    "recommendReason": "征求意见稿同步对光伏、AI、生物医药40项技术实施出口前登记，已开始未完成的出口也纳入，企业需立即评估技术出口合规。",
+    "recommendReason": "光伏、AI、生物医药40项技术拟纳入出口管制并即时登记，开源已公开技术除外，相关企业出口合规窗口已开启。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -35081,7 +35897,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 28,
+      "score": 19,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -35124,7 +35940,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -35167,7 +35983,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -35210,7 +36026,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -36142,7 +36958,7 @@
     "id": "src-1qom3md",
     "title": "Integrating Sustainability Risks into Risk Appetite Setting for Banks: CRO Brief",
     "summary": "This brief supports Chief Risk Officers in deciding which sustainability risks belong within the bank’s existing risk appetite framework, how they will be governed, and which limits and management actions are required. The guidance is based on industry research and insights from EY Luxembourg and the UNEP FI Risk Centre research group on risk appetite setting for sustainability risks and reflects practices across banks at different maturity levels.",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-11-16T16:50:57.000Z",
     "importanceLevel": "中",
@@ -36163,7 +36979,7 @@
       "storyId": "story-y2fvq1",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -37016,7 +37832,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -37102,7 +37918,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 30,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -37145,7 +37961,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -37314,7 +38130,7 @@
     "titleZh": "布干维尔：力拓同意设立 2.5 亿美元的基金，以补救原住民社区的环境和人权影响",
     "summaryZh": "2026 年 11 月 16 日，继七年前就前潘古纳矿场影响提出人权申诉后，力拓与布干维尔社区领袖、布干维尔自治政府和前子公司 BCL 达成协议，设立一个独立补救基金。力拓将在十年内捐款 2.5 亿美元，资助环境修复和社会项目，解决当地原住民社区持续遭受的伤害。",
     "recommended": true,
-    "recommendReason": "力拓就七年前人权申诉设立2.5亿美元独立补救基金、十年分期投入，是矿业原住民环境与人权救济的具体落地样本。",
+    "recommendReason": "力拓就潘古纳矿场人权申诉设2.5亿美元独立补救基金、十年分期投入，为矿业历史遗留环境与人权责任的处置提供可参照样本。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 87,
@@ -39854,7 +40670,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -40456,7 +41272,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 17,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -40499,7 +41315,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -40938,7 +41754,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 48,
+      "score": 40,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -41239,7 +42055,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -41282,7 +42098,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -42099,7 +42915,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 75,
+      "score": 72,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -43303,7 +44119,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 24,
+      "score": 28,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -43346,7 +44162,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 55,
+      "score": 50,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -43733,7 +44549,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 28,
+      "score": 29,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -44163,7 +44979,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -44418,7 +45234,7 @@
     "titleZh": "英国拟议强制性供应链森林砍伐尽职调查规则",
     "summaryZh": "英国政府就拟议的供应链森林砍伐尽职调查法规启动公众咨询，要求使用关键森林砍伐关联商品的企业评估供应链，确保不助长非法森林砍伐。拟议规则覆盖与欧盟森林砍伐法规（EUDR）相同的商品类别，适用全球年收入超过100万英镑的相关企业，涉及咖啡、可可、牛、大豆、油棕、橡胶和木材及其衍生产品。与EUDR不同，英国暂未寻求禁止非无森林砍伐商品，但表示未来有意过渡至无森林砍伐标准。咨询内容包括尽职调查体系要求、商品可追溯性与地理定位数据、风险缓解至可忽略水平、年度报告及包括罚款在内的执法措施，截止日期为2027年1月17日。",
     "recommended": true,
-    "recommendReason": "英国拟议规则覆盖与EUDR相同商品但暂不禁止非无森林砍伐商品，年收入超100万英镑企业需关注2027年1月咨询截止前的合规准备。",
+    "recommendReason": "英国拟对七类森林砍伐关联商品设强制尽职调查，覆盖年收入超100万英镑企业，虽暂不禁止非合规商品但已明确过渡意向。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -44894,7 +45710,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -44980,7 +45796,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -45754,7 +46570,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -46442,7 +47258,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -46485,7 +47301,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -46528,7 +47344,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 30,
+      "score": 33,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -46571,7 +47387,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 19,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -46614,7 +47430,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 63,
+      "score": 72,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -47259,7 +48075,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 30,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -47271,7 +48087,7 @@
         "全球"
       ],
       "fact": {
-        "title": "From voluntary to mandatory: U",
+        "title": "从自愿到强制：英国人权尽职调查 - DLA Piper GE",
         "subject": "",
         "action": "",
         "object": "",
@@ -47302,7 +48118,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 55,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -47431,7 +48247,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -47474,7 +48290,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -47603,7 +48419,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -48205,7 +49021,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 72,
+      "score": 62,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -48678,7 +49494,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -48721,7 +49537,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -48764,7 +49580,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -49968,7 +50784,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -50178,12 +50994,12 @@
     "articleUrl": "https://www.cnenergynews.cn/article/4TypBUJmdQK",
     "esgTopic": "合规与监管",
     "titleZh": "海南推进城乡建设低碳转型 全面推广绿色建筑",
-    "summaryZh": "海南省住房和城乡建设厅在《海南省应对气候变化的政策与行动2026年度报告》白皮书新闻发布会上介绍，海南新建绿色建筑面积已占城镇新建建筑面积的100%，城镇新建建筑全面执行绿色建筑基本级标准。截至2025年底，一星级及以上绿色建筑面积占比达到30%，2026年计划提高到33%。2025年以来，全省新建城镇建筑采用装配式建造的面积占比已超过80%，并实行负面清单管理。海南还依托博鳌零碳示范区开展首批“博鳌评价”城乡建设零碳评价，对6个项目进行技术评审。",
+    "summaryZh": "海南省住房和城乡建设厅在《海南省应对气候变化的政策与行动2026年度报告》白皮书新闻发布会上介绍，海南新建绿色建筑面积占城镇新建建筑面积比例已提高至100%，城镇新建建筑全面执行绿色建筑基本级标准。截至2025年底，一星级及以上绿色建筑面积占比达到30%，2026年计划达到33%。2025年以来，全省新建城镇建筑项目采用装配式建造的占比已超过80%，并实行“应建尽建”和负面清单管理。海南近期正组织首批“博鳌评价”城乡建设零碳评价工作，对6个项目开展技术评审。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 35,
+      "score": 33,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -50226,7 +51042,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -50742,7 +51558,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -50828,7 +51644,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 47,
+      "score": 41,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -51258,7 +52074,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -51344,7 +52160,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -52152,7 +52968,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -52539,7 +53355,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 60,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -52966,7 +53782,7 @@
     "titleZh": "商务部 海关总署公告2026年第50号 公布对盾构机等物项实施出口管制的决定",
     "summaryZh": "商务部、海关总署公布对盾构机、岩石隧道掘进机、高原型湿喷机、步履式挖掘机及相关关键部件和技术实施出口管制，自2026年11月18日起正式实施，两用物项出口管制清单同步更新。向与中国存在争议的敏感国家和地区出口须向国务院商务主管部门申请许可，未经许可不得出口；向其他国家和地区出口以登记填报信息方式获得出口凭证，出口经营者及最终用户须承诺未经许可不得向相关敏感国家和地区转移、提供原产于中国的上述物项。海关对填报信息真实性存疑的将依法质疑，质疑期间货物不予放行。",
     "recommended": true,
-    "recommendReason": "盾构机等物项出口管制自2026年11月18日实施，敏感地区须许可、其他地区登记填报，工程机械出口企业需调整合同与最终用户承诺。",
+    "recommendReason": "盾构机等物项出口管制11月18日实施，敏感地区须许可、其他地区登记，工程机械企业需重估出口流程与最终用户承诺义务。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 80,
@@ -54818,7 +55634,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 50,
+      "score": 45,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -55463,7 +56279,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 50,
+      "score": 24,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -56065,7 +56881,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -56288,7 +57104,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 7,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -56374,7 +57190,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -56417,7 +57233,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -56847,7 +57663,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 65,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -56890,7 +57706,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 29,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -56933,7 +57749,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 50,
+      "score": 45,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -57188,7 +58004,7 @@
     "titleZh": "商务部 海关总署公告2026年第50号 公布对盾构机等物项实施出口管制的决定",
     "summaryZh": "经国务院批准，公告对盾构机、岩石隧道掘进机及其刀具刀盘、螺旋输送机、管片拼装机、主驱动系统等零部件和再制造技术实施出口管制，同时管制具有跨越障碍、涉水、跨壕沟或爬坡特定能力的步履式挖掘机及电液比例控制技术，以及海拔3000米以上使用的高原型湿喷机及发动机、空压机等零部件和相关技术。向与中国存在争议的敏感国家和地区出口须申请许可，向其他国家和地区出口以登记填报信息方式获得出口凭证，境外组织和个人未经许可不得转移、提供原产于中国的上述物项。措施自2026年11月18日起实施。",
     "recommended": true,
-    "recommendReason": "管制清单细化到刀具刀盘、主驱动系统及再制造技术，境外组织未经许可不得转移原产中国物项，供应链再制造环节风险需重新评估。",
+    "recommendReason": "管制清单细化至刀具刀盘、主驱动、再制造技术及高原型湿喷机部件，技术出口与境外转移均受限，供应链合规颗粒度显著提高。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 83,
@@ -57535,7 +58351,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 62,
+      "score": 47,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -58524,7 +59340,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -58739,7 +59555,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 3,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -58782,7 +59598,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 3,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -58825,7 +59641,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -60614,6 +61430,49 @@
     }
   },
   {
+    "id": "src-37j28j",
+    "title": "November 2026 International Accounting Standards Board agenda and meeting papers now available",
+    "summary": "November 2026 International Accounting Standards Board agenda and meeting papers now available",
+    "contentType": "政策",
+    "region": "全球",
+    "publishedAt": "2026-11-06T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "IFRS / ISSB 新闻",
+    "sourceUrl": "https://www.ifrs.org/news-and-events/news/",
+    "articleUrl": "https://www.ifrs.org/content/ifrs/home/news-and-events/calendar/2026/november/international-accounting-standards-board.html",
+    "esgTopic": "合规与监管",
+    "titleZh": "2026年11月国际会计准则理事会会议议程和会议文件现已发布",
+    "summaryZh": "2026年11月国际会计准则理事会会议议程和会议文件现已发布",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 8,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-3fimc4",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "November 2026 International Ac",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "IFRS / ISSB 新闻",
+        "materialId": "src-37j28j",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-1xniu4z",
     "title": "Deutsche Bank, Rabobank Back $936 Million Financing for Battery Storage Expansion in Germany",
     "summary": "Energy storage provider Return announced that it has secured €835 million (USD$936 million) in portfolio",
@@ -61253,7 +62112,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -62027,7 +62886,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -62199,7 +63058,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -63188,7 +64047,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -63207,6 +64066,92 @@
         "occurredAt": null,
         "sourceAttribution": "中国能源报·生态环保（限定 ESG）",
         "materialId": "src-1iongkl",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1f74x1w",
+    "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "summary": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-11-05T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "国家能源局新闻动态",
+    "sourceUrl": "https://www.nea.gov.cn/xwzx/",
+    "articleUrl": "https://www.news.cn/politics/leaders/20261104/422b781e47bd45708b0a472c80a01155/c.html",
+    "esgTopic": "合规与监管",
+    "titleZh": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "summaryZh": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 4,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-ksunij",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家能源局新闻动态",
+        "materialId": "src-1f74x1w",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1mh7698",
+    "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "summary": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-11-05T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "国家能源局新闻动态",
+    "sourceUrl": "https://www.nea.gov.cn/xwzx/",
+    "articleUrl": "https://www.news.cn/politics/leaders/20261104/ac92fd35bdf14fd4be4c2d58f380914d/c.html",
+    "esgTopic": "合规与监管",
+    "titleZh": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "summaryZh": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 5,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-19x53nx",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家能源局新闻动态",
+        "materialId": "src-1mh7698",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -63529,7 +64474,7 @@
     "titleZh": "欧盟委员会废除《绿色声明指令》",
     "summaryZh": "欧盟委员会周三透露，其已正式撤回《绿色声明指令》。",
     "recommended": true,
-    "recommendReason": "欧盟委员会正式撤回《绿色声明指令》，此前依赖该指令规划绿色营销合规的企业需重新评估声明举证与监管路径。",
+    "recommendReason": "欧盟委员会正式撤回《绿色声明指令》，企业绿色营销宣称的合规路径生变，需重新评估反漂绿举证与披露策略。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 85,
@@ -63801,7 +64746,7 @@
     "titleZh": "欧盟监管机构提议简化银行、保险公司和投资者的分类法报告规则",
     "summaryZh": "欧洲三大主要金融监管机构——欧洲监管机构（ESAs）宣布发布提议，旨在简化银行、保险公司和投资者的分类法报告规则。",
     "recommended": true,
-    "recommendReason": "欧洲三大监管机构提议简化银行、保险和投资者分类法报告规则，涉及披露口径调整，金融机构需跟踪具体简化范围。",
+    "recommendReason": "欧洲三大监管机构提议简化分类法报告规则，银行、保险与投资者披露负担有望调整，值得跟踪具体简化口径。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -64031,7 +64976,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -64160,7 +65105,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -64802,7 +65747,7 @@
     "titleZh": "关于同意南方区域电力市场转入正式运行的复函",
     "summaryZh": "国家发展改革委办公厅、国家能源局综合司复函国家能源局南方监管局和南方电网公司，原则同意南方区域电力市场转入正式运行。复函要求一体化建设运营该市场，进一步扩大交易范围和规模，推动除保障性用户外的电力用户全部直接参与市场交易，并完善适应新能源运行特性的市场机制。南方能源监管局需会同有关派出机构加强批发交易监管，协同地方政府规范零售市场；国家发展改革委、国家能源局将持续指导并完善配套政策。",
     "recommended": true,
-    "recommendReason": "南方区域电力市场转入正式运行，要求保障性用户外电力用户全部直接入市，新能源企业需适应新的市场机制与交易规则。",
+    "recommendReason": "南方区域电力市场转入正式运行，要求保障性用户外全部直接入市并完善新能源市场机制，影响区域绿电交易与消纳安排。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -64848,7 +65793,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 3,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -65493,7 +66438,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 23,
+      "score": 27,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -65536,7 +66481,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -65880,7 +66825,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -65923,7 +66868,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -66482,7 +67427,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -66697,7 +67642,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -67385,7 +68330,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 34,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -67903,7 +68848,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 50,
+      "score": 55,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -69323,7 +70268,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -70441,7 +71386,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -71345,7 +72290,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -72818,7 +73763,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -74280,7 +75225,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -74323,7 +75268,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -74452,7 +75397,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 26,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -74495,7 +75440,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 17,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -74925,7 +75870,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -74968,7 +75913,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -77249,7 +78194,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -77461,7 +78406,7 @@
     "titleZh": "商务部 海关总署公告2026年第50号 公布对盾构机等物项实施出口管制的决定",
     "summaryZh": "经国务院批准，商务部、海关总署决定对盾构机等物项实施出口管制，涵盖全断面隧道掘进机及刀具刀盘、螺旋输送机、管片拼装机、主驱动系统等零部件和相关再制造技术，以及跨越垂直障碍超1.2米等特定性能的步履式挖掘机和用于海拔3000米以上地区的高原型湿喷机及其零部件、相关技术。向与中国存在争议的敏感国家和地区出口须申请许可，向全球其他国家和地区出口以登记填报信息方式获得出口凭证，出口经营者及最终用户须承诺未经许可不得向相关国家和地区转移。措施自2026年11月18日起实施，管制清单同步更新。",
     "recommended": true,
-    "recommendReason": "盾构机及关键零部件首次纳入出口管制，且按出口目的地区分许可与登记两类路径，涉及跨境供应链的工程装备企业需重新评估出口合规流程。",
+    "recommendReason": "盾构机及再制造技术首次纳入出口管制，且按出口目的地分设许可与登记凭证两条路径，工程机械企业的海外供应链合规需据此重排。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 86,
@@ -77504,7 +78449,7 @@
     "titleZh": "商务部 海关总署 中央军委装备发展部公告2026年第49号 公布优化调整无人机相关物项出口管制措施的决定",
     "summaryZh": "经国务院、中央军委批准，商务部等三部门公布优化调整无人机相关物项出口管制措施，自2026年11月18日起实施，两用物项出口管制清单同步更新。管制范围涵盖自动驾驶仪、云台稳定与任务载荷技术、特定续航与抗风能力的无人驾驶航空器及飞艇、专用发动机、无线电通信设备、射程300公里以上或具备气雾剂布撒能力的无人机，以及无刷电机、电子调速器、碳纤维桨叶等部件和相关软件技术。出口须向商务主管部门申请许可，报关时须申报特性指标并注明是否属于管制物项。符合条件的企业可适用登记填报获取出口凭证、通用许可等便利措施。",
     "recommended": true,
-    "recommendReason": "无人机管制清单细化到电机、桨叶等部件并引入通用许可便利，出口企业需按特性指标申报，管制边界与便利通道同时明确。",
+    "recommendReason": "无人机管制清单细化到电机、桨叶等部件并新增报关特性指标申报，出口企业的物料归类与单证流程面临实质调整。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -77590,7 +78535,7 @@
     "titleZh": "商务部 科技部公告2026年第48号 就修订《中国禁止出口限制出口技术目录》公开征求意见并对相关技术出口实施临时登记管理",
     "summaryZh": "商务部、科技部拟在《中国禁止出口限制出口技术目录》中增列人工智能、生物医药、光伏三个领域共40项技术，并于2026年10月16日至11月15日公开征求意见。其中人工智能23项，已通过开源、发表论文进入公共领域的技术不纳入管理；生物医药5项，不涉及所有权转让的对外授权适用自动许可等便利措施；光伏12项，管理范围含关键核心设备。公告发布之日起至目录正式修订实施前，相关技术出口须在商务部平台办理出口前登记，已开始未完成的出口也在登记范围内。",
     "recommended": true,
-    "recommendReason": "拟增列AI、生物医药、光伏共40项技术，且目录修订前即启动出口前登记，技术出口企业面临过渡期合规义务。",
+    "recommendReason": "征求意见期间即启动出口前登记，且已开始未完成的出口同样纳入，光伏与AI技术出口的时间窗口被提前锁定。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -77980,7 +78925,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 34,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -78023,7 +78968,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -78926,7 +79871,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -79009,7 +79954,7 @@
     "titleZh": "关于同意南方区域电力市场转入正式运行的复函",
     "summaryZh": "国家发展改革委、国家能源局原则同意南方区域电力市场转入正式运行。南方电网公司和南方能源监管局需一体化建设运营该市场，扩大交易范围和规模，落实省间送电，完善保供中长期合同高比例签约履约机制和适应新能源特性的市场机制，推动除保障性用户外的电力用户全部直接参与市场交易，并强化与跨电网经营区常态化交易的衔接。南方能源监管局将会同有关派出机构加强批发交易监管，并协同地方政府规范电力零售市场。",
     "recommended": true,
-    "recommendReason": "南方区域电力市场转入正式运行，明确保障性用户外全部直接参与交易，为观察新能源入市机制和跨省送电安排提供政策依据。",
+    "recommendReason": "南方区域电力市场转入正式运行，明确保障性用户外全部直接入市，新能源市场机制与省间送电安排进入可执行阶段。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -79872,7 +80817,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 46,
+      "score": 45,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -79915,7 +80860,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 19,
+      "score": 26,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -81765,7 +82710,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -81805,7 +82750,7 @@
     "titleZh": "证监会发布《上市公司可持续发展报告电子化规范》等3项行业标准",
     "summaryZh": "中国证监会发布公告〔2026〕13号，公布《上市公司可持续发展报告电子化规范》（JR/T 0356—2026）等3项金融行业推荐性标准，自2026年10月26日公布之日起施行。该规范对上市公司可持续发展报告的数据元素、分类编码、实例文档生成和文件格式作出统一规定，为ESG报告数据的机器读取、采集和比较提供标准基础。",
     "recommended": true,
-    "recommendReason": "可持续发展报告电子化规范统一数据元素与文件格式，为ESG报告机器读取和跨公司比较提供标准基础，影响披露系统建设。",
+    "recommendReason": "可持续发展报告电子化规范统一数据元素与实例文档格式，ESG披露从文本走向机器可读，直接影响报告系统建设与数据比对。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -81847,13 +82792,13 @@
     "esgTopic": "合规与监管",
     "titleZh": "【第13号公告】《〈上市公司可持续发展报告电子化规范〉等3项行业标准》",
     "summaryZh": "中国证券监督管理委员会公告 〔2026〕13号 现公布金融行业推荐性标准《上市公司可持续发展报告电子化规范》（JR/T 0356—2026）、《证券期货业基础大模型选型评估指引》（JR/T 0357—2026）、《证券期货业业务域数据元规范 第3部分：期货公司》（JR/T 0331.3—2026），自公布之日起施行。",
-    "recommended": false,
-    "recommendReason": "",
+    "recommended": true,
+    "recommendReason": "公告列出三项标准编号与施行日期，其中ESG报告电子化规范为推荐性标准，企业需区分强制披露要求与自愿采用的技术口径。",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 70,
+      "score": 77,
       "scoreThreshold": 75,
-      "scorePass": false,
+      "scorePass": true,
       "sourceTier": "T2",
       "storyId": "story-50ei48",
       "heat": 0,
@@ -82325,7 +83270,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -83271,7 +84216,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 41,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -84217,7 +85162,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -84260,7 +85205,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -84432,7 +85377,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 32,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -85808,7 +86753,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 32,
+      "score": 29,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -85851,7 +86796,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 39,
+      "score": 51,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -86066,7 +87011,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -86195,7 +87140,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 33,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -86926,7 +87871,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 55,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -87055,7 +88000,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -87098,7 +88043,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -87700,7 +88645,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -88127,7 +89072,7 @@
     "titleZh": "【第12号公告】《违规转让证券案件行政处罚实施规则》",
     "summaryZh": "中国证券监督管理委员会公告 〔2026〕12号 现公布《违规转让证券案件行政处罚实施规则》。",
     "recommended": true,
-    "recommendReason": "违规转让证券行政处罚实施规则细化执法口径，对上市公司股东减持与证券转让合规具有直接约束意义。",
+    "recommendReason": "该公告仅公布规则名称，未含施行日期与具体条款，单独阅读的信息量有限。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -88169,13 +89114,13 @@
     "esgTopic": "合规与监管",
     "titleZh": "【第12号公告】《违规转让证券案件行政处罚实施规则》",
     "summaryZh": "中国证券监督管理委员会公告 〔2026〕12号 现公布《违规转让证券案件行政处罚实施规则》，自2026年12月1日起施行。",
-    "recommended": false,
-    "recommendReason": "",
+    "recommended": true,
+    "recommendReason": "规则明确2026年12月1日施行，违规转让证券的处罚口径落地，涉及股东减持与大宗交易合规的时间节点更清晰。",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 70,
+      "score": 83,
       "scoreThreshold": 75,
-      "scorePass": false,
+      "scorePass": true,
       "sourceTier": "T2",
       "storyId": "story-u8t89k",
       "heat": 0,
@@ -88471,7 +89416,7 @@
     "titleZh": "加利福尼亚锁定11月第一份企业气候报告的截止日期",
     "summaryZh": "加利福尼亚州行政法办公室（OAL）已批准该州新的企业温室气体与气候风险披露法规，并将2026年11月10日定为首次温室气体排放报告的截止日期。",
     "recommended": true,
-    "recommendReason": "加州新规获批并锁定首份温室气体报告截止日，在加州经营的企业需按明确时间表准备披露。",
+    "recommendReason": "加州新规获批并锁定11月10日首份温室气体报告截止日，在美有业务的企业的气候披露排期需按此倒推。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -89252,7 +90197,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -89295,7 +90240,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 26,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -89338,7 +90283,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -89510,7 +90455,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 25,
+      "score": 32,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -89683,7 +90628,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 67,
+      "score": 60,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -90502,7 +91447,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -91190,7 +92135,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 27,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -91233,7 +92178,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -92833,7 +93778,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 53,
+      "score": 47,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -92919,7 +93864,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 36,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -93349,7 +94294,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 56,
+      "score": 67,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -93866,7 +94811,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -94511,7 +95456,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -94555,7 +95500,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 50,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -95326,7 +96271,7 @@
     "articleUrl": "http://kjs.mof.gov.cn/gongzuotongzhi/202609/t20260929_3998329.htm",
     "esgTopic": "合规与监管",
     "recommended": true,
-    "recommendReason": "气候准则应用指南覆盖电力、钢铁、水泥等9个高排放行业，征求意见稿将准则落地为行业口径，披露准备可据此提前对齐。",
+    "recommendReason": "气候准则应用指南与电力、钢铁、水泥等9项行业指南同步征求意见，行业口径细化将决定企业披露颗粒度与数据准备重点。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 88,
@@ -97114,7 +98059,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -97329,7 +98274,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -98270,12 +99215,12 @@
     "articleUrl": "https://unglobalcompact.org/news/companies-un-global-compact-across-europe-make-tangible-contributions-sustainable-development",
     "esgTopic": "合规与监管",
     "titleZh": "欧洲各地的联合国全球契约组织企业在可持续发展目标方面作出了切实贡献，但仍缺乏推进环境目标的运营层面行动",
-    "summaryZh": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136项数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康相关目标得分最高，为73.6分；气候相关目标平均仅45.8分，且只有28.1%的受访企业制定了气候适应计划。社会类目标贡献高于环境类，报告认为这可能反映欧洲社会领域监管历史更长，而环境指标对可持续性成熟度要求更高。报告还指出，多数企业已作出政策承诺并实施内部预防措施，但难以转化为运营行动，中小企业尤为明显。",
+    "summaryZh": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其等国家网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136项数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康相关目标得分最高，为73.6分；气候行动目标平均得分45.8分，仅28.1%的受访企业制定了气候适应计划。报告指出，企业在社会议题上的贡献高于环境议题，多数企业已作出政策承诺并实施内部预防措施，但难以将其转化为运营行动，中小企业尤为明显。国家层面得分相对接近，希腊、土耳其和意大利企业得分居前。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 33,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -99107,7 +100052,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 51,
+      "score": 46,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -99150,7 +100095,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -99466,7 +100411,7 @@
     "link": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fkumi.consulting%2Finsights%2F5%2Daugust%2D2026%2Da%2Dturning%2Dpoint%2Dfor%2Dsupply%2Dchain%2Ddue%2Ddiligence%2Din%2Dchina%2F&rut=0b1ab9142ae84757557604cb3ccce1e4fede3b9f7a44752e8884e4b07999bdb2",
     "titleZh": "2026年8月5日：中国供应链尽职调查的转折点？",
     "summaryZh": "摘要：中国决定将责任商业联盟 (RBA)、Verité 和其他四个尽职调查和追溯组织置于反制裁制度之下，这给在中国进行供应链尽职调查的公司带来了不确定性。",
-    "recommendReason": "RBA等六家尽职调查与追溯组织被纳入反制裁制度，在华供应链尽职调查的合规边界出现不确定性，需关注具体适用范围。",
+    "recommendReason": "RBA等六家尽调与追溯组织被纳入反制裁制度，在华供应链尽职调查的第三方工具与数据来源面临合规不确定性。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -100694,7 +101639,7 @@
     "link": "https://www.esgtoday.com/eu-publishes-final-revised-european-sustainability-reporting-standards-in-official-journal/",
     "titleZh": "欧盟在官方公报上发布最终修订版欧洲可持续发展报告标准",
     "summaryZh": "欧盟委员会已在欧盟官方公报发布最终修订版欧洲可持续发展报告标准（ESRS），适用于《企业可持续发展报告指令》（CSRD）覆盖的企业，并同时发布面向较小企业的自愿报告标准。",
-    "recommendReason": "最终修订版ESRS在官方公报发布并配套小企业自愿标准，CSRD覆盖企业的报告口径由此定稿，影响跨境披露衔接。",
+    "recommendReason": "最终修订版ESRS在官方公报发布并配套小企业自愿标准，CSRD覆盖企业的披露口径由此定稿，需据此更新报告模板。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 91,
@@ -101392,7 +102337,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -101430,12 +102375,12 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-launches-sustainable-procurement-implementation-framework-help-companies",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织推出可持续采购实施框架，帮助企业将承诺转化为行动",
-    "summaryZh": "联合国全球契约组织在联合国大会期间的高级别可持续采购论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续承诺落实到采购全流程的日常决策中。该框架由全球契约可持续采购联盟联合领先企业和专家机构制定，涵盖评估成熟度、建立治理与问责、将可持续优先事项转化为采购决策、供应商参与及绩效衡量等环节，并强调补充而非替代现有法规和标准。全球契约首席执行官兼执行主任桑达·奥吉安博表示，目标是使可持续采购成为全球规范，未来将与政府、企业及商业协会等合作推动采纳。该框架面向各行业、规模和地区的组织公开提供。",
+    "summaryZh": "联合国全球契约组织在联合国大会期间举办的可持续采购高级别论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续承诺落实到采购流程和供应商关系中。该框架由联合国全球契约可持续采购联盟联合领先企业和专家机构制定，用于补充而非替代现有法规和标准，覆盖环境、社会与治理考量，并帮助企业评估成熟度、建立治理与问责、将可持续优先事项转化为采购决策以及衡量绩效。框架适用于不同行业、规模和地区的组织，联合国全球契约表示后续将通过其全球网络推动采用并加强实施能力。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 51,
+      "score": 50,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -101473,12 +102418,12 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-unep-fi-and-wwf-strengthen-ocean-investment-protocol-address-financial-risks",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织、UNEP FI和WWF加强海洋投资协议，以应对金融风险并释放可持续海洋金融",
-    "summaryZh": "联合国全球契约组织与联合国环境规划署金融倡议（UNEP FI）主办的可持续蓝色经济金融倡议，会同世界自然基金会绿色金融监管倡议（WWF GFRI）发布修订版《海洋投资协议》，首次纳入面向中央银行、金融监管机构和监督机构的建议。该协议最初于2025年5月推出，修订版基于全球契约《可持续海洋原则》和UNEP FI《可持续蓝色经济金融原则》，为金融机构、保险公司、海洋产业、政府、发展金融机构和金融主管部门提供对接可持续海洋经济的实践框架。修订版强调海洋健康下降不仅是环境问题，也是影响金融稳定、主权信用、粮食与能源安全及贸易的实质性经济金融风险。",
+    "summaryZh": "联合国全球契约组织与联合国环境规划署金融倡议（UNEP FI）主办的可持续蓝色经济金融倡议，会同世界自然基金会绿色金融监管倡议（WWF GFRI）发布修订版《海洋投资协议》，首次纳入面向中央银行、金融监管机构和监督机构的建议。该协议最初于2025年5月推出，修订版基于联合国全球契约可持续海洋原则和UNEP FI可持续蓝色经济金融原则，为金融机构、保险公司、海洋产业、政府、发展金融机构和金融主管部门提供框架，将财务决策与可持续、包容和有韧性的海洋经济对齐。修订版强调海洋健康下降不仅是环境挑战，也是影响金融稳定、主权信用、粮食与能源安全及贸易的经济和金融风险。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 62,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -101957,7 +102902,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -102172,7 +103117,7 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbTdIUXhLZGxyeFgta0Y0YjFqMzVxOG1BMnl4am1pM1U2YnJaWXNiTUZ5OV9NVUZZN0pTYjkzZUU3ZG80ajBQQ0lnRmVRMGZlemdpQnJlUS1tUzV2aXdHc19WQ1I3LXJnbFl3djc5ZG80UHhFRkJlVjJPZ1V0bUZvOUNMNXd4Qlp5bVNxcGpFY0RfYWRsaWRCZVpuNFhnT0JONnNnOW13TFZEcDRfelo1R2lYS3dlaGYzTXF0QWlMVk1YN0JmWmRucDRn?oc=5",
     "titleZh": "从隐形到保护：国际劳工组织通过具有里程碑意义的平台工人保护措施",
     "summaryZh": "国际劳工组织（ILO）通过了针对平台工人的里程碑式保护措施。",
-    "recommendReason": "ILO通过平台工人保护措施，为零工经济用工的劳工风险管理提供新的国际参照，但具体约束力仍需看实施安排。",
+    "recommendReason": "国际劳工组织通过平台工人保护措施，意味着平台用工的劳工与人权风险将进入规则化轨道，供应链尽职调查和用工合规需关注其适用范围与义务细节。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 79,
@@ -102564,7 +103509,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 42,
+      "score": 28,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -103215,7 +104160,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 23,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -103258,7 +104203,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 28,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -103605,7 +104550,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -103743,7 +104688,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 22,
+      "score": 38,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -103786,7 +104731,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 0,
+      "score": 1,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -104666,7 +105611,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -104752,7 +105697,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 55,
+      "score": 40,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -105226,7 +106171,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 23,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -106137,7 +107082,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 27,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -106223,7 +107168,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -106266,7 +107211,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 41,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -106309,7 +107254,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -106439,7 +107384,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -106569,7 +107514,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -106612,7 +107557,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 25,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -106784,7 +107729,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 17,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -106827,7 +107772,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 33,
+      "score": 31,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -106870,7 +107815,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -106956,7 +107901,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -107129,7 +108074,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -107690,7 +108635,7 @@
     "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1762",
     "titleZh": "委员会批准希腊 48 亿欧元的社会气候计划，以支持弱势家庭、交通用户和微型企业进行清洁转型",
     "summaryZh": "今天，欧盟委员会通过了希腊的社会气候计划。这是迄今为止在社会气候基金下通过的第五个也是最大的国家计划，该计划将利用排放配额收入推动清洁转型并支持弱势消费者和企业。",
-    "recommendReason": "希腊48亿欧元社会气候计划获批，展示排放配额收入用于弱势家庭和微型企业转型的资金分配机制，可观察社会气候基金落地路径。",
+    "recommendReason": "希腊48亿欧元社会气候计划是迄今社会气候基金下最大国家计划，显示排放配额收入如何定向补贴弱势家庭与微型企业，为清洁转型的资金分配和公正转型披露提供参照。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -108430,7 +109375,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -108605,7 +109550,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -108736,7 +109681,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -108949,7 +109894,7 @@
     "esgTopic": "合规与监管",
     "recommended": true,
     "aiDraft": false,
-    "recommendReason": "反制清单首次将责任商业联盟（RBA）、维泰集团等供应链审计与劳工标准机构纳入，意味着跨境供应链尽调与第三方审验合作面临直接合规约束，相关企业需重新评估合作方筛查范围。",
+    "recommendReason": "商务部将责任商业联盟、维泰集团等6家美国实体列入反制清单并禁止境内交易，直接影响供应链尽职调查与第三方审计服务商的可用性，跨境合规安排需重新评估。",
     "recommendBullets": [
       "6家美国实体列入反制清单，包括责任商业联盟（RBA）",
       "禁止境内组织、个人与其开展有关交易、合作等活动",
@@ -108999,7 +109944,7 @@
     "esgTopic": "合规与监管",
     "recommended": true,
     "aiDraft": false,
-    "recommendReason": "对美无人机及关键零部件出口改为逐案从严审核并取消许可便利，出口企业需重估对美订单的许可周期与交付确定性，两用物项合规流程面临实质收紧。",
+    "recommendReason": "对美无人机及关键零部件出口改为逐案从严审核且不适用许可便利，出口管制与供应链合规的具体操作口径发生变化，涉及相关物项的企业需调整许可与客户审查流程。",
     "recommendBullets": [
       "对列入两用物项出口管制清单的无人机及其关键零部件、技术逐案从严审核",
       "不适用许可便利措施，自 2026-08-05 公布起实施",
@@ -109049,7 +109994,7 @@
     "esgTopic": "合规与监管",
     "recommended": true,
     "aiDraft": false,
-    "recommendReason": "反制对象指向协助FCC涉华措施的合规性测试机构，出口美国的电子通信产品在检测认证环节可能同时受中美两端规则约束，认证路径与供应商选择需重新排查。",
+    "recommendReason": "因协助FCC涉华措施而对美国合规性测试公司采取反制，说明第三方检测认证环节已成为监管博弈对象，出口企业的认证路径和供应商选择面临新的合规约束。",
     "recommendBullets": [
       "经国家反外国制裁工作协调机制批准，2026-08-05 起施行",
       "针对协助 FCC 涉华措施的美国合规性测试公司",
@@ -109814,7 +110759,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 48,
+      "score": 52,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -110520,7 +111465,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -110563,7 +111508,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -110758,7 +111703,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 60,
+      "score": 61,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -110844,7 +111789,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 53,
+      "score": 41,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -111310,7 +112255,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -111917,7 +112862,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -112304,7 +113249,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 23,
+      "score": 41,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -112390,7 +113335,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -112476,7 +113421,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -112519,7 +113464,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -112949,7 +113894,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -113078,7 +114023,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -113637,7 +114582,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 25,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -113680,7 +114625,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 19,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -113723,7 +114668,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 51,
+      "score": 57,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -113766,7 +114711,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -113852,7 +114797,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -113938,7 +114883,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 63,
+      "score": 65,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -113981,7 +114926,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 34,
+      "score": 41,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -114153,7 +115098,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 31,
+      "score": 32,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -114239,7 +115184,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 27,
+      "score": 26,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -114406,7 +115351,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTXA4T1FTWXlid0tuaEcyZTU3a3VmeGM4RzJiY1N6YzF6VW93ekJ5MUhUcE54Rl9Gd0txb3FyVGlVWGczTGxYNnRGcDFZNkoyU29EVldNMjlVeUpzbXJNekR6OHNvbEw1WmtOaWNfTFNGOE9kb1dueEpTREMtZFhGZnoxeGlQS2dNWDhCWWtsN0JMWU1reUlkSlRZTkxFdnhtb0VDVERPMnpMTjN3YnF6b3g0cFdpcWVVZHl3RWstUUV5M3JKcEtkQW9jNUR4SE9EeUN1TElWb2wtOUVTbXc?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "中国：非政府组织报告指控比亚迪、宁德时代和亿纬锂能与使用维吾尔人强迫劳动有关 - 商业与人权资源中心",
-    "summaryZh": "中国：非政府组织报告指控比亚迪、宁德时代和亿纬锂能与使用维吾尔人强迫劳动有关 - 商业与人权资源中心",
+    "summaryZh": "一份非政府组织报告指控比亚迪、宁德时代和亿纬锂能与使用维吾尔人强迫劳动有关，商业与人权资源中心就此进行了报道。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -114449,12 +115394,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblFjcFIzVXNSampObndQQjBsRmJNUGYzbkI0eGExUWo0VHM2dm5vZzVYbWRNMU5pSGJQOGozMFpPd3lmeW9zWUh0bFZmTWhLMmwtaUVSRDZHRnFRTE1ZWkdmVmwwZlo4M29HeUZmZ0JHVUtZUEI2WG9pcld1VTRRMFJ5d25ZUVY0SS1FRzY2Z2dweXpGVk5lVW9RMjFxVkotZXVPaGRERzJSUW9sRFJmTFJPOVQtaWxjM25ucTU4SHQ4TFFRMjdfS3dFMA?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "美联社揭露大型科技公司人工智能系统在以色列加沙战争期间直接参与作战 - 商业与人权中心",
-    "summaryZh": "",
+    "summaryZh": "美联社的调查报道披露，大型科技公司的人工智能系统在以色列加沙战争期间直接参与作战，商业与人权中心对此进行了转述。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 27,
+      "score": 51,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -114540,7 +115485,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 33,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -114927,7 +115872,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 14,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -114970,7 +115915,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 37,
+      "score": 40,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -115013,7 +115958,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 72,
+      "score": 68,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -115056,7 +116001,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 33,
+      "score": 30,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -115099,7 +116044,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -115142,7 +116087,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 44,
+      "score": 50,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -117206,7 +118151,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 17,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -117335,7 +118280,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 0,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -117464,7 +118409,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -117705,6 +118650,49 @@
     }
   },
   {
+    "id": "src-1d1l891",
+    "title": "BRICS-led New Development Bank puts transactions in Russia on hold - Business and Human Rights Centre",
+    "summary": "BRICS-led New Development Bank puts transactions in Russia on hold Business and Human Rights Centre",
+    "contentType": "行业",
+    "region": "全球",
+    "publishedAt": "2022-09-03T01:43:51.000Z",
+    "importanceLevel": "中",
+    "sourceName": "Business & Human Rights（全球企业人权/劳工风险案例）",
+    "sourceUrl": "https://www.business-humanrights.org/en/feeds/latest-news/3/",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeURsalZmUkFXbnZlY1BweUZzUFNGNW4tMzlMQTFHY1NKY0pKck5fR1JOUHEySkJfX3VtM1NJZmM0cWQ1cDJjQ2RsUG12eXFMYWlNV2pSZTVVZUk5T0k4ZXZvVV9qcmo0NXA0X0RVRUVZZ29aYW5DeFJxWUNKVDdiYWVFVGI1Q29OczE4RWZNZDB0ZENwUkZ3TWhEbFJfMy1lZzh2RkxRM01vVkFGTkRxNDBweXp5Tl95TkZF?oc=5",
+    "esgTopic": "合规与监管",
+    "titleZh": "金砖国家主导的新开发银行暂停在俄罗斯的交易 - 商业与人权中心",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 17,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-14z720u",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "BRICS-led New Development Bank",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
+        "materialId": "src-1d1l891",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-37c6w9",
     "title": "SHEIN (part of Roadget Business Pte Ltd) - Business and Human Rights Centre",
     "summary": "SHEIN (part of Roadget Business Pte Ltd) Business and Human Rights Centre",
@@ -117722,7 +118710,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -117932,7 +118920,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZ3g5Z0VqTWcxWGRRamJvM0pibG43MXBhRjdLR3h6bnUyUWQzQTBuVWhtSHAtUjVCWGV6b2kwS0ZXVDgybUZJNWc5ZXNhVWFEZDBTS2pmLTk1cTkxeU1KVzJvSnU3aTZkYi1tWVo3Q1I2Y29DRnFqbElPMkc4cG5jVU5wY2ZpNlh1Y2djTjg1RGJRbGdScENuSFROeWxDMmpoZnA5b3JPZ2ZrX2Rna3l0bUVEWWdhM2N1Y3hoNlU4c0k5WTl4NDZsWGVMNGxhd1hXd1U0d3pjT2lMb2ZGbTRFdE01TQ?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "洪都拉斯：就业和经济发展区（ZEDE）及其人权影响 - 商业与人权资源中心",
-    "summaryZh": "洪都拉斯：就业和经济发展区（ZEDE）及其人权影响 商业与人权资源中心",
+    "summaryZh": "商业与人权资源中心发布材料，关注洪都拉斯就业和经济发展区（ZEDE）及其人权影响。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -117975,7 +118963,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPX254QlRjNjlGXzRSa01hWFZJOXYzVjMzcWtXSUFrMkhibWR1cTEwdDZKaU9PSHRxSlA4YkEwd3BvUEZGMnRDS2hOTjJNamZJVENPZmNDYjVfeVlOYV8tNU52a3Vja3gtRVhTOFRzQ1B0RlhUeHV4Y3dpUHhJMzZvLThVclFaZ3Y4MFkxVmxLY09Kb3F6S2s1QUhYWHFBNWk2OGc4OFpNSHNKV0FOZ1FoUmo0SHVYakNkTlM5S3FweElIRU5LQkE2SVBIb1FjOW1Cdm5KeEVneTlhU2pfRndhUlUtN0JGOGI0SFBncjczbjRwN09CSkRidzZLOVVkcUMzck9VRUNHdDViWDFwZi1qaWlwX3RYclZ0bnE0?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "弥合差距：来自五年衡量公司解决强迫劳动努力的有效人权尽职调查证据 - 商业与人权资源中心",
-    "summaryZh": "弥合差距：来自五年衡量公司解决强迫劳动努力的有效人权尽职调查证据 - 商业与人权资源中心",
+    "summaryZh": "商业与人权资源中心发布文章，基于五年衡量公司解决强迫劳动努力的数据，讨论有效人权尽职调查的证据，以弥合相关差距。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -118023,7 +119011,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 28,
+      "score": 30,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -118195,7 +119183,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 65,
+      "score": 59,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -118238,7 +119226,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 75,
+      "score": 63,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -118410,7 +119398,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -118582,7 +119570,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -118797,7 +119785,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 46,
+      "score": 56,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -119012,7 +120000,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -119024,7 +120012,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Key tools for legal accountabi",
+        "title": "法律问责的关键工具 - 商业与人权中心",
         "subject": "",
         "action": "",
         "object": "",
@@ -119485,7 +120473,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -119528,7 +120516,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -119824,7 +120812,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUENfMTd1czRpVXV1UjJacDF5TFZDOG9sQzZwVEJ0YTNOZGVUM2RBUUFJOTUtcG10elV2NzQxMjczVVE0dmQ1Z1JpSllRbmRqdFlVaGFiMEpSak80SWxZcUQ1a1R3Q0xGWGhDNVRPWmJ6NEE3dGRudnFjNWRPOURIbGNfSl9mYi1UUXVyTF91eXBkZVRfTUJxTUp0a2xlbEJPN2JFZQ?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "观点 - 商业与人权中心",
-    "summaryZh": "",
+    "summaryZh": "观点 - 商业与人权中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -119832,7 +120820,7 @@
       "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-qa9z3q",
       "heat": 0,
       "tags": [
@@ -119841,7 +120829,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Opinion - Business and Human R",
+        "title": "观点 - 商业与人权中心",
         "subject": "",
         "action": "",
         "object": "",
@@ -120087,7 +121075,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 0,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -120130,7 +121118,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -120142,7 +121130,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Bestseller - Business and Huma",
+        "title": "畅销书 - 商业与人权中心",
         "subject": "",
         "action": "",
         "object": "",
@@ -120689,7 +121677,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 7,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -120708,6 +121696,49 @@
         "occurredAt": null,
         "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
         "materialId": "src-1dk7b28",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1vvttg6",
+    "title": "Heidelberg Materials (HeidelbergCement) - Business and Human Rights Centre",
+    "summary": "Heidelberg Materials (HeidelbergCement) Business and Human Rights Centre",
+    "contentType": "行业",
+    "region": "全球",
+    "publishedAt": "2020-08-21T23:40:21.000Z",
+    "importanceLevel": "中",
+    "sourceName": "Business & Human Rights（全球企业人权/劳工风险案例）",
+    "sourceUrl": "https://www.business-humanrights.org/en/feeds/latest-news/3/",
+    "articleUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Qc0dqN3hoR1B0cHFUNHpXbmlldzhxN0tCZmlnY0VYcV9MeV9VTU1jYjdNX0JscmxQeGFWTV9Rd1ZfZm04X3JtVHA4NzBBTVhBMzdmZDQ4T21EWmN5aWtCQ01YWjFRVE5JZHBWYUlYUnBJcTFjUmc?oc=5",
+    "esgTopic": "合规与监管",
+    "titleZh": "海德堡材料（海德堡水泥） - 商业与人权中心",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 10,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-qa9z3q",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Heidelberg Materials (Heidelbe",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
+        "materialId": "src-1vvttg6",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -120947,7 +121978,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -121033,7 +122064,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
