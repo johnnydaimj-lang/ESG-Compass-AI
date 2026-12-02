@@ -35,12 +35,13 @@ export default function WorldMapSection({ regions, zoneName, policies = [], sele
   const timeline = knowledgeTimeline(shown);
   const datedIds = new Set(timeline.map((entry) => entry.policy.id));
   const undated = shown.filter((item) => !datedIds.has(item.id)).length;
-  function select(value: string) { onRegionChange(value); setLimit(3); }
+  const visibleLimit = selected === "全球" ? undefined : limit;
+  function select(value: string) { onRegionChange(value); setLimit(3); if (value === "全球") setFilter("all"); }
 
   return <section aria-labelledby="world-requirements-title">
     <div className="flex flex-wrap items-start justify-between gap-4">
       <div>
-        <h2 id="world-requirements-title" className="text-lg font-semibold text-ink">地区要求</h2>
+        <h2 id="world-requirements-title" className="text-lg font-semibold text-ink">{selected === "全球" ? "全球资料概览" : "地区要求"}</h2>
       </div>
       <div role="group" aria-label="资料显示方式" className="inline-flex gap-1 rounded-lg border border-line bg-surface p-1">
         {[{ id: "map", label: "地图显示", icon: Map }, { id: "timeline", label: "时间线显示", icon: ListTree }].map(({ id, label, icon: Icon }) =>
@@ -110,12 +111,14 @@ export default function WorldMapSection({ regions, zoneName, policies = [], sele
         </div>
       </div>}
 
-      <div aria-live="polite" className="min-w-0">
-        <h3 className="border-b border-line pb-3 text-sm font-semibold text-ink">{selected} · {shown.length} 项资料</h3>
+      <div aria-live="polite" className={`min-w-0 ${selected === "全球" ? "lg:border-l lg:border-line lg:pl-6" : ""}`}>
+        <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-line pb-3">
+          <h3 className="text-sm font-semibold text-ink">{selected} · {shown.length} 项资料</h3>
+          {selected === "全球" && shown.length > 0 && <span id="knowledge-scroll-hint" className="text-xs text-ink-soft">列表内滚动查看</span>}
+        </div>
         {!shown.length && <p className="py-6 text-sm leading-relaxed text-ink-soft">{selectedPolicies.length ? "当前筛选下暂无已核对资料。草案及解释文件不会作为现行要求显示。" : "该地区当前要求尚待补充与核对；没有资料不代表没有披露义务。"}</p>}
-        {view === "map" ? <div className="pt-5">{shown.slice(0, limit).map((item) => <KnowledgePolicyCard key={item.id} item={item} />)}</div> : <>
-          <p className="my-4 text-xs text-ink-soft">按原文发布与文件变化排序。</p>
-          <ol className="space-y-6">{timeline.slice(0, limit).map((entry) => <li key={entry.id} className="border-b border-line pb-5">
+        {view === "map" ? <div role={selected === "全球" ? "region" : undefined} aria-label={selected === "全球" ? "全球资料列表" : undefined} aria-describedby={selected === "全球" && shown.length ? "knowledge-scroll-hint" : undefined} tabIndex={selected === "全球" ? 0 : undefined} className={selected === "全球" ? "mt-5 max-h-[32rem] overflow-y-auto overscroll-contain pr-3 scrollbar-thin [scrollbar-gutter:stable]" : "pt-5"}>{shown.slice(0, visibleLimit).map((item) => <KnowledgePolicyCard key={item.id} item={item} />)}</div> : <>
+          <ol aria-label="文件变化时间线" tabIndex={selected === "全球" ? 0 : undefined} className={`mt-4 space-y-6 ${selected === "全球" ? "max-h-[32rem] overflow-y-auto overscroll-contain pr-3 scrollbar-thin" : ""}`}>{timeline.slice(0, visibleLimit).map((entry) => <li key={entry.id} className="border-b border-line pb-5">
             <p className="text-xs font-semibold text-brand-deep"><time dateTime={entry.date}>{entry.date}</time> · {entry.label} · {entry.policy.region}</p>
             <h4 className="mt-2 text-sm font-semibold text-ink">{entry.policy.title}</h4>
             <p className="mt-2 text-sm leading-relaxed text-ink-soft">{entry.change}</p>
@@ -123,19 +126,12 @@ export default function WorldMapSection({ regions, zoneName, policies = [], sele
             <a href={entry.sourceUrl} target="_blank" rel="noreferrer" className="mt-3 inline-block text-xs font-semibold text-brand-deep hover:underline">阅读该节点官方依据 ↗</a>
           </li>)}</ol>
           {!timeline.length && shown.length > 0 && <p className="py-4 text-sm text-ink-soft">所选资料暂无可核对的发布日期或演进节点，请切换地图显示查看适用范围。</p>}
-          {undated > 0 && <p className="mt-4 text-xs text-ink-soft">另有 {undated} 项资料未标注可核对日期，可切换地图查看。</p>}
+          {undated > 0 && <p className="mt-4 text-xs text-ink-soft">另 {undated} 项未注明日期，地图中可查看。</p>}
         </>}
-        {(view === "map" ? shown.length : timeline.length) > limit && <button type="button" onClick={() => setLimit(limit + 3)} className="mt-3 min-h-10 text-sm font-semibold text-brand-deep">查看更多{view === "map" ? "资料" : "节点"}（{(view === "map" ? shown.length : timeline.length) - limit}）</button>}
+        {selected !== "全球" && (view === "map" ? shown.length : timeline.length) > limit && <button type="button" onClick={() => setLimit(limit + 3)} className="mt-3 min-h-10 text-sm font-semibold text-brand-deep">查看更多{view === "map" ? "资料" : "节点"}（{(view === "map" ? shown.length : timeline.length) - limit}）</button>}
       </div>
     </div>
 
-    <details className="mt-5 text-xs leading-relaxed text-ink-soft">
-      <summary className="min-h-9 cursor-pointer py-2">覆盖与浏览说明</summary>
-      <div className="mt-2 max-w-prose space-y-2">
-        <p>资料分批核对，尚未覆盖全部地区或接通全球自动监测。中国统一展示，具体适用地区以资料卡为准；有资料不代表各地区均已覆盖。欧盟共同制度计一个地区，全球参考框架不计地区覆盖；地图颜色不表示监管强弱。</p>
-        <p>地图可放大、滚动；方向键浏览、回车选择，小范围地区可用下拉框选择。</p>
-        <p>时间线只采用已核对的原文发布和文件变化日期；生效日、适用财年、报道日期和日期到达不会自动生成进展。</p>
-      </div>
-    </details>
+    <p className="mt-5 text-xs leading-relaxed text-ink-soft">覆盖以已核对资料为准；未列出不代表没有要求。具体适用范围见原文。</p>
   </section>;
 }

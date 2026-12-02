@@ -37,14 +37,9 @@ export default async function ZoneDetailPage({ params }: Props) {
         <ArrowLeft size={14} aria-hidden="true" />知识专区
       </Link>
       <h1 className="mt-3 text-2xl font-semibold tracking-tight text-ink">{zone.name}</h1>
-      <nav aria-label="议题阅读路径" className="mt-4 flex flex-wrap gap-5 text-sm font-medium text-brand-deep">
-        <a href="#topic-world" className="py-2 hover:underline">地区要求</a>
-        <a href="#topic-trends" className="py-2 hover:underline">地区解读</a>
-        <a href="#topic-changes" className="py-2 hover:underline">近期动态</a>
-      </nav>
     </header>
 
-    <KnowledgeTopicBrowser regions={(zone.regions || []).map(({ name }) => ({ name }))} zoneId={zone.id} zoneName={zone.name} policies={reference.policies} trends={reference.trends} insights={insights} />
+    <KnowledgeTopicBrowser regions={(zone.regions || []).map(({ name }) => ({ name }))} zoneId={zone.id} zoneName={zone.name} policies={reference.policies} trends={reference.trends} insights={insights}>
 
     <section id="topic-changes" className="scroll-mt-24 border-t border-line pt-7" aria-labelledby="topic-changes-title">
       <h2 id="topic-changes-title" className="text-lg font-semibold text-ink">近期动态 · 全球</h2>
@@ -72,8 +67,8 @@ export default async function ZoneDetailPage({ params }: Props) {
         <summary className="min-h-10 cursor-pointer py-2 font-medium text-brand-deep">更多报道（{reports.length - 3}）</summary>
         <ul className="mt-2 space-y-3">{reports.slice(3).map((item) => <li key={item.id}><Link href={`/events/${encodeURIComponent(item.id)}`} className="text-ink-soft hover:text-brand-deep">{getHomeTitle(item)}</Link><p className="mt-1 text-xs text-ink-soft">{item.sourceName} · {publicationDate(item.publishedAt)}</p></li>)}</ul>
       </details>}
-      <details className="mt-3 text-xs leading-relaxed text-ink-soft"><summary className="min-h-9 cursor-pointer py-2">动态收录说明</summary><p className="mt-2 max-w-prose">报道通过公开门槛并按报道日期排序，不等同于政策生效或文件新增进展。相同原文、同事项及上方已展示的进展入口去重；专家解读和详细摘要在对应事件详情内查看。暂无报道不代表议题没有变化。</p></details>
     </section>
+    </KnowledgeTopicBrowser>
 
   </div>;
 }

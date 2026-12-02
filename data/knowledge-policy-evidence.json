@@ -61,17 +61,17 @@
       ],
       "title": "气候披露按公司类别与指标分期实施",
       "status": "current",
-      "summary": "上市公司从2025财年披露范围一、二排放；STI成分股另分期披露其他ISSB气候信息和范围三。",
+      "summary": "新加坡气候优先分期实施：上市公司范围一、二先行，其他ISSB信息按STI、市值层级逐步纳入；外部有限鉴证另有时间表。",
       "appliesTo": "SGX上市公司分为STI成分股及两档非STI公司；大型非上市公司另有范围与豁免。",
-      "timing": "2025财年起：所有上市公司范围一二及STI其他ISSB气候信息；2026财年起：STI范围三。其余批次和鉴证安排见官方时间表。",
-      "limitation": "不能将STI要求套用于所有上市公司；非STI、非上市公司及鉴证时间线须逐项查表。",
+      "timing": "FY2025上市公司范围一二及STI其他ISSB气候信息，FY2026 STI范围三；非STI较大市值FY2028、较小市值FY2030其他气候信息。上市公司范围一二有限鉴证FY2029，大型非上市公司FY2032。",
+      "limitation": "具体市值判定、豁免及非上市公司范围须查原文；不能把分期实施理解为取消披露，也不能将鉴证日期提前。",
       "issuer": "新加坡会计与企业管制局（ACRA）",
       "issuerHost": "www.acra.gov.sg",
       "sourceUrl": "https://www.acra.gov.sg/regulations/sustainability-reporting/requirements-timeline/",
       "documentKind": "官方指引",
-      "documentVersion": "Sustainability reporting and assurance requirements · 页面更新2026-07-27",
-      "reviewedOn": "2026-11-30",
-      "evidenceLocator": "Who needs to report分类；When to report表中2025/2026行。页面更新时间不是法规发布日期。",
+      "documentVersion": "Sustainability reporting and assurance requirements · updated 27 July 2026",
+      "reviewedOn": "2026-12-03",
+      "evidenceLocator": "Who needs to report、When to report表格及Meeting assurance requirements。",
       "reviewMethod": "assistant_source_check",
       "additionalZoneIds": [
         "climate-risk"
@@ -625,39 +625,301 @@
       "documentVersion": "Ecodesign for Sustainable Products Regulation · updated 10 February 2026",
       "evidenceLocator": "Overview、Basic Concept及Delegated Acts段落；页面最后更新日期。",
       "issuerHost": "www.umweltbundesamt.de"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "us-sec-materiality-guidance",
+      "region": "美国",
+      "countryIds": [
+        "us"
+      ],
+      "title": "美国联邦：既有气候重要性披露解释",
+      "summary": "2010年解释将气候事项纳入既有证券披露要求的阅读框架，涉及重要风险及相关影响；不等于2024年新增专项规则已经实施。",
+      "appliesTo": "受SEC相关定期报告要求约束的发行人，须按具体披露项目及重要性判断。",
+      "timing": "解释载明2010-02-08生效；本卡作为既有规则解释背景，不推定全部历史条文未发生后续变更。",
+      "limitation": "2010解释、2024专项规则、2026拟撤回及州法规须分开核对；不是对单家企业的完整现行合规结论。",
+      "issuer": "美国证券交易委员会（SEC）",
+      "sourceUrl": "https://www.sec.gov/files/rules/interp/2010/33-9106.pdf",
+      "documentVersion": "Release 33-9106 · Commission Guidance Regarding Disclosure Related to Climate Change",
+      "evidenceLocator": "PDF首页Summary及Effective date；III Existing Disclosure Requirements、IV Examples。",
+      "issuerHost": "www.sec.gov"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "proposed",
+      "documentKind": "官方公告",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "us-sec-climate-rescission-2026",
+      "region": "美国",
+      "countryIds": [
+        "us"
+      ],
+      "title": "美国联邦：气候专项规则暂停，SEC提出撤回方案",
+      "summary": "SEC说明2024年专项气候规则已暂停，并于2026年提出全部撤回方案。拟撤回与正式撤销不同，不能因此认为其他重要性披露或州法义务一并消失。",
+      "appliesTo": "2024年SEC气候专项规则及其2026年撤回方案涉及的发行人。",
+      "timing": "2026-05-29提出撤回；原规则2024-04-04暂停。征求意见结束不自动等于最终规则通过。",
+      "limitation": "本次未找到据以确认最终撤销的发布文件；不把拟议撤回写成已撤销，也不外推到加州制度。",
+      "issuer": "美国证券交易委员会（SEC）",
+      "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2026-49-sec-proposes-rescission-climate-related-disclosure-rules",
+      "publishedOn": "2026-05-29",
+      "documentVersion": "SEC Press Release 2026-49 · proposed rescission",
+      "evidenceLocator": "公告正文关于2024 stay、2025 end defense、2026 proposing to rescind及comment period。",
+      "issuerHost": "www.sec.gov"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "current",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "us-ca-sb253-reporting-2026",
+      "region": "美国",
+      "countryIds": [
+        "us"
+      ],
+      "title": "美国加州SB 253：排放报告与首年安排",
+      "summary": "CARB列明适用企业的排放报告安排与2026年范围一、二报告入口。首年执法酌情处理、提交渠道和后续范围三制度须分别核对。",
+      "appliesTo": "美国法律下设立、在加州经营且年收入超过10亿美元等符合SB 253条件的实体；具体例外须另核。",
+      "timing": "官方页面列明2026年范围一、二报告截止日2026-11-10；该日期已过，不据此推定企业已履行。后续年度细则另行跟踪。",
+      "limitation": "只确认CARB发布页面及2026安排；不将范围三或SB 261诉讼状态混用，不推定每家企业均在范围内。",
+      "issuer": "加州空气资源委员会（CARB）",
+      "sourceUrl": "https://ww2.arb.ca.gov/our-work/programs/corporate-ghg-reporting/corporate-disclosure-climate-data",
+      "documentVersion": "Corporate Disclosure of Climate Data · 2026 reporting guidance入口",
+      "evidenceLocator": "首段期限、Overview主体条件、2026 Report Submission及Reporting Requirements for 2027 and Subsequent Years。",
+      "issuerHost": "ww2.arb.ca.gov"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "us-ca-sb261-enforcement-status",
+      "region": "美国",
+      "countryIds": [
+        "us"
+      ],
+      "title": "美国加州SB 261：气候风险报告的执法暂停说明",
+      "summary": "CARB说明受法院禁令影响，不对未按2026年1月1日法定期限提交报告实施执法，并鼓励自愿披露。不能与SB 253排放报告视为同一状态。",
+      "appliesTo": "SB 261涉及的在加州经营、收入超过5亿美元等符合条件实体；范围及例外须另核。",
+      "timing": "页面援引2025-11-18禁令，并表示上诉解决后再提供替代日期等信息；不推定法院程序已结束。",
+      "limitation": "本卡为监管执法状态说明，不把暂停执法等同于法律被废除；后续判决和执行安排仍需持续核对。",
+      "issuer": "加州空气资源委员会（CARB）",
+      "sourceUrl": "https://ww2.arb.ca.gov/our-work/programs/corporate-ghg-reporting/climate-related-financial-risk",
+      "documentVersion": "Climate-Related Financial Risk · CARB enforcement statement",
+      "evidenceLocator": "Overview关于voluntarily publish、2025-11-18 injunction、will not enforce及alternate date说明。",
+      "issuerHost": "ww2.arb.ca.gov"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "guidance",
+      "documentKind": "官方公告",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "ca-csa-climate-pause-2025",
+      "region": "加拿大",
+      "countryIds": [
+        "ca"
+      ],
+      "title": "加拿大CSA：暂停新专项规则，不取消重要性披露",
+      "summary": "CSA宣布暂停制定新的强制气候披露规则，同时明确现有证券法规仍要求披露重要气候风险；CSSB准则在此公告中作为自愿参考框架。",
+      "appliesTo": "加拿大证券监管框架内的发行人；不能据此推定适用OSFI的金融机构同时免除要求。",
+      "timing": "2025-04-23公告；后续恢复或最终规定须追踪新的监管文件，不把暂停发展等同于永久废止。",
+      "limitation": "仅核对此公告，不声称所有省份和主体均无ESG义务；金融机构B-15及其他现行规则须分别查阅。",
+      "issuer": "加拿大证券管理机构（CSA）",
+      "sourceUrl": "https://www.securities-administrators.ca/news/csa-updates-market-on-approach-to-climate-related-and-diversity-related-disclosure-projects/",
+      "publishedOn": "2025-04-23",
+      "documentVersion": "CSA market update · 23 April 2025",
+      "evidenceLocator": "正文pausing its work、securities legislation already requires及CSSB voluntary framework三段。",
+      "issuerHost": "www.securities-administrators.ca"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "current",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "ca-osfi-b15-climate-disclosure",
+      "region": "加拿大",
+      "countryIds": [
+        "ca"
+      ],
+      "title": "加拿大OSFI B-15：金融机构气候风险与披露",
+      "summary": "B-15对联邦监管金融机构提出气候风险治理和披露预期，强调可验证信息及内部控制；原文目前不要求独立外部鉴证。",
+      "appliesTo": "联邦监管金融机构（FRFIs），原文排除外国银行分行；不是所有加拿大发行人。",
+      "timing": "2025-03-07版本；按机构及附录披露项目分期，部分表外管理资产融资排放安排另有2026暂停咨询事项须核对。",
+      "limitation": "监管预期与一般证券市场规则分开；本卡不推定已完成全部附录适用判断，不把未来鉴证目标视为现行强制鉴证。",
+      "issuer": "加拿大金融机构监管办公室（OSFI）",
+      "sourceUrl": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/climate-risk-management",
+      "publishedOn": "2025-03-07",
+      "documentVersion": "Guideline B-15 · Climate Risk Management · 7 March 2025",
+      "evidenceLocator": "A1 scope、Chapter 2 Principles 4及第25段external assurance、IV implementation。",
+      "issuerHost": "www.osfi-bsif.gc.ca"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "guidance",
+      "documentKind": "官方公告",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "kr-fsc-disclosure-roadmap-2026",
+      "region": "韩国",
+      "countryIds": [
+        "kr"
+      ],
+      "title": "韩国：2026最终路线图与分批披露、验证安排",
+      "summary": "FSC发布路线图，计划从2028年（2027财年）起分批实施，第三方验证另从2030年推进。路线图、准则与实施法规则不能混为已经全面适用。",
+      "appliesTo": "路线图中的KOSPI上市公司，首批合并资产10万亿韩元及以上，后续批次另有条件。",
+      "timing": "2026-07-08发布；2028年首批、2029年资产5万亿韩元及以上；进一步扩围及范围三、验证的阶段安排须分别核对。",
+      "limitation": "公告说明仍将修改有关规则，故本卡是路线图说明而非现行全面强制要求；不能将2030验证提前到首次披露年。",
+      "issuer": "韩国金融委员会（FSC）",
+      "sourceUrl": "https://www.fsc.go.kr/eng/pr010101/87276",
+      "publishedOn": "2026-07-08",
+      "documentVersion": "Final roadmap for sustainability disclosure · 8 July 2026",
+      "evidenceLocator": "Disclosure timetable and scope、Disclosure method、Third-party verification及Postponement of scope 3。",
+      "issuerHost": "www.fsc.go.kr"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "guidance",
+      "documentKind": "官方公告",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "jp-ssbj-standards-amendment-2026",
+      "region": "日本",
+      "countryIds": [
+        "jp"
+      ],
+      "title": "日本SSBJ：已发布准则与2026温室气体披露修订",
+      "summary": "SSBJ在首批准则发布后修订温室气体排放披露相关要求，以维持与ISSB的衔接。准则已发布不等于所有企业均已承担同一强制报告义务。",
+      "appliesTo": "采用SSBJ准则的主体；法定强制范围及首次报告期须另核FSA规则。",
+      "timing": "2026-03-13发布修订；2025年首批准则和2026修订版本须区分。",
+      "limitation": "仅确认修订发布，不代替逐段准则阅读、FSA实施规则及企业强制范围判断；英文2025资料不能自动代表2026修订全文。",
+      "issuer": "日本可持续发展准则委员会（SSBJ）",
+      "sourceUrl": "https://www.ssb-j.jp/jp/ssbj_standards/2026-0313.html",
+      "publishedOn": "2026-03-13",
+      "documentVersion": "温室効果ガス排出の開示に対する改正 · 2026-03-13",
+      "evidenceLocator": "修订发布段落、三项修订文件及与2025年12月ISSB修订衔接说明。",
+      "issuerHost": "www.ssb-j.jp"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "my-nsrf-framework",
+      "region": "马来西亚",
+      "countryIds": [
+        "my"
+      ],
+      "title": "马来西亚NSRF：ISSB基线、气候优先与分期实施",
+      "summary": "SC说明NSRF以IFRS S1、S2为基线，采用气候优先、分期实施及过渡宽免，并配套能力建设。具体主体及鉴证安排须查各监管机构规定。",
+      "appliesTo": "马来西亚NSRF覆盖的公司，具体上市层级及其他主体条件须核对有关监管规则。",
+      "timing": "官方概览列明分期实施与过渡宽免；本卡未将概览中的方向写为所有企业同日适用。",
+      "limitation": "只确认框架方向；鉴证政策下载入口与提取内容存在版本核对问题，未据此填写统一鉴证开始日期。",
+      "issuer": "马来西亚证券监督委员会（SC）",
+      "sourceUrl": "https://www.sc.com.my/nsrf",
+      "documentVersion": "National Sustainability Reporting Framework · official overview",
+      "evidenceLocator": "NSRF baseline、Climate-First Approach、Phased Implementation及Additional Transition Reliefs。",
+      "issuerHost": "www.sc.com.my"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "current",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "in-sebi-brsr-assessment-2025",
+      "region": "印度",
+      "countryIds": [
+        "in"
+      ],
+      "title": "印度BRSR Core：允许评估或鉴证，分批扩大覆盖",
+      "summary": "SEBI修订BRSR Core核验安排，允许第三方评估或鉴证；适用批次扩大与价值链自愿安排并行，不能简单概括为统一加严鉴证。",
+      "appliesTo": "按市值及批次适用的上市实体；BRSR Core与价值链信息适用安排须分开。",
+      "timing": "2025-03-28通函；BRSR Core批次为2025—26财年前500家、2026—27财年前1000家。价值链另按通函自愿安排。",
+      "limitation": "评估不等同于合理保证鉴证；不外推为所有企业统一披露。其他后续通函及具体范围仍须核对。",
+      "issuer": "印度证券交易委员会（SEBI）",
+      "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/mar-2025/1743159419610.pdf",
+      "publishedOn": "2025-03-28",
+      "documentVersion": "SEBI/HO/CFD/CFD-PoD-1/P/CIR/2025/42",
+      "evidenceLocator": "PDF第2页3.3—3.6批次与assessment、第三四页value chain voluntary安排。",
+      "issuerHost": "www.sebi.gov.in"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "guidance",
+      "documentKind": "官方公告",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "id-iai-pspk-standards",
+      "region": "印度尼西亚",
+      "countryIds": [
+        "id"
+      ],
+      "title": "印尼PSPK 1、2：准则发布与监管强制范围分开核对",
+      "summary": "IAI发布以IFRS S1、S2为基础的PSPK 1、2，公告载明2027年生效。准则生效不能直接推定所有公司的法定报告范围。",
+      "appliesTo": "采用印尼SPK/PSPK可持续披露准则的主体；法定适用仍须匹配OJK规定。",
+      "timing": "2025-07-01批准，2025-08-07公告；载明2027-01-01生效。",
+      "limitation": "标准制定机构发布与监管机构实施分别跟踪，不将拟议监管修订视为已通过。",
+      "issuer": "印尼特许会计师协会（IAI）",
+      "sourceUrl": "https://web.iaiglobal.or.id/Berita-IAI/detail/indonesia_launches_sustainability_disclosure_standards_based_on_ifrs_s1_and_s2",
+      "publishedOn": "2025-08-07",
+      "documentVersion": "Indonesia Launches Sustainability Disclosure Standards · 7 August 2025",
+      "evidenceLocator": "首两段PSPK ratification/effective date、PSPK1/2框架内容。",
+      "issuerHost": "web.iaiglobal.or.id"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "proposed",
+      "documentKind": "咨询文件",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "id-ojk-sustainability-consultation-2026",
+      "region": "印度尼西亚",
+      "countryIds": [
+        "id"
+      ],
+      "title": "印尼OJK：可持续金融与披露规则修订咨询记录",
+      "summary": "OJK就POJK 51/2017的修订征求意见，涉及PSPK衔接、治理和披露。此处保留咨询阶段记录，不声称当前仍开放征求意见或修订已经生效。",
+      "appliesTo": "拟议规则涉及的金融服务机构、发行人与公众公司，最终范围待正式文件核对。",
+      "timing": "页面标注2026-02-12，书面反馈截止2026-03-13；页面FGD年份存在内文不一致，不据此创建演进节点。",
+      "limitation": "咨询截止已过，后续最终法规未完成核对；不作为现行要求显示。",
+      "issuer": "印尼金融服务管理局（OJK）",
+      "sourceUrl": "https://keuanganberkelanjutan.ojk.go.id/keuanganberkelanjutan/ArticleList/View/2049",
+      "publishedOn": "2026-02-12",
+      "documentVersion": "OJK public consultation on POJK 51/2017 amendment",
+      "evidenceLocator": "页面日期、RPOJK/RPADK拟议范围及Written responses截止日；未沿用不一致FGD年份。",
+      "issuerHost": "keuanganberkelanjutan.ojk.go.id"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "global-issa5000-assurance",
+      "region": "全球",
+      "countryIds": [],
+      "title": "ISSA 5000：可持续信息鉴证标准与各地采纳",
+      "summary": "IAASB提供跨议题、跨报告框架的鉴证标准及采用资料。鉴证方法标准的发布，不自动构成所有企业的法定鉴证义务。",
+      "appliesTo": "开展可持续信息鉴证的执业人员；企业是否须鉴证取决于当地规则。",
+      "timing": "标准国际生效基准为2026-12-15起的相关期间或特定日期，允许提前采用；各地可能采用不同日期。",
+      "limitation": "国际准则、当地采纳与企业鉴证义务三者分开，不能概括为全球同步强制或加速。",
+      "issuer": "国际审计与鉴证准则理事会（IAASB）",
+      "sourceUrl": "https://www.iaasb.org/focus-areas/understanding-international-standard-sustainability-assurance-5000",
+      "documentVersion": "ISSA 5000 implementation and jurisdictional adoption resources · September 2026",
+      "evidenceLocator": "全球标准用途、Additional information及Jurisdictional Adoption Details的日期和当地差异。",
+      "issuerHost": "www.iaasb.org"
     }
   ],
   "trends": [
-    {
-      "id": "scope-and-version",
-      "zoneId": "esg-disclosure",
-      "title": "范围调整与内容细化同时发生",
-      "summary": "欧盟修订聚焦减轻报告负担；上交所补充具体环境议题指南。对企业而言，既要核对是否适用，也要核对报告采用哪个版本，不能把各地变化概括成同一方向。",
-      "evidenceIds": [
-        "eu-omnibus-adoption-announcement",
-        "cn-sse-reporting-guide-2026"
-      ]
-    },
-    {
-      "id": "phased-scope",
-      "zoneId": "esg-disclosure",
-      "title": "同一市场内也要按主体与财年分层判断",
-      "summary": "澳大利亚按报告门槛与批次推进；香港区分发行人类别和大型股阶段。企业应先核对身份、业务边界与财年，再判断准备事项。",
-      "evidenceIds": [
-        "au-climate-reporting-cohorts",
-        "hk-climate-reporting-phases"
-      ]
-    },
-    {
-      "id": "status-separation",
-      "zoneId": "esg-disclosure",
-      "title": "标准、配套草案与解释文件需要分开跟踪",
-      "summary": "日本本次材料仍为配套草案；巴西本次材料解释既有规则修订。新增一篇报道或官方解释，不等于新义务已经生效。",
-      "evidenceIds": [
-        "jp-sustainability-disclosure-draft",
-        "br-cvm-disclosure-guidance"
-      ]
-    },
     {
       "id": "climate-reporting-boundary",
       "zoneId": "climate-risk",
@@ -675,6 +937,42 @@
       "summary": "新西兰NZ CS 1修订已由咨询进入正式发布，法律生效日、常规适用会计期间和提前采用条件分别列示；文件演进不等于所有企业已经按新版本报告。",
       "evidenceIds": [
         "nz-cs1-amendment-2026"
+      ]
+    },
+    {
+      "id": "global-direction-diverges-2026",
+      "zoneId": "esg-disclosure",
+      "title": "全球分化，不能简单概括为“东进西退”",
+      "summary": "美国联邦拟撤回专项规则、加拿大暂停新规制定；韩国继续推进路线图，英国仍有新披露安排。新加坡等亚洲市场也采用分期和宽免。更准确的判断是：适用范围与节奏分化，既有义务并未同步消失。",
+      "evidenceIds": [
+        "us-sec-climate-rescission-2026",
+        "ca-csa-climate-pause-2025",
+        "kr-fsc-disclosure-roadmap-2026",
+        "uk-fca-ps26-19-uk-srs",
+        "sg-climate-reporting-timeline"
+      ]
+    },
+    {
+      "id": "global-pragmatic-implementation-2026",
+      "zoneId": "esg-disclosure",
+      "title": "从“多披露”转向重要性、可实施性与成本平衡",
+      "summary": "欧盟简化报告负担，新加坡按公司层级分期，印度允许评估或鉴证并调整价值链安排。样本显示扩围与减负可以并存，企业更需核对主体、版本和财年，而非只看政策数量或口号。",
+      "evidenceIds": [
+        "eu-omnibus-adoption-announcement",
+        "sg-climate-reporting-timeline",
+        "in-sebi-brsr-assessment-2025"
+      ]
+    },
+    {
+      "id": "global-assurance-diverges-2026",
+      "zoneId": "esg-disclosure",
+      "title": "可信度建设推进，鉴证并非全球同步加速",
+      "summary": "ISSA 5000强化共同方法，新加坡有分期有限鉴证安排，韩国验证晚于首次披露，OSFI目前不要求独立外部鉴证。应区分数据可核验性、评估与不同保证程度，不能将准则发布写成所有企业立即强制鉴证。",
+      "evidenceIds": [
+        "global-issa5000-assurance",
+        "sg-climate-reporting-timeline",
+        "kr-fsc-disclosure-roadmap-2026",
+        "ca-osfi-b15-climate-disclosure"
       ]
     }
   ],
@@ -700,8 +998,8 @@
         "climate-risk"
       ],
       "region": "新加坡",
-      "title": "公司类别与排放范围分别分期",
-      "summary": "新加坡已核对时间表区分所有上市公司的范围一、二排放与STI成分股的其他ISSB气候信息和范围三要求。企业身份、指标范围和报告财年须一起判断，不能把STI安排直接套用于其他公司。",
+      "title": "气候优先、分层实施，鉴证另设时程",
+      "summary": "上市公司范围一二先行，其他ISSB气候信息按STI及市值层级分期；范围一二外部有限鉴证分别安排在上市公司FY2029、大型非上市公司FY2032。推进披露与给予准备期并存，不能概括为所有公司同步加严或立即鉴证。",
       "evidenceIds": [
         "sg-climate-reporting-timeline"
       ],
@@ -781,10 +1079,11 @@
         "esg-disclosure"
       ],
       "region": "日本",
-      "title": "配套草案须与已通过规则分开跟踪",
-      "summary": "本次材料涉及披露对象、SSBJ标准指定与鉴证制度的配套草案。它能够说明拟议制度的关注点，但不构成企业首次报告期或现行义务的确定结论；母法实施日期也不能替代配套草案的正式通过。",
+      "title": "已发布准则、修订版本与实施配套分别跟踪",
+      "summary": "SSBJ准则已经发布，并在2026年修订温室气体披露；FSA配套材料另有草案。准则版本、强制适用主体、首次报告期及鉴证制度须分开判断，不能因准则发布就认定所有日本企业已进入统一强制阶段。",
       "evidenceIds": [
-        "jp-sustainability-disclosure-draft"
+        "jp-sustainability-disclosure-draft",
+        "jp-ssbj-standards-amendment-2026"
       ],
       "reviewedOn": "2026-12-03"
     },
@@ -867,6 +1166,89 @@
       "evidenceIds": [
         "eu-ppwr-application-announcement",
         "eu-espr-uba-guidance"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "us-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure"
+      ],
+      "region": "美国",
+      "title": "联邦、州法与诉讼状态并行",
+      "summary": "联邦重要性披露解释、2024专项规则暂停和2026拟撤回须分别阅读；加州SB 253排放报告与SB 261执法暂停也不同。企业应按设立地、经营联系及收入条件识别义务，不能用联邦收缩推断州法一并消失。",
+      "evidenceIds": [
+        "us-sec-materiality-guidance",
+        "us-sec-climate-rescission-2026",
+        "us-ca-sb253-reporting-2026",
+        "us-ca-sb261-enforcement-status"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "ca-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure"
+      ],
+      "region": "加拿大",
+      "title": "一般发行人与金融机构分开判断",
+      "summary": "CSA暂停新专项规则制定，但既有重要性披露仍存在；OSFI B-15另对联邦监管金融机构提出风险管理与披露预期。CSSB自愿框架、金融机构监管预期与外部鉴证不得混作一项全国统一义务。",
+      "evidenceIds": [
+        "ca-csa-climate-pause-2025",
+        "ca-osfi-b15-climate-disclosure"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "kr-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure"
+      ],
+      "region": "韩国",
+      "title": "路线图扩大覆盖，验证与范围三另行分期",
+      "summary": "2026最终路线图推进KOSPI主体分批披露，同时给第三方验证和范围三安排更晚的实施时间。路线图、后续规则与实际报告财年须分别查验，不把路线图公告当作全部企业已承担现行义务。",
+      "evidenceIds": [
+        "kr-fsc-disclosure-roadmap-2026"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "my-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure"
+      ],
+      "region": "马来西亚",
+      "title": "ISSB基线与气候优先，兼顾实施能力",
+      "summary": "NSRF将ISSB准则、分期实施和过渡宽免结合。企业需继续核对所属监管机构与主体类别，不能把框架方向直接当作统一适用日期或统一鉴证要求。",
+      "evidenceIds": [
+        "my-nsrf-framework"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "in-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure"
+      ],
+      "region": "印度",
+      "title": "扩大Core覆盖与降低核验负担并行",
+      "summary": "BRSR Core按市值批次扩大适用，同时允许评估或鉴证，价值链信息另有自愿安排。这体现覆盖扩展与务实调整可以并存；第三方评估不能直接等同于合理保证鉴证。",
+      "evidenceIds": [
+        "in-sebi-brsr-assessment-2025"
+      ],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "id-reporting-characteristics",
+      "zoneIds": [
+        "esg-disclosure"
+      ],
+      "region": "印度尼西亚",
+      "title": "准则生效与监管实施两条线跟踪",
+      "summary": "PSPK 1、2已发布并载明2027生效；OJK监管修订另有咨询记录。采用标准、法定报告主体及最终实施文件须分别核对，不能把咨询已结束当成修订已通过。",
+      "evidenceIds": [
+        "id-iai-pspk-standards",
+        "id-ojk-sustainability-consultation-2026"
       ],
       "reviewedOn": "2026-12-03"
     }

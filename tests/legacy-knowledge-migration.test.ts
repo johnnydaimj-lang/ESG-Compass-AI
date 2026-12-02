@@ -10,7 +10,7 @@ import { getAllZones } from "../lib/zones-store";
 
 const data = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
 const audit = JSON.parse(readFileSync("data/research/legacy-knowledge-link-audit.json", "utf8"));
-const resolve = (zone: string) => resolveKnowledgeEvidence(data, zone, "2026-12-02").policies;
+const resolve = (zone: string) => resolveKnowledgeEvidence(data, zone, "2026-12-03").policies;
 
 test("every old link placement has an explicit disposition and migrated evidence resolves in its topic", () => {
   const zones = getAllZones();
@@ -39,7 +39,7 @@ test("global reference guidance does not become local law, jurisdiction coverage
   for (const patch of [{ status: "current" }, { region: "英国" }, { documentKind: "法规原文" }, { countryIds: ["fr"] }]) {
     assert.deepEqual(resolveKnowledgeEvidence({ version: 1, policies: [{ ...template, ...patch }], trends: [] }, "biodiversity", "2026-12-02").policies, []);
   }
-  assert.equal(knowledgeRegionCount(resolve("esg-disclosure")), 8);
+  assert.equal(knowledgeRegionCount(resolve("esg-disclosure")), 14);
   assert.equal(resolve("sustainable-supply-chain").find((item) => item.id === "uk-modern-slavery-section54")?.status, "current");
 });
 

@@ -12,7 +12,7 @@ const policies = resolveKnowledgeEvidence(raw, "esg-disclosure", asOf).policies;
 const insights = resolveRegionalInsights(raw, "esg-disclosure", policies, asOf);
 
 test("regional editorial content has same-region, current-topic, fresh reviewed evidence", () => {
-  assert.equal(insights.length, 10);
+  assert.equal(insights.length, 16);
   for (const item of raw.regionalInsights) for (const zone of item.zoneIds) {
     const references = resolveKnowledgeEvidence(raw, zone, asOf).policies;
     assert.ok(resolveRegionalInsights(raw, zone, references, asOf).some((resolved) => resolved.id === item.id));

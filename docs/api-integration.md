@@ -203,3 +203,8 @@ ContentItem.pipeline 新增可选 scoreStatus: scored | unavailable。unavailabl
 ## 2026-12-03 地区解读内部字段
 
 knowledge-policy-evidence.json v1新增可选regionalInsights集合：id、zoneIds[]、region、title、summary、evidenceIds[]、reviewedOn。每条为编辑说明，非发布机构原话；明确跨议题复用必须列zoneIds且在每个议题找到全部同地区fresh依据。resolveRegionalInsights独立解析，既有resolveKnowledgeEvidence返回结构不变，非法/跨地区/未来/过期资料不传入客户端。Web地图受控selected/onRegionChange由KnowledgeTopicBrowser管理，地区变化驱动解读，不调用LLM。公共新闻API、发布快照和来源启用不变。
+
+
+## 2026-12-03 知识扫描与复核操作
+
+npm run knowledge:updates生成data/knowledge-monitor/review-queue.json，条目含contentId/revision/sourceUrl/reviewTargets/status，状态为pending_primary_review/reviewed/dismissed；它不是公开法律关系或事件发布。npm run knowledge:inventory读取IFRS官方索引，写当日disclosure-coverage-inventory快照，区分indexed_only、partial_verified和not_locally_reviewed。37份索引条目不等于37个完成法律审阅的市场。无LLM调用、无API或sources.json变更。现有每日自动任务追加官方核查，月度heartbeat id=esg每月1日10:00上海时间复核全部登记信披依据，运行环境要求及失败保留规则见[维护规范](KNOWLEDGE_DISCLOSURE_MAINTENANCE.md)。

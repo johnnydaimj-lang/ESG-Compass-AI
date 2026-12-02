@@ -9,7 +9,7 @@ import { knowledgeTimeline, selectKnowledgePolicies } from "../lib/knowledge-bro
 import WorldMapSection from "../components/WorldMapSection";
 
 const evidence = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
-const { policies } = resolveKnowledgeEvidence(evidence, "esg-disclosure", "2026-12-02");
+const { policies } = resolveKnowledgeEvidence(evidence, "esg-disclosure", "2026-12-03");
 
 test("Chinese document jurisdictions retain canonical labels while map labels unify", () => {
   for (const [id, name] of [["cn", "中国大陆"], ["hk", "中国香港"], ["mo", "中国澳门"], ["tw", "中国台湾"]]) {
@@ -57,8 +57,8 @@ test("timeline uses exact reviewed events, deduplicates publication and never ad
 
 test("new evidence is reviewed in full, correctly versioned and stays outside unrelated topics", () => {
   assert.equal(policies.length, evidence.policies.filter((item: { zoneId: string; additionalZoneIds?: string[] }) => item.zoneId === "esg-disclosure" || item.additionalZoneIds?.includes("esg-disclosure")).length);
-  assert.equal(policies.length, 11);
-  assert.equal(resolveKnowledgeEvidence(evidence, "climate-risk", "2026-12-02").policies.length, 8);
+  assert.equal(policies.length, 24);
+  assert.equal(resolveKnowledgeEvidence(evidence, "climate-risk", "2026-12-03").policies.length, 8);
   assert.equal(resolveKnowledgeEvidence(evidence, "biodiversity", "2026-12-02").policies.length, 2);
   const uk = policies.find((item) => item.id === "uk-fca-ps26-19-uk-srs")!;
   assert.equal(uk.status, "adopted_future");

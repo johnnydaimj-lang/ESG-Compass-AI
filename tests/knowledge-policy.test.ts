@@ -11,7 +11,7 @@ import WorldMapSection from "../components/WorldMapSection";
 const asOf = "2026-12-01";
 // Historical acceptance cases use the evidence known on that day; newer
 // reviewed additions are covered by knowledge-browser.test.ts at their date.
-const allEvidence = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
+const allEvidence = JSON.parse(readFileSync("tests/fixtures/knowledge-policy-2026-12-01.json", "utf8"));
 const seed = { ...allEvidence, policies: allEvidence.policies.filter((item: { reviewedOn: string }) => item.reviewedOn <= asOf) };
 
 test("reviewed reference roles remain distinct and trends name their evidence", () => {

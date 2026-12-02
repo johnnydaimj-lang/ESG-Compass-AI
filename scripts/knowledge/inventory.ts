@@ -1,0 +1,42 @@
+import { load } from "cheerio";
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import world from "../../data/world-map-asset.json";
+import { countryLabel } from "../../lib/world-regions";
+import type { KnowledgePolicy } from "../../lib/knowledge-policy";
+
+async function main() {
+  const url = "https://www.ifrs.org/ifrs-sustainability-disclosure-standards-around-the-world/use-by-jurisdiction/";
+  const response = await fetch(url, { signal: AbortSignal.timeout(25000) });
+  if (!response.ok) throw new Error(`Registry HTTP ${response.status}; retain previous inventory`);
+  const $ = load(await response.text());
+  const registry = new Map<string, { label: string; url: string; type: string }>();
+  $("a[href]").each((_, element) => {
+    const href = $(element).attr("href")!;
+    if (!/sustainability-jurisdictions\/pdf-(profiles|snapshots)\/.*\.pdf/i.test(href)) return;
+    const full = new URL(href, url).href;
+    registry.set(full, { label: $(element).text().trim() || href.split("/").pop()!, url: full, type: href.includes("pdf-profiles") ? "profile" : "snapshot" });
+  });
+  if (registry.size < 15) throw new Error("Registry parse incomplete; retain previous inventory");
+  const references: KnowledgePolicy[] = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8")).policies.filter((item: KnowledgePolicy) => item.zoneId === "esg-disclosure");
+  const en = new Intl.DisplayNames(["en"], { type: "region" });
+  const alias: Record<string, string> = { "china": "cn", "hong-kong-sar": "hk", "hong-kong": "hk", "chinese-taipei": "tw", "south-korea": "kr", "turkiye": "tr" };
+  const catalogue = [...registry.values()].map((item) => {
+    const slug = item.url.split("/").pop()!.replace(/-ifrs-(profile|snapshot)\.pdf.*/, "");
+    const id = alias[slug] || world.countryIds.find((code) => /^[a-z]{2}$/.test(code) && en.of(code.toUpperCase())?.toLowerCase().replace(/[^a-z]+/g, "-") === slug);
+    return { ...item, countryId: id || null, reviewState: "indexed_only", note: "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。" };
+  });
+  const targets = world.countryIds.filter((id) => !["hk", "mo", "tw"].includes(id)).map((id) => {
+    const grouped = id === "cn" ? ["cn", "hk", "mo", "tw"] : [id];
+    const docs = references.filter((item) => item.countryIds.some((code) => grouped.includes(code)) && item.region !== "欧盟");
+    return { countryId: id, region: countryLabel(id), state: docs.length ? "partial_verified" : "not_locally_reviewed", evidenceIds: docs.map((item) => item.id),
+      registryUrls: catalogue.filter((item) => item.countryId && grouped.includes(item.countryId)).map((item) => item.url) };
+  });
+  const asOf = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Shanghai" }).format(new Date());
+  const snapshot = { version: 1, asOf, registryUrl: url, scope: "全球官方索引扫描+253个导航地区缺口清单；不是253个地区完整法规审阅。欧盟共同制度不冒充成员国本地完成。", catalogue, targets,
+    phases: ["第一批：亚洲、北美重点市场及既有欧盟/英国/大洋洲基线", "第二批：其余亚洲、欧洲成员国及大洋洲本地要求", "第三批：非洲、拉丁美洲、中东与其余地区"],
+    monthlyRule: "每月复核全部已登记官方依据并重扫官方索引；未覆盖地区按大洲补齐，未完成项保留缺口，不填造完成日期。" };
+  mkdirSync("data/research", { recursive: true });
+  writeFileSync(`data/research/disclosure-coverage-inventory-${asOf}.json`, JSON.stringify(snapshot, null, 2) + "\n");
+  console.log(JSON.stringify({ asOf, indexedProfiles: catalogue.length, navigationTargets: targets.length, partiallyReviewedTargets: targets.filter((item) => item.state === "partial_verified").length }));
+}
+main().catch((error) => { console.error(error.message); process.exitCode = 1; });

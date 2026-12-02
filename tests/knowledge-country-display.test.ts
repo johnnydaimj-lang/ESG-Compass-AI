@@ -33,7 +33,7 @@ test("China navigation groups geometry and evidence while preserving document ap
   assert.equal(grouped.length, 4);
   assert.deepEqual(new Set(grouped.map((item) => item.region)), new Set(["中国大陆", "中国香港", "中国台湾"]));
   assert.equal(knowledgeRegionCount(grouped), 1);
-  assert.equal(knowledgeRegionCount(policies), 8);
+  assert.equal(knowledgeRegionCount(policies), 14);
   assert.equal(selectKnowledgePolicies(policies, "中国香港", "hk").length, 1);
   assert.equal(selectKnowledgePolicies(policies, "中国澳门", "mo").length, 0);
   const invalid = { ...grouped[0], id: "mismatched", region: "中国香港", countryIds: ["cn"] };

@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "asOf": "2026-12-03",
+  "purpose": "待核对线索；reviewTargets仅为研究入口，不证明法律关联。不自动修改政策、状态、解读或评分。",
+  "candidates": [
+    {
+      "id": "src-13vfu8t:14bde639b1637312",
+      "contentId": "src-13vfu8t",
+      "revision": "14bde639b1637312",
+      "title": "关于征求《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿...",
+      "region": "中国",
+      "sourceName": "财政部政策发布",
+      "sourceUrl": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "cn-sse-reporting-guide-2026",
+        "hk-climate-reporting-phases",
+        "cn-sse-sustainability-rule-14",
+        "tw-twse-sustainability-rules-2026"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1s2fhhz:36a1e325bfb168ed",
+      "contentId": "src-1s2fhhz",
+      "revision": "36a1e325bfb168ed",
+      "title": "瑞士采取行动将可持续发展报告范围削减近一半，以与欧盟保持一致",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/switzerland-moves-to-cut-sustainability-reporting-scope-nearly-in-half-to-align-with-eu/?utm_source=rss&utm_medium=rss&utm_campaign=switzerland-moves-to-cut-sustainability-reporting-scope-nearly-in-half-to-align-with-eu",
+      "publishedAt": "2026-11-30T12:03:03.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "global-issa5000-assurance"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1j67lam:20d4e5d534038519",
+      "contentId": "src-1j67lam",
+      "revision": "20d4e5d534038519",
+      "title": "超越ESG合规：中小企业在可持续发展披露中的重要性、相称性与可信度",
+      "region": "全球",
+      "sourceName": "学术文章（Crossref ESG 检索）",
+      "sourceUrl": "https://doi.org/10.65150/ep-jefrr/v2e11/2026-22",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "global-issa5000-assurance"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-kr2sdj:51a55b8d9f750a10",
+      "contentId": "src-kr2sdj",
+      "revision": "51a55b8d9f750a10",
+      "title": "关于印发《会计改革与发展 “十五五”规划》的通知",
+      "region": "中国",
+      "sourceName": "财政部政策发布",
+      "sourceUrl": "http://kjs.mof.gov.cn/zhengcefabu/202611/t20261105_4004148.htm",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "cn-sse-reporting-guide-2026",
+        "hk-climate-reporting-phases",
+        "cn-sse-sustainability-rule-14",
+        "tw-twse-sustainability-rules-2026"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1uhhtoe:25dd6ffb29e96e08",
+      "contentId": "src-1uhhtoe",
+      "revision": "25dd6ffb29e96e08",
+      "title": "Meta重新考虑净零目标，人工智能建设推动排放激增45%",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/meta-reconsiders-net-zero-goal-as-ai-buildout-drives-45-spike-in-emissions/?utm_source=rss&utm_medium=rss&utm_campaign=meta-reconsiders-net-zero-goal-as-ai-buildout-drives-45-spike-in-emissions",
+      "publishedAt": "2026-11-24T12:20:37.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "global-issa5000-assurance"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-x1qid2:b996ead3aaa2eabd",
+      "contentId": "src-x1qid2",
+      "revision": "b996ead3aaa2eabd",
+      "title": "SFDR 2.0：欧盟就新的可持续基金规则达成协议",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/sfdr-2-0-eu-strikes-deal-on-new-sustainable-investment-product-categories/?utm_source=rss&utm_medium=rss&utm_campaign=sfdr-2-0-eu-strikes-deal-on-new-sustainable-investment-product-categories",
+      "publishedAt": "2026-11-20T10:13:22.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "global-issa5000-assurance"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-8a1pmx:bd96b98183fafec8",
+      "contentId": "src-8a1pmx",
+      "revision": "bd96b98183fafec8",
+      "title": "COP31草案保留适应资金承诺，但未给脆弱国家明确的资金数额",
+      "region": "亚洲",
+      "sourceName": "Eco-Business（亚洲 ESG 新闻）",
+      "sourceUrl": "https://www.eco-business.com/news/cop31-draft-retains-adaptation-finance-pledge-but-leaves-vulnerable-countries-without-a-clear-funding-figure/",
+      "publishedAt": "2026-11-20T00:00:00.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-c31jon:8e4765fa16c3b052",
+      "contentId": "src-c31jon",
+      "revision": "8e4765fa16c3b052",
+      "title": "TNFD呼吁到2030年制定强制性ISSB自然报告标准",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/tnfd-urges-issb-to-issue-mandatory-nature-related-reporting-standard/?utm_source=rss&utm_medium=rss&utm_campaign=tnfd-urges-issb-to-issue-mandatory-nature-related-reporting-standard",
+      "publishedAt": "2026-11-19T10:45:51.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "global-issa5000-assurance"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1c164an:fa3642e70ece3d5b",
+      "contentId": "src-1c164an",
+      "revision": "fa3642e70ece3d5b",
+      "title": "气候政策不确定性、基于ESG的可持续性不确定性与中国行业转型风险监测",
+      "region": "全球",
+      "sourceName": "学术文章（Crossref ESG 检索）",
+      "sourceUrl": "https://doi.org/10.1002/bse.71868",
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "global-issa5000-assurance"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-18lul33:dd7cca7e970069b9",
+      "contentId": "src-18lul33",
+      "revision": "dd7cca7e970069b9",
+      "title": "对加拿大证券管理局第51-406号咨询文件《上市公司监管现代化》的回应",
+      "region": "全球",
+      "sourceName": "NBIM 尽责管理与治理咨询（限定 ESG）",
+      "sourceUrl": "https://www.nbim.no/en/news-and-insights/consultations/2026/response-to-csa-consultation-paper-51-406-modernizing-the-regulation-of-public-companies/",
+      "publishedAt": "2026-11-13T11:16:14.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "global-issa5000-assurance"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1f0dxvc:bf654be1db6bb6b5",
+      "contentId": "src-1f0dxvc",
+      "revision": "bf654be1db6bb6b5",
+      "title": "我们如何为COP31的电气化计划融资？",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/how-can-we-finance-cop31s-electrification-plan/?utm_source=rss&utm_medium=rss&utm_campaign=how-can-we-finance-cop31s-electrification-plan",
+      "publishedAt": "2026-11-13T09:47:16.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "global-issa5000-assurance"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1dpcx1e:76a208c10bcd8684",
+      "contentId": "src-1dpcx1e",
+      "revision": "76a208c10bcd8684",
+      "title": "关于印发《会计改革与发展 “十五五”规划》的通知",
+      "region": "中国",
+      "sourceName": "财政部政策发布",
+      "sourceUrl": "http://kjs.mof.gov.cn/zhengcefabu/202611/t20261105_4004148.htm",
+      "publishedAt": "2026-11-13T00:00:00.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "cn-sse-reporting-guide-2026",
+        "hk-climate-reporting-phases",
+        "cn-sse-sustainability-rule-14",
+        "tw-twse-sustainability-rules-2026"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-iauei6:63edafd474a498d0",
+      "contentId": "src-iauei6",
+      "revision": "63edafd474a498d0",
+      "title": "欧盟委员会发布可持续报告鉴证准则草案",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/eu-commission-releases-draft-sustainability-reporting-assurance-standards/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-releases-draft-sustainability-reporting-assurance-standards",
+      "publishedAt": "2026-11-12T15:33:42.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "global-issa5000-assurance"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1rw4b3g:94154f0b26522e02",
+      "contentId": "src-1rw4b3g",
+      "revision": "94154f0b26522e02",
+      "title": "关于印发《会计改革与发展 “十五五”规划》的通知",
+      "region": "中国",
+      "sourceName": "财政部政策发布",
+      "sourceUrl": "http://kjs.mof.gov.cn/zhengcefabu/202611/t20261105_4004148.htm",
+      "publishedAt": "2026-11-11T00:00:00.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "cn-sse-reporting-guide-2026",
+        "hk-climate-reporting-phases",
+        "cn-sse-sustainability-rule-14",
+        "tw-twse-sustainability-rules-2026"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-178av0t:f3f42556f3afbbe9",
+      "contentId": "src-178av0t",
+      "revision": "f3f42556f3afbbe9",
+      "title": "随着清洁能源取得进展，欧盟排放量继续下降",
+      "region": "欧盟",
+      "sourceName": "欧盟委员会",
+      "sourceUrl": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2343",
+      "publishedAt": "2026-11-09T00:00:00.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "eu-omnibus-adoption-announcement"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-30crgv:b52f53c7364771b5",
+      "contentId": "src-30crgv",
+      "revision": "b52f53c7364771b5",
+      "title": "海洋热浪是追踪气候变化的关键",
+      "region": "全球",
+      "sourceName": "世界气象组织（WMO）新闻",
+      "sourceUrl": "https://wmo.int/resources/wmo-bulletin/vol-75-2/marine-heatwaves-are-key-tracking-climate-change",
+      "publishedAt": "2026-11-06T00:00:00.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "global-issa5000-assurance"
+      ],
+      "status": "pending_primary_review"
+    }
+  ]
+}
