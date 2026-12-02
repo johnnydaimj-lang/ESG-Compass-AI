@@ -1,7 +1,7 @@
 import type { ContentItem } from "./contracts/content";
 import { isFeedEligible } from "./feed-policy";
 import { sourceKey } from "./policy-context";
-import { normalizeRegion, validChinaJurisdiction } from "./world-regions";
+import { normalizeRegion, regionDisplayName, validChinaJurisdiction } from "./world-regions";
 
 export interface KnowledgePolicy {
   id: string; zoneId: string; region: string; countryIds: string[];
@@ -79,7 +79,7 @@ export function knowledgeStatus(policy: ResolvedKnowledgePolicy) {
 }
 
 export function knowledgeRegionCount(policies: readonly ResolvedKnowledgePolicy[]) {
-  return new Set(policies.filter((item) => item.fresh && item.countryIds.length > 0).map((item) => normalizeRegion(item.region))).size;
+  return new Set(policies.filter((item) => item.fresh && item.countryIds.length > 0).map((item) => regionDisplayName(item.region))).size;
 }
 
 // Topic matches are discovery only; they never become legal status or a progress entry.

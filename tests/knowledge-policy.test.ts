@@ -57,7 +57,7 @@ test("map server markup uses single-text SVG titles and explicit accessible sele
   const policies = resolveKnowledgeEvidence(seed, "esg-disclosure", asOf).policies;
   const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: [], zoneName: "ESG 信息披露", policies }));
   const titles = [...html.matchAll(/<title>(.*?)<\/title>/g)].map((match) => match[1]);
-  assert.equal(titles.length, 256);
+  assert.equal(titles.length, 253);
   assert.ok(Buffer.byteLength(html) < 200_000, "map geometry must not return to server markup or hydration data");
   assert.ok(titles.every((title) => !title.includes("<")));
   assert.ok(html.includes('aria-label="国家 / 地区"') && html.includes('aria-label="资料状态"'));

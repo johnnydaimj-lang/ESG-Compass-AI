@@ -11,9 +11,9 @@ import WorldMapSection from "../components/WorldMapSection";
 const evidence = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
 const { policies } = resolveKnowledgeEvidence(evidence, "esg-disclosure", "2026-12-02");
 
-test("four Chinese jurisdictions have separate canonical labels, geometry and aliases", () => {
+test("Chinese document jurisdictions retain canonical labels while map labels unify", () => {
   for (const [id, name] of [["cn", "中国大陆"], ["hk", "中国香港"], ["mo", "中国澳门"], ["tw", "中国台湾"]]) {
-    assert.equal(countryLabel(id), name);
+    assert.equal(countryLabel(id), "中国");
     assert.deepEqual(regionCountryIds(name), [id]);
   }
   for (const [raw, name] of [["中国", "中国大陆"], ["香港", "中国香港"], ["澳門", "中国澳门"], ["澳门特别行政区", "中国澳门"], ["台灣", "中国台湾"]]) assert.equal(normalizeRegion(raw), name);
@@ -68,8 +68,8 @@ test("new evidence is reviewed in full, correctly versioned and stays outside un
 
 test("map-first markup retains direct selection, accessible view toggle and small payload", () => {
   const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: [], zoneName: "ESG 信息披露", policies }));
-  for (const region of CHINA_REGIONS) assert.ok(html.includes(`<option>${region}</option>`));
-  assert.ok(!html.includes("<option>中国</option>"));
+  for (const region of CHINA_REGIONS) assert.ok(!html.includes(`<option>${region}</option>`));
+  assert.equal([...html.matchAll(/<option>中国<\/option>/g)].length, 1);
   assert.ok(html.indexOf('aria-label="国家 / 地区"') < html.indexOf('aria-label="ESG 信息披露 全球资料覆盖地图"'));
   assert.ok(html.includes('aria-label="资料显示方式"'));
   assert.ok(html.includes("时间线显示") && html.includes("地图显示"));

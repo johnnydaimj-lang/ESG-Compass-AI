@@ -39,7 +39,7 @@ test("global reference guidance does not become local law, jurisdiction coverage
   for (const patch of [{ status: "current" }, { region: "英国" }, { documentKind: "法规原文" }, { countryIds: ["fr"] }]) {
     assert.deepEqual(resolveKnowledgeEvidence({ version: 1, policies: [{ ...template, ...patch }], trends: [] }, "biodiversity", "2026-12-02").policies, []);
   }
-  assert.equal(knowledgeRegionCount(resolve("esg-disclosure")), 10);
+  assert.equal(knowledgeRegionCount(resolve("esg-disclosure")), 8);
   assert.equal(resolve("sustainable-supply-chain").find((item) => item.id === "uk-modern-slavery-section54")?.status, "current");
 });
 

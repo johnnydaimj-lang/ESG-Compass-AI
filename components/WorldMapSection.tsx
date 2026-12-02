@@ -3,13 +3,14 @@
 import { useMemo, useState } from "react";
 import { Map, ListTree, Minus, Plus, RotateCcw } from "lucide-react";
 import world from "@/data/world-map-asset.json";
-import { CHINA_REGIONS, countryLabel, mapRegionForCountry, normalizeRegion, regionCountryIds } from "@/lib/world-regions";
+import { CHINA_MAP_IDS, countryLabel, mapRegionForCountry, regionCountryIds, regionDisplayName } from "@/lib/world-regions";
 import { knowledgeRegionCount, knowledgeStatus, type ResolvedKnowledgePolicy } from "@/lib/knowledge-policy";
 import { knowledgeTimeline, selectKnowledgePolicies } from "@/lib/knowledge-browser";
 import type { ZoneRegion } from "@/lib/zones-data";
 import KnowledgePolicyCard from "./KnowledgePolicyCard";
 
-const countries = world.countryIds.map((id) => ({ id, name: countryLabel(id) }));
+const countries = world.countryIds.filter((id) => !["hk", "mo", "tw"].includes(id))
+  .map((id) => ({ id, name: countryLabel(id), shapes: id === "cn" ? [...CHINA_MAP_IDS] : [id] }));
 export default function WorldMapSection({ regions, zoneName, policies = [] }: {
   regions: Pick<ZoneRegion, "name">[]; zoneName: string;
   policies?: ResolvedKnowledgePolicy[];
@@ -19,17 +20,17 @@ export default function WorldMapSection({ regions, zoneName, policies = [] }: {
   const [view, setView] = useState<"map" | "timeline">("map");
   const [zoom, setZoom] = useState(1);
   const [limit, setLimit] = useState(3);
-  const knownRegions = useMemo(() => [...new Set([...policies.map((item) => normalizeRegion(item.region)), ...regions.map((item) => normalizeRegion(item.name))])], [policies, regions]);
+  const knownRegions = useMemo(() => [...new Set([...policies.map((item) => regionDisplayName(item.region)), ...regions.map((item) => regionDisplayName(item.name))])], [policies, regions]);
   const singleRegions = knownRegions.filter((name) => regionCountryIds(name).length === 1);
   const options = [...new Set([...knownRegions, ...countries.map((item) => item.name)])]
-    .filter((name) => !["全球", "国际", ...CHINA_REGIONS].includes(name)).sort();
+    .filter((name) => !["全球", "国际", "中国"].includes(name)).sort((a, b) => a.localeCompare(b, "zh-CN"));
   const freshPolicies = policies.filter((item) => item.fresh);
   const covered = new Set(freshPolicies.flatMap((item) => item.countryIds));
   const coveredRegions = knowledgeRegionCount(freshPolicies);
   const highlight = new Set([...regionCountryIds(selected), ...countries.filter((item) => item.name === selected).map((item) => item.id)]);
   const selectedCountry = countries.find((item) => item.name === selected)?.id;
   const selectedPolicies = selectKnowledgePolicies(policies, selected, selectedCountry);
-  const directPolicies = selectedPolicies.filter((item) => normalizeRegion(item.region) === selected);
+  const directPolicies = selectedPolicies.filter((item) => regionDisplayName(item.region) === selected);
   const shown = selectedPolicies.filter((item) => filter === "all" || (item.fresh && item.status === filter));
   const timeline = knowledgeTimeline(shown);
   const datedIds = new Set(timeline.map((entry) => entry.policy.id));
@@ -51,7 +52,7 @@ export default function WorldMapSection({ regions, zoneName, policies = [] }: {
     <div className="my-4 grid grid-cols-2 gap-3">
       <label className="text-xs font-medium text-ink-soft">国家 / 地区
         <select aria-label="国家 / 地区" value={selected} onChange={(event) => select(event.target.value)} className="mt-2 min-h-11 w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink">
-          <option>全球</option><optgroup label="中国相关地区">{CHINA_REGIONS.map((name) => <option key={name}>{name}</option>)}</optgroup>
+          <option>全球</option><option>中国</option>
           <optgroup label="其他国家 / 地区">{options.map((name) => <option key={name}>{name}</option>)}</optgroup>
         </select>
       </label>
@@ -82,21 +83,23 @@ export default function WorldMapSection({ regions, zoneName, policies = [] }: {
           <svg viewBox={world.viewBox} className="block h-auto" style={{ width: `${zoom * 100}%`, maxWidth: "none" }} role="group" aria-label={`${zoneName} 全球资料覆盖地图`}>
             {countries.map((location) => {
               const region = mapRegionForCountry(location.id, singleRegions);
-              const active = selected !== "全球" && highlight.has(location.id);
-              return <use key={location.id} href={`${world.src}#country-${location.id}`} tabIndex={location.id === countries[0].id ? 0 : -1} role="button" aria-pressed={active}
-                aria-label={`${location.name}：${covered.has(location.id) ? "有已核对资料" : "资料待补充"}`}
+              const active = selected !== "全球" && location.shapes.some((id) => highlight.has(id));
+              const hasEvidence = location.shapes.some((id) => covered.has(id));
+              return <g key={location.id} data-map-country={location.id} tabIndex={location.id === countries[0].id ? 0 : -1} role="button" aria-pressed={active}
+                aria-label={`${location.name}：${hasEvidence ? "有已核对资料" : "资料待补充"}`}
                 onKeyDown={(event) => {
                   if (event.key === "Enter" || event.key === " ") { event.preventDefault(); select(region); }
                   if (["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp"].includes(event.key)) {
                     event.preventDefault();
-                    const shapes = Array.from(event.currentTarget.parentElement!.querySelectorAll("use"));
+                    const shapes = Array.from(event.currentTarget.parentElement!.querySelectorAll<SVGGElement>("[data-map-country]"));
                     const direction = ["ArrowRight", "ArrowDown"].includes(event.key) ? 1 : -1;
                     shapes[(shapes.indexOf(event.currentTarget) + direction + shapes.length) % shapes.length].focus();
                   }
                 }} onClick={() => select(region)} className="cursor-pointer transition-colors hover:opacity-70 focus-visible:outline-2 focus-visible:outline-brand"
-                style={{ fill: active ? "var(--color-brand)" : covered.has(location.id) ? "var(--color-brand-line)" : "var(--color-line)", stroke: "var(--color-surface)", strokeWidth: 0.6 }}>
-                <title>{`${location.name} · ${covered.has(location.id) ? "有已核对资料" : "资料待补充"}`}</title>
-              </use>;
+                style={{ fill: active ? "var(--color-brand)" : hasEvidence ? "var(--color-brand-line)" : "var(--color-line)", stroke: "var(--color-surface)", strokeWidth: 0.6 }}>
+                <title>{`${location.name} · ${hasEvidence ? "有已核对资料" : "资料待补充"}`}</title>
+                {location.shapes.map((id) => <use key={id} href={`${world.src}#country-${id}`} />)}
+              </g>;
             })}
           </svg>
         </div>
@@ -129,7 +132,7 @@ export default function WorldMapSection({ regions, zoneName, policies = [] }: {
     <details className="mt-5 text-xs leading-relaxed text-ink-soft">
       <summary className="min-h-9 cursor-pointer py-2">覆盖与浏览说明</summary>
       <div className="mt-2 max-w-prose space-y-2">
-        <p>资料分批核对，尚未覆盖全部地区或接通全球自动监测。欧盟共同制度计一个地区，全球参考框架不计地区覆盖；地图颜色不表示监管强弱。</p>
+        <p>资料分批核对，尚未覆盖全部地区或接通全球自动监测。中国统一展示，具体适用地区以资料卡为准；有资料不代表各地区均已覆盖。欧盟共同制度计一个地区，全球参考框架不计地区覆盖；地图颜色不表示监管强弱。</p>
         <p>地图可放大、滚动；方向键浏览、回车选择，小范围地区可用下拉框选择。</p>
         <p>时间线只采用已核对的原文发布和文件变化日期；生效日、适用财年、报道日期和日期到达不会自动生成进展。</p>
       </div>

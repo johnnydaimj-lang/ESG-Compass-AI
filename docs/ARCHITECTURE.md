@@ -408,3 +408,8 @@ WorldMapSection移除documents聚合和LegacyMilestone遗留属性，服务端�
 ZoneDetailPage服务端保留近期报道门槛/日期过滤，移除向WorldMapSection重复传送的contentRegulations及相关客户端列表；事项href去锚点与报告事件href比对去重。近期动态先于趋势观察，native details承载补充说明、趋势依据和更多报道，无新增客户端状态。WorldMapSection沿用map/timeline两态及共享筛选，默认/每批3项；图例与单一浏览说明替换重复段落。KnowledgePolicyCard合并适用依据和演进，原文链接保持独立，状态和到期提示在折叠外，未截断摘要或修改事实。资料/来源/API契约、地图资产缓存、地区隔离、版本核对及新闻发布快照不变。
 
 验收：隔离快照216项测试与生产构建通过；390px/1440px覆盖8个议题，验证原文入口、键盘展开依据、状态筛选、地图缩放/键盘、中国四地区隔离和真实演进日期，无页面异常或横向溢出。信息披露页样本默认可见文字由2929降至654字符（排除select/SVG和未展开details，约78%；不是全站统计）。界面机械检测无命中；无额外AI调用。
+
+
+## 2026-12-03 中国展示分组与中文标注
+
+world-regions区分regionDisplayName/countryLabel展示与normalizeRegion/validChinaJurisdiction证据适用。中国统一入口映射cn/hk/mo/tw，selectKnowledgePolicies仅对明确“中国”选择聚合四地有效记录，仍先校验地区与ID一致性。knowledgeRegionCount按展示分组去重，本次披露样本10降至8，资料仍11项。WorldMapSection用单一g交互组承载四个原有use图形，余项仍各一组：253个交互组、256个原始几何引用；共享填色、标题、焦点和点击，键盘在g之间移动。补齐go/ju及6个um岛屿中文标签，未知名称不再展示代码。底图SVG和缓存指纹未变，本次核对名称、分组、图形引用完整性和联动，不把通用底图宣称为已经审图的标准地图；不自行补画国界。适用边界与真实演进证据不变。

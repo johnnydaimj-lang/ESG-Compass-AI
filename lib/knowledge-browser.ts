@@ -6,6 +6,7 @@ export function selectKnowledgePolicies(policies: readonly ResolvedKnowledgePoli
   const selected = normalizeRegion(region);
   return policies.filter((policy) => {
     if (!validChinaJurisdiction(policy.region, policy.countryIds)) return false;
+    if (region === "中国") return (CHINA_REGIONS as readonly string[]).includes(normalizeRegion(policy.region));
     if (selected === "全球") return true;
     if ((CHINA_REGIONS as readonly string[]).includes(selected)) return normalizeRegion(policy.region) === selected;
     return normalizeRegion(policy.region) === selected || Boolean(countryId && policy.countryIds.includes(countryId));

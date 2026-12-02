@@ -1,7 +1,8 @@
-﻿// 专区地区 → 世界地图国家/地区编码映射（@svg-maps/world 使用小写 ISO alpha-2）。
+// 专区地区 → 地图图形编码；底图还含非 ISO 的岛屿编码。
 
 export const CHINA_REGIONS = ["中国大陆", "中国香港", "中国澳门", "中国台湾"] as const;
-export const REGION_LABELS = ["全球", ...CHINA_REGIONS, "欧盟", "美国", "英国", "新加坡", "日本", "韩国", "印度", "澳大利亚", "亚洲", "国际", "巴西", "加拿大"];
+export const CHINA_MAP_IDS = ["cn", "hk", "mo", "tw"] as const;
+export const REGION_LABELS = ["全球", "中国", "欧盟", "美国", "英国", "新加坡", "日本", "韩国", "印度", "澳大利亚", "亚洲", "国际", "巴西", "加拿大"];
 
 import countryNames from "@/data/world-country-labels.json";
 
@@ -65,15 +66,19 @@ export function normalizeRegion(value?: string): string {
 }
 
 export function regionCountryIds(region: string): string[] {
+  if (region === "中国") return [...CHINA_MAP_IDS];
   return REGION_COUNTRY_IDS[normalizeRegion(region)] || [];
 }
 
+// Country-level navigation is separate from document-level legal applicability.
+export function regionDisplayName(region: string): string {
+  const normalized = normalizeRegion(region);
+  return (CHINA_REGIONS as readonly string[]).includes(normalized) ? "中国" : normalized;
+}
+
 export function countryLabel(id: string): string {
-  if (id === "cn") return "中国大陆";
-  if (id === "hk") return "中国香港";
-  if (id === "mo") return "中国澳门";
-  if (id === "tw") return "中国台湾";
-  return (countryNames as Record<string, string>)[id] || id.toUpperCase();
+  if ((CHINA_MAP_IDS as readonly string[]).includes(id)) return "中国";
+  return (countryNames as Record<string, string>)[id] || "未命名地区";
 }
 
 export function validChinaJurisdiction(region: string, countryIds: readonly string[]): boolean {
@@ -87,6 +92,7 @@ export function validChinaJurisdiction(region: string, countryIds: readonly stri
 
 // Prefer country-specific records to EU/Asia aggregates. This does not establish legal applicability.
 export function mapRegionForCountry(id: string, regions: readonly string[]): string {
+  if ((CHINA_MAP_IDS as readonly string[]).includes(id)) return "中国";
   const matches = regions.filter((region) => regionCountryIds(region).includes(id));
   return matches.sort((a, b) => regionCountryIds(a).length - regionCountryIds(b).length || a.localeCompare(b))[0] || countryLabel(id);
 }
