@@ -6090,6 +6090,49 @@
     ]
   },
   {
+    "id": "story-hg6vaa",
+    "rootId": "src-11tv9tw",
+    "title": "Media centre - Business and Human Rights Centre",
+    "digest": "Media centre    Business and Human Rights Centre",
+    "latest": "Media centre    Business and Human Rights Centre",
+    "memberIds": [
+      "src-11tv9tw"
+    ],
+    "facts": [
+      {
+        "title": "Media centre - Business and Hu",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
+        "materialId": "src-11tv9tw",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "bhrrc-latest"
+    ],
+    "firstPublishedAt": "2025-11-07T12:07:44.000Z",
+    "latestPublishedAt": "2025-11-07T12:07:44.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-11tv9tw",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "Business & Human Rights（全球企业人权/劳工风险案例）"
+    ]
+  },
+  {
     "id": "story-xy2mpr",
     "rootId": "src-e82hqz",
     "title": "2026年FIFA世界杯 - 商业与人权资源中心",
@@ -15836,8 +15879,8 @@
     "id": "story-qs365y",
     "rootId": "src-1bjuqxm",
     "title": "晨星调查：随着人工智能风险上升，资产所有者增加美国和私人市场的风险敞口",
-    "digest": "晨星第五份年度《资产所有者观点调查》显示，全球资产所有者增加了对美国资产和私人市场的配置，同时将生成式人工智能、通胀以及能源与供应链列为最主要的投资关切。调查由晨星指数与晨星Sustainalytics开展，覆盖北美、欧洲和亚太11个国家的500多名资产所有者，合计代表超过20万亿美元资产，受访者主要来自养老金、保险一般账户、外包首席投资官和家族办公室。调查内容涵盖投资展望、ESG因素的财务重要性、实施方式以及投资数据、评级和指数的质量。",
-    "latest": "晨星第五份年度《资产所有者观点调查》显示，全球资产所有者增加了对美国资产和私人市场的配置，同时将生成式人工智能、通胀以及能源与供应链列为最主要的投资关切。调查由晨星指数与晨星Sustainalytics开展，覆盖北美、欧洲和亚太11个国家的500多名资产所有者，合计代表超过20万亿美元资产，受访者主要来自养老金、保险一般账户、外包首席投资官和家族办公室。调查内容涵盖投资展望、ESG因素的财务重要性、实施方式以及投资数据、评级和指数的质量。",
+    "digest": "晨星调查：随着人工智能风险上升",
+    "latest": "晨星调查：随着人工智能风险上升",
     "memberIds": [
       "src-1bjuqxm"
     ],
@@ -17733,8 +17776,8 @@
     "id": "story-18x6v37",
     "rootId": "src-fg5ibh",
     "title": "联合国全球契约组织推出可持续采购实施框架，帮助企业将承诺转化为行动",
-    "digest": "联合国全球契约组织在联合国大会期间举行的可持续采购高级别论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续承诺落实到采购流程和供应商关系中。该框架由联合国全球契约组织可持续采购联盟编制，强调补充而非替代现有法规和标准，重点提供“如何做”的操作路径，涵盖成熟度评估、治理与问责、采购决策、供应商参与、绩效衡量和持续改进。框架称可适用于不同行业、规模和地区的企业，后续将通过全球网络推动采用并加强实施能力。联合国全球契约组织首席执行官兼执行主任桑达·奥吉安博表示，目标是使可持续采购成为全球规范。",
-    "latest": "联合国全球契约组织在联合国大会期间举行的可持续采购高级别论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续承诺落实到采购流程和供应商关系中。该框架由联合国全球契约组织可持续采购联盟编制，强调补充而非替代现有法规和标准，重点提供“如何做”的操作路径，涵盖成熟度评估、治理与问责、采购决策、供应商参与、绩效衡量和持续改进。框架称可适用于不同行业、规模和地区的企业，后续将通过全球网络推动采用并加强实施能力。联合国全球契约组织首席执行官兼执行主任桑达·奥吉安博表示，目标是使可持续采购成为全球规范。",
+    "digest": "联合国全球契约组织在联合国大会期间的高级别可持续采购论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续承诺落实到采购全流程的日常决策中。该框架由全球契约可持续采购联盟联合领先企业和专家机构制定，涵盖评估成熟度、建立治理与问责、将企业可持续优先事项转化为采购决策、供应商参与及绩效衡量等环节，并强调补充而非替代现有法规和标准。全球契约首席执行官兼执行主任桑达·奥吉安博表示，目标是使可持续采购成为全球规范，未来将与政府、企业及商业协会等合作推动采纳。框架面向各行业、规模和地区的组织公开提供。",
+    "latest": "联合国全球契约组织在联合国大会期间的高级别可持续采购论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续承诺落实到采购全流程的日常决策中。该框架由全球契约可持续采购联盟联合领先企业和专家机构制定，涵盖评估成熟度、建立治理与问责、将企业可持续优先事项转化为采购决策、供应商参与及绩效衡量等环节，并强调补充而非替代现有法规和标准。全球契约首席执行官兼执行主任桑达·奥吉安博表示，目标是使可持续采购成为全球规范，未来将与政府、企业及商业协会等合作推动采纳。框架面向各行业、规模和地区的组织公开提供。",
     "memberIds": [
       "src-fg5ibh"
     ],
@@ -17776,8 +17819,8 @@
     "id": "story-1w3rc5z",
     "rootId": "src-v99grt",
     "title": "联合国全球契约组织、UNEP FI和WWF加强海洋投资协议，以应对金融风险并释放可持续海洋金融",
-    "digest": "联合国全球契约组织、联合国环境规划署金融倡议可持续蓝色经济金融倡议与WWF绿色金融监管倡议联合发布修订版《海洋投资协议》，首次纳入面向中央银行、金融监管机构和监管者的建议。该协议最初于2025年5月推出，修订版基于联合国全球契约组织可持续海洋原则和联合国环境规划署金融倡议可持续蓝色经济金融原则，为金融机构、保险公司、海洋产业、政府、发展金融机构和金融主管部门提供框架，将财务决策与可持续海洋经济对齐。修订版强调海洋健康下降不仅是环境挑战，也是影响金融稳定、主权信用、粮食和能源安全及贸易的经济与金融风险。",
-    "latest": "联合国全球契约组织、联合国环境规划署金融倡议可持续蓝色经济金融倡议与WWF绿色金融监管倡议联合发布修订版《海洋投资协议》，首次纳入面向中央银行、金融监管机构和监管者的建议。该协议最初于2025年5月推出，修订版基于联合国全球契约组织可持续海洋原则和联合国环境规划署金融倡议可持续蓝色经济金融原则，为金融机构、保险公司、海洋产业、政府、发展金融机构和金融主管部门提供框架，将财务决策与可持续海洋经济对齐。修订版强调海洋健康下降不仅是环境挑战，也是影响金融稳定、主权信用、粮食和能源安全及贸易的经济与金融风险。",
+    "digest": "联合国全球契约组织与联合国环境规划署金融倡议（UNEP FI）主办的可持续蓝色经济金融倡议，会同世界自然基金会绿色金融监管倡议（WWF GFRI）发布修订版《海洋投资协议》，首次纳入面向中央银行、金融监管机构和监督机构的建议。该协议最初于2025年5月推出，修订版基于全球契约《可持续海洋原则》和UNEP FI《可持续蓝色经济金融原则》，为金融机构、保险公司、海洋产业、政府、发展金融机构和金融主管部门提供实践框架。修订版强调海洋健康下降不仅是环境挑战，也是影响金融稳定、主权信用、粮食与能源安全及贸易的实质性经济金融风险。",
+    "latest": "联合国全球契约组织与联合国环境规划署金融倡议（UNEP FI）主办的可持续蓝色经济金融倡议，会同世界自然基金会绿色金融监管倡议（WWF GFRI）发布修订版《海洋投资协议》，首次纳入面向中央银行、金融监管机构和监督机构的建议。该协议最初于2025年5月推出，修订版基于全球契约《可持续海洋原则》和UNEP FI《可持续蓝色经济金融原则》，为金融机构、保险公司、海洋产业、政府、发展金融机构和金融主管部门提供实践框架。修订版强调海洋健康下降不仅是环境挑战，也是影响金融稳定、主权信用、粮食与能源安全及贸易的实质性经济金融风险。",
     "memberIds": [
       "src-v99grt"
     ],
@@ -20759,8 +20802,8 @@
     "id": "story-183aso6",
     "rootId": "src-19p7knv",
     "title": "欧洲各地的联合国全球契约组织企业在可持续发展目标方面作出了切实贡献，但仍缺乏推进环境目标的运营层面行动",
-    "digest": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其等国家网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136项数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康相关目标得分最高，为73.6分；气候行动目标平均得分45.8分，仅28.1%的受访企业制定了气候适应计划。报告指出，企业在社会议题上的贡献高于环境议题，多数企业已作出政策承诺并实施内部预防措施，但难以将其转化为运营行动，中小企业尤为明显。国家层面得分相对接近，希腊、土耳其和意大利企业得分居前。",
-    "latest": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其等国家网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136项数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康相关目标得分最高，为73.6分；气候行动目标平均得分45.8分，仅28.1%的受访企业制定了气候适应计划。报告指出，企业在社会议题上的贡献高于环境议题，多数企业已作出政策承诺并实施内部预防措施，但难以将其转化为运营行动，中小企业尤为明显。国家层面得分相对接近，希腊、土耳其和意大利企业得分居前。",
+    "digest": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136项数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康相关目标得分最高，为73.6分；气候行动平均得分45.8分，仅28.1%的受访企业制定了气候适应计划。社会类目标贡献高于环境类，中小企业占受访企业的56%，将承诺转化为运营行动仍较困难。报告还显示，希腊、土耳其和意大利企业得分居前，波兰、丹麦及瑞士与列支敦士登得分较低。",
+    "latest": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136项数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康相关目标得分最高，为73.6分；气候行动平均得分45.8分，仅28.1%的受访企业制定了气候适应计划。社会类目标贡献高于环境类，中小企业占受访企业的56%，将承诺转化为运营行动仍较困难。报告还显示，希腊、土耳其和意大利企业得分居前，波兰、丹麦及瑞士与列支敦士登得分较低。",
     "memberIds": [
       "src-19p7knv"
     ],
@@ -35901,7 +35944,6 @@
       "src-tlum5h",
       "src-re173b",
       "src-tq1oi",
-      "src-37j28j",
       "src-caowti",
       "src-2uw6ko"
     ],
@@ -35944,16 +35986,6 @@
         "occurredAt": null,
         "sourceAttribution": "IFRS / ISSB 新闻",
         "materialId": "src-tq1oi",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "November 2026 International Ac",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "IFRS / ISSB 新闻",
-        "materialId": "src-37j28j",
         "extractionStatus": "unverified"
       },
       {
@@ -36003,11 +36035,6 @@
         "memberId": "src-tq1oi",
         "relation": "SAME_STORY",
         "confidence": 0.7999999999999998
-      },
-      {
-        "memberId": "src-37j28j",
-        "relation": "SAME_STORY",
-        "confidence": 0.6390096504226938
       },
       {
         "memberId": "src-caowti",
@@ -56420,92 +56447,6 @@
     ]
   },
   {
-    "id": "story-ksunij",
-    "rootId": "src-1f74x1w",
-    "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "digest": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "latest": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "memberIds": [
-      "src-1f74x1w"
-    ],
-    "facts": [
-      {
-        "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "国家能源局新闻动态",
-        "materialId": "src-1f74x1w",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "nea-news"
-    ],
-    "firstPublishedAt": "2026-11-05T00:00:00.000Z",
-    "latestPublishedAt": "2026-11-05T00:00:00.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-1f74x1w",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "国家能源局新闻动态"
-    ]
-  },
-  {
-    "id": "story-19x53nx",
-    "rootId": "src-1mh7698",
-    "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "digest": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "latest": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "memberIds": [
-      "src-1mh7698"
-    ],
-    "facts": [
-      {
-        "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "国家能源局新闻动态",
-        "materialId": "src-1mh7698",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "nea-news"
-    ],
-    "firstPublishedAt": "2026-11-05T00:00:00.000Z",
-    "latestPublishedAt": "2026-11-05T00:00:00.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-1mh7698",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "国家能源局新闻动态"
-    ]
-  },
-  {
     "id": "story-1nlumpe",
     "rootId": "src-16gpf58",
     "title": "Kelvin Wong 新演讲：在 PWMA 2026年财富管理行业峰会上的主题演讲",
@@ -66596,8 +66537,8 @@
     "id": "story-12kz9b2",
     "rootId": "src-ttc43l",
     "title": "海南推进城乡建设低碳转型 全面推广绿色建筑",
-    "digest": "海南省住房和城乡建设厅在《海南省应对气候变化的政策与行动2026年度报告》白皮书新闻发布会上介绍，海南新建绿色建筑面积占城镇新建建筑面积比例已提高至100%，城镇新建建筑全面执行绿色建筑基本级标准。截至2025年底，一星级及以上绿色建筑面积占比达到30%，2026年计划达到33%。2025年以来，全省新建城镇建筑项目采用装配式建造的占比已超过80%，并实行“应建尽建”和负面清单管理。海南近期正组织首批“博鳌评价”城乡建设零碳评价工作，对6个项目开展技术评审。",
-    "latest": "海南省住房和城乡建设厅在《海南省应对气候变化的政策与行动2026年度报告》白皮书新闻发布会上介绍，海南新建绿色建筑面积占城镇新建建筑面积比例已提高至100%，城镇新建建筑全面执行绿色建筑基本级标准。截至2025年底，一星级及以上绿色建筑面积占比达到30%，2026年计划达到33%。2025年以来，全省新建城镇建筑项目采用装配式建造的占比已超过80%，并实行“应建尽建”和负面清单管理。海南近期正组织首批“博鳌评价”城乡建设零碳评价工作，对6个项目开展技术评审。",
+    "digest": "海南省住房和城乡建设厅勘察设计与科技处处长林明泉在《海南省应对气候变化的政策与行动2026年度报告》白皮书新闻发布会上介绍，海南新建绿色建筑面积占城镇新建建筑面积比例已提高至100%，城镇新建建筑全面执行绿色建筑基本级标准。截至2025年底，一星级及以上绿色建筑面积占比达到30%，2026年计划达到33%。2025年以来，全省新建城镇建筑项目采用装配式建造的占比已超过80%，并全面实施负面清单管理。海南近期正组织开展首批“博鳌评价”城乡建设零碳评价工作，对6个项目开展技术评审。",
+    "latest": "海南省住房和城乡建设厅勘察设计与科技处处长林明泉在《海南省应对气候变化的政策与行动2026年度报告》白皮书新闻发布会上介绍，海南新建绿色建筑面积占城镇新建建筑面积比例已提高至100%，城镇新建建筑全面执行绿色建筑基本级标准。截至2025年底，一星级及以上绿色建筑面积占比达到30%，2026年计划达到33%。2025年以来，全省新建城镇建筑项目采用装配式建造的占比已超过80%，并全面实施负面清单管理。海南近期正组织开展首批“博鳌评价”城乡建设零碳评价工作，对6个项目开展技术评审。",
     "memberIds": [
       "src-ttc43l"
     ],
@@ -75170,7 +75111,7 @@
     "rootId": "src-d4850j",
     "title": "“这会改变我的人生”：沙特阿拉伯可再生能源行业移民工人的救济、赔偿与正义 - 商业与人权资源中心",
     "digest": "商业与人权资源中心发布内容，聚焦沙特阿拉伯可再生能源行业移民工人在救济、赔偿与正义方面的处境，并引用一名工人“这会改变我的人生”的说法。",
-    "latest": "“It would change my life”: Remedy, reparations and justice for migrant workers in Saudi Arabia’s renewable energy industry    Business and Human Rights Centre",
+    "latest": "“这会改变我的人生”：沙特阿拉伯可再生能源行业移民工人的补救、赔偿与正义——商业与人权资源中心",
     "memberIds": [
       "src-d4850j",
       "src-sk8ja9",
@@ -75231,7 +75172,7 @@
         "extractionStatus": "unverified"
       },
       {
-        "title": "“It would change my life”: Rem",
+        "title": "“这会改变我的人生”：沙特阿拉伯可再生能源行业移民工人的补救",
         "subject": "",
         "action": "",
         "object": "",
@@ -79578,7 +79519,7 @@
     "rootId": "src-1ovpcg",
     "title": "关于2026年记账式附息（二十四期）国债发行工作有关事宜的通知",
     "digest": "关于2026年记账式附息（二十四期）国债发行工作有关事宜的通知",
-    "latest": "关于2026年记账式贴现（七十八期）国债发行工作有关事宜的通知",
+    "latest": "关于2026年记账式附息（十九期）国债第二次续发行工作有关事宜的通知",
     "memberIds": [
       "src-1ovpcg",
       "src-cvaarb",
@@ -79586,7 +79527,8 @@
       "src-17xuzys",
       "src-97e7bj",
       "src-6k1o0z",
-      "src-vavmgr"
+      "src-vavmgr",
+      "src-1j6mxym"
     ],
     "facts": [
       {
@@ -79658,13 +79600,23 @@
         "sourceAttribution": "财政部政策发布",
         "materialId": "src-vavmgr",
         "extractionStatus": "unverified"
+      },
+      {
+        "title": "关于2026年记账式附息（十九期）国债第二次续发行工作有关事",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-1j6mxym",
+        "extractionStatus": "unverified"
       }
     ],
     "participants": [
       "mof-policy"
     ],
     "firstPublishedAt": "2026-11-18T00:00:00.000Z",
-    "latestPublishedAt": "2026-12-01T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-02T00:00:00.000Z",
     "heat": 0,
     "relations": [
       {
@@ -79701,6 +79653,11 @@
         "memberId": "src-vavmgr",
         "relation": "SAME_STORY",
         "confidence": 0.7391304347826088
+      },
+      {
+        "memberId": "src-1j6mxym",
+        "relation": "SAME_STORY",
+        "confidence": 0.7360747380985777
       }
     ],
     "heat6hAgo": 0,
@@ -93782,8 +93739,8 @@
     "id": "story-1wjk7cr",
     "rootId": "src-1env7ew",
     "title": "气候转型融资：从变革理论到实施——COP31工作文件",
-    "digest": "气候转型融资小组发布COP31工作文件，提出一套供各国结合本国国情采用的“转型融资”框架，目标是以长期、系统且可持续的方式使资金流动与气候目标及可持续发展目标对齐。文件就各国如何识别并克服结构性障碍、在现有国家自主贡献和国家适应计划基础上推进工作提供指引，并支持制定政策以推动低排放、公正且有韧性的发展战略与计划实现规模化实施和融资，同时强调私营部门应尽早参与设计可投资方案。",
-    "latest": "气候转型融资小组发布COP31工作文件，提出一套供各国结合本国国情采用的“转型融资”框架，目标是以长期、系统且可持续的方式使资金流动与气候目标及可持续发展目标对齐。文件就各国如何识别并克服结构性障碍、在现有国家自主贡献和国家适应计划基础上推进工作提供指引，并支持制定政策以推动低排放、公正且有韧性的发展战略与计划实现规模化实施和融资，同时强调私营部门应尽早参与设计可投资方案。",
+    "digest": "气候转型融资组织发布的COP31工作文件提出一套供各国结合本国情况调整的框架，目标是实现“转型融资”，即让资金流动以长期、系统且可持续的方式与气候目标和可持续发展目标保持一致。文件就各国如何识别并克服结构性障碍、依托现有国家自主贡献和国家适应计划提供指引，并建议制定政策以推动低排放、公正且有韧性的发展战略与计划获得大规模实施和融资，同时让私营部门尽早参与设计可投资方案。",
+    "latest": "气候转型融资组织发布的COP31工作文件提出一套供各国结合本国情况调整的框架，目标是实现“转型融资”，即让资金流动以长期、系统且可持续的方式与气候目标和可持续发展目标保持一致。文件就各国如何识别并克服结构性障碍、依托现有国家自主贡献和国家适应计划提供指引，并建议制定政策以推动低排放、公正且有韧性的发展战略与计划获得大规模实施和融资，同时让私营部门尽早参与设计可投资方案。",
     "memberIds": [
       "src-1env7ew"
     ],
@@ -97465,49 +97422,6 @@
     ]
   },
   {
-    "id": "story-5ih0c7",
-    "rootId": "src-11dmcvh",
-    "title": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
-    "digest": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
-    "latest": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
-    "memberIds": [
-      "src-11dmcvh"
-    ],
-    "facts": [
-      {
-        "title": "December 2026 International Ac",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "IFRS / ISSB 新闻",
-        "materialId": "src-11dmcvh",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "ifrs-issb"
-    ],
-    "firstPublishedAt": "2026-11-27T00:00:00.000Z",
-    "latestPublishedAt": "2026-11-27T00:00:00.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-11dmcvh",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "IFRS / ISSB 新闻"
-    ]
-  },
-  {
     "id": "story-1d09i8o",
     "rootId": "src-1fsbtjs",
     "title": "普华永道泰国在2026年AMCHAM企业影响力大奖中因可持续发展获得表彰 - 普华永道",
@@ -100025,6 +99939,49 @@
     ]
   },
   {
+    "id": "story-rcvys8",
+    "rootId": "src-1dltcqz",
+    "title": "学习新语｜让非物质文化遗产绽放出更加迷人的光彩",
+    "digest": "学习新语｜让非物质文化遗产绽放出更加迷人的光彩",
+    "latest": "学习新语｜让非物质文化遗产绽放出更加迷人的光彩",
+    "memberIds": [
+      "src-1dltcqz"
+    ],
+    "facts": [
+      {
+        "title": "学习新语｜让非物质文化遗产绽放出更加迷人的光彩",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-1dltcqz",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cac-policy"
+    ],
+    "firstPublishedAt": "2026-11-30T00:00:00.000Z",
+    "latestPublishedAt": "2026-11-30T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1dltcqz",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中央网信办政策与要闻"
+    ]
+  },
+  {
     "id": "story-16m6g9u",
     "rootId": "src-1nqt62x",
     "title": "香港交易所将FDR007新增为互换通下的新参考利率",
@@ -100689,8 +100646,8 @@
     "id": "story-1fd56jf",
     "rootId": "src-oi27rk",
     "title": "问答：西班牙右翼获胜对气候和能源意味着什么？",
-    "digest": "在西班牙提前大选后，首相佩德罗·桑切斯的中左翼政府将被…… 文章《问答：西班牙右翼获胜对气候和能源意味着什么？》首先出现在 Carbon Brief 上。",
-    "latest": "在西班牙提前大选后，首相佩德罗·桑切斯的中左翼政府将被…… 文章《问答：西班牙右翼获胜对气候和能源意味着什么？》首先出现在 Carbon Brief 上。",
+    "digest": "西班牙提前大选后，中左翼首相桑切斯领导的政府将被右翼联盟取代，预计由人民党与明确持气候怀疑立场的Vox党联合执政，气候与能源政策可能明显转向。桑切斯政府任内西班牙排放较2018年下降21%，2025年低碳电源占电力供应75%，太阳能发电量从12.7太瓦时增至63太瓦时。人民党表示将放缓或逆转气候政策，放弃关闭剩余五座核电站的计划，并侧重强化电力系统和为数据中心保障电网接入。",
+    "latest": "西班牙提前大选后，中左翼首相桑切斯领导的政府将被右翼联盟取代，预计由人民党与明确持气候怀疑立场的Vox党联合执政，气候与能源政策可能明显转向。桑切斯政府任内西班牙排放较2018年下降21%，2025年低碳电源占电力供应75%，太阳能发电量从12.7太瓦时增至63太瓦时。人民党表示将放缓或逆转气候政策，放弃关闭剩余五座核电站的计划，并侧重强化电力系统和为数据中心保障电网接入。",
     "memberIds": [
       "src-oi27rk"
     ],
@@ -101495,8 +101452,8 @@
     "id": "story-1pd8fz1",
     "rootId": "src-13vfu8t",
     "title": "关于征求《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿...",
-    "digest": "财政部与生态环境部联合起草《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》，并印发征求意见，反馈截止时间为2026年12月18日，意见需提交至财政部会计司。该征求意见稿旨在规范企业生物多样性相关信息披露，推进我国可持续披露准则体系建设。",
-    "latest": "财政部与生态环境部联合起草《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》，并印发征求意见，反馈截止时间为2026年12月18日，意见需提交至财政部会计司。该征求意见稿旨在规范企业生物多样性相关信息披露，推进我国可持续披露准则体系建设。",
+    "digest": "财政部与生态环境部联合起草《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》，现公开征求意见，反馈须于2026年12月18日前提交至财政部会计司，材料中需注明联系人及联系方式。该征求意见稿旨在规范企业生物多样性相关信息披露，推进我国可持续披露准则体系建设。",
+    "latest": "财政部与生态环境部联合起草《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》，现公开征求意见，反馈须于2026年12月18日前提交至财政部会计司，材料中需注明联系人及联系方式。该征求意见稿旨在规范企业生物多样性相关信息披露，推进我国可持续披露准则体系建设。",
     "memberIds": [
       "src-13vfu8t"
     ],
@@ -103652,8 +103609,8 @@
     "id": "story-10c3y8z",
     "rootId": "src-2pv437",
     "title": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整改",
-    "digest": "广汉生态环境局经排查确认，广汉市辖区内的四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。此前12月1日网络反映广汉市与成都市青白江区交界区域存在异味扰民，广汉市政府责成该局成立工作组开展全面排查调查。下一步，广汉生态环境局将对企业深入调查，对违法违规行为坚决严肃查处，并及时向社会公布相关情况。",
-    "latest": "广汉生态环境局经排查确认，广汉市辖区内的四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。此前12月1日网络反映广汉市与成都市青白江区交界区域存在异味扰民，广汉市政府责成该局成立工作组开展全面排查调查。下一步，广汉生态环境局将对企业深入调查，对违法违规行为坚决严肃查处，并及时向社会公布相关情况。",
+    "digest": "广汉生态环境局经排查确认，辖区内四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。此前12月1日，网络反映广汉市与成都市青白江区交界区域存在异味扰民问题，广汉市政府责成该局成立工作组开展全面排查调查。广汉生态环境局表示，下一步将深入调查该企业，对违法违规行为坚决严肃查处，并及时向社会公布相关情况。",
+    "latest": "广汉生态环境局经排查确认，辖区内四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。此前12月1日，网络反映广汉市与成都市青白江区交界区域存在异味扰民问题，广汉市政府责成该局成立工作组开展全面排查调查。广汉生态环境局表示，下一步将深入调查该企业，对违法违规行为坚决严肃查处，并及时向社会公布相关情况。",
     "memberIds": [
       "src-2pv437"
     ],
@@ -104339,15 +104296,15 @@
   {
     "id": "story-aki9yr",
     "rootId": "src-um4eda",
-    "title": "Asia urged to put own interests, not geopolitics, first on shipping carbon rule",
-    "digest": "Asia urged to put own interests, not geopolitics, first on shipping carbon rule",
-    "latest": "Asia urged to put own interests, not geopolitics, first on shipping carbon rule",
+    "title": "亚洲被敦促在航运碳规则上以自身利益为先，而非地缘政治",
+    "digest": "亚洲被敦促在航运碳规则上以自身利益为先",
+    "latest": "亚洲被敦促在航运碳规则上以自身利益为先",
     "memberIds": [
       "src-um4eda"
     ],
     "facts": [
       {
-        "title": "Asia urged to put own interest",
+        "title": "亚洲被敦促在航运碳规则上以自身利益为先，而非地缘政治",
         "subject": "",
         "action": "",
         "object": "",
@@ -104468,15 +104425,15 @@
   {
     "id": "story-1bhwyn4",
     "rootId": "src-h05a7r",
-    "title": "EU data centre sustainability: new rules take shape - DLA Piper",
-    "digest": "EU data centre sustainability: new rules take shape    DLA Piper",
-    "latest": "EU data centre sustainability: new rules take shape    DLA Piper",
+    "title": "欧盟数据中心可持续性：新规逐步成形——DLA Piper",
+    "digest": "欧盟数据中心可持续性：新规逐步成形——DLA Piper",
+    "latest": "欧盟数据中心可持续性：新规逐步成形——DLA Piper",
     "memberIds": [
       "src-h05a7r"
     ],
     "facts": [
       {
-        "title": "EU data centre sustainability:",
+        "title": "欧盟数据中心可持续性：新规逐步成形——DLA Piper",
         "subject": "",
         "action": "",
         "object": "",
@@ -104555,8 +104512,8 @@
     "id": "story-te804b",
     "rootId": "src-93hou7",
     "title": "Captura 融资 2000 万美元，用于从海水中去除二氧化碳",
-    "digest": "电化学技术与碳去除公司 Captura 宣布已筹集 2000 万美元",
-    "latest": "电化学技术与碳去除公司 Captura 宣布已筹集 2000 万美元",
+    "digest": "Captura完成2000万美元B轮融资，资金将用于扩大制造能力，并加速其直接海洋捕获技术的商业化；该技术从海水中提取二氧化碳，用于永久封存或再利用。本轮由Equinor Ventures领投，Aviva Investors和Azimut等新投资方参与，Aramco Ventures、Maersk Growth、National Grid Partners等现有投资方继续跟投。Captura于2021年从加州理工学院分拆成立，其电渗析工艺通过向软化海水加入酸和碱来提取溶解无机碳，并在海水排回海洋前平衡pH值。",
+    "latest": "Captura完成2000万美元B轮融资，资金将用于扩大制造能力，并加速其直接海洋捕获技术的商业化；该技术从海水中提取二氧化碳，用于永久封存或再利用。本轮由Equinor Ventures领投，Aviva Investors和Azimut等新投资方参与，Aramco Ventures、Maersk Growth、National Grid Partners等现有投资方继续跟投。Captura于2021年从加州理工学院分拆成立，其电渗析工艺通过向软化海水加入酸和碱来提取溶解无机碳，并在海水排回海洋前平衡pH值。",
     "memberIds": [
       "src-93hou7"
     ],
@@ -104597,15 +104554,15 @@
   {
     "id": "story-ptv3bn",
     "rootId": "src-19gf83m",
-    "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
-    "digest": "In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.",
-    "latest": "In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.",
+    "title": "墨西哥社区应对气候变化“为了我们的子孙后代”",
+    "digest": "在墨西哥塔巴斯科州，当地社区正在修复沿海生态系统，以增强韧性并降低灾害风险。",
+    "latest": "在墨西哥塔巴斯科州，当地社区正在修复沿海生态系统，以增强韧性并降低灾害风险。",
     "memberIds": [
       "src-19gf83m"
     ],
     "facts": [
       {
-        "title": "Communities in Mexico tackle c",
+        "title": "墨西哥社区应对气候变化“为了我们的子孙后代”",
         "subject": "",
         "action": "",
         "object": "",
@@ -104727,8 +104684,8 @@
     "id": "story-uw826s",
     "rootId": "src-lj8gah",
     "title": "11月成为全球平均气温首次较前工业化时代高出2摄氏度的月份",
-    "digest": "欧盟哥白尼气候变化服务局的初步数据显示，11月日均气温较1850至1900年基线高出2.05摄氏度，成为全球首个月均气温突破2摄氏度的月份。科学家表示，单月纪录不足以说明巴黎协定目标上限已被突破，但可能是更热地球的前兆；截至周三，连续至少高出2摄氏度的天数已达16天，11月28日最高达2.3摄氏度。长期全球升温目前约1.4摄氏度，当前政策下本世纪末预计升温2.7摄氏度。科学家预计本轮厄尔尼诺本月见顶，其干旱、火灾和洪水影响将延续至新年。",
-    "latest": "欧盟哥白尼气候变化服务局的初步数据显示，11月日均气温较1850至1900年基线高出2.05摄氏度，成为全球首个月均气温突破2摄氏度的月份。科学家表示，单月纪录不足以说明巴黎协定目标上限已被突破，但可能是更热地球的前兆；截至周三，连续至少高出2摄氏度的天数已达16天，11月28日最高达2.3摄氏度。长期全球升温目前约1.4摄氏度，当前政策下本世纪末预计升温2.7摄氏度。科学家预计本轮厄尔尼诺本月见顶，其干旱、火灾和洪水影响将延续至新年。",
+    "digest": "欧盟哥白尼气候变化服务局的初步数据显示，11月日均气温较1850—1900年基线高出2.05摄氏度，成为全球首个月均气温突破较前工业化时代高出2摄氏度的月份。科学家表示，单月纪录不足以说明《巴黎协定》温控上限已被突破，但可能是更热地球的前兆；截至11月28日，连续至少高出2摄氏度的天数已达16天，最高达2.3摄氏度。伯克利地球研究机构的Zeke Hausfather称，全球气温本周晚些时候可能回落，但预计仍将在一段时间内高于2摄氏度。长期全球升温目前约为1.4摄氏度，在当前政策下，本世纪末全球预计升温2.7摄氏度。",
+    "latest": "欧盟哥白尼气候变化服务局的初步数据显示，11月日均气温较1850—1900年基线高出2.05摄氏度，成为全球首个月均气温突破较前工业化时代高出2摄氏度的月份。科学家表示，单月纪录不足以说明《巴黎协定》温控上限已被突破，但可能是更热地球的前兆；截至11月28日，连续至少高出2摄氏度的天数已达16天，最高达2.3摄氏度。伯克利地球研究机构的Zeke Hausfather称，全球气温本周晚些时候可能回落，但预计仍将在一段时间内高于2摄氏度。长期全球升温目前约为1.4摄氏度，在当前政策下，本世纪末全球预计升温2.7摄氏度。",
     "memberIds": [
       "src-lj8gah"
     ],
@@ -104812,15 +104769,15 @@
   {
     "id": "story-ywc6qx",
     "rootId": "src-bmhygn",
-    "title": "Geopolitics and the geometry of global trade: December 2026 update",
-    "digest": "",
-    "latest": "",
+    "title": "地缘政治与全球贸易的几何格局：2026年12月更新",
+    "digest": "地缘政治与全球贸易的几何格局：2026年12月更新",
+    "latest": "地缘政治与全球贸易的几何格局：2026年12月更新",
     "memberIds": [
       "src-bmhygn"
     ],
     "facts": [
       {
-        "title": "Geopolitics and the geometry o",
+        "title": "地缘政治与全球贸易的几何格局：2026年12月更新",
         "subject": "",
         "action": "",
         "object": "",
@@ -104898,15 +104855,15 @@
   {
     "id": "story-1a6kpx9",
     "rootId": "src-lmvz4r",
-    "title": "Roundtable: The next UN chief must put climate action at the heart of economic security",
-    "digest": "Roundtable: The next UN chief must put climate action at the heart of economic security",
-    "latest": "Roundtable: The next UN chief must put climate action at the heart of economic security",
+    "title": "圆桌讨论：下一任联合国秘书长必须将气候行动置于经济安全的核心",
+    "digest": "圆桌讨论：下一任联合国秘书长必须将气候行动置于经济安全的核心",
+    "latest": "圆桌讨论：下一任联合国秘书长必须将气候行动置于经济安全的核心",
     "memberIds": [
       "src-lmvz4r"
     ],
     "facts": [
       {
-        "title": "Roundtable: The next UN chief ",
+        "title": "圆桌讨论：下一任联合国秘书长必须将气候行动置于经济安全的核心",
         "subject": "",
         "action": "",
         "object": "",
@@ -104941,15 +104898,15 @@
   {
     "id": "story-1ouwlsr",
     "rootId": "src-1aj932c",
-    "title": "Reinventing Oil and Gas Production with Autonomous Operations",
-    "digest": "Reinventing Oil and Gas Production with Autonomous Operations",
-    "latest": "Reinventing Oil and Gas Production with Autonomous Operations",
+    "title": "以自主运营重塑油气生产",
+    "digest": "以自主运营重塑油气生产",
+    "latest": "以自主运营重塑油气生产",
     "memberIds": [
       "src-1aj932c"
     ],
     "facts": [
       {
-        "title": "Reinventing Oil and Gas Produc",
+        "title": "以自主运营重塑油气生产",
         "subject": "",
         "action": "",
         "object": "",
@@ -104984,15 +104941,15 @@
   {
     "id": "story-5e0ljw",
     "rootId": "src-1rdeg0q",
-    "title": "The Auto Industry Is Investing in AI. Why Are Car Buyers Still Frustrated?",
-    "digest": "The Auto Industry Is Investing in AI. Why Are Car Buyers Still Frustrated?",
-    "latest": "The Auto Industry Is Investing in AI. Why Are Car Buyers Still Frustrated?",
+    "title": "汽车行业正在投资人工智能。为何购车者仍感不满？",
+    "digest": "汽车行业正在投资人工智能。为何购车者仍感不满？",
+    "latest": "汽车行业正在投资人工智能。为何购车者仍感不满？",
     "memberIds": [
       "src-1rdeg0q"
     ],
     "facts": [
       {
-        "title": "The Auto Industry Is Investing",
+        "title": "汽车行业正在投资人工智能。为何购车者仍感不满？",
         "subject": "",
         "action": "",
         "object": "",
@@ -105027,15 +104984,15 @@
   {
     "id": "story-whzdnn",
     "rootId": "src-1g2qje5",
-    "title": "Winning the AI-First Banking Customer",
-    "digest": "Winning the AI-First Banking Customer",
-    "latest": "Winning the AI-First Banking Customer",
+    "title": "赢得人工智能优先的银行客户",
+    "digest": "赢得人工智能优先的银行客户",
+    "latest": "赢得人工智能优先的银行客户",
     "memberIds": [
       "src-1g2qje5"
     ],
     "facts": [
       {
-        "title": "Winning the AI-First Banking C",
+        "title": "赢得人工智能优先的银行客户",
         "subject": "",
         "action": "",
         "object": "",
@@ -105114,8 +105071,8 @@
     "id": "story-1pnouxr",
     "rootId": "src-cqhppe",
     "title": "中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货...",
-    "digest": "中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货...",
-    "latest": "中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货...",
+    "digest": "中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货",
+    "latest": "中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货",
     "memberIds": [
       "src-cqhppe"
     ],
@@ -105154,17 +105111,576 @@
     ]
   },
   {
+    "id": "story-exnysl",
+    "rootId": "src-wti48i",
+    "title": "New Spanish-language IFRS 20 webcast: Overview of IFRS 20 Regulatory Assets and Regulatory Liabilities",
+    "digest": "New Spanish-language IFRS 20 webcast: Overview of IFRS 20 Regulatory Assets and Regulatory Liabilities",
+    "latest": "New Spanish-language IFRS 20 webcast: Overview of IFRS 20 Regulatory Assets and Regulatory Liabilities",
+    "memberIds": [
+      "src-wti48i"
+    ],
+    "facts": [
+      {
+        "title": "New Spanish-language IFRS 20 w",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "IFRS / ISSB 新闻",
+        "materialId": "src-wti48i",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ifrs-issb"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-wti48i",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "IFRS / ISSB 新闻"
+    ]
+  },
+  {
+    "id": "story-z60g7",
+    "rootId": "src-1g79gw3",
+    "title": "Kiara Worth | UN Climate Change 03 Dec 2026 Strengthening climate multilateralism for a new era of delivery - statement from UN Climate Change Executive Secretary UN Climate Statement",
+    "digest": "Kiara Worth | UN Climate Change 03 Dec 2026 Strengthening climate multilateralism for a new era of delivery - statement from UN Climate Change Executive Secretary UN Climate Statement",
+    "latest": "Kiara Worth | UN Climate Change 03 Dec 2026 Strengthening climate multilateralism for a new era of delivery - statement from UN Climate Change Executive Secretary UN Climate Statement",
+    "memberIds": [
+      "src-1g79gw3"
+    ],
+    "facts": [
+      {
+        "title": "Kiara Worth | UN Climate Chang",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "联合国气候变化框架公约（UNFCCC）新闻",
+        "materialId": "src-1g79gw3",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "unfccc-news"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1g79gw3",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "联合国气候变化框架公约（UNFCCC）新闻"
+    ]
+  },
+  {
+    "id": "story-b08e47",
+    "rootId": "src-1rgvvjs",
+    "title": "“环境应急·2026”广西典型突发生态环境事件部区联合应急演练成功举行",
+    "digest": "“环境应急·2026”广西典型突发生态环境事件部区联合应急演练成功举行",
+    "latest": "“环境应急·2026”广西典型突发生态环境事件部区联合应急演练成功举行",
+    "memberIds": [
+      "src-1rgvvjs"
+    ],
+    "facts": [
+      {
+        "title": "“环境应急·2026”广西典型突发生态环境事件部区联合应急演",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中国生态环境部新闻",
+        "materialId": "src-1rgvvjs",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mee-china"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1rgvvjs",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中国生态环境部新闻"
+    ]
+  },
+  {
+    "id": "story-vd5z98",
+    "rootId": "src-1aax19o",
+    "title": "财政部吉林监管局：落实财政科学管理要求 护航基层财政平稳运行",
+    "digest": "财政部吉林监管局：落实财政科学管理要求 护航基层财政平稳运行",
+    "latest": "财政部吉林监管局：落实财政科学管理要求 护航基层财政平稳运行",
+    "memberIds": [
+      "src-1aax19o"
+    ],
+    "facts": [
+      {
+        "title": "财政部吉林监管局：落实财政科学管理要求 护航基层财政平稳运行",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-1aax19o",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mof-policy"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1aax19o",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "财政部政策发布"
+    ]
+  },
+  {
+    "id": "story-10ogshq",
+    "rootId": "src-150qrof",
+    "title": "财政部贵州监管局：坚持“三联”促“三实”推动基层“三保”监管工作提...",
+    "digest": "财政部贵州监管局：坚持“三联”促“三实”推动基层“三保”监管工作提...",
+    "latest": "财政部贵州监管局：坚持“三联”促“三实”推动基层“三保”监管工作提...",
+    "memberIds": [
+      "src-150qrof"
+    ],
+    "facts": [
+      {
+        "title": "财政部贵州监管局：坚持“三联”促“三实”推动基层“三保”监管",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-150qrof",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mof-policy"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-150qrof",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "财政部政策发布"
+    ]
+  },
+  {
+    "id": "story-9cd805",
+    "rootId": "src-18x2klo",
+    "title": "中国人民银行行长潘功胜会见有关国际经济组织负责人",
+    "digest": "中国人民银行行长潘功胜会见有关国际经济组织负责人",
+    "latest": "中国人民银行行长潘功胜会见有关国际经济组织负责人",
+    "memberIds": [
+      "src-18x2klo"
+    ],
+    "facts": [
+      {
+        "title": "中国人民银行行长潘功胜会见有关国际经济组织负责人",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中国人民银行公告",
+        "materialId": "src-18x2klo",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "pbc-policy"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-18x2klo",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中国人民银行公告"
+    ]
+  },
+  {
+    "id": "story-hrcsc",
+    "rootId": "src-hqmql1",
+    "title": "“品牌中国·浙江力量”交流活动在杭州举行",
+    "digest": "“品牌中国·浙江力量”交流活动在杭州举行",
+    "latest": "“品牌中国·浙江力量”交流活动在杭州举行",
+    "memberIds": [
+      "src-hqmql1"
+    ],
+    "facts": [
+      {
+        "title": "“品牌中国·浙江力量”交流活动在杭州举行",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家发改委新闻动态",
+        "materialId": "src-hqmql1",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ndrc-news"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-hqmql1",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "国家发改委新闻动态"
+    ]
+  },
+  {
+    "id": "story-uaf65h",
+    "rootId": "src-1w0ypjv",
+    "title": "国家发展改革委民营局围绕农业、基础设施等领域向民营企业公开推介46个投资项目",
+    "digest": "国家发展改革委民营局围绕农业、基础设施等领域向民营企业公开推介46个投资项目",
+    "latest": "国家发展改革委民营局围绕农业、基础设施等领域向民营企业公开推介46个投资项目",
+    "memberIds": [
+      "src-1w0ypjv"
+    ],
+    "facts": [
+      {
+        "title": "国家发展改革委民营局围绕农业、基础设施等领域向民营企业公开推",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家发改委新闻动态",
+        "materialId": "src-1w0ypjv",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ndrc-news"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1w0ypjv",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "国家发改委新闻动态"
+    ]
+  },
+  {
+    "id": "story-tnzif6",
+    "rootId": "src-afs1dm",
+    "title": "学习新语｜讲好我们正在经历的新时代故事",
+    "digest": "学习新语｜讲好我们正在经历的新时代故事",
+    "latest": "学习新语｜讲好我们正在经历的新时代故事",
+    "memberIds": [
+      "src-afs1dm"
+    ],
+    "facts": [
+      {
+        "title": "学习新语｜讲好我们正在经历的新时代故事",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-afs1dm",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cac-policy"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-afs1dm",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中央网信办政策与要闻"
+    ]
+  },
+  {
+    "id": "story-ssjosu",
+    "rootId": "src-1rzampc",
+    "title": "天天学习｜外交舞台上的“中国味道”",
+    "digest": "天天学习｜外交舞台上的“中国味道”",
+    "latest": "天天学习｜外交舞台上的“中国味道”",
+    "memberIds": [
+      "src-1rzampc"
+    ],
+    "facts": [
+      {
+        "title": "天天学习｜外交舞台上的“中国味道”",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-1rzampc",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cac-policy"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1rzampc",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中央网信办政策与要闻"
+    ]
+  },
+  {
+    "id": "story-14enzcs",
+    "rootId": "src-ga5pt9",
+    "title": "总书记关心非遗保护传承的故事",
+    "digest": "总书记关心非遗保护传承的故事",
+    "latest": "总书记关心非遗保护传承的故事",
+    "memberIds": [
+      "src-ga5pt9"
+    ],
+    "facts": [
+      {
+        "title": "总书记关心非遗保护传承的故事",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-ga5pt9",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cac-policy"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-ga5pt9",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中央网信办政策与要闻"
+    ]
+  },
+  {
+    "id": "story-1ujq6gx",
+    "rootId": "src-1osebot",
+    "title": "产业兴观丨人走到哪网跟到哪，新一代通信网加速到来",
+    "digest": "产业兴观丨人走到哪网跟到哪，新一代通信网加速到来",
+    "latest": "产业兴观丨人走到哪网跟到哪，新一代通信网加速到来",
+    "memberIds": [
+      "src-1osebot"
+    ],
+    "facts": [
+      {
+        "title": "产业兴观丨人走到哪网跟到哪，新一代通信网加速到来",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-1osebot",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cac-policy"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1osebot",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中央网信办政策与要闻"
+    ]
+  },
+  {
+    "id": "story-1xlnull",
+    "rootId": "src-kg733j",
+    "title": "Record-breaking El Niño set to continue until at least March 2027",
+    "digest": "Record-breaking El Niño set to continue until at least March 2027",
+    "latest": "Record-breaking El Niño set to continue until at least March 2027",
+    "memberIds": [
+      "src-kg733j"
+    ],
+    "facts": [
+      {
+        "title": "Record-breaking El Niño set to",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "世界气象组织（WMO）新闻",
+        "materialId": "src-kg733j",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "wmo-news"
+    ],
+    "firstPublishedAt": "2026-12-03T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-03T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-kg733j",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "世界气象组织（WMO）新闻"
+    ]
+  },
+  {
     "id": "story-1445s0h",
     "rootId": "src-pf4dqk",
-    "title": "Albanese government approves largest coalmine expansion in NSW history",
-    "digest": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has approved the largest coalmine expansion in New South Wales history, allowing mining to continue until 2045 at a Hunter Valley project that is expected to lead to more than 800m tonnes of climate pollution.",
-    "latest": "Hunter Valley Operations project, which will create more than 800m tonnes of climate pollution, will continue until 2045 Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here The Albanese government has approved the largest coalmine expansion in New South Wales history, allowing mining to continue until 2045 at a Hunter Valley project that is expected to lead to more than 800m tonnes of climate pollution.",
+    "title": "阿尔巴尼斯政府批准新南威尔士州历史上最大规模的煤矿扩建",
+    "digest": "亨特谷运营项目将造成超过8亿吨气候污染，并将持续至2045年。在此注册订阅气候与环境编辑亚当·莫顿的免费“清洁空气”通讯。阿尔巴尼斯政府已批准新南威尔士州历史上最大规模的煤矿扩建，允许亨特谷的一个项目开采持续至2045年，该项目预计将导致超过8亿吨的气候污染。",
+    "latest": "亨特谷运营项目将造成超过8亿吨气候污染，并将持续至2045年。在此注册订阅气候与环境编辑亚当·莫顿的免费“清洁空气”通讯。阿尔巴尼斯政府已批准新南威尔士州历史上最大规模的煤矿扩建，允许亨特谷的一个项目开采持续至2045年，该项目预计将导致超过8亿吨的气候污染。",
     "memberIds": [
       "src-pf4dqk"
     ],
     "facts": [
       {
-        "title": "Albanese government approves l",
+        "title": "阿尔巴尼斯政府批准新南威尔士州历史上最大规模的煤矿扩建",
         "subject": "",
         "action": "",
         "object": "",
@@ -105194,6 +105710,307 @@
     "signalCount": 0,
     "sourceNames": [
       "卫报气候专题（限定 ESG）"
+    ]
+  },
+  {
+    "id": "story-1v7449u",
+    "rootId": "src-14ushuc",
+    "title": "Real Economy Policy Engagement for the Climate Transition: A Supporting Note for Banks",
+    "digest": "Effective national and regional policies are essential to enabling the real economy's transition to net zero. Strong policy frameworks can help unlock investment, reduce transition barriers, and create the market conditions needed for businesses to decarbonize. For banks, this can strengthen long-term resilience to climate-related risks while supporting the achievement of their own climate and decarbonization objectives.",
+    "latest": "Effective national and regional policies are essential to enabling the real economy's transition to net zero. Strong policy frameworks can help unlock investment, reduce transition barriers, and create the market conditions needed for businesses to decarbonize. For banks, this can strengthen long-term resilience to climate-related risks while supporting the achievement of their own climate and decarbonization objectives.",
+    "memberIds": [
+      "src-14ushuc"
+    ],
+    "facts": [
+      {
+        "title": "Real Economy Policy Engagement",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "UNEP FI 可持续金融（限定 ESG）",
+        "materialId": "src-14ushuc",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "unep-fi-news"
+    ],
+    "firstPublishedAt": "2026-12-03T07:55:08.000Z",
+    "latestPublishedAt": "2026-12-03T07:55:08.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-14ushuc",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "UNEP FI 可持续金融（限定 ESG）"
+    ]
+  },
+  {
+    "id": "story-gd1i9n",
+    "rootId": "src-pv43o2",
+    "title": "LEGO Launches Battery Storage System to Expand Use of Solar Energy at New Plant",
+    "digest": "The LEGO Group announced the official operation of a battery energy storage system at its",
+    "latest": "The LEGO Group announced the official operation of a battery energy storage system at its",
+    "memberIds": [
+      "src-pv43o2"
+    ],
+    "facts": [
+      {
+        "title": "LEGO Launches Battery Storage ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-pv43o2",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "esgtoday"
+    ],
+    "firstPublishedAt": "2026-12-03T09:42:17.000Z",
+    "latestPublishedAt": "2026-12-03T09:42:17.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-pv43o2",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "ESG Today（全球 ESG 新闻）"
+    ]
+  },
+  {
+    "id": "story-11j0b36",
+    "rootId": "src-11ygij0",
+    "title": "NatWest Launches Transition Loans to Fund Decarbonization Projects that Can’t Access Green Financing",
+    "digest": "UK-based financial services company NatWest Group announced the launch of its first labeled transition loan",
+    "latest": "UK-based financial services company NatWest Group announced the launch of its first labeled transition loan",
+    "memberIds": [
+      "src-11ygij0"
+    ],
+    "facts": [
+      {
+        "title": "NatWest Launches Transition Lo",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-11ygij0",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "esgtoday"
+    ],
+    "firstPublishedAt": "2026-12-03T10:49:56.000Z",
+    "latestPublishedAt": "2026-12-03T10:49:56.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-11ygij0",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "ESG Today（全球 ESG 新闻）"
+    ]
+  },
+  {
+    "id": "story-1x5toag",
+    "rootId": "src-i62nqb",
+    "title": "HSBC Launches $1 Billion Energy Transition Finance Facility for Mexican Companies",
+    "digest": "HSBC announced the launch of its Plan México Sustainability & Transition Credit Facility",
+    "latest": "HSBC announced the launch of its Plan México Sustainability & Transition Credit Facility",
+    "memberIds": [
+      "src-i62nqb"
+    ],
+    "facts": [
+      {
+        "title": "HSBC Launches $1 Billion Energ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-i62nqb",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "esgtoday"
+    ],
+    "firstPublishedAt": "2026-12-03T11:53:04.000Z",
+    "latestPublishedAt": "2026-12-03T11:53:04.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-i62nqb",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "ESG Today（全球 ESG 新闻）"
+    ]
+  },
+  {
+    "id": "story-1y2wy7v",
+    "rootId": "src-1rl7hz1",
+    "title": "'This El Niño is off our charts', says world meteorologist – video",
+    "digest": "The current El Niño is the strongest since modern measurements began, according to Celeste Saulo, the secretary general of the World Meteorological Organization (WMO). The climate event has already caused devastating floods, droughts and crop failures and Saulo warned: 'This El Niño will hurt and is already hurting.' The WMO forecasts it will peak in December and January but that its impact will continue well beyond into 2027, exacerbated by global heating Continue reading...",
+    "latest": "The current El Niño is the strongest since modern measurements began, according to Celeste Saulo, the secretary general of the World Meteorological Organization (WMO). The climate event has already caused devastating floods, droughts and crop failures and Saulo warned: 'This El Niño will hurt and is already hurting.' The WMO forecasts it will peak in December and January but that its impact will continue well beyond into 2027, exacerbated by global heating Continue reading...",
+    "memberIds": [
+      "src-1rl7hz1"
+    ],
+    "facts": [
+      {
+        "title": "'This El Niño is off our chart",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "卫报气候专题（限定 ESG）",
+        "materialId": "src-1rl7hz1",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "guardian-climate"
+    ],
+    "firstPublishedAt": "2026-12-03T12:07:35.000Z",
+    "latestPublishedAt": "2026-12-03T12:07:35.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1rl7hz1",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "卫报气候专题（限定 ESG）"
+    ]
+  },
+  {
+    "id": "story-wpqwuy",
+    "rootId": "src-nozy7r",
+    "title": "The big Baaja permit reform is coming, speeding up all sorts of projects – for climate good or ill",
+    "digest": "The new bill could turbocharge the response to the climate crisis, or usher in fossil fuels, datacenters and other polluting projects The sweeping permitting bill passed by Congress, the largest rewrite of US environmental laws in decades, has riven green groups and Democrats over its high-stakes gamble – one that could turbocharge the response to the climate crisis or usher in fossil fuels, datacenters and other polluting projects.",
+    "latest": "The new bill could turbocharge the response to the climate crisis, or usher in fossil fuels, datacenters and other polluting projects The sweeping permitting bill passed by Congress, the largest rewrite of US environmental laws in decades, has riven green groups and Democrats over its high-stakes gamble – one that could turbocharge the response to the climate crisis or usher in fossil fuels, datacenters and other polluting projects.",
+    "memberIds": [
+      "src-nozy7r"
+    ],
+    "facts": [
+      {
+        "title": "The big Baaja permit reform is",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "卫报气候专题（限定 ESG）",
+        "materialId": "src-nozy7r",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "guardian-climate"
+    ],
+    "firstPublishedAt": "2026-12-03T12:30:50.000Z",
+    "latestPublishedAt": "2026-12-03T12:30:50.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-nozy7r",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "卫报气候专题（限定 ESG）"
+    ]
+  },
+  {
+    "id": "story-1lfir8a",
+    "rootId": "src-5f0ktu",
+    "title": "CDP Reports 18% Increase in Companies Receiving Top Sustainability Reporting Scores in 2026",
+    "digest": "Environmental sustainability reporting platform CDP announced the release of its “A List” of top performers",
+    "latest": "Environmental sustainability reporting platform CDP announced the release of its “A List” of top performers",
+    "memberIds": [
+      "src-5f0ktu"
+    ],
+    "facts": [
+      {
+        "title": "CDP Reports 18% Increase in Co",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-5f0ktu",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "esgtoday"
+    ],
+    "firstPublishedAt": "2026-12-03T12:59:44.000Z",
+    "latestPublishedAt": "2026-12-03T12:59:44.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-5f0ktu",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "ESG Today（全球 ESG 新闻）"
     ]
   }
 ]
