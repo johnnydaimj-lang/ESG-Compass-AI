@@ -6,6 +6,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { knowledgeRegionCount, knowledgeStatus, resolveKnowledgeEvidence } from "../lib/knowledge-policy";
 import { knowledgeTimeline, selectKnowledgePolicies } from "../lib/knowledge-browser";
 import WorldMapSection from "../components/WorldMapSection";
+import KnowledgeLibrary from "../components/KnowledgeLibrary";
 import { getAllZones } from "../lib/zones-store";
 
 const data = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
@@ -45,7 +46,11 @@ test("global reference guidance does not become local law, jurisdiction coverage
 
 test("current UI exposes migrated cards without the old link dump or false country coverage", () => {
   const oldRegions = [{ name: "欧盟", regulations: [{ documents: [{ title: "尚未核实的旧资料", sourceUrl: "https://example.com/stale" }] }] }];
-  const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: oldRegions, zoneName: "生物多样性", policies: resolve("biodiversity"), selected: "全球", onRegionChange: () => {} }));
+  const policies = resolve("biodiversity");
+  const html = renderToStaticMarkup(createElement("div", null,
+    createElement(WorldMapSection, { regions: oldRegions, zoneName: "生物多样性", policies, selected: "全球", onRegionChange: () => {} }),
+    createElement(KnowledgeLibrary, { policies, selected: "全球" }),
+  ));
   assert.ok(html.includes("TNFD自然相关披露建议"));
   assert.ok(html.includes("已核对 1 个国家 / 地区 · 3 项资料"));
   assert.ok(!html.includes("早期收集的资料链接"));

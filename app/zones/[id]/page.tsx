@@ -31,7 +31,7 @@ export default async function ZoneDetailPage({ params }: Props) {
   const reports = recentKnowledgeReports(getRegulationsForZone(zone.id, 100), asOf, 100)
     .filter((item) => !matterLinks.has(`/events/${encodeURIComponent(item.id)}`)).slice(0, 12);
 
-  return <div className="mx-auto max-w-5xl space-y-8">
+  return <div className="mx-auto max-w-7xl">
     <header>
       <Link href="/zones" className="inline-flex min-h-9 items-center gap-1.5 text-sm text-ink-soft transition-colors hover:text-brand-deep">
         <ArrowLeft size={14} aria-hidden="true" />知识专区
@@ -39,10 +39,11 @@ export default async function ZoneDetailPage({ params }: Props) {
       <h1 className="mt-3 text-2xl font-semibold tracking-tight text-ink">{zone.name}</h1>
     </header>
 
-    <KnowledgeTopicBrowser regions={(zone.regions || []).map(({ name }) => ({ name }))} zoneId={zone.id} zoneName={zone.name} policies={reference.policies} trends={reference.trends} insights={insights}>
+    <div className="mt-8"><KnowledgeTopicBrowser regions={(zone.regions || []).map(({ name }) => ({ name }))} zoneId={zone.id} zoneName={zone.name} policies={reference.policies} trends={reference.trends} insights={insights}>
 
-    <section id="topic-changes" className="scroll-mt-24 border-t border-line pt-7" aria-labelledby="topic-changes-title">
-      <h2 id="topic-changes-title" className="text-lg font-semibold text-ink">近期动态 · 全球</h2>
+    <section id="topic-changes" className="rounded-xl border border-line bg-surface p-5" aria-labelledby="topic-changes-title">
+      <p className="text-xs font-semibold tracking-wide text-brand-deep">02 · 持续跟踪</p>
+      <h2 id="topic-changes-title" className="mt-1 text-xl font-semibold tracking-tight text-ink">近期动态 · 全球</h2>
       {matters.length > 0 && <div className="mt-5">
         <h3 className="text-sm font-medium text-ink-soft">事项进展</h3>
         <ul className="mt-2 divide-y divide-line">{matters.slice(0, 3).map((matter) => {
@@ -68,7 +69,7 @@ export default async function ZoneDetailPage({ params }: Props) {
         <ul className="mt-2 space-y-3">{reports.slice(3).map((item) => <li key={item.id}><Link href={`/events/${encodeURIComponent(item.id)}`} className="text-ink-soft hover:text-brand-deep">{getHomeTitle(item)}</Link><p className="mt-1 text-xs text-ink-soft">{item.sourceName} · {publicationDate(item.publishedAt)}</p></li>)}</ul>
       </details>}
     </section>
-    </KnowledgeTopicBrowser>
+    </KnowledgeTopicBrowser></div>
 
   </div>;
 }

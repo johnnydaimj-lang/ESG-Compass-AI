@@ -8,6 +8,7 @@ import { isFeedEligible } from "../lib/feed-policy";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import WorldMapSection from "../components/WorldMapSection";
+import KnowledgeLibrary from "../components/KnowledgeLibrary";
 const asOf = "2026-12-01";
 // Historical acceptance cases use the evidence known on that day; newer
 // reviewed additions are covered by knowledge-browser.test.ts at their date.
@@ -60,8 +61,10 @@ test("map server markup uses single-text SVG titles and explicit accessible sele
   assert.equal(titles.length, 253);
   assert.ok(Buffer.byteLength(html) < 200_000, "map geometry must not return to server markup or hydration data");
   assert.ok(titles.every((title) => !title.includes("<")));
-  assert.ok(html.includes('aria-label="国家 / 地区"') && html.includes('aria-label="资料状态"'));
-  assert.ok(html.includes(`全球 · ${seed.policies.length} 项资料`) || html.includes(`全球<!-- --> · <!-- -->${seed.policies.length}`));
+  assert.ok(html.includes('aria-label="国家 / 地区"') && html.includes('aria-label="地图缩放"'));
+  const library = renderToStaticMarkup(createElement(KnowledgeLibrary, { policies, selected: "全球" }));
+  assert.ok(library.includes('aria-label="资料状态"'));
+  assert.ok(library.includes(`${policies.length} 项已核对资料`) || library.includes(`${policies.length}<!-- --> 项已核对资料`));
 });
 test("issued future-period standards do not become current automatically at the application date", () => {
   const before = resolveKnowledgeEvidence(seed, "esg-disclosure", asOf).policies.find((item) => item.id === "nz-cs1-amendment-2026")!;

@@ -430,3 +430,10 @@ KnowledgeTopicBrowser由selected控制全球/地区两态；服务端近期动�
 ## 2026-12-03 官方配套解读与财政部依据
 
 KnowledgePolicy增加可选officialReadings，含title/sourceUrl/issuerHost/reviewedOn/evidenceLocator。仅人工明确关联、同原发布机构host的精确HTTPS链接通过；拒绝首页、自链、重复、空定位、无效/晚于父文核查日期或超过60天的解读。解析覆盖原始字段以防未核链接透传。新字段不参与法律状态、主题归属、覆盖数及时间线推断；KnowledgePolicyCard仅在有效父文的原生details里显示配套官方解读。财政部6项依据及2份解读纳入，气候和生物多样性通过显式additionalZoneIds复用，中国解读及离线覆盖台账同步更新。
+
+
+## 2026-12-04 知识专区交互架构
+
+`KnowledgeTopicBrowser`继续持有唯一地区选择状态，并把页面编排为地图/动态、观察解读、资料库三个语义区块；服务端近期动态仍由 `ZoneDetailPage` 以 ReactNode slot 传入，保持服务端过滤与日期逻辑。`WorldMapSection`只负责地区选择与地图交互，新增受约束的 `{ scale, x, y }` 变换状态、Pointer Capture 拖动、中心/指针锚点缩放及边界钳制。普通滚轮不取消默认行为；仅 Ctrl/Command + 滚轮改变地图比例，键盘与下拉继续提供等价路径。
+
+新增 `KnowledgeLibrary` 承接资料状态筛选、资料/时间线视图和每批六项的渐进披露。它复用 `selectKnowledgePolicies`、`knowledgeTimeline` 与 `KnowledgePolicyCard`，不复制证据或状态推断。移除全球资料固定高度内部滚动，页面回到单一文档流；双栏只在内容压力允许的 `xl` 端点启用，观察卡片和资料网格分别在宽屏展开。原有带内容哈希的 SVG sprite、政策数据契约、公开资格和来源管线不变。

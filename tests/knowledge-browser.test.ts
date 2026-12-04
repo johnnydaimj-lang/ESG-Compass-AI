@@ -7,6 +7,7 @@ import { CHINA_REGIONS, countryLabel, normalizeRegion, regionCountryIds } from "
 import { resolveKnowledgeEvidence } from "../lib/knowledge-policy";
 import { knowledgeTimeline, selectKnowledgePolicies } from "../lib/knowledge-browser";
 import WorldMapSection from "../components/WorldMapSection";
+import KnowledgeLibrary from "../components/KnowledgeLibrary";
 
 const evidence = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
 const { policies } = resolveKnowledgeEvidence(evidence, "esg-disclosure", "2026-12-03");
@@ -66,13 +67,14 @@ test("new evidence is reviewed in full, correctly versioned and stays outside un
   assert.equal(resolveKnowledgeEvidence(evidence, "esg-disclosure", "2027-01-01").policies.find((item) => item.id === uk.id)!.fresh, false);
 });
 
-test("map-first markup retains direct selection, accessible view toggle and small payload", () => {
+test("map-first markup retains direct selection, accessible zoom controls and a separate library", () => {
   const html = renderToStaticMarkup(createElement(WorldMapSection, { regions: [], zoneName: "ESG 信息披露", policies, selected: "全球", onRegionChange: () => {} }));
   for (const region of CHINA_REGIONS) assert.ok(!html.includes(`<option>${region}</option>`));
   assert.equal([...html.matchAll(/<option>中国<\/option>/g)].length, 1);
   assert.ok(html.indexOf('aria-label="国家 / 地区"') < html.indexOf('aria-label="ESG 信息披露 全球资料覆盖地图"'));
-  assert.ok(html.includes('aria-label="资料显示方式"'));
-  assert.ok(html.includes("时间线显示") && html.includes("地图显示"));
+  assert.ok(html.includes('aria-label="地图缩放"') && html.includes('aria-label="可缩放、可拖动的世界地图"'));
   assert.equal([...html.matchAll(/<use /g)].length, 256);
   assert.ok(Buffer.byteLength(html) < 200_000);
+  const library = renderToStaticMarkup(createElement(KnowledgeLibrary, { policies, selected: "全球" }));
+  assert.ok(library.includes('aria-label="资料显示方式"') && library.includes("时间线") && library.includes('aria-label="资料状态"'));
 });
