@@ -1,17 +1,18 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import { useState } from "react";
 import WorldMapSection from "./WorldMapSection";
 import KnowledgeLibrary from "./KnowledgeLibrary";
+import KnowledgeRecentUpdates, { type KnowledgeUpdates } from "./KnowledgeRecentUpdates";
 import { countryIdForRegion, normalizeRegion } from "@/lib/world-regions";
 import { selectKnowledgePolicies } from "@/lib/knowledge-browser";
 import { selectRegionalInsights, type KnowledgeRegionalInsight } from "@/lib/knowledge-regional-insights";
 import type { KnowledgeTrend, ResolvedKnowledgePolicy } from "@/lib/knowledge-policy";
 
-export default function KnowledgeTopicBrowser({ regions, zoneId, zoneName, policies, trends, insights, children }: {
+export default function KnowledgeTopicBrowser({ regions, zoneId, zoneName, policies, trends, insights, updates }: {
   regions: { name: string }[]; zoneId: string; zoneName: string;
   policies: ResolvedKnowledgePolicy[]; trends: KnowledgeTrend[]; insights: KnowledgeRegionalInsight[];
-  children?: ReactNode;
+  updates?: Record<string, KnowledgeUpdates>;
 }) {
   const [selected, setSelected] = useState("全球");
   const localInsights = selectRegionalInsights(insights, selected);
@@ -29,7 +30,9 @@ export default function KnowledgeTopicBrowser({ regions, zoneId, zoneName, polic
     <section id="topic-world" className="scroll-mt-28 border-t border-line-strong pt-8" aria-label="地图与近期动态">
       <div className="grid items-start gap-10 xl:grid-cols-[minmax(0,1.55fr)_minmax(19rem,0.8fr)]">
         <WorldMapSection regions={regions} zoneName={zoneName} policies={policies} selected={selected} onRegionChange={setSelected} />
-        <aside className="min-w-0 xl:sticky xl:top-32">{children}</aside>
+        <aside className="min-w-0 xl:sticky xl:top-32">
+          <KnowledgeRecentUpdates selected={selected} updates={updates && Object.hasOwn(updates, selected) ? updates[selected] : undefined} />
+        </aside>
       </div>
     </section>
 

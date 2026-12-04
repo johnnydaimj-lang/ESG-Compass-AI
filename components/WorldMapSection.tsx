@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState, type KeyboardEvent, type PointerEvent, type WheelEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
 import { Minus, Plus, RotateCcw } from "lucide-react";
 import world from "@/data/world-map-asset.json";
 import { CHINA_MAP_IDS, countryLabel, mapRegionForCountry, regionCountryIds, regionDisplayName } from "@/lib/world-regions";
@@ -18,7 +18,8 @@ export default function WorldMapSection({ regions, zoneName, policies = [], sele
   selected: string; onRegionChange: (region: string) => void;
 }) {
   const viewportRef = useRef<HTMLDivElement>(null);
-  const dragRef = useRef<{ pointerId: number; x: number; y: number; startX: number; startY: number } | null>(null);
+  const dragRef = useRef<{ pointerId: number; x: number; y: number; startX: number; startY: number; moved: boolean } | null>(null);
+  const suppressClick = useRef(false);
   const [transform, setTransform] = useState<Transform>({ scale: 1, x: 0, y: 0 });
   const [dragging, setDragging] = useState(false);
   const knownRegions = useMemo(() => [...new Set([...policies.map((item) => regionDisplayName(item.region)), ...regions.map((item) => regionDisplayName(item.name))])], [policies, regions]);
@@ -30,7 +31,7 @@ export default function WorldMapSection({ regions, zoneName, policies = [], sele
   const coveredRegions = knowledgeRegionCount(freshPolicies);
   const highlight = new Set([...regionCountryIds(selected), ...countries.filter((item) => item.name === selected).map((item) => item.id)]);
 
-  function clamp(next: Transform): Transform {
+  const clamp = useCallback((next: Transform): Transform => {
     const rect = viewportRef.current?.getBoundingClientRect();
     if (!rect || next.scale <= 1) return { scale: next.scale, x: 0, y: 0 };
     return {
@@ -38,11 +39,12 @@ export default function WorldMapSection({ regions, zoneName, policies = [], sele
       x: Math.min(0, Math.max(rect.width * (1 - next.scale), next.x)),
       y: Math.min(0, Math.max(rect.height * (1 - next.scale), next.y)),
     };
-  }
+  }, []);
 
-  function zoomTo(nextScale: number, clientX?: number, clientY?: number) {
-    const scale = Math.min(4, Math.max(1, Math.round(nextScale * 4) / 4));
+  const zoomBy = useCallback((step: number, clientX?: number, clientY?: number) => {
     setTransform((current) => {
+      const scale = Math.min(4, Math.max(1, current.scale + step));
+      if (scale === current.scale) return current;
       const rect = viewportRef.current?.getBoundingClientRect();
       if (!rect || scale === 1) return { scale, x: 0, y: 0 };
       const anchorX = clientX === undefined ? rect.width / 2 : clientX - rect.left;
@@ -50,19 +52,41 @@ export default function WorldMapSection({ regions, zoneName, policies = [], sele
       const ratio = scale / current.scale;
       return clamp({ scale, x: anchorX - (anchorX - current.x) * ratio, y: anchorY - (anchorY - current.y) * ratio });
     });
-  }
+  }, [clamp]);
+
+  useEffect(() => {
+    const viewport = viewportRef.current;
+    if (!viewport) return;
+    function wheel(event: WheelEvent) {
+      if ((!event.ctrlKey && !event.metaKey) || !event.deltaY) return;
+      event.preventDefault();
+      zoomBy(event.deltaY < 0 ? 0.25 : -0.25, event.clientX, event.clientY);
+    }
+    // React's delegated wheel listener is passive.
+    viewport.addEventListener("wheel", wheel, { passive: false });
+    return () => viewport.removeEventListener("wheel", wheel);
+  }, [zoomBy]);
 
   function onPointerDown(event: PointerEvent<HTMLDivElement>) {
-    if (transform.scale <= 1 || event.button !== 0) return;
-    event.currentTarget.setPointerCapture(event.pointerId);
-    dragRef.current = { pointerId: event.pointerId, x: event.clientX, y: event.clientY, startX: transform.x, startY: transform.y };
-    setDragging(true);
+    if (!event.isPrimary || event.button !== 0) return;
+    suppressClick.current = false;
+    if (transform.scale <= 1) return;
+    dragRef.current = { pointerId: event.pointerId, x: event.clientX, y: event.clientY, startX: transform.x, startY: transform.y, moved: false };
   }
 
   function onPointerMove(event: PointerEvent<HTMLDivElement>) {
     const drag = dragRef.current;
     if (!drag || drag.pointerId !== event.pointerId) return;
-    setTransform((current) => clamp({ ...current, x: drag.startX + event.clientX - drag.x, y: drag.startY + event.clientY - drag.y }));
+    const dx = event.clientX - drag.x;
+    const dy = event.clientY - drag.y;
+    if (!drag.moved) {
+      if (Math.hypot(dx, dy) < 5) return;
+      drag.moved = true;
+      suppressClick.current = true;
+      event.currentTarget.setPointerCapture(event.pointerId);
+      setDragging(true);
+    }
+    setTransform((current) => clamp({ ...current, x: drag.startX + dx, y: drag.startY + dy }));
   }
 
   function endDrag(event: PointerEvent<HTMLDivElement>) {
@@ -71,15 +95,9 @@ export default function WorldMapSection({ regions, zoneName, policies = [], sele
     setDragging(false);
   }
 
-  function onWheel(event: WheelEvent<HTMLDivElement>) {
-    if (!event.ctrlKey && !event.metaKey) return;
-    event.preventDefault();
-    zoomTo(transform.scale + (event.deltaY < 0 ? 0.25 : -0.25), event.clientX, event.clientY);
-  }
-
   function onMapKeyDown(event: KeyboardEvent<HTMLDivElement>) {
-    if (event.key === "+" || event.key === "=") { event.preventDefault(); zoomTo(transform.scale + 0.5); }
-    if (event.key === "-") { event.preventDefault(); zoomTo(transform.scale - 0.5); }
+    if (event.key === "+" || event.key === "=") { event.preventDefault(); zoomBy(0.5); }
+    if (event.key === "-") { event.preventDefault(); zoomBy(-0.5); }
     if (event.key === "0" || event.key === "Escape") { event.preventDefault(); setTransform({ scale: 1, x: 0, y: 0 }); }
     const distance = 36;
     const directions: Record<string, [number, number]> = { ArrowLeft: [distance, 0], ArrowRight: [-distance, 0], ArrowUp: [0, distance], ArrowDown: [0, -distance] };
@@ -112,14 +130,16 @@ export default function WorldMapSection({ regions, zoneName, policies = [], sele
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-3 py-2.5 sm:px-4">
         <p id="map-instructions" className="text-xs text-ink-soft">点选地区；按住 Ctrl / ⌘ 滚轮缩放，放大后拖动</p>
         <div role="group" aria-label="地图缩放" className="flex items-center gap-1">
-          <button type="button" aria-label="缩小地图" disabled={transform.scale === 1} onClick={() => zoomTo(transform.scale - 0.5)} className="flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-paper focus-visible:outline-2 focus-visible:outline-brand disabled:opacity-35"><Minus size={15} /></button>
+          <button type="button" aria-label="缩小地图" disabled={transform.scale === 1} onClick={() => zoomBy(-0.5)} className="flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-paper focus-visible:outline-2 focus-visible:outline-brand disabled:opacity-35"><Minus size={15} /></button>
           <span className="w-12 text-center text-xs tabular-nums text-ink-soft">{Math.round(transform.scale * 100)}%</span>
-          <button type="button" aria-label="放大地图" disabled={transform.scale === 4} onClick={() => zoomTo(transform.scale + 0.5)} className="flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-paper focus-visible:outline-2 focus-visible:outline-brand disabled:opacity-35"><Plus size={15} /></button>
+          <button type="button" aria-label="放大地图" disabled={transform.scale === 4} onClick={() => zoomBy(0.5)} className="flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-paper focus-visible:outline-2 focus-visible:outline-brand disabled:opacity-35"><Plus size={15} /></button>
           <button type="button" aria-label="重置地图" disabled={transform.scale === 1} onClick={() => setTransform({ scale: 1, x: 0, y: 0 })} className="ml-1 flex h-9 w-9 items-center justify-center rounded-md text-ink-soft hover:bg-paper focus-visible:outline-2 focus-visible:outline-brand disabled:opacity-35"><RotateCcw size={14} /></button>
         </div>
       </div>
       <div ref={viewportRef} tabIndex={0} role="region" aria-label="可缩放、可拖动的世界地图" aria-describedby="map-instructions"
-        onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={endDrag} onPointerCancel={endDrag} onWheel={onWheel} onKeyDown={onMapKeyDown}
+        onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={endDrag} onPointerCancel={endDrag}
+        onPointerLeave={(event) => { if (!dragRef.current?.moved) endDrag(event); }}
+        onLostPointerCapture={endDrag} onKeyDown={onMapKeyDown}
         className={`relative aspect-[1.75/1] overflow-hidden bg-paper outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-brand ${transform.scale > 1 ? dragging ? "cursor-grabbing" : "cursor-grab" : "cursor-default"}`}
         style={{ touchAction: transform.scale > 1 ? "none" : "pan-y" }}>
         <svg viewBox={world.viewBox} className="block h-full w-full select-none" style={{ transform: `translate3d(${transform.x}px, ${transform.y}px, 0) scale(${transform.scale})`, transformOrigin: "0 0", willChange: transform.scale > 1 ? "transform" : "auto" }} role="group" aria-label={`${zoneName} 全球资料覆盖地图`}>
@@ -137,7 +157,9 @@ export default function WorldMapSection({ regions, zoneName, policies = [], sele
                   const direction = ["ArrowRight", "ArrowDown"].includes(event.key) ? 1 : -1;
                   shapes[(shapes.indexOf(event.currentTarget) + direction + shapes.length) % shapes.length].focus();
                 }
-              }} onClick={(event) => { if (!dragging) { event.stopPropagation(); onRegionChange(region); } }} className="cursor-pointer transition-opacity hover:opacity-70 focus-visible:outline-2 focus-visible:outline-brand"
+              }} onClick={(event) => { if (!suppressClick.current || event.detail === 0) onRegionChange(region); }}
+              className="cursor-inherit hover:opacity-70 focus-visible:outline-2 focus-visible:outline-brand"
+              cursor={transform.scale === 1 ? "pointer" : undefined}
               style={{ fill: active ? "var(--color-brand)" : hasEvidence ? "var(--color-brand-line)" : "var(--color-line)", stroke: "var(--color-surface)", strokeWidth: 0.6 }}>
               <title>{`${location.name} · ${hasEvidence ? "有已核对资料" : "资料待补充"}`}</title>
               {location.shapes.map((id) => <use key={id} href={`${world.src}#country-${id}`} />)}

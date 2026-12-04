@@ -71,3 +71,11 @@ body {
   scrollbar-width: thin;
   scrollbar-color: var(--color-line-strong) transparent;
 }
+
+html:has(#topic-changes) {
+  scrollbar-gutter: stable;
+}
+
+html:has(.knowledge-updates-dialog[open]) {
+  overflow: hidden;
+}

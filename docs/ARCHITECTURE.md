@@ -434,6 +434,8 @@ KnowledgePolicy增加可选officialReadings，含title/sourceUrl/issuerHost/revi
 
 ## 2026-12-04 知识专区交互架构
 
-`KnowledgeTopicBrowser`继续持有唯一地区选择状态，并把页面编排为地图/动态、观察解读、资料库三个语义区块；服务端近期动态仍由 `ZoneDetailPage` 以 ReactNode slot 传入，保持服务端过滤与日期逻辑。`WorldMapSection`只负责地区选择与地图交互，新增受约束的 `{ scale, x, y }` 变换状态、Pointer Capture 拖动、中心/指针锚点缩放及边界钳制。普通滚轮不取消默认行为；仅 Ctrl/Command + 滚轮改变地图比例，键盘与下拉继续提供等价路径。
+`KnowledgeTopicBrowser`持有唯一地区选择状态。`ZoneDetailPage` 按地区分组计算动态，继续应用服务端资格、去重和日期逻辑，每组报道上限 12 条。中国统一入口聚合四地，单条保留实际地区标签。`KnowledgeRecentUpdates` 用原生模态 dialog 承载额外条目，由浏览器管理焦点和 Escape 关闭。
+
+`WorldMapSection`在地图视口绑定非被动的原生 wheel 监听。组合键滚轮以指针为缩放锚点，并取消该事件的默认行为。拖动超过 5 像素才捕获指针，以保留放大后的国家点选。
 
 新增 `KnowledgeLibrary` 承接资料状态筛选、资料/时间线视图和每批六项的渐进披露。它复用 `selectKnowledgePolicies`、`knowledgeTimeline` 与 `KnowledgePolicyCard`，不复制证据或状态推断。移除全球资料固定高度内部滚动，页面回到单一文档流；双栏只在内容压力允许的 `xl` 端点启用，观察卡片和资料网格分别在宽屏展开。原有带内容哈希的 SVG sprite、政策数据契约、公开资格和来源管线不变。
