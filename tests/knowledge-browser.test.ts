@@ -76,5 +76,5 @@ test("map-first markup retains direct selection, accessible zoom controls and a 
   assert.equal([...html.matchAll(/<use /g)].length, 256);
   assert.ok(Buffer.byteLength(html) < 200_000);
   const library = renderToStaticMarkup(createElement(KnowledgeLibrary, { policies, selected: "全球" }));
-  assert.ok(library.includes('aria-label="资料显示方式"') && library.includes("时间线") && library.includes('aria-label="资料状态"'));
+  assert.ok(library.includes('aria-label="资料显示方式"') && library.includes("时间线") && library.includes("资料状态"));
 });

@@ -63,8 +63,7 @@ test("map server markup uses single-text SVG titles and explicit accessible sele
   assert.ok(titles.every((title) => !title.includes("<")));
   assert.ok(html.includes('aria-label="国家 / 地区"') && html.includes('aria-label="地图缩放"'));
   const library = renderToStaticMarkup(createElement(KnowledgeLibrary, { policies, selected: "全球" }));
-  assert.ok(library.includes('aria-label="资料状态"'));
-  assert.ok(library.includes(`${policies.length} 项已核对资料`) || library.includes(`${policies.length}<!-- --> 项已核对资料`));
+  assert.match(library, /<label[^>]*>.*资料状态.*<select/);
 });
 test("issued future-period standards do not become current automatically at the application date", () => {
   const before = resolveKnowledgeEvidence(seed, "esg-disclosure", asOf).policies.find((item) => item.id === "nz-cs1-amendment-2026")!;

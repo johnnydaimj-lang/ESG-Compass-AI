@@ -39,7 +39,8 @@ test("global catalogue uses progressive disclosure without a nested scroll regio
   const html = renderToStaticMarkup(createElement(KnowledgeLibrary, { policies: ref.policies, selected: "全球" }));
   assert.equal([...html.matchAll(/id="policy-/g)].length, 6);
   assert.ok(html.includes("查看更多资料") && !html.includes("overflow-y-auto"));
-  assert.ok(html.includes(`${ref.policies.length} 项已核对资料`));
+  assert.ok(html.includes(`查看更多资料（${ref.policies.length - 6}）`));
+  assert.doesNotMatch(html, /先浏览核心资料|适用范围与状态以原文为准/);
   assert.ok(!html.includes("接通全球自动监测") && !html.includes("时间线只采用"));
   const insights = resolveRegionalInsights(data, "esg-disclosure", ref.policies, "2026-12-03");
   const topic = renderToStaticMarkup(createElement(KnowledgeTopicBrowser, { regions: [], zoneId: "esg-disclosure", zoneName: "ESG信息披露", policies: ref.policies, trends: ref.trends, insights }));

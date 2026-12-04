@@ -20,15 +20,31 @@ export default function KnowledgeLibrary({ policies, selected }: { policies: Res
   const total = view === "files" ? shown.length : timeline.length;
 
   return <section id="topic-library" className="scroll-mt-28 border-t border-line-strong pt-10" aria-labelledby="topic-library-title">
-    <div className="flex flex-wrap items-end justify-between gap-4">
-      <div><p className="text-xs font-semibold tracking-wide text-brand-deep">04 · 资料库</p><h2 id="topic-library-title" className="mt-1 text-xl font-semibold tracking-tight text-ink">{selected === "全球" ? "全球资料" : `${selected}资料`}</h2><p className="mt-2 text-sm text-ink-soft">{shown.length} 项已核对资料；适用范围与状态以原文为准。</p></div>
-      <div role="group" aria-label="资料显示方式" className="inline-flex gap-1 rounded-lg border border-line bg-surface p-1">
-        {[{ id: "files", label: "资料", icon: Files }, { id: "timeline", label: "时间线", icon: ListTree }].map(({ id, label, icon: Icon }) => <button key={id} type="button" aria-pressed={view === id} onClick={() => { setView(id as "files" | "timeline"); setLimit(6); }} className={`inline-flex min-h-10 items-center gap-1.5 rounded-md px-3 text-sm font-medium focus-visible:outline-2 focus-visible:outline-brand ${view === id ? "bg-brand-soft text-brand-deep" : "text-ink-soft hover:bg-paper"}`}><Icon size={16} aria-hidden="true" />{label}</button>)}
+    <div className="flex flex-col gap-4 md:flex-row md:flex-wrap md:items-center md:justify-between">
+      <h2 id="topic-library-title" className="text-xl font-semibold tracking-tight text-ink">
+        {selected === "全球" ? "全球资料" : `${selected}资料`}
+      </h2>
+      <div className="flex flex-wrap items-center gap-3">
+        <div role="group" aria-label="资料显示方式" className="inline-flex gap-1 rounded-lg border border-line bg-surface p-1">
+          {([{ id: "files", label: "资料", icon: Files }, { id: "timeline", label: "时间线", icon: ListTree }] as const).map(({ id, label, icon: Icon }) => (
+            <button key={id} type="button" aria-pressed={view === id} onClick={() => { setView(id); setLimit(6); }}
+              className={`inline-flex min-h-10 items-center gap-1.5 rounded-md px-3 text-sm font-medium focus-visible:outline-2 focus-visible:outline-brand ${view === id ? "bg-brand-soft text-brand-deep" : "text-ink-soft hover:bg-paper"}`}>
+              <Icon size={16} aria-hidden="true" />{label}
+            </button>
+          ))}
+        </div>
+        <label className="flex max-w-full items-center gap-2 text-xs font-medium text-ink-soft">
+          <span className="shrink-0">资料状态</span>
+          <select value={filter} onChange={(event) => { setFilter(event.target.value); setLimit(6); }}
+            className="min-h-11 min-w-0 rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink focus-visible:outline-2 focus-visible:outline-brand">
+            <option value="all">全部核对资料</option>
+            <option value="current">现行要求</option>
+            <option value="proposed">草案 / 拟议要求</option>
+            <option value="adopted_future">已发布 / 待常规适用</option>
+            <option value="guidance">指引、框架与官方说明</option>
+          </select>
+        </label>
       </div>
-    </div>
-    <div className="mt-6 grid gap-4 rounded-xl border border-line bg-surface p-4 sm:grid-cols-[minmax(0,1fr)_minmax(15rem,0.45fr)] sm:items-end">
-      <p className="text-sm leading-relaxed text-ink-soft">先浏览核心资料，需要时再展开适用范围、演进与原始依据。页面保持自然滚动，不再嵌套长列表。</p>
-      <label className="text-xs font-medium text-ink-soft">资料状态<select aria-label="资料状态" value={filter} onChange={(event) => { setFilter(event.target.value); setLimit(6); }} className="mt-2 min-h-11 w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink focus-visible:outline-2 focus-visible:outline-brand"><option value="all">全部核对资料</option><option value="current">现行要求</option><option value="proposed">草案 / 拟议要求</option><option value="adopted_future">已发布 / 待常规适用</option><option value="guidance">指引、框架与官方说明</option></select></label>
     </div>
     {selected !== "全球" && !directPolicies.length && selectedPolicies.length > 0 && <p className="mt-4 text-xs leading-relaxed text-ink-soft">以下为地区共同框架；本地要求尚待核对。</p>}
     {!total && <p className="py-8 text-sm leading-relaxed text-ink-soft">{selectedPolicies.length ? "当前筛选下暂无已核对资料。" : "该地区当前要求尚待补充与核对；没有资料不代表没有披露义务。"}</p>}

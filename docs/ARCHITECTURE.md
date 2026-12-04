@@ -439,3 +439,5 @@ KnowledgePolicy增加可选officialReadings，含title/sourceUrl/issuerHost/revi
 `WorldMapSection`在地图视口绑定非被动的原生 wheel 监听。组合键滚轮以指针为缩放锚点，并取消该事件的默认行为。拖动超过 5 像素才捕获指针，以保留放大后的国家点选。
 
 新增 `KnowledgeLibrary` 承接资料状态筛选、资料/时间线视图和每批六项的渐进披露。它复用 `selectKnowledgePolicies`、`knowledgeTimeline` 与 `KnowledgePolicyCard`，不复制证据或状态推断。移除全球资料固定高度内部滚动，页面回到单一文档流；双栏只在内容压力允许的 `xl` 端点启用，观察卡片和资料网格分别在宽屏展开。原有带内容哈希的 SVG sprite、政策数据契约、公开资格和来源管线不变。
+
+资料库标题与操作区在宽屏并排，窄屏换行。资料状态选择框使用可见的原生 label。
