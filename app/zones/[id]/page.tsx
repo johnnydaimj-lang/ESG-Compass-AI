@@ -5,7 +5,7 @@ import { ArrowLeft } from "lucide-react";
 import { getZoneById } from "@/lib/zones-store";
 import KnowledgeTopicBrowser from "@/components/KnowledgeTopicBrowser";
 import type { KnowledgeUpdates } from "@/components/KnowledgeRecentUpdates";
-import { getRegulationsForZone } from "@/lib/regulations";
+import { getRegulationsForZone, knowledgeReportRegion } from "@/lib/regulations";
 import { getHomeTitle } from "@/lib/esg-data";
 import { getProgressForZone } from "@/lib/event-progress-store";
 import { publicationDate } from "@/lib/event-progress";
@@ -29,8 +29,9 @@ export default async function ZoneDetailPage({ params }: Props) {
   const reference = resolveKnowledgeEvidence(evidence, zone.id, asOf);
   const insights = resolveRegionalInsights(evidence, zone.id, reference.policies, asOf);
   const matterLinks = new Set(matters.map((matter) => matter.href.split("#")[0]));
-  const candidates = getRegulationsForZone(zone.id, 100)
-    .filter((item) => !matterLinks.has(`/events/${encodeURIComponent(item.id)}`));
+  const candidates = getRegulationsForZone(zone.id, 100, "recent-updates")
+    .filter((item) => !matterLinks.has(`/events/${encodeURIComponent(item.id)}`))
+    .map((item) => ({ ...item, region: knowledgeReportRegion(zone.id, item) }));
   const updateRegions = new Set(["全球", ...matters.map((item) => regionDisplayName(item.region)),
     ...candidates.map((item) => regionDisplayName(item.region))]);
   const updates = Object.fromEntries([...updateRegions].map((region): [string, KnowledgeUpdates] => {

@@ -72,10 +72,26 @@ body {
   scrollbar-color: var(--color-line-strong) transparent;
 }
 
-html:has(#topic-changes) {
-  scrollbar-gutter: stable;
+.knowledge-updates-popover:popover-open {
+  display: flex;
+  flex-direction: column;
 }
 
-html:has(.knowledge-updates-dialog[open]) {
-  overflow: hidden;
+@media (prefers-reduced-motion: no-preference) {
+  .knowledge-updates-popover:popover-open {
+    --reveal: inset(0 0 85% 0 round 12px);
+    --origin-shift: -4px;
+    animation: knowledge-updates-reveal 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .knowledge-updates-popover[data-side="above"] {
+    --reveal: inset(85% 0 0 0 round 12px);
+    --origin-shift: 4px;
+  }
+}
+
+@keyframes knowledge-updates-reveal {
+  from { clip-path: var(--reveal); transform: translateY(var(--origin-shift)); opacity: 0.65; }
+  80% { clip-path: inset(0 round 12px); }
+  to { clip-path: none; transform: none; opacity: 1; }
 }

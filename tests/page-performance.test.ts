@@ -7,7 +7,7 @@ import { isFeedEligible, collapseByStory, buildStorySourceCounts } from "../lib/
 import { queryContents, type ContentQuery } from "../lib/publication-query";
 import { getRecommendReason } from "../lib/recommendation";
 import type { ContentItem } from "../lib/contracts/content";
-import { createRegulationLookup } from "../lib/regulations";
+import { createRegulationLookup, knowledgeReportRegion } from "../lib/regulations";
 import { getAllZones, getZoneKeywords } from "../lib/zones-store";
 import { loadFilterRules } from "../lib/filter-rules";
 import asset from "../data/world-map-asset.json";
@@ -55,6 +55,17 @@ test("batch topic lookup preserves old topic matching, gate, date order and limi
     assert.deepEqual(ids(lookup(zone.id, 50)), ids(expected));
   }
   assert.deepEqual(lookup("unknown"), []);
+});
+
+test("recent updates apply editorial exclusions before the limit and route UK commentary to human rights", () => {
+  const lookup = createRegulationLookup(contents);
+  const excluded = ["src-kr2sdj", "src-1dpcx1e", "src-1rw4b3g", "src-101qcvv", "src-9siz54"];
+  assert.ok(!lookup("esg-disclosure", Infinity, "recent-updates").some((item) => excluded.includes(item.id)));
+  const commentary = lookup("labor-human-rights", 100, "recent-updates").find((item) => item.id === "src-9siz54");
+  assert.ok(commentary);
+  assert.equal(knowledgeReportRegion("labor-human-rights", commentary), "英国");
+  assert.equal(knowledgeReportRegion("esg-disclosure", commentary), commentary.region);
+  assert.equal(createRegulationLookup([{ ...commentary, pipeline: { ...commentary.pipeline!, score: 0 } }])("labor-human-rights", 100, "recent-updates").length, 0);
 });
 
 test("world sprite is fingerprinted, complete and independently cacheable", () => {
