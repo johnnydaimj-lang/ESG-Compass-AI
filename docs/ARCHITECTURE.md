@@ -443,3 +443,5 @@ KnowledgePolicy增加可选officialReadings，含title/sourceUrl/issuerHost/revi
 资料库标题与操作区在宽屏并排，窄屏换行。资料状态选择框使用可见的原生 label。
 
 近期动态通过 `recent-updates` 查询范围应用人工指定的纳入或排除，大于三条时使用与触发按钮锚定的原生 auto popover。区域选择在该面板内使用英国文章的专题归属，发布快照保留原始地区字段。浮层高度随视口约束，动效遵循 `prefers-reduced-motion`。
+
+ESG 信披多观点沿用 `knowledge-policy-evidence.json` 的同议题、同辖区引用校验。新加坡和英国的信披观点独立记录，气候风险专区继续读取对应主题的原有解读。

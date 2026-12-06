@@ -1107,12 +1107,11 @@
     {
       "id": "global-direction-diverges-2026",
       "zoneId": "esg-disclosure",
-      "title": "全球分化，不能简单概括为“东进西退”",
-      "summary": "美国联邦拟撤回专项规则、加拿大暂停新规制定；韩国继续推进路线图，英国仍有新披露安排。新加坡等亚洲市场也采用分期和宽免。更准确的判断是：适用范围与节奏分化，既有义务并未同步消失。",
+      "title": "气候披露口径逐步接轨，适用义务由各市场决定",
+      "summary": "英国以接轨 ISSB 的 UK SRS 更新上市披露规则，新加坡以 ISSB 为基础分批推进气候披露。与此同时，美国 SEC 提议撤回联邦专项规则，加州继续按 SB 253 推动排放报告。对跨市场企业而言，统一气候指标的定义和取数口径有利于复用，但报告主体、适用财年和提交方式需要按市场单独维护。",
       "evidenceIds": [
         "us-sec-climate-rescission-2026",
-        "ca-csa-climate-pause-2025",
-        "kr-fsc-disclosure-roadmap-2026",
+        "us-ca-sb253-reporting-2026",
         "uk-fca-ps26-19-uk-srs",
         "sg-climate-reporting-timeline"
       ]
@@ -1120,28 +1119,81 @@
     {
       "id": "global-pragmatic-implementation-2026",
       "zoneId": "esg-disclosure",
-      "title": "从“多披露”转向重要性、可实施性与成本平衡",
-      "summary": "欧盟简化报告负担，新加坡按公司层级分期，印度允许评估或鉴证并调整价值链安排。样本显示扩围与减负可以并存，企业更需核对主体、版本和财年，而非只看政策数量或口号。",
+      "title": "首轮披露集中在大型主体与可先行的指标",
+      "summary": "欧盟通过提高适用门槛收窄 CSRD 的覆盖范围。韩国路线图从大型 KOSPI 上市公司起步，新加坡则让上市公司先报范围一、二排放，再按公司层级补齐其他气候信息。样本显示，监管正在用主体门槛和分期安排分配实施成本。企业排期应以每个主体首次适用的财年和指标为单位。",
       "evidenceIds": [
         "eu-omnibus-adoption-announcement",
         "sg-climate-reporting-timeline",
-        "in-sebi-brsr-assessment-2025"
+        "kr-fsc-disclosure-roadmap-2026"
       ]
     },
     {
       "id": "global-assurance-diverges-2026",
       "zoneId": "esg-disclosure",
-      "title": "可信度建设推进，鉴证并非全球同步加速",
-      "summary": "ISSA 5000强化共同方法，新加坡有分期有限鉴证安排，韩国验证晚于首次披露，OSFI目前不要求独立外部鉴证。应区分数据可核验性、评估与不同保证程度，不能将准则发布写成所有企业立即强制鉴证。",
+      "title": "鉴证方法走向统一，可核验台账宜从首轮披露建立",
+      "summary": "ISSA 5000 提供跨议题、跨框架的鉴证方法。新加坡为范围一、二排放设定分期有限鉴证，韩国路线图把第三方验证排在首批披露之后。披露与外部核验之间的时间差可以用来完善组织边界、取数记录、排放因子与复核流程，为后续鉴证保留证据。",
       "evidenceIds": [
         "global-issa5000-assurance",
         "sg-climate-reporting-timeline",
-        "kr-fsc-disclosure-roadmap-2026",
-        "ca-osfi-b15-climate-disclosure"
+        "kr-fsc-disclosure-roadmap-2026"
       ]
     }
   ],
   "regionalInsights": [
+    {
+      "id": "cn-disclosure-climate-finance-2026",
+      "zoneIds": ["esg-disclosure"],
+      "region": "中国大陆",
+      "title": "气候试行准则把经营风险带入财务分析",
+      "summary": "财政部气候试行准则将气候风险、机遇、情景分析和财务影响联系起来，现阶段由企业自愿实施。准备采用的企业，可以从最受风险影响的资产和业务活动入手，把气候情景的假设连到成本、资本支出或资产判断，并保存分析依据。",
+      "evidenceIds": ["cn-mof-climate-standard-2025"],
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "sg-disclosure-assurance-readiness-2026",
+      "zoneIds": ["esg-disclosure"],
+      "region": "新加坡",
+      "title": "范围一、二排放先报告，再进入外部有限鉴证",
+      "summary": "ACRA 将范围一、二排放有限鉴证分别安排在上市公司 FY2029 和适用的大型非上市公司 FY2032。首批报告可同步留存能源账单、排放因子版本、合并边界和复核记录，降低进入鉴证时补建证据的成本。",
+      "evidenceIds": ["sg-climate-reporting-timeline"],
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "uk-disclosure-scope3-transition-2026",
+      "zoneIds": ["esg-disclosure"],
+      "region": "英国",
+      "title": "范围三与广义可持续披露有两段过渡窗口",
+      "summary": "FCA 为范围三排放披露提供一年过渡宽免，为 UK SRS S1 下广义可持续披露提供两年宽免。适用发行人可将供应商排放取数与广义议题识别分成两条准备线，并以各自的适用期间安排披露。",
+      "evidenceIds": ["uk-fca-ps26-19-uk-srs"],
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "us-disclosure-california-tracks-2026",
+      "zoneIds": ["esg-disclosure"],
+      "region": "美国",
+      "title": "加州排放数据与气候财务风险报告各有实施轨迹",
+      "summary": "CARB 为 SB 253 公布 2026 年范围一、二排放报送安排，并另行制定后续年度细则。SB 261 的气候财务风险报告受到法院禁令影响。企业可把排放数据准备和风险报告的执法监测分别纳入工作计划。",
+      "evidenceIds": ["us-ca-sb253-reporting-2026", "us-ca-sb261-enforcement-status"],
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "kr-disclosure-data-sequence-2026",
+      "zoneIds": ["esg-disclosure"],
+      "region": "韩国",
+      "title": "路线图为第三方验证和价值链取数预留不同准备期",
+      "summary": "韩国 FSC 路线图把第三方验证排在 2030 年，首批企业的范围三披露安排在 2031 年。对首批企业而言，验证准备可先梳理企业可控数据、流程与证据，价值链数据则需要另行推进供应商配合与估计方法。具体验证范围仍待配套规则。",
+      "evidenceIds": ["kr-fsc-disclosure-roadmap-2026"],
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "eu-disclosure-wave-one-2026",
+      "zoneIds": ["esg-disclosure"],
+      "region": "欧盟",
+      "title": "首批报告企业需重新判断后续财年范围",
+      "summary": "理事会公告列明，修订指令为首批报告企业中退出适用范围的公司设置 2025 和 2026 财年过渡豁免。已建立报告体系的企业应把本期法定披露范围与内部数据体系分别管理，并按成员国实施规则复核豁免。",
+      "evidenceIds": ["eu-omnibus-adoption-announcement"],
+      "reviewedOn": "2026-12-07"
+    },
     {
       "id": "nz-reporting-characteristics",
       "zoneIds": [
@@ -1159,16 +1211,24 @@
     {
       "id": "sg-reporting-characteristics",
       "zoneIds": [
-        "esg-disclosure",
         "climate-risk"
       ],
       "region": "新加坡",
       "title": "气候优先、分层实施，鉴证另设时程",
       "summary": "上市公司范围一二先行，其他ISSB气候信息按STI及市值层级分期；范围一二外部有限鉴证分别安排在上市公司FY2029、大型非上市公司FY2032。推进披露与给予准备期并存，不能概括为所有公司同步加严或立即鉴证。",
+      "evidenceIds": ["sg-climate-reporting-timeline"],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "sg-disclosure-reporting-sequence-2026",
+      "zoneIds": ["esg-disclosure"],
+      "region": "新加坡",
+      "title": "新加坡以公司层级决定气候报告进度",
+      "summary": "所有上市公司从 FY2025 起报告范围一、二排放，STI 成分股同年起报其他 ISSB 气候信息，并于 FY2026 开始报告范围三。非 STI 上市公司按市值进入后续批次。集团排期可先确定各主体所属层级，再为不同指标安排数据负责人。",
       "evidenceIds": [
         "sg-climate-reporting-timeline"
       ],
-      "reviewedOn": "2026-12-03"
+      "reviewedOn": "2026-12-07"
     },
     {
       "id": "cn-reporting-characteristics",
@@ -1176,17 +1236,12 @@
         "esg-disclosure"
       ],
       "region": "中国大陆",
-      "title": "国家准则建框架，披露义务仍须分主体判断",
-      "summary": "财政部通过基本准则、应用指南和气候准则搭建统一框架，当前相关文件按通知自愿实施；鉴证准则规范第三方业务，不等于企业普遍强制鉴证。交易所对特定上市公司的报告义务另行适用。气候及9行业应用指南、生物多样性准则仍按草案跟踪。",
+      "title": "国家准则与交易所报告要求形成两条实施路径",
+      "summary": "财政部通过基本准则和应用指南搭建通用披露框架，现阶段按通知自愿实施。上交所对指引列明的上市公司设有报告要求。企业可先依据上市身份核对报告义务，再用国家框架梳理集团内部的指标定义和披露流程。",
       "evidenceIds": [
         "cn-mof-basic-standard-2024",
         "cn-mof-basic-application-guide-2025",
-        "cn-mof-climate-standard-2025",
-        "cn-mof-biodiversity-consultation-2026",
-        "cn-sse-sustainability-rule-14",
-        "cn-sse-reporting-guide-2026",
-        "cn-mof-climate-guides-consultation-2026",
-        "cn-mof-assurance-6101-2026"
+        "cn-sse-sustainability-rule-14"
       ],
       "reviewedOn": "2026-12-03"
     },
@@ -1211,8 +1266,8 @@
         "esg-disclosure"
       ],
       "region": "欧盟",
-      "title": "修订公告与企业实际适用要求分开读",
-      "summary": "本次已核对的是可持续披露及尽职调查修订获批的理事会公告。企业需继续核对修订后法条、适用期间及成员国实施情况，不能沿用旧阈值，也不能把获批公告当作所有成员国和企业的完整现行要求。",
+      "title": "欧盟提高 CSRD 门槛，报告范围向大型主体集中",
+      "summary": "据理事会公告，Omnibus I 提高了 CSRD 的雇员及净营业额门槛，并为第三国企业设置单独的适用条件。集团需要用修订后的主体口径更新范围清单，并结合所在成员国的实施规则核对。",
       "evidenceIds": [
         "eu-omnibus-adoption-announcement"
       ],
@@ -1290,16 +1345,24 @@
     {
       "id": "uk-reporting-characteristics",
       "zoneIds": [
-        "esg-disclosure",
         "climate-risk"
       ],
       "region": "英国",
       "title": "新规则的适用期间与过渡宽免分开准备",
       "summary": "FCA已发布以UK SRS为基础的遵守或解释安排，但其适用会计期间与发布年份不同，S1广义可持续信息和范围三另有过渡宽免。企业需区分现有TCFD安排、新规则适用范围及宽免条件，不能推定全部英国企业已进入同一阶段。",
+      "evidenceIds": ["uk-fca-ps26-19-uk-srs"],
+      "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "uk-disclosure-tcfd-transition-2026",
+      "zoneIds": ["esg-disclosure"],
+      "region": "英国",
+      "title": "英国上市披露将从 TCFD 框架衔接 UK SRS",
+      "summary": "FCA 最终规则对列明的上市类别采用 UK SRS 下的遵守或解释安排，适用于 2027 年 1 月 1 日或之后开始的会计期间。发行人可将现有 TCFD 披露逐项对应至 UK SRS，并梳理仍需补齐的信息及解释依据。",
       "evidenceIds": [
         "uk-fca-ps26-19-uk-srs"
       ],
-      "reviewedOn": "2026-12-03"
+      "reviewedOn": "2026-12-07"
     },
     {
       "id": "uk-supply-chain-characteristics",
@@ -1348,13 +1411,11 @@
         "esg-disclosure"
       ],
       "region": "美国",
-      "title": "联邦、州法与诉讼状态并行",
-      "summary": "联邦重要性披露解释、2024专项规则暂停和2026拟撤回须分别阅读；加州SB 253排放报告与SB 261执法暂停也不同。企业应按设立地、经营联系及收入条件识别义务，不能用联邦收缩推断州法一并消失。",
+      "title": "美国联邦层面仍需追踪重要性披露与专项规则程序",
+      "summary": "SEC 2026 年提议撤回处于暂停状态的 2024 年气候专项规则，联邦层面的气候披露仍需关注既有证券披露框架下的重要性判断。发行人可继续记录气候事项的重要性评估，并把专项规则的程序进展作为独立监测项。",
       "evidenceIds": [
         "us-sec-materiality-guidance",
-        "us-sec-climate-rescission-2026",
-        "us-ca-sb253-reporting-2026",
-        "us-ca-sb261-enforcement-status"
+        "us-sec-climate-rescission-2026"
       ],
       "reviewedOn": "2026-12-03"
     },
@@ -1378,8 +1439,8 @@
         "esg-disclosure"
       ],
       "region": "韩国",
-      "title": "路线图扩大覆盖，验证与范围三另行分期",
-      "summary": "2026最终路线图推进KOSPI主体分批披露，同时给第三方验证和范围三安排更晚的实施时间。路线图、后续规则与实际报告财年须分别查验，不把路线图公告当作全部企业已承担现行义务。",
+      "title": "韩国路线图先覆盖资产规模较大的 KOSPI 公司",
+      "summary": "韩国 FSC 最终路线图安排自 2028 年起先覆盖合并资产达到 10 万亿韩元的 KOSPI 公司，其后向较低资产门槛的主体扩围。首轮准备可先明确集团合并口径、预计进入批次和内部报告时间，再跟踪具体实施规则。",
       "evidenceIds": [
         "kr-fsc-disclosure-roadmap-2026"
       ],
