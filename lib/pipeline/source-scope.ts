@@ -52,6 +52,12 @@ export function isWithinSourceScope(material: Pick<RawMaterial, "title" | "summa
     if (scope.excludeUrlPatterns?.some((pattern) => new RegExp(pattern, "i").test(url.pathname))) return false;
     if (scope.requireTopicInTitle && !TOPICS.some((term) => material.title.toLowerCase().includes(term))) return false;
     const value = `${material.title} ${material.summary} ${material.body || ""}`.toLowerCase();
-    return TOPICS.some((term) => value.includes(term)) && EVIDENCE.some((term) => value.includes(term));
+    // A named climate oscillation can describe physical risk without saying
+    // "climate". Require both a hazard and concrete asset/sector exposure;
+    // ordinary forecasts and a publisher's category tags are insufficient.
+    const physicalRisk = /el ni[ñn]o|la ni[ñn]a|厄尔尼诺|拉尼娜/u.test(value)
+      && /flood|drought|coastal|洪水|干旱|海岸/u.test(value)
+      && /homes|infrastructure|insurance|agricultur|financial|资产|房屋|农业|基础设施/u.test(value);
+    return (TOPICS.some((term) => value.includes(term)) || physicalRisk) && EVIDENCE.some((term) => value.includes(term));
   } catch { return false; }
 }

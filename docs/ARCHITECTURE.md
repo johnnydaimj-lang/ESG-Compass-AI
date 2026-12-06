@@ -1,5 +1,7 @@
 # ESG Compass v2 架构说明
 
+2026-12-07正文留存：buildMaterial传递item.body；acquireMaterials调用retainOriginalBody，以ID/URL/title/publishedAt精确一致及新body为空保护原文，避免短RSS覆盖补证正文。新正文优先，身份变化不继承；回归覆盖上述边界。
+
 2026-11-29 TRON可持续贸易：eu-trade-sustainable复用RSS适配器、明确产品关键词和60日窗口，避免SAF子串误匹配SAFE保障措施案号。AD768原始RSS时间2026-11-26T23:00Z对应11月27日；中文补充核对EUR-Lex 52026XC06262，不改评分/精选。check-sustainable-trade.ts校验真实采集，enrich-saf-notice.ts补中文及公告链接；不自动推断政策关系/后续进展。日常pipeline自动采集该启用来源，仅覆盖feed中的新立案。
 
 2026-11-28 第三批：lib/discovery/shadow.ts与discovery:shadow实现仅内部手动试采，固定RSS地址、禁止跳转、20秒/2MB响应限制、429/503熔断、失败隔离、语言轮询及精确索引URL去重。source署名用RSS自定义数组保留属性，标题与片段去掉署名后再做规则初筛，所有候选为discovery_only且未评分/未核验。结果在部署排除的data/evaluation内，不能写publication。scripts/climate/check-climada-readiness.mjs只检查本机解释器、官方固定版本与源文件哈希；无安装、数据下载、引擎执行或接口变更。环境配方不等于已解算锁，见 [CLIMADA计划](CLIMADA_PROOF_OF_LIFE_PLAN.md)。

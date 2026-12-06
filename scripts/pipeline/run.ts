@@ -29,6 +29,7 @@ import { toPublishedItem, type ProcessedMaterial } from "@/lib/pipeline/publicat
 import { decideSelection, recommendReasonFor } from "@/lib/pipeline/score";
 import { generateRecommendReasonsWithLlm, scoreMaterialWithLlm } from "@/lib/pipeline/llm";
 import { structureMaterial } from "@/lib/pipeline/structure";
+import { retainOriginalBody } from "@/lib/pipeline/material-body";
 import { cleanSummaryText, stableHash } from "@/lib/pipeline/text";
 import { buildFallbackSources } from "@/lib/pipeline/source-fallback";
 import { understandMaterial } from "@/lib/pipeline/understand";
@@ -127,6 +128,7 @@ function buildMaterial(item: ContentItem, source: SourceConfig | undefined): Raw
     sourceId: source ? source.id : fallbackSourceId(item.sourceName, item.sourceUrl),
     title: item.title,
     summary: content.summary,
+    body: item.body,
     sourceName: item.sourceName,
     sourceUrl: item.sourceUrl,
     articleUrl: item.articleUrl,
@@ -384,6 +386,7 @@ async function acquireMaterials(
   for (const material of collected) {
     const existing = byId.get(material.id);
     if (existing) {
+      retainOriginalBody(material, existing);
       // 同一条材料再次被抓取时，保留快照里已翻译的中文标题与摘要。
       material.content.titleZh = existing.content.titleZh || material.content.titleZh;
       material.content.summaryZh = existing.content.summaryZh || material.content.summaryZh;
