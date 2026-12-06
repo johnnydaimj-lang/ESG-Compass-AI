@@ -111,7 +111,7 @@ export default function WorldMapSection({ regions, zoneName, policies = [], sele
   return <section aria-labelledby="world-requirements-title" className="min-w-0">
     <div className="flex flex-wrap items-end justify-between gap-4">
       <div>
-        <h2 id="world-requirements-title" className="knowledge-section-title">全球要求地图</h2>
+        <h2 id="world-requirements-title" className="knowledge-section-title">政策与标准地图</h2>
       </div>
       {selected !== "全球" && <button type="button" onClick={() => onRegionChange("全球")} className="inline-flex min-h-10 items-center gap-1.5 rounded-md px-2 text-sm font-medium text-brand-deep hover:bg-brand-soft focus-visible:outline-2 focus-visible:outline-brand"><RotateCcw size={14} />查看全球</button>}
     </div>
