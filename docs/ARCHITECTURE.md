@@ -445,3 +445,5 @@ KnowledgePolicy增加可选officialReadings，含title/sourceUrl/issuerHost/revi
 近期动态通过 `recent-updates` 查询范围应用人工指定的纳入或排除，大于三条时使用与触发按钮锚定的原生 auto popover。区域选择在该面板内使用英国文章的专题归属，发布快照保留原始地区字段。浮层高度随视口约束，动效遵循 `prefers-reduced-motion`。
 
 ESG 信披多观点沿用 `knowledge-policy-evidence.json` 的同议题、同辖区引用校验。新加坡和英国的信披观点独立记录，气候风险专区继续读取对应主题的原有解读。
+
+`KnowledgeTimeline` 从已核对时间线节点派生可选年份、月份及节点的全年日期比例。地区和资料状态变化时重置时间筛选。资料列表和时间线分别维护分页，来源与阶段沿用现有证据。共用章节标题使用已有主题色。

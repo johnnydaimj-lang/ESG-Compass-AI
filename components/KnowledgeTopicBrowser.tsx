@@ -36,9 +36,8 @@ export default function KnowledgeTopicBrowser({ regions, zoneId, zoneName, polic
       </div>
     </section>
 
-    <section id="topic-trends" className="mt-14 scroll-mt-28 border-t border-line-strong pt-10" aria-labelledby="topic-trends-title" aria-live="polite">
-      <p className="text-xs font-semibold tracking-wide text-brand-deep">03 · 观察与解读</p>
-      <h2 id="topic-trends-title" className="mt-1 text-xl font-semibold tracking-tight text-ink">{heading}</h2>
+    <section id="topic-trends" className="mt-12 scroll-mt-28 border-t border-line-strong pt-8 sm:mt-16 sm:pt-10" aria-labelledby="topic-trends-title" aria-live="polite">
+      <h2 id="topic-trends-title" className="knowledge-section-title">{heading}</h2>
       {selected === "全球" ? <>
         <div className="mt-5 grid gap-4 lg:grid-cols-3">{trends.map((trend) => <article key={trend.id} className="rounded-xl border border-line bg-surface p-5"><h3 className="text-[15px] font-semibold leading-relaxed text-ink">{trend.title}</h3><p className="mt-3 text-sm leading-relaxed text-ink-soft">{trend.summary}</p><div className="mt-3 flex flex-wrap gap-3 text-xs text-brand-deep">{trend.evidenceIds.map((id) => { const source = policies.find((item) => item.id === id)!; return <a key={id} href={source.sourceUrl} target="_blank" rel="noreferrer" className="py-1 hover:underline focus-visible:outline-2 focus-visible:outline-brand">{source.region}原始依据 ↗</a>; })}</div></article>)}</div>
         {trends.length ? <p className="mt-3 text-xs text-ink-soft">基于已核对材料的编辑观察。</p> : <p className="mt-3 text-sm text-ink-soft">暂无已核对的全球观察。</p>}

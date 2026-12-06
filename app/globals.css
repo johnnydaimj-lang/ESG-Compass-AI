@@ -72,6 +72,10 @@ body {
   scrollbar-color: var(--color-line-strong) transparent;
 }
 
+.knowledge-section-title {
+  @apply text-xl font-bold tracking-tight text-brand-deep;
+}
+
 .knowledge-updates-popover:popover-open {
   display: flex;
   flex-direction: column;

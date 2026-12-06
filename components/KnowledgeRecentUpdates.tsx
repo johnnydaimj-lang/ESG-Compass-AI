@@ -106,7 +106,7 @@ export default function KnowledgeRecentUpdates({ selected, updates }: {
   const { matters = [], reports = [] } = updates ?? {};
   const hasUpdates = matters.length > 0 || reports.length > 0;
   return <section id="topic-changes" className="rounded-xl border border-line bg-surface p-5" aria-labelledby="topic-changes-title">
-    <h2 id="topic-changes-title" className="text-xl font-semibold tracking-tight text-ink">
+    <h2 id="topic-changes-title" className="knowledge-section-title">
       近期动态 · {selected}
     </h2>
     <p role="status" className={hasUpdates ? "sr-only" : "mt-3 text-sm leading-relaxed text-ink-soft"}>
