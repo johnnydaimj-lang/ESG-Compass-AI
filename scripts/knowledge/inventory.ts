@@ -2,7 +2,9 @@ import { load } from "cheerio";
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import world from "../../data/world-map-asset.json";
 import { countryLabel } from "../../lib/world-regions";
-import type { KnowledgePolicy } from "../../lib/knowledge-policy";
+import { getAllZones } from "../../lib/zones-store";
+import { resolveKnowledgeEvidence } from "../../lib/knowledge-policy";
+import { knowledgeTimeline } from "../../lib/knowledge-browser";
 
 async function main() {
   const url = "https://www.ifrs.org/ifrs-sustainability-disclosure-standards-around-the-world/use-by-jurisdiction/";
@@ -17,7 +19,9 @@ async function main() {
     registry.set(full, { label: $(element).text().trim() || href.split("/").pop()!, url: full, type: href.includes("pdf-profiles") ? "profile" : "snapshot" });
   });
   if (registry.size < 15) throw new Error("Registry parse incomplete; retain previous inventory");
-  const references: KnowledgePolicy[] = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8")).policies.filter((item: KnowledgePolicy) => item.zoneId === "esg-disclosure");
+  const asOf = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Shanghai" }).format(new Date());
+  const evidence: unknown = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
+  const references = resolveKnowledgeEvidence(evidence, "esg-disclosure", asOf).policies.filter((entry) => entry.fresh);
   const en = new Intl.DisplayNames(["en"], { type: "region" });
   const alias: Record<string, string> = { "china": "cn", "hong-kong-sar": "hk", "hong-kong": "hk", "chinese-taipei": "tw", "south-korea": "kr", "turkiye": "tr" };
   const catalogue = [...registry.values()].map((item) => {
@@ -31,12 +35,25 @@ async function main() {
     return { countryId: id, region: countryLabel(id), state: docs.length ? "partial_verified" : "not_locally_reviewed", evidenceIds: docs.map((item) => item.id),
       registryUrls: catalogue.filter((item) => item.countryId && grouped.includes(item.countryId)).map((item) => item.url) };
   });
-  const asOf = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Shanghai" }).format(new Date());
-  const snapshot = { version: 1, asOf, registryUrl: url, scope: "全球官方索引扫描+253个导航地区缺口清单；不是253个地区完整法规审阅。欧盟共同制度不冒充成员国本地完成。", catalogue, targets,
+  const zoneCoverage = getAllZones().map(({ id }) => {
+    const { policies } = resolveKnowledgeEvidence(evidence, id, asOf);
+    const dated = knowledgeTimeline(policies);
+    const datedIds = new Set(dated.map((entry) => entry.policy.id));
+    return {
+      zoneId: id,
+      references: policies.length,
+      reviewedRegions: [...new Set(policies.filter((entry) => entry.fresh && entry.countryIds.length).map((entry) => entry.region))].sort(),
+      historicalNodes: dated.length,
+      earliestNode: dated.at(-1)?.date ?? null,
+      undatedEvidenceIds: policies.filter((entry) => !datedIds.has(entry.id)).map((entry) => entry.id),
+      needsReviewEvidenceIds: policies.filter((entry) => !entry.fresh).map((entry) => entry.id),
+    };
+  });
+  const snapshot = { version: 1, asOf, registryUrl: url, scope: "全球信披官方索引、地图导航地区缺口与各专区已登记资料的时间线盘点。辖区索引仅供发现，欧盟共同制度不计为成员国本地完成。", catalogue, targets, zoneCoverage,
     phases: ["第一批：亚洲、北美重点市场及既有欧盟/英国/大洋洲基线", "第二批：其余亚洲、欧洲成员国及大洋洲本地要求", "第三批：非洲、拉丁美洲、中东与其余地区"],
     monthlyRule: "每月复核全部已登记官方依据并重扫官方索引；未覆盖地区按大洲补齐，未完成项保留缺口，不填造完成日期。" };
   mkdirSync("data/research", { recursive: true });
   writeFileSync(`data/research/disclosure-coverage-inventory-${asOf}.json`, JSON.stringify(snapshot, null, 2) + "\n");
-  console.log(JSON.stringify({ asOf, indexedProfiles: catalogue.length, navigationTargets: targets.length, partiallyReviewedTargets: targets.filter((item) => item.state === "partial_verified").length }));
+  console.log(JSON.stringify({ asOf, indexedProfiles: catalogue.length, navigationTargets: targets.length, partiallyReviewedTargets: targets.filter((item) => item.state === "partial_verified").length, zoneCoverage }));
 }
 main().catch((error) => { console.error(error.message); process.exitCode = 1; });

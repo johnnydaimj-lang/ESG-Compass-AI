@@ -35,6 +35,20 @@ test("daily discovery preserves reviewed state, detects material changes and nev
   assert.equal(JSON.stringify(data), before);
 });
 
+test("cross-topic signals route a lead without turning it into legal evidence", () => {
+  const base = items.find(isFeedEligible)!;
+  const item = {
+    ...base, id: "policy-lead-test", title: "EU forced labour import ban", titleZh: "欧盟强迫劳动产品禁令执行准备",
+    summary: "EU regulators publish a draft on forced labour supply chain investigations.",
+    summaryZh: "欧盟公布供应链强迫劳动风险调查的筹备材料，具体实施要求仍待核对。",
+    region: "欧盟", publishedAt: "2026-12-06T12:00:00Z",
+  };
+  const [candidate] = collectKnowledgeReviewCandidates([item], data.policies, [], "2026-12-07");
+  assert.deepEqual(candidate.candidateZoneIds, ["sustainable-supply-chain", "labor-human-rights"]);
+  assert.ok(candidate.reviewTargets.includes("eu-forced-labour-2024-3015"));
+  assert.equal(candidate.status, "pending_primary_review");
+});
+
 test("global catalogue uses progressive disclosure without a nested scroll region", () => {
   const html = renderToStaticMarkup(createElement(KnowledgeLibrary, { policies: ref.policies, selected: "全球" }));
   assert.equal([...html.matchAll(/id="policy-/g)].length, 6);

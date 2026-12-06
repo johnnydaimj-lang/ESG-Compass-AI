@@ -57,7 +57,8 @@ test("timeline uses exact reviewed events, deduplicates publication and never ad
 });
 
 test("new evidence is reviewed in full, correctly versioned and stays outside unrelated topics", () => {
-  assert.equal(policies.length, evidence.policies.filter((item: { zoneId: string; additionalZoneIds?: string[] }) => item.zoneId === "esg-disclosure" || item.additionalZoneIds?.includes("esg-disclosure")).length);
+  assert.equal(policies.length, evidence.policies.filter((item: { zoneId: string; additionalZoneIds?: string[]; reviewedOn: string }) =>
+    item.reviewedOn <= "2026-12-03" && (item.zoneId === "esg-disclosure" || item.additionalZoneIds?.includes("esg-disclosure"))).length);
   assert.equal(policies.length, 30);
   assert.equal(resolveKnowledgeEvidence(evidence, "climate-risk", "2026-12-03").policies.length, 10);
   assert.equal(resolveKnowledgeEvidence(evidence, "biodiversity", "2026-12-03").policies.length, 3);
@@ -65,6 +66,22 @@ test("new evidence is reviewed in full, correctly versioned and stays outside un
   assert.equal(uk.status, "adopted_future");
   assert.equal(uk.applicationStartsOn, "2027-01-01");
   assert.equal(resolveKnowledgeEvidence(evidence, "esg-disclosure", "2027-01-01").policies.find((item) => item.id === uk.id)!.fresh, false);
+});
+
+test("new historical evidence covers all knowledge zones and separates release from application", () => {
+  const asOf = "2026-12-07";
+  for (const zone of ["esg-disclosure", "climate-risk", "sustainable-supply-chain", "labor-human-rights",
+    "green-finance", "biodiversity", "esg-rating", "circular-economy", "esg-events"]) {
+    const dated = knowledgeTimeline(resolveKnowledgeEvidence(evidence, zone, asOf).policies);
+    assert.ok(dated.some((item) => item.policy.reviewedOn === asOf), zone);
+  }
+  const current = resolveKnowledgeEvidence(evidence, "esg-disclosure", asOf).policies;
+  for (const region of ["智利", "墨西哥", "肯尼亚"]) assert.ok(selectKnowledgePolicies(current, region).length);
+  const chile = current.filter((item) => item.region === "智利");
+  assert.deepEqual(knowledgeTimeline(chile).map((entry) => entry.date), ["2026-07-27", "2024-10-29"]);
+  const ban = resolveKnowledgeEvidence(evidence, "labor-human-rights", asOf).policies.find((item) => item.id === "eu-forced-labour-2024-3015")!;
+  assert.equal(ban.status, "adopted_future");
+  assert.deepEqual(knowledgeTimeline([ban]).map((entry) => entry.date), ["2024-12-12"]);
 });
 
 test("map-first markup retains direct selection, accessible zoom controls and a separate library", () => {

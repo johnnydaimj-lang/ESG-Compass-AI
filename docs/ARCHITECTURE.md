@@ -449,3 +449,5 @@ KnowledgePolicy增加可选officialReadings，含title/sourceUrl/issuerHost/revi
 ESG 信披多观点沿用 `knowledge-policy-evidence.json` 的同议题、同辖区引用校验。新加坡和英国的信披观点独立记录，气候风险专区继续读取对应主题的原有解读。
 
 `KnowledgeTimeline` 从已核对时间线节点派生可选年份和日期比例。默认用首末节点所在年份界定历年总览的范围。切换地区或资料状态时恢复历年视图。时间线展示所选范围内全部节点，来源与阶段沿用现有证据。共用章节标题使用已有主题色。
+
+知识扫描的 `candidateZoneIds` 是线索分流字段，旧待审记录仍可读取。IFRS 辖区目录扫描同时生成各专区的资料数、历史节点数、最早节点和待核证据列表。正式引用继续经 `resolveKnowledgeEvidence` 校验，跨专区通过显式关系复用。
