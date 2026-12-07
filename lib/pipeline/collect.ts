@@ -32,6 +32,7 @@ export interface SourceConfig {
   fallbacks?: SourceFallbackConfig[];
   keywords?: string[];
   scope?: SourceScope;
+  primaryReviewHosts?: string[];
   recencyDays?: number;
   limit?: number;
   timeoutMs?: number;

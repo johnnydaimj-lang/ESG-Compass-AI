@@ -2,6 +2,7 @@
   "sources": [
     {
       "id": "ch-federal-council-esg",
+      "primaryReviewHosts": ["www.admin.ch"],
       "name": "瑞士联邦委员会官方新闻（ESG合规）",
       "url": "https://d-nsbc-p.admin.ch/NSBSubscriber/feeds/rss?lang=de&org-nr=1&kind=M&start_index=0&end_index=199",
       "type": "rss",
@@ -36,6 +37,7 @@
     },
     {
       "id": "eu-commission",
+      "primaryReviewHosts": ["ec.europa.eu"],
       "name": "欧盟委员会",
       "url": "https://ec.europa.eu/commission/presscorner/api/search?language=en&pageSize=50",
       "type": "eu-presscorner",
@@ -47,6 +49,7 @@
     },
     {
       "id": "sec-esg",
+      "primaryReviewHosts": ["www.sec.gov"],
       "name": "SEC 新闻稿（ESG 相关）",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "type": "rss",
@@ -76,6 +79,7 @@
     },
     {
       "id": "ifrs-issb",
+      "primaryReviewHosts": ["www.ifrs.org"],
       "name": "IFRS / ISSB 新闻",
       "url": "https://www.ifrs.org/news-and-events/news/",
       "type": "browser-render",
@@ -98,6 +102,7 @@
     },
     {
       "id": "mas-sustainable-finance",
+      "primaryReviewHosts": ["www.mas.gov.sg"],
       "name": "新加坡金管局（MAS）可持续金融",
       "url": "https://www.mas.gov.sg/news/media-releases",
       "type": "webpage",
@@ -790,6 +795,7 @@
     },
     {
       "id": "mof-policy",
+      "primaryReviewHosts": ["mof.gov.cn"],
       "name": "财政部政策发布",
       "url": "https://www.mof.gov.cn/zhengwuxinxi/",
       "type": "webpage",
@@ -808,6 +814,7 @@
     },
     {
       "id": "sfc-hk",
+      "primaryReviewHosts": ["apps.sfc.hk"],
       "name": "香港证监会（SFC）新闻稿",
       "url": "https://www.sfc.hk/en/RSS-Feeds/Press-releases",
       "rssUrl": "https://www.sfc.hk/en/RSS-Feeds/Press-releases",
@@ -870,6 +877,7 @@
     },
     {
       "id": "hkex-news",
+      "primaryReviewHosts": ["www.hkex.com.hk"],
       "name": "香港交易所新闻稿",
       "url": "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=en",
       "rssUrl": "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=en",
@@ -1869,6 +1877,7 @@
     },
     {
       "id": "xrb-nz-climate",
+      "primaryReviewHosts": ["www.xrb.govt.nz"],
       "name": "新西兰XRB（气候限定）",
       "url": "https://www.xrb.govt.nz/news/latest-news-xrb/",
       "type": "webpage",

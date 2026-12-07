@@ -11,6 +11,7 @@ import WorldMapSection from "../components/WorldMapSection";
 import KnowledgeTopicBrowser from "../components/KnowledgeTopicBrowser";
 import KnowledgeLibrary from "../components/KnowledgeLibrary";
 import { resolveRegionalInsights } from "../lib/knowledge-regional-insights";
+import type { SourceConfig } from "../lib/pipeline/collect";
 
 const items: ContentItem[] = JSON.parse(readFileSync("data/publication/contents.json", "utf8"));
 const data = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
@@ -47,6 +48,46 @@ test("cross-topic signals route a lead without turning it into legal evidence", 
   assert.deepEqual(candidate.candidateZoneIds, ["sustainable-supply-chain", "labor-human-rights"]);
   assert.ok(candidate.reviewTargets.includes("eu-forced-labour-2024-3015"));
   assert.equal(candidate.status, "pending_primary_review");
+});
+
+test("the Swiss primary dispatch is reviewed before a newer media report even with scoring unavailable", () => {
+  const { sources } = JSON.parse(readFileSync("data/sources.json", "utf8")) as { sources: SourceConfig[] };
+  const source = sources.find((item) => item.id === "ch-federal-council-esg")!;
+  const report = items.find((item) => item.id === "src-1s2fhhz")!;
+  const official: ContentItem = {
+    id: "swiss-dispatch-rss-replay",
+    title: "Neues Gesetz für die nachhaltige Unternehmensführung: international abgestimmt und risikobasiert",
+    summary: "Der Bundesrat hat die Botschaft zum NUFG verabschiedet.",
+    sourceName: source.name, sourceUrl: source.url, articleUrl: "https://www.admin.ch/de/newnsb/Prvb4ekrdHsH",
+    publishedAt: "2026-11-25T00:00:00Z", contentType: source.contentType,
+    region: "瑞士", importanceLevel: "中", esgTopic: "合规与监管",
+    pipeline: { ...report.pipeline!, score: 0, scoreStatus: "unavailable" },
+  };
+  assert.equal(isFeedEligible(official), false);
+
+  const [first, second] = collectKnowledgeReviewCandidates([report, official], data.policies, [], "2026-12-07", sources);
+  assert.equal(first.contentId, official.id);
+  assert.equal(first.discovery, "official_channel");
+  assert.equal(first.publishedAt, official.publishedAt);
+  assert.deepEqual(first.candidateZoneIds, ["esg-disclosure", "sustainable-supply-chain", "labor-human-rights"]);
+  assert.ok(first.reviewTargets.includes("ch-nufg-dispatch-2026"));
+  assert.equal(second.contentId, report.id);
+  assert.equal(second.discovery, undefined);
+
+  const reviewed = { ...first, discovery: undefined, status: "reviewed" as const };
+  const merged = collectKnowledgeReviewCandidates([official], data.policies, [reviewed], "2026-12-07", sources);
+  assert.deepEqual(merged, [{ ...first, status: "reviewed" }]);
+
+  for (const change of [
+    { articleUrl: "https://www.admin.ch.example.com/de/newnsb/Prvb4ekrdHsH" },
+    { articleUrl: "https://www.admin.ch/de/start.html" },
+    { sourceName: "Another publisher" },
+    { publishedAt: "" },
+    { title: "Bundesrat trifft Delegation", summary: "Empfang und Gespräche" },
+  ]) {
+    assert.deepEqual(collectKnowledgeReviewCandidates([{ ...official, ...change }], data.policies, [], "2026-12-07", sources), []);
+  }
+  assert.deepEqual(collectKnowledgeReviewCandidates([official], data.policies, [], "2026-12-07", [{ ...source, enabled: false }]), []);
 });
 
 test("global catalogue uses progressive disclosure without a nested scroll region", () => {
