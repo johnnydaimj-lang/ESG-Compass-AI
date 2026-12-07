@@ -32864,7 +32864,7 @@
     "rootId": "src-qcbra9",
     "title": "生物多样性公约执行秘书在缔约方大会第十七次会议开幕式上的发言……",
     "digest": "生物多样性公约执行秘书在缔约方大会第十七次会议开幕式上的致辞",
-    "latest": "生物多样性公约执行秘书在2026年联合国生物多样性大会闭幕式上的闭幕辞，埃里温",
+    "latest": "生物多样性公约执行秘书在2026年联合国生物多样性大会闭幕式上的闭幕辞",
     "memberIds": [
       "src-qcbra9",
       "src-1cso2ih"
@@ -36087,6 +36087,7 @@
       "src-tlum5h",
       "src-re173b",
       "src-tq1oi",
+      "src-37j28j",
       "src-caowti",
       "src-2uw6ko"
     ],
@@ -36129,6 +36130,16 @@
         "occurredAt": null,
         "sourceAttribution": "IFRS / ISSB 新闻",
         "materialId": "src-tq1oi",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "November 2026 International Ac",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "IFRS / ISSB 新闻",
+        "materialId": "src-37j28j",
         "extractionStatus": "unverified"
       },
       {
@@ -36178,6 +36189,11 @@
         "memberId": "src-tq1oi",
         "relation": "SAME_STORY",
         "confidence": 0.7999999999999998
+      },
+      {
+        "memberId": "src-37j28j",
+        "relation": "SAME_STORY",
+        "confidence": 0.6390096504226938
       },
       {
         "memberId": "src-caowti",
@@ -56590,6 +56606,92 @@
     ]
   },
   {
+    "id": "story-ksunij",
+    "rootId": "src-1f74x1w",
+    "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "digest": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "latest": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "memberIds": [
+      "src-1f74x1w"
+    ],
+    "facts": [
+      {
+        "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家能源局新闻动态",
+        "materialId": "src-1f74x1w",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "nea-news"
+    ],
+    "firstPublishedAt": "2026-11-05T00:00:00.000Z",
+    "latestPublishedAt": "2026-11-05T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1f74x1w",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "国家能源局新闻动态"
+    ]
+  },
+  {
+    "id": "story-19x53nx",
+    "rootId": "src-1mh7698",
+    "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "digest": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "latest": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "memberIds": [
+      "src-1mh7698"
+    ],
+    "facts": [
+      {
+        "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家能源局新闻动态",
+        "materialId": "src-1mh7698",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "nea-news"
+    ],
+    "firstPublishedAt": "2026-11-05T00:00:00.000Z",
+    "latestPublishedAt": "2026-11-05T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1mh7698",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "国家能源局新闻动态"
+    ]
+  },
+  {
     "id": "story-1nlumpe",
     "rootId": "src-16gpf58",
     "title": "Kelvin Wong 新演讲：在 PWMA 2026年财富管理行业峰会上的主题演讲",
@@ -71555,10 +71657,9 @@
     "rootId": "src-18lul33",
     "title": "对加拿大证券管理局第51-406号咨询文件《上市公司监管现代化》的回应",
     "digest": "挪威银行投资管理公司（NBIM）就加拿大证券管理局（CSA）第51-406号《上市公司监管现代化》咨询文件提交回应，提出四点意见。NBIM支持在保留投资者决策所需重要、一致且可比披露的前提下，消除不必要的成本或重复披露；支持允许公司选择半年报，但建议采取审慎方式并设置保障措施以维持披露质量。NBIM还强调现代化过程应维持强有力的股东保护和监管稳定性，并鼓励公布与国际可持续发展准则理事会（ISSB）标准对齐的路线图。截至2026年6月30日，NBIM管理资产约3.3万亿加元，其中在加拿大投资1060亿加元，持有149家加拿大上市公司股份，合计价值约540亿加元。",
-    "latest": "挪威银行投资管理公司（NBIM）在致美国证券交易委员会（SEC）的评论信中表示，不支持废除第14a-8条规则，并反对拟议对第14a-4(c)条的修订。NBIM管理挪威政府全球养老基金，截至2026年6月30日管理资产超过2万亿美元，其中美国市场占53%，持有1,243家美国上市公司股票。NBIM认为，第14a-8条自1942年以来提供统一、可预期的股东提案入册渠道，废除后各州和公司程序分化将增加成本与不确定性；对第14a-4(c)条的关切则在于股东可获得的信息减少，以及未勾选委托书即被视为授权。NBIM建议SEC改为有针对性的修订，而非整体废除该规则。",
+    "latest": "挪威银行投资管理公司（NBIM）就加拿大证券管理局（CSA）第51-406号《上市公司监管现代化》咨询文件提交回应，提出四点意见。NBIM支持在保留投资者决策所需重要、一致且可比披露的前提下，消除不必要的成本或重复披露；支持允许公司选择半年报，但建议采取审慎方式并设置保障措施以维持披露质量。NBIM还强调现代化过程应维持强有力的股东保护和监管稳定性，并鼓励公布与国际可持续发展准则理事会（ISSB）标准对齐的路线图。截至2026年6月30日，NBIM管理资产约3.3万亿加元，其中在加拿大投资1060亿加元，持有149家加拿大上市公司股份，合计价值约540亿加元。",
     "memberIds": [
-      "src-18lul33",
-      "src-qxzi8u"
+      "src-18lul33"
     ],
     "facts": [
       {
@@ -71570,34 +71671,19 @@
         "sourceAttribution": "NBIM 尽责管理与治理咨询（限定 ESG）",
         "materialId": "src-18lul33",
         "extractionStatus": "unverified"
-      },
-      {
-        "title": "美国证券交易委员会关于废除第14a-8条规则并修订第14a-",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "NBIM 尽责管理与治理咨询（限定 ESG）",
-        "materialId": "src-qxzi8u",
-        "extractionStatus": "unverified"
       }
     ],
     "participants": [
       "nbim-consultations"
     ],
     "firstPublishedAt": "2026-11-13T11:16:14.000Z",
-    "latestPublishedAt": "2026-11-23T09:52:52.000Z",
+    "latestPublishedAt": "2026-11-13T11:16:14.000Z",
     "heat": 0,
     "relations": [
       {
         "memberId": "src-18lul33",
         "relation": "SAME_OCCURRENCE",
         "confidence": 1
-      },
-      {
-        "memberId": "src-qxzi8u",
-        "relation": "SAME_STORY",
-        "confidence": 0.6280768420189679
       }
     ],
     "heat6hAgo": 0,
@@ -75302,7 +75388,7 @@
     "rootId": "src-d4850j",
     "title": "“这会改变我的人生”：沙特阿拉伯可再生能源行业移民工人的救济、赔偿与正义 - 商业与人权资源中心",
     "digest": "商业与人权资源中心发布内容，聚焦沙特阿拉伯可再生能源行业移民工人在救济、赔偿与正义方面的处境，并引用一名工人“这会改变我的人生”的说法。",
-    "latest": "“这会改变我的人生”：沙特阿拉伯可再生能源行业移民工人的救济、赔偿与正义 商业与人权中心",
+    "latest": "“It would change my life”: Remedy, reparations and justice for migrant workers in Saudi Arabia’s renewable energy industry    Business and Human Rights Centre",
     "memberIds": [
       "src-d4850j",
       "src-sk8ja9",
@@ -75311,7 +75397,8 @@
       "src-1nc99rx",
       "src-sc2xw5",
       "src-w861ep",
-      "src-177gt83"
+      "src-177gt83",
+      "src-1b9yj2k"
     ],
     "facts": [
       {
@@ -75393,13 +75480,23 @@
         "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
         "materialId": "src-177gt83",
         "extractionStatus": "unverified"
+      },
+      {
+        "title": "“It would change my life”: Rem",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
+        "materialId": "src-1b9yj2k",
+        "extractionStatus": "unverified"
       }
     ],
     "participants": [
       "bhrrc-latest"
     ],
     "firstPublishedAt": "2026-11-16T08:00:00.000Z",
-    "latestPublishedAt": "2026-12-04T08:00:00.000Z",
+    "latestPublishedAt": "2026-12-05T08:00:00.000Z",
     "heat": 0,
     "relations": [
       {
@@ -75439,6 +75536,11 @@
       },
       {
         "memberId": "src-177gt83",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      },
+      {
+        "memberId": "src-1b9yj2k",
         "relation": "SAME_OCCURRENCE",
         "confidence": 1
       }
@@ -89972,6 +90074,49 @@
     ]
   },
   {
+    "id": "story-r1za0x",
+    "rootId": "src-qxzi8u",
+    "title": "美国证券交易委员会关于废除第14a-8条规则并修订第14a-4条规则的提案",
+    "digest": "挪威银行投资管理公司（NBIM）在致美国证券交易委员会（SEC）的评论信中表示，不支持废除第14a-8条规则，并反对拟议对第14a-4(c)条的修订。NBIM管理挪威政府全球养老基金，截至2026年6月30日管理资产超过2万亿美元，其中美国市场占53%，持有1,243家美国上市公司股票。NBIM认为，第14a-8条自1942年以来提供统一、可预期的股东提案入册渠道，废除后各州和公司程序分化将增加成本与不确定性；对第14a-4(c)条的关切则在于股东可获得的信息减少，以及未勾选委托书即被视为授权。NBIM建议SEC改为有针对性的修订，而非整体废除该规则。",
+    "latest": "挪威银行投资管理公司（NBIM）在致美国证券交易委员会（SEC）的评论信中表示，不支持废除第14a-8条规则，并反对拟议对第14a-4(c)条的修订。NBIM管理挪威政府全球养老基金，截至2026年6月30日管理资产超过2万亿美元，其中美国市场占53%，持有1,243家美国上市公司股票。NBIM认为，第14a-8条自1942年以来提供统一、可预期的股东提案入册渠道，废除后各州和公司程序分化将增加成本与不确定性；对第14a-4(c)条的关切则在于股东可获得的信息减少，以及未勾选委托书即被视为授权。NBIM建议SEC改为有针对性的修订，而非整体废除该规则。",
+    "memberIds": [
+      "src-qxzi8u"
+    ],
+    "facts": [
+      {
+        "title": "美国证券交易委员会关于废除第14a-8条规则并修订第14a-",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "NBIM 尽责管理与治理咨询（限定 ESG）",
+        "materialId": "src-qxzi8u",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "nbim-consultations"
+    ],
+    "firstPublishedAt": "2026-11-23T09:52:52.000Z",
+    "latestPublishedAt": "2026-11-23T09:52:52.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-qxzi8u",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "NBIM 尽责管理与治理咨询（限定 ESG）"
+    ]
+  },
+  {
     "id": "story-sley5d",
     "rootId": "src-7nosro",
     "title": "证监会向大悦金融集团有限公司发出限制通知书",
@@ -93980,6 +94125,49 @@
     ]
   },
   {
+    "id": "story-1wpx8un",
+    "rootId": "src-3idsqz",
+    "title": "Neues Gesetz für die nachhaltige Unternehmensführung: international abgestimmt und risikobasiert",
+    "digest": "MedienmitteilungVeröffentlicht am 25. November 2026 Bern, 25.11.2026 — Das neue Bundesgesetz über die nachhaltige Unternehmensführung (NUFG) soll die Einhaltung von Menschenrechten sicherstellen und den Umweltschutz fördern. Der vom Bundesrat vorgeschlagene indirekte Gegenvorschlag zur Volksinitiative «Für verantwortungsvolle Grossunternehmen – zum Schutz von Mensch und Umwelt» orientiert sich an den relevanten internationalen Standards. Die Ausarbeitung eines indirekten Gegenvorschlags stiess in der Vernehmlassung mehrheitlich auf Zustimmung.",
+    "latest": "MedienmitteilungVeröffentlicht am 25. November 2026 Bern, 25.11.2026 — Das neue Bundesgesetz über die nachhaltige Unternehmensführung (NUFG) soll die Einhaltung von Menschenrechten sicherstellen und den Umweltschutz fördern. Der vom Bundesrat vorgeschlagene indirekte Gegenvorschlag zur Volksinitiative «Für verantwortungsvolle Grossunternehmen – zum Schutz von Mensch und Umwelt» orientiert sich an den relevanten internationalen Standards. Die Ausarbeitung eines indirekten Gegenvorschlags stiess in der Vernehmlassung mehrheitlich auf Zustimmung.",
+    "memberIds": [
+      "src-3idsqz"
+    ],
+    "facts": [
+      {
+        "title": "Neues Gesetz für die nachhalti",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "瑞士联邦委员会官方新闻（ESG合规）",
+        "materialId": "src-3idsqz",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ch-federal-council-esg"
+    ],
+    "firstPublishedAt": "2026-11-25T00:00:00.000Z",
+    "latestPublishedAt": "2026-11-25T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-3idsqz",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "瑞士联邦委员会官方新闻（ESG合规）"
+    ]
+  },
+  {
     "id": "story-1wjk7cr",
     "rootId": "src-1env7ew",
     "title": "气候转型融资：从变革理论到实施——COP31工作文件",
@@ -97709,6 +97897,49 @@
     ]
   },
   {
+    "id": "story-5ih0c7",
+    "rootId": "src-11dmcvh",
+    "title": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
+    "digest": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
+    "latest": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
+    "memberIds": [
+      "src-11dmcvh"
+    ],
+    "facts": [
+      {
+        "title": "December 2026 International Ac",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "IFRS / ISSB 新闻",
+        "materialId": "src-11dmcvh",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ifrs-issb"
+    ],
+    "firstPublishedAt": "2026-11-27T00:00:00.000Z",
+    "latestPublishedAt": "2026-11-27T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-11dmcvh",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "IFRS / ISSB 新闻"
+    ]
+  },
+  {
     "id": "story-1d09i8o",
     "rootId": "src-1fsbtjs",
     "title": "普华永道泰国在2026年AMCHAM企业影响力大奖中因可持续发展获得表彰 - 普华永道",
@@ -100524,49 +100755,6 @@
     "signalCount": 0,
     "sourceNames": [
       "英国环境署企业执法与环境事件"
-    ]
-  },
-  {
-    "id": "story-1rtoa42",
-    "rootId": "src-1s2fhhz",
-    "title": "瑞士采取行动将可持续发展报告范围削减近一半，以与欧盟保持一致",
-    "digest": "瑞士联邦委员会通过了《可持续公司治理联邦法》（NUFG）立法提案，若获议会批准，新法将与欧盟 CSRD 和 CSDDD 大体接轨，将瑞士可持续发展报告规则覆盖的企业数量削减近一半。报告义务将适用于员工超过 1000 人且营收超过 4.5 亿瑞士法郎的企业，联邦委员会估计约 110 家公司，低于现行法规下的约 200 家；尽职调查义务则扩大至运营和供应链中的人权与环境风险，但仅适用于员工超过 5000 人且营收超过 15 亿瑞士法郎的企业，约 30 至最多 60 家。受报告规则覆盖的企业须按欧盟 ESRS 或联邦委员会认可的同等方式报告，报告需由持牌审计机构鉴证，不再要求经股东大会批准。",
-    "latest": "瑞士联邦委员会通过了《可持续公司治理联邦法》（NUFG）立法提案，若获议会批准，新法将与欧盟 CSRD 和 CSDDD 大体接轨，将瑞士可持续发展报告规则覆盖的企业数量削减近一半。报告义务将适用于员工超过 1000 人且营收超过 4.5 亿瑞士法郎的企业，联邦委员会估计约 110 家公司，低于现行法规下的约 200 家；尽职调查义务则扩大至运营和供应链中的人权与环境风险，但仅适用于员工超过 5000 人且营收超过 15 亿瑞士法郎的企业，约 30 至最多 60 家。受报告规则覆盖的企业须按欧盟 ESRS 或联邦委员会认可的同等方式报告，报告需由持牌审计机构鉴证，不再要求经股东大会批准。",
-    "memberIds": [
-      "src-1s2fhhz"
-    ],
-    "facts": [
-      {
-        "title": "瑞士采取行动将可持续发展报告范围削减近一半，以与欧盟保持一致",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
-        "materialId": "src-1s2fhhz",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "esgtoday"
-    ],
-    "firstPublishedAt": "2026-11-30T12:03:03.000Z",
-    "latestPublishedAt": "2026-11-30T12:03:03.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-1s2fhhz",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "ESG Today（全球 ESG 新闻）"
     ]
   },
   {
@@ -104478,7 +104666,8 @@
     "memberIds": [
       "src-a4ekcq",
       "src-wnx5t3",
-      "src-lkqj2j"
+      "src-lkqj2j",
+      "src-bsmt2n"
     ],
     "facts": [
       {
@@ -104510,6 +104699,16 @@
         "sourceAttribution": "福建省工业和信息化厅",
         "materialId": "src-lkqj2j",
         "extractionStatus": "unverified"
+      },
+      {
+        "title": "习近平和彭丽媛同金正恩夫妇茶叙",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-bsmt2n",
+        "extractionStatus": "unverified"
       }
     ],
     "participants": [
@@ -104532,6 +104731,11 @@
       },
       {
         "memberId": "src-lkqj2j",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      },
+      {
+        "memberId": "src-bsmt2n",
         "relation": "SAME_OCCURRENCE",
         "confidence": 1
       }
@@ -104673,6 +104877,49 @@
     "signalCount": 0,
     "sourceNames": [
       "福建省工业和信息化厅"
+    ]
+  },
+  {
+    "id": "story-10c3y8z",
+    "rootId": "src-2pv437",
+    "title": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整改",
+    "digest": "下一步，广汉生态环境局将对该企业深入调查，对违法违规行为坚决严肃查处，相关情况及时向社会公布",
+    "latest": "下一步，广汉生态环境局将对该企业深入调查，对违法违规行为坚决严肃查处，相关情况及时向社会公布",
+    "memberIds": [
+      "src-2pv437"
+    ],
+    "facts": [
+      {
+        "title": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中国能源报·生态环保（限定 ESG）",
+        "materialId": "src-2pv437",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "china-energy-environment"
+    ],
+    "firstPublishedAt": "2026-12-02T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-02T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-2pv437",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中国能源报·生态环保（限定 ESG）"
     ]
   },
   {
@@ -106316,7 +106563,8 @@
     "digest": "从“买全球”到“链全球”",
     "latest": "从“买全球”到“链全球”",
     "memberIds": [
-      "src-8y7o1a"
+      "src-8y7o1a",
+      "src-hubfcd"
     ],
     "facts": [
       {
@@ -106327,6 +106575,16 @@
         "occurredAt": null,
         "sourceAttribution": "福建省工业和信息化厅",
         "materialId": "src-8y7o1a",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "从“买全球”到“链全球”",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-hubfcd",
         "extractionStatus": "unverified"
       }
     ],
@@ -106341,6 +106599,11 @@
         "memberId": "src-8y7o1a",
         "relation": "SAME_OCCURRENCE",
         "confidence": 1
+      },
+      {
+        "memberId": "src-hubfcd",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1.0000000000000002
       }
     ],
     "heat6hAgo": 0,
@@ -109521,6 +109784,393 @@
     "signalCount": 0,
     "sourceNames": [
       "卫报气候专题（限定 ESG）"
+    ]
+  },
+  {
+    "id": "story-1ncsvrx",
+    "rootId": "src-1lfmd41",
+    "title": "Where trailblazer meets tradition: Figen Ulgen at Daiichi Life Group",
+    "digest": "Daiichi’s group chief data and AI officer talks about trading speed for stewardship, protecting lifetime employment in the age of AI, and why success by 2030 means no one will notice the AI at all.",
+    "latest": "Daiichi’s group chief data and AI officer talks about trading speed for stewardship, protecting lifetime employment in the age of AI, and why success by 2030 means no one will notice the AI at all.",
+    "memberIds": [
+      "src-1lfmd41"
+    ],
+    "facts": [
+      {
+        "title": "Where trailblazer meets tradit",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-1lfmd41",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mckinsey-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-06T16:00:00.000Z",
+    "latestPublishedAt": "2026-12-06T16:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1lfmd41",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "麦肯锡可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-15auye",
+    "rootId": "src-1x6fb3r",
+    "title": "Climate Action Network’s Janet Milongo calls COP31 focus on fossil fuels a ‘diversionary tactic’",
+    "digest": "Climate Action Network’s Janet Milongo calls COP31 focus on fossil fuels a ‘diversionary tactic’",
+    "latest": "Climate Action Network’s Janet Milongo calls COP31 focus on fossil fuels a ‘diversionary tactic’",
+    "memberIds": [
+      "src-1x6fb3r"
+    ],
+    "facts": [
+      {
+        "title": "Climate Action Network’s Janet",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Eco-Business（亚洲 ESG 新闻）",
+        "materialId": "src-1x6fb3r",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "eco-business"
+    ],
+    "firstPublishedAt": "2026-12-07T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-07T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1x6fb3r",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "Eco-Business（亚洲 ESG 新闻）"
+    ]
+  },
+  {
+    "id": "story-jvff1r",
+    "rootId": "src-1vv1qam",
+    "title": "As Geopolitics Reshapes Technology Risk, How Much Dependence Is Too Much?",
+    "digest": "As Geopolitics Reshapes Technology Risk, How Much Dependence Is Too Much?",
+    "latest": "As Geopolitics Reshapes Technology Risk, How Much Dependence Is Too Much?",
+    "memberIds": [
+      "src-1vv1qam"
+    ],
+    "facts": [
+      {
+        "title": "As Geopolitics Reshapes Techno",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "BCG 可持续发展洞察",
+        "materialId": "src-1vv1qam",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "bcg-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-07T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-07T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1vv1qam",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "BCG 可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-6lrz6w",
+    "rootId": "src-1y39wvm",
+    "title": "New Foresight Tools Will Transform How Strategy Gets Made",
+    "digest": "New Foresight Tools Will Transform How Strategy Gets Made",
+    "latest": "New Foresight Tools Will Transform How Strategy Gets Made",
+    "memberIds": [
+      "src-1y39wvm"
+    ],
+    "facts": [
+      {
+        "title": "New Foresight Tools Will Trans",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "BCG 可持续发展洞察",
+        "materialId": "src-1y39wvm",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "bcg-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-07T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-07T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1y39wvm",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "BCG 可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-ostdk0",
+    "rootId": "src-15fme2f",
+    "title": "市发展改革委组织开展“双月法治论坛”暨宪法专题培训",
+    "digest": "市发展改革委组织开展“双月法治论坛”暨宪法专题培训",
+    "latest": "市发展改革委组织开展“双月法治论坛”暨宪法专题培训",
+    "memberIds": [
+      "src-15fme2f"
+    ],
+    "facts": [
+      {
+        "title": "市发展改革委组织开展“双月法治论坛”暨宪法专题培训",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "上海市发展和改革委员会",
+        "materialId": "src-15fme2f",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "shanghai-fgw"
+    ],
+    "firstPublishedAt": "2026-12-07T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-07T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-15fme2f",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "上海市发展和改革委员会"
+    ]
+  },
+  {
+    "id": "story-103haxq",
+    "rootId": "src-9pfq0x",
+    "title": "AIIB Commits USD1.25 Billion to Advance Climate Mitigation in India",
+    "digest": "The Asian Infrastructure Investment Bank (AIIB) has signed financing agreements totaling USD1.25 billion with seven Indian financial institutions to support investments in renewable energy, battery energy storage systems, sustainable transportation and other climate mitigation activities, including innovative technologies.",
+    "latest": "The Asian Infrastructure Investment Bank (AIIB) has signed financing agreements totaling USD1.25 billion with seven Indian financial institutions to support investments in renewable energy, battery energy storage systems, sustainable transportation and other climate mitigation activities, including innovative technologies.",
+    "memberIds": [
+      "src-9pfq0x"
+    ],
+    "facts": [
+      {
+        "title": "AIIB Commits USD1.25 Billion t",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "亚洲基础设施投资银行（AIIB）新闻",
+        "materialId": "src-9pfq0x",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "aiib-news"
+    ],
+    "firstPublishedAt": "2026-12-07T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-07T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-9pfq0x",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "亚洲基础设施投资银行（AIIB）新闻"
+    ]
+  },
+  {
+    "id": "story-1qr4v5o",
+    "rootId": "src-4qniub",
+    "title": "New speech by Kelvin Wong: Keynote at CIMA Annual Dinner 2026",
+    "digest": "",
+    "latest": "",
+    "memberIds": [
+      "src-4qniub"
+    ],
+    "facts": [
+      {
+        "title": "New speech by Kelvin Wong: Key",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "香港证监会（SFC）新闻稿",
+        "materialId": "src-4qniub",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "sfc-hk"
+    ],
+    "firstPublishedAt": "2026-12-07T01:18:09.000Z",
+    "latestPublishedAt": "2026-12-07T01:18:09.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-4qniub",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "香港证监会（SFC）新闻稿"
+    ]
+  },
+  {
+    "id": "story-q3u3he",
+    "rootId": "src-us8j8j",
+    "title": "SFC welcomes first four Hong Kong ETF cross-listings in Malaysia",
+    "digest": "",
+    "latest": "",
+    "memberIds": [
+      "src-us8j8j"
+    ],
+    "facts": [
+      {
+        "title": "SFC welcomes first four Hong K",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "香港证监会（SFC）新闻稿",
+        "materialId": "src-us8j8j",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "sfc-hk"
+    ],
+    "firstPublishedAt": "2026-12-07T04:47:23.000Z",
+    "latestPublishedAt": "2026-12-07T04:47:23.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-us8j8j",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "香港证监会（SFC）新闻稿"
+    ]
+  },
+  {
+    "id": "story-1kxq9fz",
+    "rootId": "src-1sgdmy",
+    "title": "A股ESG强制披露元年，和港股标杆比还有哪些差距？_股市直播_市场 - 中金在线",
+    "digest": "A股ESG强制披露元年，和港股标杆比还有哪些差距？",
+    "latest": "A股ESG强制披露元年，和港股标杆比还有哪些差距？",
+    "memberIds": [
+      "src-1sgdmy"
+    ],
+    "facts": [
+      {
+        "title": "A股ESG强制披露元年，和港股标杆比还有哪些差距？_股市直播",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "北交所新闻与公告（Google News 检索）",
+        "materialId": "src-1sgdmy",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "bse-news"
+    ],
+    "firstPublishedAt": "2026-12-07T05:56:31.000Z",
+    "latestPublishedAt": "2026-12-07T05:56:31.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1sgdmy",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "北交所新闻与公告（Google News 检索）"
     ]
   }
 ]
