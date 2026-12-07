@@ -2,7 +2,7 @@
   "sources": [
     {
       "id": "ch-federal-council-esg",
-      "primaryReviewHosts": ["www.admin.ch"],
+      "primaryReviewHosts": ["www.admin.ch", "www.bj.admin.ch"],
       "name": "瑞士联邦委员会官方新闻（ESG合规）",
       "url": "https://d-nsbc-p.admin.ch/NSBSubscriber/feeds/rss?lang=de&org-nr=1&kind=M&start_index=0&end_index=199",
       "type": "rss",

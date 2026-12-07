@@ -1,6 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { ContentItem } from "@/lib/contracts/content";
+import { adoptPrimaryContents, type PrimaryAdoption } from "./primary-adoption";
 import type {
   DailyReport,
   HeatHistory,
@@ -52,8 +53,21 @@ function writeJson(path: string, value: unknown): void {
   }
 }
 
+let adoptionInput: ContentItem[] | undefined;
+let adoptionRules: PrimaryAdoption[] | undefined;
+let adoptionDate = "";
+let adoptedContents: ContentItem[] = [];
 export function readPublishedContents(): ContentItem[] {
-  return readJson<ContentItem[]>(CONTENTS_FILE, []);
+  const items = readJson<ContentItem[]>(CONTENTS_FILE, []);
+  const rules = readJson<PrimaryAdoption[]>(resolve(process.cwd(), "data", "primary-adoptions.json"), []);
+  const asOf = new Date().toISOString().slice(0, 10);
+  if (items !== adoptionInput || rules !== adoptionRules || asOf !== adoptionDate) {
+    adoptedContents = adoptPrimaryContents(items, rules, asOf);
+    adoptionInput = items;
+    adoptionRules = rules;
+    adoptionDate = asOf;
+  }
+  return adoptedContents;
 }
 
 export function readEventProgress(): unknown {

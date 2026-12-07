@@ -215,3 +215,7 @@ npm run knowledge:updates生成data/knowledge-monitor/review-queue.json，条目
 ## 2026-12-03 财政部资料与配套解读维护
 
 knowledge-policy-evidence.json可选officialReadings数组记录已明确核对的官方解读，字段见KnowledgeOfficialReading。不按域名、关键词自动配对；本次以财政部印发通知相关文章与对应问答核对。维护时重读父文及配套解读，分别保留reviewedOn和证据定位；失效解读隐藏，不改变父文阶段或生成新进展。财政部通知中的自愿实施安排与交易所强制主体要求保持独立。现有日常线索及月度全量复核继续覆盖新增依据，不变更新闻sources.json及筛选评分。
+
+## 2026-12-07 第一手信息采用
+
+公开内容查询从publication-store应用primary-adoptions，采用原文日期、来源、正文和独立评分。原事件ID保留，媒体字段由独立一手记录整体替换。新增命令node --import tsx scripts/adopt-primary.ts --review=<核验JSON>，执行前先补齐sources.json并回放验证。
