@@ -2,7 +2,7 @@
   "version": 1,
   "asOf": "2026-12-07",
   "registryUrl": "https://www.ifrs.org/ifrs-sustainability-disclosure-standards-around-the-world/use-by-jurisdiction/",
-  "scope": "全球信披官方索引、地图导航地区缺口与各专区已登记资料的时间线盘点。辖区索引仅供发现，欧盟共同制度不计为成员国本地完成。",
+  "scope": "全球信披官方索引、国际标准与框架、地图导航地区缺口与各专区已登记资料的时间线盘点。辖区索引仅供发现，国际标准及欧盟共同制度不计为国家本地完成。",
   "catalogue": [
     {
       "label": "Australia",
@@ -299,6 +299,56 @@
       "countryId": "th",
       "reviewState": "indexed_only",
       "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    }
+  ],
+  "globalReferences": [
+    {
+      "id": "global-gri-universal-2021",
+      "title": "GRI通用标准：影响披露与重要议题识别",
+      "issuer": "全球报告倡议组织（GRI）／全球可持续发展标准委员会（GSSB）",
+      "sourceUrl": "https://www.globalreporting.org/standards/",
+      "documentVersion": "GRI Universal Standards 2021 / GRI 1、2、3",
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "global-ifrs-s1-2023",
+      "title": "ISSB／IFRS S1：可持续相关财务信息披露一般要求",
+      "issuer": "国际可持续准则理事会（ISSB） · IFRS基金会",
+      "sourceUrl": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s1-general-requirements/",
+      "documentVersion": "IFRS S1 · 2023年发布",
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "global-ifrs-s2-2023",
+      "title": "ISSB／IFRS S2：气候相关披露",
+      "issuer": "国际可持续准则理事会（ISSB） · IFRS 基金会",
+      "sourceUrl": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/",
+      "documentVersion": "IFRS S2 · 2023年首次发布 / 含2025年排放修订说明",
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "global-sasb-industry-standards",
+      "title": "SASB行业标准：识别行业相关披露指标",
+      "issuer": "ISSB · IFRS基金会（SASB行业标准）",
+      "sourceUrl": "https://www.ifrs.org/issued-standards/sasb-standards/",
+      "documentVersion": "SASB Standards / 官方行业标准入口",
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "tnfd-recommendations-2026",
+      "title": "TNFD自然相关披露建议：2026年10月更新",
+      "issuer": "自然相关财务信息披露工作组（TNFD）",
+      "sourceUrl": "https://tnfd.global/publication/recommendations-of-the-taskforce-on-nature-related-financial-disclosures/",
+      "documentVersion": "TNFD Recommendations · October 2026",
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "global-issa5000-assurance",
+      "title": "ISSA 5000：可持续信息鉴证标准与各地采纳",
+      "issuer": "国际审计与鉴证准则理事会（IAASB）",
+      "sourceUrl": "https://www.iaasb.org/focus-areas/understanding-international-standard-sustainability-assurance-5000",
+      "documentVersion": "ISSA 5000 implementation and jurisdictional adoption resources · September 2026",
+      "reviewedOn": "2026-12-03"
     }
   ],
   "targets": [
@@ -2198,7 +2248,7 @@
   "zoneCoverage": [
     {
       "zoneId": "esg-disclosure",
-      "references": 35,
+      "references": 39,
       "reviewedRegions": [
         "中国台湾",
         "中国大陆",
@@ -2224,6 +2274,11 @@
       "historicalNodes": 28,
       "earliestNode": "2023-06-26",
       "undatedEvidenceIds": [
+        "global-gri-universal-2021",
+        "global-ifrs-s1-2023",
+        "global-sasb-industry-standards",
+        "tnfd-recommendations-2026",
+        "global-issa5000-assurance",
         "ke-icpak-issb-roadmap",
         "sg-climate-reporting-timeline",
         "au-climate-reporting-cohorts",
@@ -2231,8 +2286,7 @@
         "us-sec-materiality-guidance",
         "us-ca-sb253-reporting-2026",
         "us-ca-sb261-enforcement-status",
-        "my-nsrf-framework",
-        "global-issa5000-assurance"
+        "my-nsrf-framework"
       ],
       "needsReviewEvidenceIds": []
     },
@@ -2326,8 +2380,8 @@
       "historicalNodes": 2,
       "earliestNode": "2024-07-29",
       "undatedEvidenceIds": [
-        "cbd-global-biodiversity-framework",
-        "tnfd-recommendations-2026"
+        "tnfd-recommendations-2026",
+        "cbd-global-biodiversity-framework"
       ],
       "needsReviewEvidenceIds": []
     },

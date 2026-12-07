@@ -61,7 +61,7 @@ test("new evidence is reviewed in full, correctly versioned and stays outside un
     item.reviewedOn <= "2026-12-03" && (item.zoneId === "esg-disclosure" || item.additionalZoneIds?.includes("esg-disclosure"))).length);
   assert.equal(policies.length, 30);
   assert.equal(resolveKnowledgeEvidence(evidence, "climate-risk", "2026-12-03").policies.length, 10);
-  assert.equal(resolveKnowledgeEvidence(evidence, "biodiversity", "2026-12-03").policies.length, 3);
+  assert.equal(resolveKnowledgeEvidence(evidence, "biodiversity", "2026-12-07").policies.length, 4);
   const uk = policies.find((item) => item.id === "uk-fca-ps26-19-uk-srs")!;
   assert.equal(uk.status, "adopted_future");
   assert.equal(uk.applicationStartsOn, "2027-01-01");

@@ -3,11 +3,154 @@
   "scope": "首批议题参考快照；不代表全球完整法律覆盖，不写入新闻发布快照。核对方法为助手阅读官方来源，不是独立法律鉴证。",
   "policies": [
     {
+      "zoneId": "esg-disclosure",
+      "region": "全球",
+      "countryIds": [],
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-07",
+      "reviewMethod": "assistant_source_check",
+      "id": "global-gri-universal-2021",
+      "title": "GRI通用标准：影响披露与重要议题识别",
+      "summary": "GRI 1、GRI 2和GRI 3分别覆盖报告基础、一般披露和重要议题，以组织对经济、环境和人的重大影响为重点；结合适用的行业及议题标准使用。",
+      "appliesTo": "采用GRI标准编报的各类组织；组织规模、行业或所在地区不构成该体系的统一限制。",
+      "timing": "2021年修订的通用标准自2023-01-01起适用于GRI报告；专题和行业标准有各自版本及适用日期，不能全部按通用标准日期处理。",
+      "limitation": "国际披露标准本身不直接使所有企业承担法定披露义务；使用GRI与满足当地要求、符合ISSB准则不能画等号。",
+      "issuer": "全球报告倡议组织（GRI）／全球可持续发展标准委员会（GSSB）",
+      "issuerHost": "www.globalreporting.org",
+      "sourceUrl": "https://www.globalreporting.org/standards/",
+      "documentVersion": "GRI Universal Standards 2021 / GRI 1、2、3",
+      "evidenceLocator": "官方Standards页的影响披露定位、Universal/Sector/Topic三层体系、GRI 1—3及2021修订/2023起适用说明；链接进入Universal Standards核对。"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "region": "全球",
+      "countryIds": [],
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-07",
+      "reviewMethod": "assistant_source_check",
+      "id": "global-ifrs-s1-2023",
+      "title": "ISSB／IFRS S1：可持续相关财务信息披露一般要求",
+      "summary": "面向通用财务报告使用者，披露可合理预期影响企业现金流、融资渠道或资本成本的可持续风险与机遇，按治理、战略、风险管理、指标和目标组织信息。",
+      "appliesTo": "按IFRS可持续披露准则编报的主体；关注企业前景相关的财务信息，辖区强制采用范围及过渡安排须另核。",
+      "timing": "2023年6月发布，标准适用于2024-01-01起年度报告期间；提前采用须同时采用IFRS S2。此日期并非全球所有企业首次强制披露日。",
+      "limitation": "不得与同名IFRS 1会计准则混淆，也不能将国际准则适用日替代各地区采纳日；此处提供官方入口与简要介绍，不复制标准全文。",
+      "issuer": "国际可持续准则理事会（ISSB） · IFRS基金会",
+      "issuerHost": "www.ifrs.org",
+      "sourceUrl": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s1-general-requirements/",
+      "documentVersion": "IFRS S1 · 2023年发布",
+      "effectiveOn": "2024-01-01",
+      "evidenceLocator": "About段落的目标、现金流/融资/资本成本及四项披露内容；Standard history中的2023年6月发布；首段提前采用条件。"
+    },
+    {
+      "id": "global-ifrs-s2-2023",
+      "zoneId": "esg-disclosure",
+      "region": "全球",
+      "countryIds": [],
+      "title": "ISSB／IFRS S2：气候相关披露",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "IFRS S2 涵盖影响企业前景的气候风险与机遇，围绕治理、战略、风险管理、指标及目标组织披露。",
+      "appliesTo": "采用 IFRS S2 的报告主体；当地强制采用主体与版本须另核。",
+      "timing": "标准适用于2024-01-01起年度报告期间；2025年12月另发布温室气体排放披露修订，修订适用于2027-01-01起年度期间并允许提前采用。当地采纳版本与日期另核。",
+      "limitation": "标准生效日期不能代替辖区首次适用日期或过渡规则。",
+      "issuer": "国际可持续准则理事会（ISSB） · IFRS 基金会",
+      "sourceUrl": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/",
+      "issuerHost": "www.ifrs.org",
+      "documentVersion": "IFRS S2 · 2023年首次发布 / 含2025年排放修订说明",
+      "publishedOn": "2023-06-26",
+      "reviewedOn": "2026-12-07",
+      "evidenceLocator": "About、Standard history；官网实施支持页载明 2023-06-26。",
+      "reviewMethod": "assistant_source_check",
+      "effectiveOn": "2024-01-01",
+      "additionalZoneIds": [
+        "climate-risk"
+      ],
+      "officialReadings": [
+        {
+          "title": "温室气体排放披露修订：IFRS官方项目说明",
+          "sourceUrl": "https://www.ifrs.org/projects/completed-projects/2025/amendments-to-disclosure-of-greenhouse-gas-emissions-s2/",
+          "issuerHost": "www.ifrs.org",
+          "reviewedOn": "2026-12-07",
+          "evidenceLocator": "S2官方页Standard history直接链接该completed project；Final stage明确2025年12月发布、2027-01-01起及允许提前适用。"
+        }
+      ]
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "region": "全球",
+      "countryIds": [],
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-07",
+      "reviewMethod": "assistant_source_check",
+      "id": "global-sasb-industry-standards",
+      "title": "SASB行业标准：识别行业相关披露指标",
+      "summary": "覆盖77个行业，帮助企业识别与投资者决策及企业前景相关的可持续议题和行业指标。现由ISSB负责维护，与IFRS S1、S2的实施衔接。",
+      "appliesTo": "选择行业相关可持续披露指标的企业及分析使用者；须结合企业实际活动和相应行业标准判断。",
+      "timing": "官方入口持续提供SASB行业标准及维护项目；各行业版本分别核对，不设统一的新发布日期或生效节点。",
+      "limitation": "不是单独国家的强制法规，也不代表77个行业所有指标对每家企业都重要；SASB与ISSB同属IFRS基金会标准体系，不当作两个独立制定机构。",
+      "issuer": "ISSB · IFRS基金会（SASB行业标准）",
+      "issuerHost": "www.ifrs.org",
+      "sourceUrl": "https://www.ifrs.org/issued-standards/sasb-standards/",
+      "documentVersion": "SASB Standards / 官方行业标准入口",
+      "evidenceLocator": "SASB Standards identify…77 industries段落、与IFRS S1/S2的关系、ISSB负责维护及Navigator链接。"
+    },
+    {
+      "region": "全球",
+      "countryIds": [],
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-07",
+      "reviewMethod": "assistant_source_check",
+      "id": "tnfd-recommendations-2026",
+      "zoneId": "biodiversity",
+      "title": "TNFD自然相关披露建议：2026年10月更新",
+      "summary": "围绕治理、战略、风险与影响管理、指标和目标组织自然相关披露。官方页面提供14项建议，并区分2026年更新文件与2023年存档。",
+      "appliesTo": "希望评估及披露自然依赖、影响、风险与机遇的企业和金融机构。",
+      "timing": "原建议于2023年9月发布；当前发布页标注2026年10月更新。",
+      "limitation": "参考框架，不自动形成当地强制披露义务；不能将2023存档当作本次核对版本。",
+      "issuer": "自然相关财务信息披露工作组（TNFD）",
+      "sourceUrl": "https://tnfd.global/publication/recommendations-of-the-taskforce-on-nature-related-financial-disclosures/",
+      "documentVersion": "TNFD Recommendations · October 2026",
+      "evidenceLocator": "Version October 2026、14 recommended disclosures、Key updates与Publication archive说明。",
+      "issuerHost": "tnfd.global",
+      "additionalZoneIds": [
+        "esg-disclosure"
+      ]
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-03",
+      "reviewMethod": "assistant_source_check",
+      "id": "global-issa5000-assurance",
+      "region": "全球",
+      "countryIds": [],
+      "title": "ISSA 5000：可持续信息鉴证标准与各地采纳",
+      "summary": "IAASB提供跨议题、跨报告框架的鉴证标准及采用资料。鉴证方法标准的发布，不自动构成所有企业的法定鉴证义务。",
+      "appliesTo": "开展可持续信息鉴证的执业人员；企业是否须鉴证取决于当地规则。",
+      "timing": "标准国际生效基准为2026-12-15起的相关期间或特定日期，允许提前采用；各地可能采用不同日期。",
+      "limitation": "国际准则、当地采纳与企业鉴证义务三者分开，不能概括为全球同步强制或加速。",
+      "issuer": "国际审计与鉴证准则理事会（IAASB）",
+      "sourceUrl": "https://www.iaasb.org/focus-areas/understanding-international-standard-sustainability-assurance-5000",
+      "documentVersion": "ISSA 5000 implementation and jurisdictional adoption resources · September 2026",
+      "evidenceLocator": "全球标准用途、Additional information及Jurisdictional Adoption Details的日期和当地差异。",
+      "issuerHost": "www.iaasb.org"
+    },
+    {
       "id": "ch-nufg-dispatch-2026",
       "zoneId": "esg-disclosure",
-      "additionalZoneIds": ["sustainable-supply-chain", "labor-human-rights"],
+      "additionalZoneIds": [
+        "sustainable-supply-chain",
+        "labor-human-rights"
+      ],
       "region": "瑞士",
-      "countryIds": ["ch"],
+      "countryIds": [
+        "ch"
+      ],
       "title": "瑞士《可持续公司治理联邦法案》（NUFG）草案",
       "status": "proposed",
       "documentKind": "官方公告",
@@ -141,31 +284,6 @@
       "reviewedOn": "2026-12-07",
       "evidenceLocator": "一页公告的阶段表与公共部门待定说明。",
       "reviewMethod": "assistant_source_check"
-    },
-    {
-      "id": "global-ifrs-s2-2023",
-      "zoneId": "esg-disclosure",
-      "region": "全球",
-      "countryIds": [],
-      "title": "IFRS S2 气候相关披露标准",
-      "status": "guidance",
-      "documentKind": "官方指引",
-      "summary": "IFRS S2 涵盖影响企业前景的气候风险与机遇，围绕治理、战略、风险管理、指标及目标组织披露。",
-      "appliesTo": "采用 IFRS S2 的报告主体；当地强制采用主体与版本须另核。",
-      "timing": "标准所列生效期为 2024-01-01 起年度报告期间；发布后另有排放披露修订。",
-      "limitation": "标准生效日期不能代替辖区首次适用日期或过渡规则。",
-      "issuer": "国际可持续准则理事会（ISSB） · IFRS 基金会",
-      "sourceUrl": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/",
-      "issuerHost": "www.ifrs.org",
-      "documentVersion": "IFRS S2 · 2023 年首次发布",
-      "publishedOn": "2023-06-26",
-      "reviewedOn": "2026-12-07",
-      "evidenceLocator": "About、Standard history；官网实施支持页载明 2023-06-26。",
-      "reviewMethod": "assistant_source_check",
-      "effectiveOn": "2024-01-01",
-      "additionalZoneIds": [
-        "climate-risk"
-      ]
     },
     {
       "id": "eu-forced-labour-2024-3015",
@@ -1105,26 +1223,6 @@
       "issuerHost": "www.cbd.int"
     },
     {
-      "region": "全球",
-      "countryIds": [],
-      "status": "guidance",
-      "documentKind": "官方指引",
-      "reviewedOn": "2026-12-02",
-      "reviewMethod": "assistant_source_check",
-      "id": "tnfd-recommendations-2026",
-      "zoneId": "biodiversity",
-      "title": "TNFD自然相关披露建议：2026年10月更新",
-      "summary": "围绕治理、战略、风险与影响管理、指标和目标组织自然相关披露。官方页面提供14项建议，并区分2026年更新文件与2023年存档。",
-      "appliesTo": "希望评估及披露自然依赖、影响、风险与机遇的企业和金融机构。",
-      "timing": "原建议于2023年9月发布；当前发布页标注2026年10月更新。",
-      "limitation": "参考框架，不自动形成当地强制披露义务；不能将2023存档当作本次核对版本。",
-      "issuer": "自然相关财务信息披露工作组（TNFD）",
-      "sourceUrl": "https://tnfd.global/publication/recommendations-of-the-taskforce-on-nature-related-financial-disclosures/",
-      "documentVersion": "TNFD Recommendations · October 2026",
-      "evidenceLocator": "Version October 2026、14 recommended disclosures、Key updates与Publication archive说明。",
-      "issuerHost": "tnfd.global"
-    },
-    {
       "region": "英国",
       "countryIds": [
         "gb"
@@ -1565,26 +1663,6 @@
       "documentVersion": "OJK public consultation on POJK 51/2017 amendment",
       "evidenceLocator": "页面日期、RPOJK/RPADK拟议范围及Written responses截止日；未沿用不一致FGD年份。",
       "issuerHost": "keuanganberkelanjutan.ojk.go.id"
-    },
-    {
-      "zoneId": "esg-disclosure",
-      "status": "guidance",
-      "documentKind": "官方指引",
-      "reviewedOn": "2026-12-03",
-      "reviewMethod": "assistant_source_check",
-      "id": "global-issa5000-assurance",
-      "region": "全球",
-      "countryIds": [],
-      "title": "ISSA 5000：可持续信息鉴证标准与各地采纳",
-      "summary": "IAASB提供跨议题、跨报告框架的鉴证标准及采用资料。鉴证方法标准的发布，不自动构成所有企业的法定鉴证义务。",
-      "appliesTo": "开展可持续信息鉴证的执业人员；企业是否须鉴证取决于当地规则。",
-      "timing": "标准国际生效基准为2026-12-15起的相关期间或特定日期，允许提前采用；各地可能采用不同日期。",
-      "limitation": "国际准则、当地采纳与企业鉴证义务三者分开，不能概括为全球同步强制或加速。",
-      "issuer": "国际审计与鉴证准则理事会（IAASB）",
-      "sourceUrl": "https://www.iaasb.org/focus-areas/understanding-international-standard-sustainability-assurance-5000",
-      "documentVersion": "ISSA 5000 implementation and jurisdictional adoption resources · September 2026",
-      "evidenceLocator": "全球标准用途、Additional information及Jurisdictional Adoption Details的日期和当地差异。",
-      "issuerHost": "www.iaasb.org"
     }
   ],
   "trends": [
@@ -1645,56 +1723,81 @@
   "regionalInsights": [
     {
       "id": "cn-disclosure-climate-finance-2026",
-      "zoneIds": ["esg-disclosure"],
+      "zoneIds": [
+        "esg-disclosure"
+      ],
       "region": "中国大陆",
       "title": "气候试行准则把经营风险带入财务分析",
       "summary": "财政部气候试行准则将气候风险、机遇、情景分析和财务影响联系起来，现阶段由企业自愿实施。准备采用的企业，可以从最受风险影响的资产和业务活动入手，把气候情景的假设连到成本、资本支出或资产判断，并保存分析依据。",
-      "evidenceIds": ["cn-mof-climate-standard-2025"],
+      "evidenceIds": [
+        "cn-mof-climate-standard-2025"
+      ],
       "reviewedOn": "2026-12-07"
     },
     {
       "id": "sg-disclosure-assurance-readiness-2026",
-      "zoneIds": ["esg-disclosure"],
+      "zoneIds": [
+        "esg-disclosure"
+      ],
       "region": "新加坡",
       "title": "范围一、二排放先报告，再进入外部有限鉴证",
       "summary": "ACRA 将范围一、二排放有限鉴证分别安排在上市公司 FY2029 和适用的大型非上市公司 FY2032。首批报告可同步留存能源账单、排放因子版本、合并边界和复核记录，降低进入鉴证时补建证据的成本。",
-      "evidenceIds": ["sg-climate-reporting-timeline"],
+      "evidenceIds": [
+        "sg-climate-reporting-timeline"
+      ],
       "reviewedOn": "2026-12-07"
     },
     {
       "id": "uk-disclosure-scope3-transition-2026",
-      "zoneIds": ["esg-disclosure"],
+      "zoneIds": [
+        "esg-disclosure"
+      ],
       "region": "英国",
       "title": "范围三与广义可持续披露有两段过渡窗口",
       "summary": "FCA 为范围三排放披露提供一年过渡宽免，为 UK SRS S1 下广义可持续披露提供两年宽免。适用发行人可将供应商排放取数与广义议题识别分成两条准备线，并以各自的适用期间安排披露。",
-      "evidenceIds": ["uk-fca-ps26-19-uk-srs"],
+      "evidenceIds": [
+        "uk-fca-ps26-19-uk-srs"
+      ],
       "reviewedOn": "2026-12-07"
     },
     {
       "id": "us-disclosure-california-tracks-2026",
-      "zoneIds": ["esg-disclosure"],
+      "zoneIds": [
+        "esg-disclosure"
+      ],
       "region": "美国",
       "title": "加州排放数据与气候财务风险报告各有实施轨迹",
       "summary": "CARB 为 SB 253 公布 2026 年范围一、二排放报送安排，并另行制定后续年度细则。SB 261 的气候财务风险报告受到法院禁令影响。企业可把排放数据准备和风险报告的执法监测分别纳入工作计划。",
-      "evidenceIds": ["us-ca-sb253-reporting-2026", "us-ca-sb261-enforcement-status"],
+      "evidenceIds": [
+        "us-ca-sb253-reporting-2026",
+        "us-ca-sb261-enforcement-status"
+      ],
       "reviewedOn": "2026-12-07"
     },
     {
       "id": "kr-disclosure-data-sequence-2026",
-      "zoneIds": ["esg-disclosure"],
+      "zoneIds": [
+        "esg-disclosure"
+      ],
       "region": "韩国",
       "title": "路线图为第三方验证和价值链取数预留不同准备期",
       "summary": "韩国 FSC 路线图把第三方验证排在 2030 年，首批企业的范围三披露安排在 2031 年。对首批企业而言，验证准备可先梳理企业可控数据、流程与证据，价值链数据则需要另行推进供应商配合与估计方法。具体验证范围仍待配套规则。",
-      "evidenceIds": ["kr-fsc-disclosure-roadmap-2026"],
+      "evidenceIds": [
+        "kr-fsc-disclosure-roadmap-2026"
+      ],
       "reviewedOn": "2026-12-07"
     },
     {
       "id": "eu-disclosure-wave-one-2026",
-      "zoneIds": ["esg-disclosure"],
+      "zoneIds": [
+        "esg-disclosure"
+      ],
       "region": "欧盟",
       "title": "首批报告企业需重新判断后续财年范围",
       "summary": "理事会公告列明，修订指令为首批报告企业中退出适用范围的公司设置 2025 和 2026 财年过渡豁免。已建立报告体系的企业应把本期法定披露范围与内部数据体系分别管理，并按成员国实施规则复核豁免。",
-      "evidenceIds": ["eu-omnibus-adoption-announcement"],
+      "evidenceIds": [
+        "eu-omnibus-adoption-announcement"
+      ],
       "reviewedOn": "2026-12-07"
     },
     {
@@ -1719,12 +1822,16 @@
       "region": "新加坡",
       "title": "气候优先、分层实施，鉴证另设时程",
       "summary": "上市公司范围一二先行，其他ISSB气候信息按STI及市值层级分期；范围一二外部有限鉴证分别安排在上市公司FY2029、大型非上市公司FY2032。推进披露与给予准备期并存，不能概括为所有公司同步加严或立即鉴证。",
-      "evidenceIds": ["sg-climate-reporting-timeline"],
+      "evidenceIds": [
+        "sg-climate-reporting-timeline"
+      ],
       "reviewedOn": "2026-12-03"
     },
     {
       "id": "sg-disclosure-reporting-sequence-2026",
-      "zoneIds": ["esg-disclosure"],
+      "zoneIds": [
+        "esg-disclosure"
+      ],
       "region": "新加坡",
       "title": "新加坡以公司层级决定气候报告进度",
       "summary": "所有上市公司从 FY2025 起报告范围一、二排放，STI 成分股同年起报其他 ISSB 气候信息，并于 FY2026 开始报告范围三。非 STI 上市公司按市值进入后续批次。集团排期可先确定各主体所属层级，再为不同指标安排数据负责人。",
@@ -1853,12 +1960,16 @@
       "region": "英国",
       "title": "新规则的适用期间与过渡宽免分开准备",
       "summary": "FCA已发布以UK SRS为基础的遵守或解释安排，但其适用会计期间与发布年份不同，S1广义可持续信息和范围三另有过渡宽免。企业需区分现有TCFD安排、新规则适用范围及宽免条件，不能推定全部英国企业已进入同一阶段。",
-      "evidenceIds": ["uk-fca-ps26-19-uk-srs"],
+      "evidenceIds": [
+        "uk-fca-ps26-19-uk-srs"
+      ],
       "reviewedOn": "2026-12-03"
     },
     {
       "id": "uk-disclosure-tcfd-transition-2026",
-      "zoneIds": ["esg-disclosure"],
+      "zoneIds": [
+        "esg-disclosure"
+      ],
       "region": "英国",
       "title": "英国上市披露将从 TCFD 框架衔接 UK SRS",
       "summary": "FCA 最终规则对列明的上市类别采用 UK SRS 下的遵守或解释安排，适用于 2027 年 1 月 1 日或之后开始的会计期间。发行人可将现有 TCFD 披露逐项对应至 UK SRS，并梳理仍需补齐的信息及解释依据。",

@@ -16,7 +16,7 @@ export interface KnowledgeReviewCandidate {
 }
 
 const zoneSignals: ReadonlyArray<[string, RegExp]> = [
-  ["esg-disclosure", /CSRD|ESRS|ISSB|SSBJ|BRSR|PSPK|SB\s?25[13]|\bNUFG\b|nachhaltigkeitsberichterstattung|berichterstattung über klimabelange|klimaberichterstattung|可持续.{0,12}(披露|报告|鉴证)|气候.{0,12}(披露|报告)|sustainability.{0,20}(report|disclos|assurance)|climate.{0,20}disclos/i],
+  ["esg-disclosure", /CSRD|ESRS|ISSB|\bGRI\b|\bSASB\b|\bTNFD\b|\bIFRS\s*S[12]\b|SSBJ|BRSR|PSPK|SB\s?25[13]|\bNUFG\b|nachhaltigkeitsberichterstattung|berichterstattung über klimabelange|klimaberichterstattung|可持续.{0,12}(披露|报告|鉴证)|气候.{0,12}(披露|报告)|sustainability.{0,20}(report|disclos|assurance)|climate.{0,20}disclos/i],
   ["climate-risk", /气候.{0,10}(情景分析|金融风险|压力测试)|climate.{0,20}(stress test|financial risks?|scenario analysis)|\bNGFS\b/i],
   ["sustainable-supply-chain", /供应链.{0,12}(尽责|尽职|强迫劳动)|EUDR|CSDDD|\bNUFG\b|konfliktmineralien|supply.chain.{0,24}(due diligence|forced labo[u]?r)|deforestation.free/i],
   ["labor-human-rights", /强迫劳动|现代奴隶制|人权.{0,10}(尽责|尽职)|forced labo[u]?r|modern slavery|human rights due diligence|UFLPA|\bNUFG\b|menschenrecht\w*.{0,50}sorgfaltspflicht|sorgfaltspflicht\w*.{0,50}menschenrecht/i],

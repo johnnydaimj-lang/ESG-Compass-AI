@@ -11,7 +11,7 @@ import { getAllZones } from "../lib/zones-store";
 
 const data = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
 const audit = JSON.parse(readFileSync("data/research/legacy-knowledge-link-audit.json", "utf8"));
-const resolve = (zone: string) => resolveKnowledgeEvidence(data, zone, "2026-12-03").policies;
+const resolve = (zone: string) => resolveKnowledgeEvidence(data, zone, "2026-12-07").policies;
 
 test("every old link placement has an explicit disposition and migrated evidence resolves in its topic", () => {
   const zones = getAllZones();
@@ -40,7 +40,7 @@ test("global reference guidance does not become local law, jurisdiction coverage
   for (const patch of [{ status: "current" }, { region: "英国" }, { documentKind: "法规原文" }, { countryIds: ["fr"] }]) {
     assert.deepEqual(resolveKnowledgeEvidence({ version: 1, policies: [{ ...template, ...patch }], trends: [] }, "biodiversity", "2026-12-02").policies, []);
   }
-  assert.equal(knowledgeRegionCount(resolve("esg-disclosure")), 14);
+  assert.equal(knowledgeRegionCount(resolve("esg-disclosure")), 18);
   assert.equal(resolve("sustainable-supply-chain").find((item) => item.id === "uk-modern-slavery-section54")?.status, "current");
 });
 
@@ -52,7 +52,7 @@ test("current UI exposes migrated cards without the old link dump or false count
     createElement(KnowledgeLibrary, { policies, selected: "全球" }),
   ));
   assert.ok(html.includes("TNFD自然相关披露建议"));
-  assert.ok(html.includes("已核对 1 个国家 / 地区 · 3 项资料"));
+  assert.ok(html.includes("已核对 2 个国家 / 地区 · 4 项资料"));
   assert.ok(!html.includes("早期收集的资料链接"));
   assert.ok(html.includes("第2号——生物多样性") && html.includes("草案 / 拟议"));
   assert.ok(!html.includes("尚未核实的旧资料") && !html.includes("https://example.com/stale"));

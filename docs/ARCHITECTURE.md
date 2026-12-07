@@ -456,6 +456,11 @@ ESG 信披多观点沿用 `knowledge-policy-evidence.json` 的同议题、同辖
 
 `knowledge:updates` 在采集快照中复用已启用且登记 `primaryReviewHosts` 的一手渠道。用信源名称和配置入口匹配采集记录，再校验 HTTPS 原文主机、既有信源范围、日期和主题。符合条件的记录可在待评分时进入知识待核队列，并标记 `discovery: "official_channel"`。待核官方线索优先排序，历史记录和审核状态可继续读取。该标记仅用于内部复核队列，新闻评分和公开资格仍由原有流程判定。
 
+
+## 2026-12-07 国际披露参考与国家覆盖隔离
+
+knowledge-policy-evidence新增GRI通用、IFRS S1、SASB三项全球记录；TNFD沿用原id/sourceUrl，显式additionalZoneIds加入信披并复核2026年版本。六项国际记录前置，KnowledgeLibrary保持默认六卡及原分页。全球记录countryIds为空、status=guidance，无地区几何覆盖与法定适用推断；精确发布日期不足时不创建时间线节点。IFRS S2补充2025排放修订的官方项目说明，2027适用不是发布时间。knowledge-monitor扩充国际机构关键词，仅进待复核队列，不改变feed评分。inventory新增globalReferences单列官方来源版本与核对日期，不转成地区覆盖。
+
 ## 2026-12-07 第一手信息采用
 
 trace-upstream为ESG Today建立primary-source-queue，RSS不足时补抓文章，每轮最多8次、同文24小时重试间隔。primary-adoptions保存明确核验的独立原文内容，publication-store统一应用替换。adopt-primary验证启用源及官方主机、实时标题并独立双评分，保留原始媒体快照供内部追溯。

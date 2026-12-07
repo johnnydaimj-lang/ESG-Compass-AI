@@ -49,7 +49,8 @@ async function main() {
       needsReviewEvidenceIds: policies.filter((entry) => !entry.fresh).map((entry) => entry.id),
     };
   });
-  const snapshot = { version: 1, asOf, registryUrl: url, scope: "全球信披官方索引、地图导航地区缺口与各专区已登记资料的时间线盘点。辖区索引仅供发现，欧盟共同制度不计为成员国本地完成。", catalogue, targets, zoneCoverage,
+  const globalReferences = references.filter((item) => item.region === "全球").map(({ id, title, issuer, sourceUrl, documentVersion, reviewedOn }) => ({ id, title, issuer, sourceUrl, documentVersion, reviewedOn }));
+  const snapshot = { version: 1, asOf, registryUrl: url, scope: "全球信披官方索引、国际标准与框架、地图导航地区缺口与各专区已登记资料的时间线盘点。辖区索引仅供发现，国际标准及欧盟共同制度不计为国家本地完成。", catalogue, globalReferences, targets, zoneCoverage,
     phases: ["第一批：亚洲、北美重点市场及既有欧盟/英国/大洋洲基线", "第二批：其余亚洲、欧洲成员国及大洋洲本地要求", "第三批：非洲、拉丁美洲、中东与其余地区"],
     monthlyRule: "每月复核全部已登记官方依据并重扫官方索引；未覆盖地区按大洲补齐，未完成项保留缺口，不填造完成日期。" };
   mkdirSync("data/research", { recursive: true });
