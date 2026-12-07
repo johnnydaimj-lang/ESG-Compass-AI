@@ -2,7 +2,7 @@
 // 目前先接入 ESG Today，后续可通过 PORTALS 扩展其他门户。
 
 import Parser from "rss-parser";
-import { readPublishedContents, writePublishedContents } from "@/lib/publication-store";
+import { readStoredContents as readPublishedContents, writePublishedContents } from "@/lib/publication-store";
 import { extractUpstreamLinks } from "@/lib/upstream";
 import { sourceKey } from "@/lib/policy-context";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";

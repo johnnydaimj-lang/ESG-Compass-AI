@@ -4,7 +4,7 @@
 import { getLlmConfig } from "@/lib/pipeline/llm";
 import { parseItemScope, validateItemScope } from "@/lib/pipeline/item-scope";
 import { buildDailyReport } from "@/lib/pipeline/daily";
-import { readPublishedContents, readStories, writeDaily, writePublishedContents } from "@/lib/publication-store";
+import { readStoredContents as readPublishedContents, readStories, writeDaily, writePublishedContents } from "@/lib/publication-store";
 
 const GOOGLE_ENDPOINT = process.env.TRANSLATE_ENDPOINT || "https://translate.googleapis.com/translate_a/single";
 const MYMEMORY_ENDPOINT = "https://api.mymemory.translated.net/get";

@@ -1,5 +1,7 @@
 # ESG Compass v2 架构说明
 
+2026-12-07 readStoredContents读取原始contents，readPublishedContents在其上派生primary-adoption视图；pipeline/backfill/fix-summaries/trace的写流程只读stored，防止派生正文在再采集时过滤掉原发现ID。回归验证归档与公开视图同时存在且读取不改归档。
+
 2026-12-07正文留存：buildMaterial传递item.body；acquireMaterials调用retainOriginalBody，以ID/URL/title/publishedAt精确一致及新body为空保护原文，避免短RSS覆盖补证正文。新正文优先，身份变化不继承；回归覆盖上述边界。
 
 2026-11-29 TRON可持续贸易：eu-trade-sustainable复用RSS适配器、明确产品关键词和60日窗口，避免SAF子串误匹配SAFE保障措施案号。AD768原始RSS时间2026-11-26T23:00Z对应11月27日；中文补充核对EUR-Lex 52026XC06262，不改评分/精选。check-sustainable-trade.ts校验真实采集，enrich-saf-notice.ts补中文及公告链接；不自动推断政策关系/后续进展。日常pipeline自动采集该启用来源，仅覆盖feed中的新立案。

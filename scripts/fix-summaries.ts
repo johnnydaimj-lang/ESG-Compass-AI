@@ -17,7 +17,7 @@ import {
 import { cleanSummaryText } from "@/lib/pipeline/text";
 import { getCurrentReadingLead, getCurrentReadingDetail, parseGeneratedReadingCopy, readingCopyBasis, type GeneratedReadingCopy } from "@/lib/reading-copy";
 import {
-  readPublishedContents,
+  readStoredContents as readPublishedContents,
   readStories,
   writeDaily,
   writePublishedContents,

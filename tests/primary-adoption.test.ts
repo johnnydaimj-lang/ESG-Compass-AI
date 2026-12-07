@@ -4,6 +4,16 @@ import { readFileSync } from "node:fs";
 import { adoptPrimaryContents, type PrimaryAdoption } from "../lib/primary-adoption";
 import type { ContentItem } from "../lib/contracts/content";
 import { isFeedEligible } from "../lib/feed-policy";
+import { readStoredContents, readPublishedContents } from "../lib/publication-store";
+
+test("mutation source retains discovery archive while public reads resolve the reviewed primary", () => {
+  const archived = readStoredContents().find(item => item.id === "src-1s2fhhz")!;
+  const before = JSON.stringify(archived);
+  const publicItem = readPublishedContents().find(item => item.id === archived.id)!;
+  assert.ok(archived.articleUrl?.includes("esgtoday.com"));
+  assert.ok(publicItem.articleUrl?.includes("bj.admin.ch"));
+  assert.equal(JSON.stringify(readStoredContents().find(item => item.id === archived.id)), before);
+});
 
 test("reviewed primary adoption replaces media copy and attribution with independently scored original", () => {
   const adoptions: PrimaryAdoption[] = JSON.parse(readFileSync("data/primary-adoptions.json", "utf8"));

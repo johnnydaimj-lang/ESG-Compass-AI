@@ -34,7 +34,7 @@ import { cleanSummaryText, stableHash } from "@/lib/pipeline/text";
 import { buildFallbackSources } from "@/lib/pipeline/source-fallback";
 import { understandMaterial } from "@/lib/pipeline/understand";
 import { isWithinSourceScope } from "@/lib/pipeline/source-scope";
-import { readPipelineStatus, readPublishedContents, writeDaily, writeHeatHistory, writePublicationBundle } from "@/lib/publication-store";
+import { readPipelineStatus, readStoredContents as readPublishedContents, writeDaily, writeHeatHistory, writePublicationBundle } from "@/lib/publication-store";
 
 interface SourceFile {
   sources?: SourceConfig[];

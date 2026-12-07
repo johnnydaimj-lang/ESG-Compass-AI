@@ -57,8 +57,13 @@ let adoptionInput: ContentItem[] | undefined;
 let adoptionRules: PrimaryAdoption[] | undefined;
 let adoptionDate = "";
 let adoptedContents: ContentItem[] = [];
+// Mutation workflows must not persist the derived primary-document view over
+// its archived discovery records.
+export function readStoredContents(): ContentItem[] {
+  return readJson<ContentItem[]>(CONTENTS_FILE, []);
+}
 export function readPublishedContents(): ContentItem[] {
-  const items = readJson<ContentItem[]>(CONTENTS_FILE, []);
+  const items = readStoredContents();
   const rules = readJson<PrimaryAdoption[]>(resolve(process.cwd(), "data", "primary-adoptions.json"), []);
   const asOf = new Date().toISOString().slice(0, 10);
   if (items !== adoptionInput || rules !== adoptionRules || asOf !== adoptionDate) {
