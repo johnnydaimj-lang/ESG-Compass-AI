@@ -13,6 +13,8 @@ const TOPICS = [
   "biodiversity", "deforestation", "pollution", "human rights", "forced labour", "forced labor", "worker safety",
   "green finance", "sustainable finance", "sustainability", "esg", "plastic waste", "water scarcity",
   "corporate governance", "independent directors", "shareholder rights", "shareholder proposal", "green bonds", "fiduciary duty",
+  "nachhaltige unternehmensführung", "nachhaltigkeitsberichterstattung", "berichterstattung über klimabelange",
+  "klimaberichterstattung", "konzernverantwortungsinitiative", "konfliktmineralien",
   "net-zero", "net zero", "1.5°c", "气温指数互换", "天气衍生", "生产安全",
   "气候", "碳排放", "降碳", "减排", "碳市场", "碳移除", "碳中和", "碳达峰", "化石燃料", "清洁能源", "可再生能源", "能源转型",
   "生物多样性", "生态修复", "生态环境", "环境治理", "污染", "污水", "粉尘", "水质", "湿地", "自然保护",
@@ -23,6 +25,7 @@ const EVIDENCE = [
   "analysis", "research", "study", "data", "report", "finds", "evidence", "dispute", "disagreement", "draft", "text",
   "rule", "standard", "regulation", "fund", "financ", "pledge", "mechanism", "registry", "target", "cost", "risk", "impact",
   "investment", "project", "damage", "loss", "enforcement", "treaty", "warn", "agreement", "signed",
+  "bundesgesetz", "verordnung", "vernehmlassung", "sorgfaltspflicht", "gesetzesentwurf", "botschaft",
   "分析", "研究", "数据", "报告", "发现", "证据", "争议", "分歧", "草案", "条款", "文本", "标准", "规则", "机制", "核查",
   "资金", "融资", "基金", "承诺", "目标", "成本", "风险", "影响", "投资", "项目", "损失", "损毁", "关停", "整改", "处罚", "监管", "披露", "修复", "治理", "建设",
 ];

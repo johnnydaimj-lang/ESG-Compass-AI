@@ -22,13 +22,17 @@ test("reviewed publication records resolve, point to existing zones and keep ori
   const before = JSON.stringify(contents);
   const zones = JSON.parse(readFileSync("data/zones.json", "utf8")).zones.map((zone: { id: string }) => zone.id);
   const result = resolveProgress(seed, contents);
-  assert.equal(result.length, 2);
+  assert.equal(result.length, 3);
   for (const matter of result) {
     assert.equal(matter.entries.length, 1);
     assert.ok(matter.zoneIds.every((id) => zones.includes(id)));
     assert.ok(matter.href.endsWith("#event-progress"));
   }
   assert.equal(result.find((matter) => matter.id.startsWith("uk-"))!.entries[0].date, "2026-11-04");
+  const swiss = result.find((matter) => matter.id === "ch-nufg-legislative-dispatch")!;
+  assert.equal(swiss.entries[0].date, "2026-11-25");
+  assert.equal(swiss.entries[0].content.publishedAt.slice(0, 10), "2026-11-30");
+  assert.equal(swiss.policy?.document.url, "https://www.bj.admin.ch/de/newnsb/Prvb4ekrdHsH");
   assert.equal(JSON.stringify(contents), before);
 });
 
@@ -69,7 +73,8 @@ test("newest three entries are visible; remaining entries use native disclosure"
   assert.equal(html.split("<details")[0].match(/border-l-2/g)?.length, 3);
   assert.ok(html.includes("展开更早 2 条进展"));
   assert.ok(!html.includes("<details open"));
-  const single = renderToStaticMarkup(createElement(EventProgress, { matter: resolveProgress(seed, contents)[0], currentId: "src-fu90e2" }));
+  const singleMatter = resolveProgress(seed, contents).find((entry) => entry.id === "uk-human-rights-due-diligence")!;
+  const single = renderToStaticMarkup(createElement(EventProgress, { matter: singleMatter, currentId: "src-fu90e2" }));
   assert.ok(!single.includes("进展记录"));
   assert.ok(!single.includes("<details"));
 });

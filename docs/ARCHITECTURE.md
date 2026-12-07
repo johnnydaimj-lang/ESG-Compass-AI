@@ -451,3 +451,5 @@ ESG 信披多观点沿用 `knowledge-policy-evidence.json` 的同议题、同辖
 `KnowledgeTimeline` 从已核对时间线节点派生可选年份和日期比例。默认用首末节点所在年份界定历年总览的范围。切换地区或资料状态时恢复历年视图。时间线展示所选范围内全部节点，来源与阶段沿用现有证据。共用章节标题使用已有主题色。
 
 知识扫描的 `candidateZoneIds` 是线索分流字段，旧待审记录仍可读取。IFRS 辖区目录扫描同时生成各专区的资料数、历史节点数、最早节点和待核证据列表。正式引用继续经 `resolveKnowledgeEvidence` 校验，跨专区通过显式关系复用。
+
+`ch-federal-council-esg` 随已启用信源参加每日扫描。瑞士联邦新闻服务德语 RSS 使用 `org-nr=1`，限制官方公告链接、实质 ESG 术语及每轮文章抓取量。`source:check` 可回放验证信源。联邦公告的事件日期记录在 `event-progress.json`，对应草案和咨文的官方入口记录在 `knowledge-policy-evidence.json`。

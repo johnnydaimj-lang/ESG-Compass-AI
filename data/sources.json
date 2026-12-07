@@ -1,6 +1,27 @@
 {
   "sources": [
     {
+      "id": "ch-federal-council-esg",
+      "name": "瑞士联邦委员会官方新闻（ESG合规）",
+      "url": "https://d-nsbc-p.admin.ch/NSBSubscriber/feeds/rss?lang=de&org-nr=1&kind=M&start_index=0&end_index=199",
+      "type": "rss",
+      "contentType": "政策",
+      "region": "瑞士",
+      "language": "de",
+      "enabled": true,
+      "keywords": ["nachhaltige unternehmensführung", "nufg", "konzernverantwortungsinitiative", "nachhaltigkeitsberichterstattung", "berichterstattung über klimabelange", "sorgfaltspflichten für unternehmen", "konfliktmineralien", "klimaberichterstattung"],
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": ["www.admin.ch"],
+        "excludeUrlPatterns": ["^(?!/de/newnsb/[A-Za-z0-9_-]+/?$)"]
+      },
+      "recencyDays": 60,
+      "limit": 8,
+      "followArticleMetadata": true,
+      "maxArticleFetches": 8,
+      "notes": "用户授权接入联邦公告。使用联邦新闻服务德语官方RSS和org-nr=1；接入时回放命中2026-11-25 NUFG咨文。后续议会状态与正式法规以议会案卷及Fedlex复核。"
+    },
+    {
       "id": "eu-trade-sustainable",
       "name": "欧盟贸易救济（可持续产品）",
       "url": "https://tron.trade.ec.europa.eu/investigations/api/download/eucase/rss/ongoing",

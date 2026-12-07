@@ -609,8 +609,10 @@
     {
       "countryId": "ch",
       "region": "瑞士",
-      "state": "not_locally_reviewed",
-      "evidenceIds": [],
+      "state": "partial_verified",
+      "evidenceIds": [
+        "ch-nufg-dispatch-2026"
+      ],
       "registryUrls": [
         "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/switzerland-ifrs-snapshot.pdf"
       ]
@@ -2196,7 +2198,7 @@
   "zoneCoverage": [
     {
       "zoneId": "esg-disclosure",
-      "references": 34,
+      "references": 35,
       "reviewedRegions": [
         "中国台湾",
         "中国大陆",
@@ -2212,13 +2214,14 @@
         "智利",
         "欧盟",
         "澳大利亚",
+        "瑞士",
         "美国",
         "肯尼亚",
         "英国",
         "韩国",
         "马来西亚"
       ],
-      "historicalNodes": 27,
+      "historicalNodes": 28,
       "earliestNode": "2023-06-26",
       "undatedEvidenceIds": [
         "ke-icpak-issb-roadmap",
@@ -2248,12 +2251,13 @@
     },
     {
       "zoneId": "sustainable-supply-chain",
-      "references": 3,
+      "references": 4,
       "reviewedRegions": [
         "欧盟",
+        "瑞士",
         "英国"
       ],
-      "historicalNodes": 1,
+      "historicalNodes": 2,
       "earliestNode": "2024-12-12",
       "undatedEvidenceIds": [
         "oecd-rbc-due-diligence-2018",
@@ -2263,12 +2267,13 @@
     },
     {
       "zoneId": "labor-human-rights",
-      "references": 4,
+      "references": 5,
       "reviewedRegions": [
         "欧盟",
+        "瑞士",
         "英国"
       ],
-      "historicalNodes": 3,
+      "historicalNodes": 4,
       "earliestNode": "2022-06-10",
       "undatedEvidenceIds": [
         "ilo-fundamental-principles-2022",

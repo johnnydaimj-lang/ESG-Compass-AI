@@ -9,7 +9,7 @@ import { PolicyInsights, PolicySource } from "../components/PolicyContext";
 
 const contents = JSON.parse(readFileSync("data/publication/contents.json", "utf8")) as ContentItem[];
 const seed = JSON.parse(readFileSync("data/publication/event-progress.json", "utf8"));
-const uk = seed.matters[0].policy as PolicyContext;
+const uk = seed.matters.find((entry: { id: string }) => entry.id === "uk-human-rights-due-diligence").policy as PolicyContext;
 const asOf = "2026-11-19";
 const original = contents.find((item) => item.id === "src-fu90e2")!;
 
@@ -22,7 +22,7 @@ test("verified source and interpretation keep distinct dates, issuer, authors an
   const insights = renderToStaticMarkup(createElement(PolicyInsights, { policy: resolved, currentId: original.id }));
   assert.ok(source.includes("发布机构原文") && source.includes("立法声明") && source.includes("本条快讯来源"));
   assert.equal(insights, ""); // An interpretation never recommends itself.
-  const eu = resolvePolicyContext(seed.matters[1].policy, contents, asOf)!;
+  const eu = resolvePolicyContext(seed.matters.find((entry: { id: string }) => entry.id === "eu-sustainability-assurance-consultation").policy, contents, asOf)!;
   assert.equal(eu.insights.length, 0);
   assert.equal(renderToStaticMarkup(createElement(PolicyInsights, { policy: eu, currentId: "src-iauei6" })), "");
 });

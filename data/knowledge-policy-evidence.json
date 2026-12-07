@@ -3,6 +3,44 @@
   "scope": "首批议题参考快照；不代表全球完整法律覆盖，不写入新闻发布快照。核对方法为助手阅读官方来源，不是独立法律鉴证。",
   "policies": [
     {
+      "id": "ch-nufg-dispatch-2026",
+      "zoneId": "esg-disclosure",
+      "additionalZoneIds": ["sustainable-supply-chain", "labor-human-rights"],
+      "region": "瑞士",
+      "countryIds": ["ch"],
+      "title": "瑞士《可持续公司治理联邦法案》（NUFG）草案",
+      "status": "proposed",
+      "documentKind": "官方公告",
+      "summary": "瑞士联邦委员会通过咨文，将 NUFG 作为公民倡议的间接反提案交议会。草案分别规定可持续报告、外部检查，以及对更大企业的人权与环境风险导向尽调。",
+      "appliesTo": "对瑞士企业或适用集团，草案第 9 条报告门槛为连续两财年平均全职人数超过 1,000 且全球营业额超过 4.5 亿瑞郎；第 4 条尽调门槛另列为超过 5,000 人且全球营业额超过 15 亿瑞郎。境外集团及豁免另有规定。",
+      "timing": "2026-11-25 联邦委员会通过咨文并提交议会。草案设过渡安排，生效时间有待后续程序决定。",
+      "limitation": "依据联邦委员会公布的草案和公告。议会仍可修订；不得将草案门槛或外部检查写成现行义务。",
+      "issuer": "瑞士联邦委员会 · 联邦司法局",
+      "sourceUrl": "https://www.bj.admin.ch/de/newnsb/Prvb4ekrdHsH",
+      "issuerHost": "www.bj.admin.ch",
+      "documentVersion": "NUFG · 2026-11-25 联邦委员会咨文与草案",
+      "publishedOn": "2026-11-25",
+      "reviewedOn": "2026-12-07",
+      "evidenceLocator": "公告页日期与通过咨文段落，Dokumente 中的草案第 4、9—10、13、44—45 条。",
+      "reviewMethod": "assistant_source_check",
+      "officialReadings": [
+        {
+          "title": "联邦委员会 NUFG 咨文德文 PDF（临时稿）",
+          "sourceUrl": "https://www.bj.admin.ch/dam/de/sd-web/12mu6RuKFZmE/bot-d.pdf",
+          "issuerHost": "www.bj.admin.ch",
+          "reviewedOn": "2026-12-07",
+          "evidenceLocator": "封面临时版本提示与提交两院的函文，概览有关间接反提案的说明。"
+        },
+        {
+          "title": "NUFG 草案德文 PDF（临时稿）",
+          "sourceUrl": "https://www.bj.admin.ch/dam/de/sd-web/HLVrwuoW5sTs/entw-d.pdf",
+          "issuerHost": "www.bj.admin.ch",
+          "reviewedOn": "2026-12-07",
+          "evidenceLocator": "官方项目页的 Entwurf 附件；草案第 4、9—10、13、44—45 条。"
+        }
+      ]
+    },
+    {
       "id": "global-cbd-cop15-decision-15-4",
       "zoneId": "esg-events",
       "region": "全球",

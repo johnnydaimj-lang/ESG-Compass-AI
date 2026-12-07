@@ -1,8 +1,38 @@
 {
   "version": 1,
-  "organizedAt": "2026-11-19",
-  "evidenceScope": "事项进展依据已发布摘要整理；英国政府立法声明、欧盟鉴证咨询页面及英国律所解读于2026-11-19核验具体文档与关联位置，不代表完整历史或实时法律状态。",
+  "organizedAt": "2026-12-07",
+  "evidenceScope": "事项进展关联已发布事件与明确核对的原文。瑞士 NUFG 的咨文日期依据联邦委员会公告，报道日期单独保留。",
   "matters": [
+    {
+      "id": "ch-nufg-legislative-dispatch",
+      "title": "瑞士《可持续公司治理联邦法案》（NUFG）",
+      "region": "瑞士",
+      "zoneIds": ["esg-disclosure", "sustainable-supply-chain", "labor-human-rights"],
+      "selfChecks": ["分别核对拟议报告和尽调的主体门槛，跟踪议会审议、终稿、潜在公投和实施安排。"],
+      "policy": {
+        "eventIds": ["src-1s2fhhz"],
+        "issuer": "瑞士联邦委员会 · 联邦司法局",
+        "issuerHost": "www.bj.admin.ch",
+        "document": {
+          "title": "瑞士联邦委员会通过 NUFG 咨文，提交议会审议",
+          "url": "https://www.bj.admin.ch/de/newnsb/Prvb4ekrdHsH",
+          "kind": "官方公告",
+          "publishedOn": "2026-11-25",
+          "verifiedOn": "2026-12-07",
+          "evidenceLocator": "页眉与正文的 25. November 2026；正文关于通过咨文、间接反提案及风险导向调整；Dokumente 同时列出咨文和法案草案。"
+        },
+        "insights": []
+      },
+      "entries": [
+        {
+          "id": "federal-council-dispatch",
+          "contentId": "src-1s2fhhz",
+          "stage": "联邦委员会通过咨文并送议会",
+          "change": "联邦委员会通过 NUFG 咨文，将草案作为公民倡议的间接反提案提交议会审议。拟议可持续报告义务与人权及环境尽调义务采用不同门槛。议会审议及实施安排待定。",
+          "occurredOn": "2026-11-25"
+        }
+      ]
+    },
     {
       "id": "uk-human-rights-due-diligence",
       "title": "英国强制性人权尽职调查立法计划",
