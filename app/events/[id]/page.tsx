@@ -1,14 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowUpRight, MapPin, BookOpen, Star, Flame } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, MapPin, BookOpen, Star } from "lucide-react";
 import { getContentById, getContentLink, getHomeTitle } from "@/lib/esg-data";
 import { getEventSummary } from "@/lib/reading-copy";
 import { getZonesByEventId, getZonesForContent } from "@/lib/zones-store";
 import { getRecommendReason } from "@/lib/recommendation";
-import { readHeatHistory } from "@/lib/publication-store";
 import ImpactCard from "@/components/ImpactCard";
-import HeatChart from "@/components/HeatChart";
 import EventProgress from "@/components/EventProgress";
 import { getProgressForEvent, getPolicyRelationsForEvent } from "@/lib/event-progress-store";
 import { isFeedEligible } from "@/lib/feed-policy";
@@ -57,8 +55,6 @@ export default async function EventDetailPage({ params }: Props) {
     return true;
   });
   const recommendReason = item.recommended ? getRecommendReason(item) : null;
-  const heatHistory = readHeatHistory();
-  const heatPoints = item.pipeline?.storyId ? heatHistory?.stories[item.pipeline.storyId] || [] : [];
   return (
     <article className="mx-auto max-w-3xl pb-16">
       <Link href="/" className="mb-6 inline-flex items-center gap-1.5 text-[13px] text-ink-soft transition-colors hover:text-brand-deep">
@@ -96,14 +92,6 @@ export default async function EventDetailPage({ params }: Props) {
       </section>
       {companyEvidence && <CompanyEvidence evidence={companyEvidence} />}
       {progress && <EventProgress matter={progress} currentId={item.id} />}
-      {heatPoints.length > 1 && (
-        <details className="mb-8 rounded-lg border border-line bg-surface px-5 py-4">
-          <summary className="cursor-pointer text-[13px] font-semibold text-ink">
-            <Flame size={13} className="mr-1 inline text-risk" />热度趋势
-          </summary>
-          <HeatChart points={heatPoints} />
-        </details>
-      )}
       {extraSources.length > 0 && (
         <details className="mb-8 rounded-lg border border-line bg-surface px-5 py-4">
           <summary className="cursor-pointer text-[13px] font-semibold text-ink">补充来源 · {extraSources.length}</summary>

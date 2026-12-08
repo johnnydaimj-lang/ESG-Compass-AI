@@ -23,6 +23,7 @@ import { CURATION_FLOOR, INCREMENTAL_LOOKBACK_HOURS, UNDERSTAND_FLOOR } from "@/
 import { closeBrowserRender, collectBrowserRenderSource, collectCrossrefSource, collectEuPressCornerSource, collectRssSource, collectSecInvestreports, collectWebpageSource, collectWorldBankSource, isExcludedArticleUrl, isPlausiblePublishedDate, sourceTierFor, type SourceConfig } from "@/lib/pipeline/collect";
 import { buildDailyReport } from "@/lib/pipeline/daily";
 import { calculateHeat } from "@/lib/pipeline/heat";
+import { selectHotspots } from "@/lib/hotspots";
 import { prefilterMaterial } from "@/lib/pipeline/prefilter";
 import { promptVersion, promptVersions } from "@/lib/pipeline/prompt";
 import { toPublishedItem, type ProcessedMaterial } from "@/lib/pipeline/publication";
@@ -607,10 +608,7 @@ async function main() {
     .filter((item): item is ContentItem => Boolean(item))
     .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
-  const hotspots = clusters
-    .filter((cluster) => cluster.heat > 0)
-    .sort((a, b) => b.heat - a.heat || b.latestPublishedAt.localeCompare(a.latestPublishedAt))
-    .slice(0, 30);
+  const hotspots = selectHotspots(clusters, contents, startedAt);
 
   if (mode === "llm") {
     warnings.push("llm 模式：两次独立评分均成功才可入选；缺配置或调用失败保留待评分，不回退启发式高分。待评内容不公开，后续运行重试。");
@@ -671,7 +669,7 @@ async function main() {
   }
 
   writePublicationBundle(bundle);
-  writeDaily(buildDailyReport(contents, clusters, finishedAt));
+  writeDaily(buildDailyReport(contents, hotspots, finishedAt));
   writeHeatHistory({ generatedAt: finishedAt.toISOString(), stories: heatHistoryStories });
   await closeBrowserRender();
 

@@ -486,3 +486,9 @@ KnowledgeSystemLibrary使用原生details的open样式与group-open标题色，�
 matchesRecentUpdates对esg-disclosure采用标题的实质报告信号；通用通知标题允许已展示摘要补足主题，不用esgTopic、region、机构域名或笼统披露词认定相关。避免现金流/租赁准则等具体财务标题被发行机构的可持续准则介绍误救回，也区分一般分类标准与分类法报告/数字可持续分类法。仅作用recent-updates查询，保留原基础查询、已有编辑排除、其他议题、90天筛选与isFeedEligible。规则同样约束同源复制和未来新ID。
 
 三条同一商务部原文记录同步纠正titleZh/summaryZh/leadZh/detailSummaryZh，重算readingCopyBasis，故事digest/latest同步；原文title、来源、日期、ID、评分与精选状态不变。2025背景通过明确标注的sourceRefs展示，不形成政策进展或独立新闻；研究定位存于disclosure-recent-scope-review-2026-12-08.json。
+
+## 2026-12-09 热点统一资格与读取复核
+
+lib/hotspots.ts 的 selectHotspots 同时用于管道发布和 publication-store 读取。实际文章URL用 tldts Public Suffix List 识别发布站点，搜索/社交/未解析记录不贡献关注；同站、规范URL、相同原标题或长正文通过连通分组保守去重，最早出版时间阻止重复导入刷新。仅公开合格、非SIGNAL、根节点或高置信SAME_OCCURRENCE参与；至少两组且含recommended/scorePass精选，复用现有48小时/24小时衰减。宽泛SAME_STORY及sourceRefs不提供关注证据。域名/同稿分组不是所有权、真实性或独立核实证明。
+
+公开读取重新计算，旧hotspots快照不能绕过门槛；日报按自身generatedAt复核既有热点条目，保留其他栏目。新管道日报仅接收合格hotspots。新增可选hotspotRuleVersion/attentionReason字段；本轮趋势unknown、trendPct=null、badges空，首页及事件详情移除增长箭头及旧曲线并停止传热度历史。旧stories/heat-history留作历史内部数据，不作为新热点证据。完整边界见HOTSPOT_OPTIMIZATION_PLAN.md。

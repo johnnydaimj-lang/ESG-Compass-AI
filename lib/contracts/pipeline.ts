@@ -87,6 +87,8 @@ export interface StoryCluster {
   firstPublishedAt: string;
   latestPublishedAt: string;
   heat: number;
+  hotspotRuleVersion?: string;
+  attentionReason?: string;
   sourceNames?: string[];
   signalCount?: number;
   heat6hAgo?: number;

@@ -34,8 +34,7 @@ import {
 } from "@/lib/feed-policy";
 import { getRecommendReason } from "@/lib/recommendation";
 import type { HomeZone } from "@/lib/home-feed";
-import type { HeatHistory, StoryCluster } from "@/lib/contracts/pipeline";
-import HeatSparkline from "@/components/HeatSparkline";
+import type { StoryCluster } from "@/lib/contracts/pipeline";
 import LinkPending from "@/components/LinkPending";
 import { getHomeLead } from "@/lib/reading-copy";
 
@@ -51,7 +50,6 @@ interface Props {
   zones: HomeZone[];
   initialFilters: InitialHomeFilters;
   hotspots?: StoryCluster[];
-  heatHistory?: HeatHistory | null;
 }
 
 const TABS: Array<{ label: string; contentType?: ContentType }> = [
@@ -141,10 +139,8 @@ function relativeDay(date: string) {
 
 function HotTopics({
   hotspots,
-  heatHistory,
 }: {
   hotspots?: StoryCluster[];
-  heatHistory?: HeatHistory | null;
 }) {
   const stories = (hotspots || []).slice(0, 5);
   if (stories.length === 0) return null;
@@ -155,33 +151,14 @@ function HotTopics({
         <div className="flex items-center gap-1.5">
           <Flame size={14} className="text-risk" aria-hidden />
           <h2 id="hot-topics-title" className="text-[13px] font-semibold text-ink">
-            跨来源热点
+            当前热点
           </h2>
         </div>
-        <span className="text-[11px] text-ink-faint">48 小时 · 独立来源</span>
+        <span className="text-[11px] text-ink-faint">48 小时 · 发布网站去重</span>
       </div>
       <ol className="divide-y divide-line border-y border-line">
         {stories.map((story, index) => {
           const heat = Math.round((story.heat || 0) * 10);
-          const trend = story.trend || "unknown";
-          const trendLabel =
-            trend === "up" ? "↑" : trend === "down" ? "↓" : trend === "new" ? "新" : "→";
-          const trendClass =
-            trend === "up"
-              ? "text-calm"
-              : trend === "down"
-                ? "text-risk"
-                : trend === "new"
-                  ? "text-brand-deep"
-                  : "text-ink-faint";
-          const badges = story.badges || [];
-          const badgeLabel = badges.includes("surge")
-            ? "爆发"
-            : badges.includes("rising")
-              ? "上升"
-              : badges.includes("new")
-                ? "新"
-                : "";
           const participants = new Set(story.participants || []).size;
 
           return (
@@ -198,27 +175,14 @@ function HotTopics({
                     {story.title}
                   </span>
                   <span className="mt-0.5 hidden truncate text-[11px] text-ink-faint sm:block">
-                    {(story.sourceNames || []).slice(0, 3).join(" / ") || story.digest}
+                    {story.attentionReason || (story.sourceNames || []).slice(0, 3).join(" / ")}
                   </span>
                 </span>
-                {heatHistory?.stories[story.id] && (
-                  <HeatSparkline
-                    points={heatHistory.stories[story.id]}
-                    className="hidden h-6 w-20 shrink-0 md:block"
-                  />
-                )}
-                {badgeLabel && (
-                  <span className="shrink-0 rounded bg-warn-soft px-1.5 py-0.5 text-[10px] text-warn">
-                    {badgeLabel}
-                  </span>
-                )}
                 <span className="shrink-0 text-right text-[11px] text-ink-faint">
                   <span className="block font-mono text-ink-soft">热度 {heat}</span>
-                  <span className="hidden sm:inline">{participants} 家来源</span>
+                  <span className="hidden sm:inline">{participants} 组来源</span>
                 </span>
-                <span className={`w-4 shrink-0 text-center text-[12px] font-semibold ${trendClass}`}>
-                  {trendLabel}
-                </span>
+
               </Link>
             </li>
           );
@@ -282,7 +246,7 @@ function FeedItem({
           )}
           {sourceCount > 1 && (
             <span className="hidden rounded bg-paper px-1.5 py-0.5 text-ink-soft lg:inline">
-              {sourceCount} 家独立来源
+              {sourceCount} 条来源记录
             </span>
           )}
         </div>
@@ -359,7 +323,6 @@ export default function HomeClient({
   zones,
   initialFilters,
   hotspots,
-  heatHistory,
 }: Props) {
   const searchRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState(initialFilters.query);
@@ -546,7 +509,7 @@ export default function HomeClient({
         )}
       </header>
 
-      <HotTopics hotspots={visibleHotspots} heatHistory={heatHistory} />
+      <HotTopics hotspots={visibleHotspots} />
 
       <section
         aria-label="内容筛选"

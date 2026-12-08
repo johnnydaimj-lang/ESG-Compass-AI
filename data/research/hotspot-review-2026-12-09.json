@@ -1,0 +1,55 @@
+{
+  "reviewedOn": "2026-12-09",
+  "ruleVersion": "publisher-attention-v2",
+  "evaluatedAt": "2026-12-08T06:14:42.358Z",
+  "previousHotspots": [
+    {
+      "id": "story-w8p6of",
+      "rootId": "src-1eqnv2a",
+      "participants": [
+        "eco-business",
+        "pwc-esg"
+      ]
+    }
+  ],
+  "revisedHotspots": [],
+  "currentHotspotCount": 0,
+  "contentCount": 3073,
+  "storyCount": 2334,
+  "regression": {
+    "storyId": "story-w8p6of",
+    "materialIds": [
+      "src-1eqnv2a",
+      "src-5mvl3s"
+    ],
+    "finding": "Eco-Business article plus a Google News discovery record under a PwC search query; no second identified publishing site. Neither record passes existing curation.",
+    "decision": "Retain public events; exclude from hotspots."
+  },
+  "unchanged": [
+    "event records",
+    "scores",
+    "selection thresholds",
+    "source configuration",
+    "policy relationships"
+  ],
+  "limitations": [
+    "Distinct sites do not prove ownership independence or corroboration.",
+    "Identical titles/bodies are conservatively merged; paraphrased syndication may remain.",
+    "Broad SAME_STORY relations do not qualify as concrete-event evidence.",
+    "Unresolved discovery links contribute no heat.",
+    "No growth badges or retrospective curves without comparable observation snapshots."
+  ],
+  "validation": {
+    "testsPassed": 253,
+    "productionBuild": "passed",
+    "viewports": [
+      390,
+      1440
+    ],
+    "emptyHotspots": "hidden",
+    "qualifiedSyntheticHotspot": "rendered only in isolated preview; fixture restored",
+    "originalEvent": "HTTP 200 retained",
+    "knowledgeCountryFilter": "passed",
+    "pageErrors": 0
+  }
+}

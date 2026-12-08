@@ -236,3 +236,7 @@ inventory的zoneCoverage新增documentSystems、officialAttachments、needsRevie
 ## 2026-12-08 信披动态相关性与引用背景
 
 recent-updates查询的信披结果须满足实质主题信号；原基础查询及其他议题保持兼容，无公开API字段变更。标题和摘要的通用“披露”不再足够。人工纠正短公告时，先核本次原文的措施及时间，再核所引旧公告；补充背景应标明真实旧日期与来源，不依据标题编号推断条款或重新计算重要性分数。相关修正同步原文相同的公开记录、阅读文案哈希及故事摘要，不能只修一个事件别名。
+
+## 2026-12-09 当前热点的统一公开口径
+
+readHotspots在读取时按当前日期和公开内容复核，公开bundle和运营页沿用同一选择器；旧文件中的热度不能直接公开。readDaily仅在刊期generatedAt重核热点stories，既有日报其他栏目与时间不变。当前榜可能为空，这是资格过滤结果，不能自动降低评分或补入旧闻。StoryCluster可选新增hotspotRuleVersion、attentionReason，增长证据不足时trend为unknown、trendPct为空、badges为空。信源记录数量不再标作独立来源。未启用新信源、未新增付费模型调用，未重跑收集或评分。

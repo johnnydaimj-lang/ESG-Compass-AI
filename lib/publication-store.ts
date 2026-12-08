@@ -2,6 +2,7 @@ import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "no
 import { resolve } from "node:path";
 import type { ContentItem } from "@/lib/contracts/content";
 import { adoptPrimaryContents, type PrimaryAdoption } from "./primary-adoption";
+import { selectHotspots } from "./hotspots";
 import type {
   DailyReport,
   HeatHistory,
@@ -84,11 +85,19 @@ export function readStories(): StoryCluster[] {
 }
 
 export function readHotspots(): StoryCluster[] {
-  return readJson<StoryCluster[]>(HOTSPOTS_FILE, []);
+  return selectHotspots(readStories(), readPublishedContents());
 }
 
 export function readDaily(): DailyReport | null {
-  return readJson<DailyReport | null>(DAILY_FILE, null);
+  const report = readJson<DailyReport | null>(DAILY_FILE, null);
+  if (!report) return null;
+  // Historical editions are checked at their own publication time, not today.
+  const valid = new Map(selectHotspots(readStories(), readPublishedContents(), new Date(report.generatedAt)).map((story) => [story.id, story]));
+  return { ...report, stories: report.stories.flatMap((entry) => {
+    const story = valid.get(entry.id);
+    return story ? [{ ...entry, title: story.title, summary: story.digest,
+      sourceName: `${story.participants.length}组发布网站`, publishedAt: story.latestPublishedAt }] : [];
+  }) };
 }
 
 export function readHeatHistory(): HeatHistory | null {
