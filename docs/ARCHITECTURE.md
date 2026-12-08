@@ -472,3 +472,7 @@ trace-upstream为ESG Today建立primary-source-queue，RSS不足时补抓文章�
 新增knowledge-systems.json，按议题和实际辖区显式登记机构、阅读分层、policyIds及逐条核对关系。resolveKnowledgeSystems仅接受当议题新鲜依据、同一实际辖区、无重复指派且核查日期匹配的组；缺失/过期/跨辖区组不展示，原资料回落普通列表。关系须双方属于组且来源是被关联原文之一，附独立核查日期与定位；机构角色另用contextSource，避免把监管角色说明误放进某项标准的解读。
 
 KnowledgePolicy增加attachments（title/sourceUrl/issuerHost/sourcePageUrl/reviewedOn/evidenceLocator）；显式核对官方附件目录，HTTPS地址与记录host严格匹配，sourcePageUrl须等于父文原文，拒绝无定位、未来、过期及重复附件。深交所官方静态文件域名单独记录，不凭同域推断法律关系。附件不新建政策、地区覆盖或时间线。服务端按asOf解析体系，经KnowledgeTopicBrowser传给KnowledgeLibrary；地区资料按原生details机构手风琴展示，状态筛选同步约束可见文件及关系。默认仅一个机构展开，无新请求或重型图谱依赖；全球及其他未配置地区保持原列表。
+
+## 2026-12-08 机构展开态样式
+
+KnowledgeSystemLibrary使用原生details的open样式与group-open标题色，形成统一内容容器；固定水平内边距减少开合时的横向跳动，展开态增加上下间距、1px边框及surface背景。移除父级divide-y以免与展开外框冲突。不新增状态、依赖、网络请求或资料关系；SSR与键盘原生展开行为保留。

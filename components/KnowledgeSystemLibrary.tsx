@@ -10,10 +10,10 @@ export default function KnowledgeSystemLibrary({ systems, policies }: { systems:
   const remaining = policies.filter((p) => !groupedIds.has(p.id));
   return <div className="mt-5">
     <p className="max-w-prose text-sm leading-relaxed text-ink-soft">按机构与适用市场阅读：先判断报告要求，再找编制指南和配套文件。各机构文件可能并行适用。</p>
-    <div className="mt-5 divide-y divide-line border-y border-line">
-      {groups.map((group) => <details key={group.id} name="knowledge-institution" id={`system-${group.id}`} className="group scroll-mt-36 py-1">
+    <div className="mt-5 border-t border-line">
+      {groups.map((group) => <details key={group.id} name="knowledge-institution" id={`system-${group.id}`} className="group scroll-mt-36 border-b border-line px-4 py-1 open:my-3 open:rounded-xl open:border open:border-line-strong open:bg-surface sm:px-5">
         <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 py-4 focus-visible:outline-2 focus-visible:outline-brand [&::-webkit-details-marker]:hidden">
-          <span className="min-w-0"><span className="block text-[15px] font-semibold text-ink">{group.issuer}</span><span className="mt-1 block text-xs leading-relaxed text-ink-soft">{group.region} · {group.role}</span></span>
+          <span className="min-w-0"><span className="block text-[15px] font-semibold text-ink group-open:text-brand-deep">{group.issuer}</span><span className="mt-1 block text-xs leading-relaxed text-ink-soft">{group.region} · {group.role}</span></span>
           <span className="inline-flex shrink-0 items-center gap-2 text-xs text-brand-deep">{group.sections.reduce((n, s) => n + s.items.length, 0)}项<ChevronDown size={16} className="transition-transform group-open:rotate-180 motion-reduce:transition-none" aria-hidden="true" /></span>
         </summary>
         <div className="pb-6">
