@@ -17,7 +17,26 @@ const DISCLOSURE_REPORT_EXCLUSIONS = new Set([
 ]);
 
 function matchesRecentUpdates(zoneId: string, item: ContentItem, keywordMatch: boolean) {
-  if (zoneId === "esg-disclosure" && DISCLOSURE_REPORT_EXCLUSIONS.has(item.id)) return false;
+  if (zoneId === "esg-disclosure") {
+    if (DISCLOSURE_REPORT_EXCLUSIONS.has(item.id)) return false;
+    // Generic disclosure wording, topic tags and a regulator's name do not
+    // establish relevance to sustainability reporting.
+    const signal = (text: string) => (
+      /(?:ESG|可持续(?:发展)?|非财务).{0,24}(?:信披|披露|报告)/i.test(text)
+      || /(?:气候(?:相关)?|自然(?:相关)?|温室气体).{0,24}(?:信披|披露)/i.test(text)
+      || /(?:企业|公司).{0,12}(?:气候|自然|温室气体).{0,12}报告|气候.{0,12}报告.{0,12}(?:规则|准则|路线图|义务|豁免|要求|指南|截止)/i.test(text)
+      || /(?:sustainab(?:ility|le)|non[- ]financial).{0,35}(?:report|disclos)|(?:climate|nature)[- ]related.{0,25}(?:reporting|disclos)/i.test(text)
+      || /\b(?:CSRD|ESRS|SFDR|BRSR|TCFD)\b|\bIFRS\s*S[12]\b/i.test(text)
+      || /(?:分类法|分类标准).{0,16}(?:披露|报告)|(?:digital sustainability|数字可持续(?:性)?).{0,16}(?:taxonomy|分类法)/i.test(text)
+      || /\b(?:GRI|ISSB|SASB|TNFD)\b.{0,60}(?:standard|report|disclos|framework|准则|标准|报告|披露|框架)/i.test(text)
+    );
+    if ([item.title, item.titleZh].some((text) => typeof text === "string" && signal(text))) return true;
+    // A generic notice can explain its actual subject in the summary. A
+    // specific unrelated headline cannot be rescued by publisher boilerplate.
+    const title = item.titleZh || item.title;
+    return /^(?:关于|公告|通知|征求意见|Notice\b|Consultation\b)/i.test(title)
+      && [item.summary, item.summaryZh].some((text) => typeof text === "string" && signal(text));
+  }
   if (zoneId === "labor-human-rights" && item.id === "src-9siz54") return true;
   return keywordMatch;
 }

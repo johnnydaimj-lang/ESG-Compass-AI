@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "reviewedOn": "2026-12-08",
+  "scope": "ESG信披近期动态的主题相关性与第58号公告背景，不重评新闻分数或改动发布门槛。",
+  "excludedExamples": [
+    "src-cea3wm",
+    "src-1jy89xe",
+    "src-1vixmw3",
+    "src-ls6oro",
+    "src-1qb89yh"
+  ],
+  "contextCorrection": {
+    "contentIds": [
+      "src-sz8sxz",
+      "src-1ftz0tn",
+      "src-ls6oro"
+    ],
+    "primaryUrl": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_91466027f465467985942a639a9485f4.html",
+    "primaryLocator": "2026年第58号公告正文，明确2026-11-11至2027-01-10继续暂停六项2025公告。",
+    "backgroundUrl": "https://www.tid.gov.hk/sc/tradecircular/2025/ci9772025.html?categoryId=17",
+    "backgroundLocator": "商业资料通告977/2025第1段为原暂停安排，第2段列六项出口管制事项；资料日期为2025-11-10，不是本次决定日期。",
+    "changes": [
+      "独立中文标题",
+      "首页导读",
+      "摘要及详情背景",
+      "明确标注的旧背景来源",
+      "同源三份材料与故事摘要同步"
+    ],
+    "unchanged": [
+      "事件ID与链接",
+      "原始标题/发布机构/发布时间",
+      "原AI评分及精选状态",
+      "公开门槛",
+      "事件进展与政策关联"
+    ]
+  }
+}

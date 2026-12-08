@@ -75,7 +75,9 @@ test("publication snapshot lead extraction changes neither scores nor public eli
     const score = item.pipeline?.score;
     const legacySummary = item.summaryZh;
     assert.ok(getHomeLead(item).length <= 200);
-    assert.equal(getEventSummary(item), item.summaryZh || item.summary);
+    const legacyItem = { ...item, readingCopyBasis: undefined, detailSummaryZh: undefined };
+    assert.equal(getEventSummary(legacyItem), item.summaryZh || item.summary);
+    assert.ok(getEventSummary(item).length <= 600);
     assert.equal(item.summaryZh, legacySummary);
     assert.equal(item.pipeline?.score, score);
     assert.equal(isFeedEligible(toHomeFeedItem(item)), true);

@@ -480,3 +480,9 @@ KnowledgeSystemLibrary使用原生details的open样式与group-open标题色，�
 ## 2026-12-08 第14号指引附件补录
 
 沿用attachments协议，将上交所原始目录列出的428e7f14e15e4b42ae71a5bb01647460.docx登记为已验证附件；实测原文和DOCX均HTTP 200且下载为有效DOCX，核对第3—5条和第20—23条。刷新父文及关联地区解读的复核日期，机构关系核查日期保持匹配；evidenceLocator改为可读条文定位。两种资料卡均渲染真实下载链接，不从说明文字或文件名猜测地址，不产生新发布节点。
+
+## 2026-12-08 近期动态主题门槛与背景校正
+
+matchesRecentUpdates对esg-disclosure采用标题的实质报告信号；通用通知标题允许已展示摘要补足主题，不用esgTopic、region、机构域名或笼统披露词认定相关。避免现金流/租赁准则等具体财务标题被发行机构的可持续准则介绍误救回，也区分一般分类标准与分类法报告/数字可持续分类法。仅作用recent-updates查询，保留原基础查询、已有编辑排除、其他议题、90天筛选与isFeedEligible。规则同样约束同源复制和未来新ID。
+
+三条同一商务部原文记录同步纠正titleZh/summaryZh/leadZh/detailSummaryZh，重算readingCopyBasis，故事digest/latest同步；原文title、来源、日期、ID、评分与精选状态不变。2025背景通过明确标注的sourceRefs展示，不形成政策进展或独立新闻；研究定位存于disclosure-recent-scope-review-2026-12-08.json。
