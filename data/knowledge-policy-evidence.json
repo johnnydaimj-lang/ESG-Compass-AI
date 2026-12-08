@@ -1179,20 +1179,23 @@
       "countryIds": [],
       "status": "guidance",
       "documentKind": "官方指引",
-      "reviewedOn": "2026-12-02",
+      "reviewedOn": "2026-12-09",
       "reviewMethod": "assistant_source_check",
       "id": "oecd-rbc-due-diligence-2018",
       "zoneId": "sustainable-supply-chain",
       "title": "OECD责任商业行为尽职调查指南",
-      "summary": "帮助企业围绕员工、人权、环境、反贿赂、消费者和公司治理的不利影响开展尽职调查。适合作为供应链管理方法参考。",
+      "summary": "以政策嵌入、识别评估、停止及预防减缓、追踪、沟通和补救六步组织尽调。",
       "appliesTo": "开展责任商业行为尽职调查的企业、政府及利益相关方。",
       "timing": "2018年版方法指南；使用时同时核对相关地区法规及后续专题指引。",
       "limitation": "国际方法参考，不据此判断某企业已满足当地法定义务；旧链接的出版物标识已更正。",
       "issuer": "经济合作与发展组织（OECD）",
       "sourceUrl": "https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-business-conduct_15f5f4b3-en.html",
       "documentVersion": "OECD Due Diligence Guidance for Responsible Business Conduct · 2018",
-      "evidenceLocator": "出版物标题、DOI 10.1787/15f5f4b3-en、Abstract关于企业不利影响及尽职调查用途。",
-      "issuerHost": "www.oecd.org"
+      "evidenceLocator": "第II部分六步尽调流程；并核对2023版OECD指南第II及IV章对实施工具的引用。",
+      "issuerHost": "www.oecd.org",
+      "additionalZoneIds": [
+        "labor-human-rights"
+      ]
     },
     {
       "region": "全球",
@@ -1212,7 +1215,10 @@
       "sourceUrl": "https://www.ilo.org/sites/default/files/2024-04/ILO_1998_Declaration_EN.pdf",
       "documentVersion": "1998 Declaration as amended in 2022 · ISBN 978-92-2-037254-8",
       "evidenceLocator": "PDF封面版本说明、Preface关于2022新增第五项原则及宣言正文第2段。",
-      "issuerHost": "www.ilo.org"
+      "issuerHost": "www.ilo.org",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
     },
     {
       "region": "全球",
@@ -2045,6 +2051,725 @@
           "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
         }
       ]
+    },
+    {
+      "id": "global-ungp-2011",
+      "zoneId": "labor-human-rights",
+      "region": "全球",
+      "countryIds": [],
+      "title": "UNGPs：工商企业与人权指导原则",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "以国家保护、企业尊重和获得救济三大支柱组织工商企业与人权责任。",
+      "appliesTo": "适用于各类企业的人权风险管理参考。",
+      "timing": "2011年获联合国人权理事会认可；原则15—24说明企业责任。",
+      "limitation": "国际指导原则本身不是对所有企业直接执行的统一国内法。",
+      "issuer": "联合国人权事务高级专员办事处（OHCHR）",
+      "sourceUrl": "https://www.ohchr.org/documents/publications/guidingprinciplesbusinesshr_en.pdf",
+      "issuerHost": "www.ohchr.org",
+      "documentVersion": "HR/PUB/11/04 · 2011",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "原文总则及原则11—24、25—31；主办机构PDF可检索正文。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "global-ungp-interpretive-2012",
+      "zoneId": "labor-human-rights",
+      "region": "全球",
+      "countryIds": [],
+      "title": "UNGPs解释指南：理解企业尊重人权责任",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "解释政策承诺、人权尽调、补救及企业与不利影响的关系，辅助理解UNGPs。",
+      "appliesTo": "企业、人权从业人员及其他利益相关方。",
+      "timing": "配套解释2011年UNGPs。",
+      "limitation": "不修改或增加UNGPs条款，也不是逐项操作手册。",
+      "issuer": "联合国人权事务高级专员办事处（OHCHR）",
+      "sourceUrl": "https://www.ohchr.org/Documents/Issues/Business/RtRInterpretativeGuide.pdf",
+      "issuerHost": "www.ohchr.org",
+      "documentVersion": "HR/PUB/12/02 · 2012",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "The purpose of this interpretive guide及关于原则15、17、22的问答。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "global-oecd-guidelines-2023",
+      "zoneId": "labor-human-rights",
+      "region": "全球",
+      "countryIds": [],
+      "title": "OECD跨国企业负责任商业行为指南",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "在人权、雇佣及劳资关系等领域提出负责任经营建议，并设置国家联络点实施机制。",
+      "appliesTo": "跨国企业及其商业关系。",
+      "timing": "采用2023修订版。",
+      "limitation": "指南建议不等同于各国法律义务；国家联络点也不是法院。",
+      "issuer": "经济合作与发展组织（OECD）",
+      "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/oecd-guidelines-for-multinational-enterprises-on-responsible-business-conduct_a0b49990/81f92357-en.pdf",
+      "issuerHost": "www.oecd.org",
+      "documentVersion": "2023版 · DOI 10.1787/81f92357-en",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "第II、IV、V章；IV章评注41及国家联络点实施程序。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "global-ilo-mne-2022",
+      "zoneId": "labor-human-rights",
+      "region": "全球",
+      "countryIds": [],
+      "title": "ILO跨国企业与社会政策三方原则宣言",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "向企业、政府及劳资组织提供就业、培训、工作条件与劳资关系指导。",
+      "appliesTo": "跨国企业、本地企业、政府、雇主和工人组织。",
+      "timing": "2022修订；出版页另于2023年提供该版本。",
+      "limitation": "企业行动指南与成员国批准公约后承担的条约义务须分开。",
+      "issuer": "国际劳工组织（ILO）",
+      "sourceUrl": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@ed_emp/@emp_ent/@multi/documents/publication/wcms_094386.pdf",
+      "issuerHost": "www.ilo.org",
+      "documentVersion": "第六版 · 2022",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "封面第六版2022；General policies与Employment、Conditions of work and life、Industrial relations。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "global-ungc-principles",
+      "zoneId": "labor-human-rights",
+      "region": "全球",
+      "countryIds": [],
+      "title": "联合国全球契约：人权与劳工原则",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "原则1—2关注尊重人权，原则3—6涉及结社、强迫劳动、童工和就业歧视。",
+      "appliesTo": "希望将原则融入战略及经营管理的企业。",
+      "timing": "按现行官方原则页面阅读。",
+      "limitation": "参与倡议不是认证；作出承诺不等于已经合规或不存在侵害。",
+      "issuer": "联合国全球契约（UN Global Compact）",
+      "sourceUrl": "https://unglobalcompact.org/what-is-gc/mission/principles",
+      "issuerHost": "unglobalcompact.org",
+      "documentVersion": "Ten Principles · 原则1—6",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Ten Principles，原则来源说明及Human Rights、Labour部分。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "global-ilo-fair-recruitment-2019",
+      "zoneId": "labor-human-rights",
+      "region": "全球",
+      "countryIds": [],
+      "title": "ILO公平招聘与招聘费用指导",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "结合招聘原则、操作指南与费用定义，强调不向工人直接或间接收取招聘费用。",
+      "appliesTo": "招聘机构、用工企业、政府及劳资组织，特别涉及移徙工人。",
+      "timing": "2016原则与2018费用定义合编，2019发布。",
+      "limitation": "属于非约束性指导；当地劳务招聘及用工法律另行适用。",
+      "issuer": "国际劳工组织（ILO）",
+      "sourceUrl": "https://www.ilo.org/global/topics/labour-migration/publications/WCMS_536755/lang--en/index.htm",
+      "issuerHost": "www.ilo.org",
+      "documentVersion": "2019合编版",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "官方出版页对招聘费用、适用对象和两次专家会议的说明。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "global-unicef-business-principles",
+      "zoneId": "labor-human-rights",
+      "region": "全球",
+      "countryIds": [],
+      "title": "儿童权利与商业原则",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "将企业对儿童的影响扩展到工作场所、产品市场与社区，涵盖童工、营销和补救。",
+      "appliesTo": "经营活动可能影响儿童的企业。",
+      "timing": "2012提出的原则体系；本卡依据UNICEF官方介绍。",
+      "limitation": "不限于禁止童工；原则不能替代儿童保护及产品营销等当地法律。",
+      "issuer": "联合国儿童基金会、联合国全球契约及救助儿童会",
+      "sourceUrl": "https://www.unicef.org/documents/childrens-rights-and-business-principles",
+      "issuerHost": "www.unicef.org",
+      "documentVersion": "Children’s Rights and Business Principles",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "About部分关于制定机构、三类场景、政策承诺、尽调及补救。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "global-weps",
+      "zoneId": "labor-human-rights",
+      "region": "全球",
+      "countryIds": [],
+      "title": "赋权予妇女原则（WEPs）",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "提供企业在领导层、工作场所、市场及社区推进性别平等的行动框架。",
+      "appliesTo": "希望管理性别平等议题的企业。",
+      "timing": "2010创设；依据现行官方框架介绍。",
+      "limitation": "自愿承诺及进展展示不等同于第三方认证；当地反歧视义务另核。",
+      "issuer": "联合国妇女署与联合国全球契约",
+      "sourceUrl": "https://www.weps.org/about",
+      "issuerHost": "www.weps.org",
+      "documentVersion": "Women’s Empowerment Principles · 七项原则",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "What are the WEPs及Framework、Commitment & Progress。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "cn-labor-contract-core",
+      "zoneId": "labor-human-rights",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "title": "劳动合同法：劳动关系与企业用工基础",
+      "status": "current",
+      "documentKind": "法规原文",
+      "summary": "规范劳动合同订立、履行、变更和解除，涉及规章制度、工资及劳务派遣。",
+      "appliesTo": "中国大陆适用本法的用人单位与劳动者。",
+      "timing": "基础法律；具体劳动关系持续适用。",
+      "limitation": "劳动法、社会保险、工时和地方规则仍需分别核对；不代表完整劳动法汇编。",
+      "issuer": "全国人大常委会（政府公开法规文本）",
+      "sourceUrl": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html",
+      "issuerHost": "www.samr.gov.cn",
+      "documentVersion": "劳动合同法 · 2012修正文本",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "第2、4、10、30条及劳动合同解除、劳务派遣章节。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "hk-employment-guide",
+      "zoneId": "labor-human-rights",
+      "region": "中国香港",
+      "countryIds": [
+        "hk"
+      ],
+      "title": "香港《雇佣条例》简明指南",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "按适用范围、合约、工资、休假、终止合约及反工会歧视分类阅读。",
+      "appliesTo": "在中国香港建立雇佣关系的雇主与雇员，须核对适用条件。",
+      "timing": "按官方指南当前章节及对应条例阅读。",
+      "limitation": "指南是解释资料，条例是法律依据；不同福利及连续性合约条件不同。",
+      "issuer": "香港特别行政区政府劳工处",
+      "sourceUrl": "https://www.labour.gov.hk/eng/public/ConciseGuide.htm",
+      "issuerHost": "www.labour.gov.hk",
+      "documentVersion": "Employment Ordinance · Cap.57官方指南",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "目录第1—12章及前言关于条例为法律依据的说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "mo-labour-amendment-guide-2026",
+      "zoneId": "labor-human-rights",
+      "region": "中国澳门",
+      "countryIds": [
+        "mo"
+      ],
+      "title": "澳门劳动关系法修订：产假与年假指引",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "解释产假与年假调整及非居民、兼职雇员的适用问题。",
+      "appliesTo": "中国澳门受劳动关系法及相关制度约束的雇主与雇员。",
+      "timing": "产假调整与2027年起年假安排分阶段判断。",
+      "limitation": "不得把不同生效节点合并为已经全部适用；更有利合同安排另核。",
+      "issuer": "澳门特别行政区政府劳工事务局",
+      "sourceUrl": "https://www.dsal.gov.mo/files/dei/9_2026_qa_en.pdf",
+      "issuerHost": "www.dsal.gov.mo",
+      "documentVersion": "第9/2026号法律 · 官方FAQ",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "FAQ第1—3题及年假章节；2026修法说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "tw-forced-labour-reference",
+      "zoneId": "labor-human-rights",
+      "region": "中国台湾",
+      "countryIds": [
+        "tw"
+      ],
+      "title": "台湾地区防制强迫劳动：UNGPs参考说明",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "以国家保护、企业尊重及救济三支柱解释企业防制强迫劳动的人权参考框架。",
+      "appliesTo": "在中国台湾开展用工、招聘或供应链管理的企业。",
+      "timing": "本卡为官方参考说明，不代替劳动法规。",
+      "limitation": "劳动基准法、就业服务及具体用工要求仍须分别查核。",
+      "issuer": "中国台湾劳动主管部门劳动力发展机构",
+      "sourceUrl": "https://etraining.wda.gov.tw/wda-employer/home/hcw/hcw-measures/2c95efb39d674a04019d678dd9090023",
+      "issuerHost": "etraining.wda.gov.tw",
+      "documentVersion": "企业防制强迫劳动参考专区 · UNGPs说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "官方UNGPs页面关于31项原则及三支柱的说明；目录显示2026更新。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "us-cbp-forced-labour-guide",
+      "zoneId": "labor-human-rights",
+      "region": "美国",
+      "countryIds": [
+        "us"
+      ],
+      "title": "美国强迫劳动进口限制：WRO与调查认定指引",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "说明关税法第307条下强迫劳动产品进口禁令，以及暂扣令与调查认定的修改程序。",
+      "appliesTo": "向美国进口相关商品的进口商及受影响供应链。",
+      "timing": "依据2025官方程序指引；个案命令须查最新状态。",
+      "limitation": "不将行业风险或指控等同于产品已被认定违法，也不代替其他特别法要求。",
+      "issuer": "美国海关与边境保护局（CBP）",
+      "sourceUrl": "https://www.cbp.gov/sites/default/files/2025-05/FLD_Withhold_Release_Order_and_Finding_Modifications_Guide.pdf",
+      "issuerHost": "www.cbp.gov",
+      "documentVersion": "CBP Publication 5040-0525",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Introduction对19 USC1307和WRO的说明及modification程序。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "ca-forced-child-labour-reporting",
+      "zoneId": "labor-human-rights",
+      "region": "加拿大",
+      "countryIds": [
+        "ca"
+      ],
+      "title": "加拿大供应链强迫劳动与童工报告要求",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "符合条件的企业及政府机构须报告上一财年预防及减少强迫劳动、童工风险的措施。",
+      "appliesTo": "符合活动、规模及加拿大联系等法定条件的主体。",
+      "timing": "2024年起实施；年度报告通常不迟于5月31日提交。",
+      "limitation": "政府机关和企业的范围不同；年度报告并非已经消除供应链风险的证明。",
+      "issuer": "加拿大公共安全部",
+      "sourceUrl": "https://www.publicsafety.gc.ca/cnt/cntrng-crm/frcd-lbr-cndn-spply-chns/rprtng-blgtns-en.aspx",
+      "issuerHost": "www.publicsafety.gc.ca",
+      "documentVersion": "Supply Chains Act · 官方Reporting obligations",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Reporting obligations关于生效、主体与年度报告内容、提交节点。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "au-modern-slavery-reporting",
+      "zoneId": "labor-human-rights",
+      "region": "澳大利亚",
+      "countryIds": [
+        "au"
+      ],
+      "title": "澳大利亚现代奴隶制法：报告制度",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "对达到条件的主体设置现代奴隶制风险报告要求，涉及运营及供应链。",
+      "appliesTo": "在澳大利亚市场达到适用条件、合并年收入至少1亿澳元的主体。",
+      "timing": "2019年起实施；报告周期按主体财年核对。",
+      "limitation": "法定审查或改革建议不等于已修改门槛；报告不代表无风险认证。",
+      "issuer": "澳大利亚总检察长部",
+      "sourceUrl": "https://www.ag.gov.au/crime/modern-slavery/modern-slavery-act",
+      "issuerHost": "www.ag.gov.au",
+      "documentVersion": "Modern Slavery Act 2018 · 官方制度说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "About the Modern Slavery Act及Statutory review分节。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "jp-human-rights-supply-chain-guide",
+      "zoneId": "labor-human-rights",
+      "region": "日本",
+      "countryIds": [
+        "jp"
+      ],
+      "title": "日本负责任供应链尊重人权指南",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "以人权政策、尽调与补救组织企业行动，并参照国际框架。",
+      "appliesTo": "日本企业及相关供应链经营者。",
+      "timing": "2022制定的跨行业指南。",
+      "limitation": "指南不是统一强制尽调法律；英文是参考译本，日文原文优先。",
+      "issuer": "日本政府跨部门委员会 · 经济产业省",
+      "sourceUrl": "https://www.meti.go.jp/english/policy/economy/biz_human_rights/1004_001.pdf",
+      "issuerHost": "www.meti.go.jp",
+      "documentVersion": "2022年9月指南 · 英文参考译本",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "封面翻译声明及政策、人权尽调、补救章节。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "kr-business-human-rights-guide",
+      "zoneId": "labor-human-rights",
+      "region": "韩国",
+      "countryIds": [
+        "kr"
+      ],
+      "title": "韩国企业与人权指南",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "提供人权治理、政策声明、风险管理和分阶段路线图。",
+      "appliesTo": "希望建立企业人权管理体系的企业。",
+      "timing": "原韩文版本于2021年12月23日发布。",
+      "limitation": "指导性路线图不等于已经对全部企业实施强制尽调立法。",
+      "issuer": "韩国法务部",
+      "sourceUrl": "https://www.moj.go.kr/bbs/moj_eng/51/448579/download.do",
+      "issuerHost": "www.moj.go.kr",
+      "documentVersion": "2021韩文版的官方英文译本",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Introduction、Establishment of a Business and Human Rights Framework及翻译说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "in-ngrbc-human-rights",
+      "zoneId": "labor-human-rights",
+      "region": "印度",
+      "countryIds": [
+        "in"
+      ],
+      "title": "印度负责任商业行为国家指南：员工与人权",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "原则3关注员工及价值链劳动者福祉，原则5关注尊重和促进人权。",
+      "appliesTo": "印度企业的负责任经营参考。",
+      "timing": "2019修订并公布九项原则。",
+      "limitation": "本卡是行为指南；上市公司BRSR披露及其他劳动法律另行判断。",
+      "issuer": "印度公司事务部 · 政府新闻局",
+      "sourceUrl": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1568750",
+      "issuerHost": "www.pib.gov.in",
+      "documentVersion": "NGRBC · 2019",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "2019-03-13公告的九项原则，尤其原则3、5。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2019-03-13"
+    },
+    {
+      "id": "sg-employment-act-coverage",
+      "zoneId": "labor-human-rights",
+      "region": "新加坡",
+      "countryIds": [
+        "sg"
+      ],
+      "title": "新加坡雇佣法：适用范围与基本劳动条件",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "说明本地及外籍雇员的基本覆盖，以及休息日、工时等第四部分的特别范围。",
+      "appliesTo": "受服务合同雇用的适用雇员；法定例外另核。",
+      "timing": "适用须同时核对员工类别及对应条款。",
+      "limitation": "第四部分不覆盖全部经理及执行人员；海员、家政等另有制度。",
+      "issuer": "新加坡人力部（MOM）",
+      "sourceUrl": "https://www.mom.gov.sg/employment-practices/employment-act/who-is-covered",
+      "issuerHost": "www.mom.gov.sg",
+      "documentVersion": "Employment Act · 官方适用说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Who is covered、Who is covered under Part4及排除类别。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "de-lksg-core",
+      "zoneId": "labor-human-rights",
+      "region": "德国",
+      "countryIds": [
+        "de"
+      ],
+      "title": "德国供应链尽调法：风险管理与申诉",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "涉及人权风险管理、预防补救、政策声明和申诉机制，BAFA负责监督。",
+      "appliesTo": "达到德国法定适用条件的企业；供应商不因供货自动承担全部直接义务。",
+      "timing": "2023实施，2024扩围；官方页面另说明过渡改革。",
+      "limitation": "报告安排、执法措施与修法阶段单独核对，不能据旧版一概要求年度报送。",
+      "issuer": "德国联邦劳动和社会事务部（BMAS）",
+      "sourceUrl": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/Gesetz-Unternehmerische-Sorgfaltspflichten-Lieferketten/gesetz-unternehmerische-sorgfaltspflichten-lieferketten.html",
+      "issuerHost": "www.bmas.de",
+      "documentVersion": "LkSG · BMAS当前制度说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Klar definierte Sorgfaltspflichten、Für wen gilt、Aktueller Stand。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "de-bafa-supplier-guidance",
+      "zoneId": "labor-human-rights",
+      "region": "德国",
+      "countryIds": [
+        "de"
+      ],
+      "title": "BAFA：供应链合作与供应商责任边界",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "说明受LkSG约束企业如何与供应商合作，不能把自身法定责任整体转移给供应商。",
+      "appliesTo": "受LkSG约束企业及其供应商。",
+      "timing": "作为落实尽调的配套方法阅读。",
+      "limitation": "配套指南不使所有境外供应商自动成为LkSG直接义务主体。",
+      "issuer": "德国联邦经济事务与出口管制局（BAFA）",
+      "sourceUrl": "https://www.bafa.de/SharedDocs/Downloads/DE/Lieferketten/handreichung_zusammenarbeit_in_der_lieferkette.pdf?__blob=publicationFile&v=4",
+      "issuerHost": "www.bafa.de",
+      "documentVersion": "Zusammenarbeit in der Lieferkette · 官方指南",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "引言及关于非义务供应商、信息请求与责任转嫁的章节。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "fr-vigilance-plan",
+      "zoneId": "labor-human-rights",
+      "region": "法国",
+      "countryIds": [
+        "fr"
+      ],
+      "title": "法国警戒计划：人权与环境风险",
+      "status": "current",
+      "documentKind": "法规原文",
+      "summary": "符合条件的公司须建立并落实警戒计划，包含风险识别、评估、预防、警报及跟踪。",
+      "appliesTo": "须按法国员工及受控公司等条件核定的适用公司。",
+      "timing": "依据该条现行版本核对；EU后续制度另看适用阶段。",
+      "limitation": "不把所有法国企业或全部供应商均视为直接义务主体；具体司法责任另查。",
+      "issuer": "法国立法公开服务（Légifrance）",
+      "sourceUrl": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043978824/",
+      "issuerHost": "www.legifrance.gouv.fr",
+      "documentVersion": "商法典L225-102-4 · 2024起适用条文",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "条文I的主体条件、五类计划措施及计划公开。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "no-transparency-act-guide",
+      "zoneId": "labor-human-rights",
+      "region": "挪威",
+      "countryIds": [
+        "no"
+      ],
+      "title": "挪威透明度法：人权尽调与信息公开",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "适用企业须开展尽调，停止、预防及限制对基本人权与体面工作条件的不利影响。",
+      "appliesTo": "达到法定适用条件的挪威及相关境外企业。",
+      "timing": "制度已实施；报告及信息请求具体期限另查法条。",
+      "limitation": "尽调、公开说明与回应信息请求是不同义务，不能用单一声明替代。",
+      "issuer": "挪威政府儿童与家庭事务部门",
+      "sourceUrl": "https://www.regjeringen.no/no/tema/forbruker/apenhetsloven/id2947848/",
+      "issuerHost": "www.regjeringen.no",
+      "documentVersion": "Åpenhetsloven · 政府制度说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "政府页面Åpenhetsloven正文及其法案、监管机构链接。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "za-employment-equity-2025",
+      "zoneId": "labor-human-rights",
+      "region": "南非",
+      "countryIds": [
+        "za"
+      ],
+      "title": "南非就业公平：修法与行业目标",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "指定雇主制定就业公平计划时须结合所处行业目标与相关劳动力数据。",
+      "appliesTo": "达到指定雇主条件的企业；行业与人员层级分别判断。",
+      "timing": "修法2025-01-01实施，行业目标规则2025-04-15发布。",
+      "limitation": "行业数值目标不能简单写作僵硬配额；司法争议及适用条件须分别跟踪。",
+      "issuer": "南非就业与劳工部",
+      "sourceUrl": "https://www.labour.gov.za/Media-Desk/Media-Statements/Pages/Designated-employers-when-developing-Employment-Equity-plans-must-use-numerical-targets-for-the-sectors-in-which-majority-o.aspx",
+      "issuerHost": "www.labour.gov.za",
+      "documentVersion": "Employment Equity修法及2025行业目标说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "正文对修法生效、2025规则及计划编制要求的说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "ke-employment-rights",
+      "zoneId": "labor-human-rights",
+      "region": "肯尼亚",
+      "countryIds": [
+        "ke"
+      ],
+      "title": "肯尼亚雇佣法：强迫劳动、平等与童工",
+      "status": "current",
+      "documentKind": "法规原文",
+      "summary": "从强迫劳动、就业歧视、性骚扰及儿童就业保护等条款核对用工风险。",
+      "appliesTo": "肯尼亚适用本法的雇佣关系。",
+      "timing": "按在线汇编及具体条款适用。",
+      "limitation": "本卡只核对相关劳动权利条款，工资标准、行业和其他修法另查。",
+      "issuer": "肯尼亚法律公开服务（Kenya Law）",
+      "sourceUrl": "https://kenyalaw.org/akn/ke/act/2007/11/eng",
+      "issuerHost": "kenyalaw.org",
+      "documentVersion": "Employment Act 2007 · 在线汇编文本",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "第4—6条、儿童就业部分；不将汇编抓取日期当作法律修订日期。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "ae-workplace-rights",
+      "zoneId": "labor-human-rights",
+      "region": "阿拉伯联合酋长国",
+      "countryIds": [
+        "ae"
+      ],
+      "title": "阿联酋劳动关系法：平等与禁止强迫劳动",
+      "status": "current",
+      "documentKind": "法规原文",
+      "summary": "涉及平等与反歧视、禁止强迫劳动及工作场所其他禁止行为。",
+      "appliesTo": "适用联邦私营部门劳动关系制度的雇主与雇员。",
+      "timing": "以该法及适用修订、实施规则共同核对。",
+      "limitation": "政府、家政和部分特殊辖区制度须分别判断；不能覆盖全部就业形式。",
+      "issuer": "阿联酋人力资源与本国化部（MOHRE）",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/4224b3b5/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "issuerHost": "www.mohre.gov.ae",
+      "documentVersion": "联邦第33/2021号法令及修订官方文本",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "第3、4、14条。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "sa-worker-rights-guide",
+      "zoneId": "labor-human-rights",
+      "region": "沙特阿拉伯",
+      "countryIds": [
+        "sa"
+      ],
+      "title": "沙特阿拉伯企业劳动者权利指引",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "说明不得强迫劳动、无司法依据扣薪或侵犯工人尊严等雇主义务。",
+      "appliesTo": "适用劳动法的企业与劳动者。",
+      "timing": "与劳动法及相关实施规定共同阅读。",
+      "limitation": "官方解释不替代完整法条；工资、招聘及特定劳动者制度另查。",
+      "issuer": "沙特阿拉伯人力资源和社会发展部",
+      "sourceUrl": "https://www.hrsd.gov.sa/en/knowledge-centre/articles/64398",
+      "issuerHost": "www.hrsd.gov.sa",
+      "documentVersion": "Rights of workers in enterprises · 官方说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "正文雇主义务与劳动者权利分节。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "br-forced-labour-inspection",
+      "zoneId": "labor-human-rights",
+      "region": "巴西",
+      "countryIds": [
+        "br"
+      ],
+      "title": "巴西反奴役劳动：监察与雇主名录",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "通过劳动监察及相关名录机制治理类似奴役的劳动条件，供企业开展风险核查。",
+      "appliesTo": "在巴西经营、招聘或采购的企业。",
+      "timing": "名录动态更新，使用时核对行政程序和最新版本。",
+      "limitation": "列入名录、调整承诺与刑事定罪并非同一事项，不能混同。",
+      "issuer": "巴西劳动与就业部（MTE）",
+      "sourceUrl": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/areas-de-atuacao/combate-ao-trabalho-escravo-e-analogo-ao-de-escravo",
+      "issuerHost": "www.gov.br",
+      "documentVersion": "官方劳动监察与Cadastro说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Combate ao Trabalho Escravo正文、Cadastro及CEAC栏目。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
+    },
+    {
+      "id": "cl-karin-workplace",
+      "zoneId": "labor-human-rights",
+      "region": "智利",
+      "countryIds": [
+        "cl"
+      ],
+      "title": "智利Karin法：职场骚扰与暴力预防",
+      "status": "current",
+      "documentKind": "法规原文",
+      "summary": "要求雇主建立职场性骚扰、劳动骚扰与暴力预防协议，并配套调查及处理程序。",
+      "appliesTo": "相关劳动法制度下的雇主与劳动者。",
+      "timing": "2024-08-01起实施；后续改革提案不等于已经暂停。",
+      "limitation": "公共和私人部门适用路径须分别核对；不能把所有纠纷都直接认定为骚扰。",
+      "issuer": "智利国会图书馆法律系统",
+      "sourceUrl": "https://www.bcn.cl/leychile/navegar?idNorma=1200096&idVersion=2024-08-01",
+      "issuerHost": "www.bcn.cl",
+      "documentVersion": "Ley21.643 · 2024-08-01起适用文本",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "第1条对劳动法典预防协议及调查程序的修改。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "eu-csddd-overview-2026",
+      "zoneId": "labor-human-rights",
+      "region": "欧盟",
+      "countryIds": [
+        "at",
+        "be",
+        "bg",
+        "hr",
+        "cy",
+        "cz",
+        "dk",
+        "ee",
+        "fi",
+        "fr",
+        "de",
+        "gr",
+        "hu",
+        "ie",
+        "it",
+        "lv",
+        "lt",
+        "lu",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "si",
+        "es",
+        "se"
+      ],
+      "title": "欧盟企业可持续尽调：修订后的制度框架",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "针对适用的大型企业设置人权及环境尽调框架，涉及风险识别、申诉、监测与公开沟通。",
+      "appliesTo": "欧盟及非欧盟企业须按修订后的主体条件分别核对。",
+      "timing": "指令生效、成员国转化和企业开始适用不是同一节点。",
+      "limitation": "本卡是委员会制度说明；不沿用2024旧门槛，也不据此判断所有企业现已承担义务。",
+      "issuer": "欧盟委员会",
+      "sourceUrl": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en",
+      "issuerHost": "commission.europa.eu",
+      "documentVersion": "Directive2024/1760及2025/794、2026/470修订说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "委员会页面开头修订说明、What are the obligations及Which companies章节。",
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "sustainable-supply-chain"
+      ]
     }
   ],
   "trends": [
@@ -2100,6 +2825,44 @@
         "sg-climate-reporting-timeline",
         "kr-fsc-disclosure-roadmap-2026"
       ]
+    },
+    {
+      "id": "labor-global-frameworks",
+      "title": "先分清原则、方法与法律",
+      "summary": "UNGPs确立责任框架，ILO补足劳动权利与企业实践，OECD提供跨议题尽调方法。各地法律决定具体主体、义务和执法。",
+      "evidenceIds": [
+        "global-ungp-2011",
+        "ilo-fundamental-principles-2022",
+        "oecd-rbc-due-diligence-2018"
+      ],
+      "zoneId": "labor-human-rights"
+    },
+    {
+      "id": "labor-global-obligations",
+      "title": "声明、尽调与市场准入分别核对",
+      "summary": "英加澳报告制度、德国和法国尽调要求、美国进口限制关注的企业任务不同。提交声明不能代替持续风险管理，也不能自动证明产品符合进口条件。",
+      "evidenceIds": [
+        "uk-modern-slavery-section54",
+        "ca-forced-child-labour-reporting",
+        "au-modern-slavery-reporting",
+        "de-lksg-core",
+        "fr-vigilance-plan",
+        "us-cbp-forced-labour-guide"
+      ],
+      "zoneId": "labor-human-rights"
+    },
+    {
+      "id": "labor-global-workers",
+      "title": "关注劳动者，也关注救济是否有效",
+      "summary": "招聘费用、歧视、童工、职业安全与职场暴力均可形成经营风险。识别问题后，还需区分企业造成、促成或与影响直接关联的情况，安排预防和补救。",
+      "evidenceIds": [
+        "global-ungp-interpretive-2012",
+        "global-ilo-fair-recruitment-2019",
+        "global-weps",
+        "global-unicef-business-principles",
+        "cl-karin-workplace"
+      ],
+      "zoneId": "labor-human-rights"
     }
   ],
   "regionalInsights": [
@@ -2481,6 +3244,290 @@
         "id-ojk-sustainability-consultation-2026"
       ],
       "reviewedOn": "2026-12-03"
+    },
+    {
+      "id": "labor-characteristics-cn-labor-contract-core",
+      "zoneIds": [
+        "labor-human-rights"
+      ],
+      "region": "中国大陆",
+      "title": "用工基础与供应链尽调分开看",
+      "summary": "劳动合同法解决劳动关系的订立、履行和解除等基础事项。出海企业的境外尽调和进口要求还须按目标市场另行判断，不能把国际倡议当作国内新增法定义务。",
+      "evidenceIds": [
+        "cn-labor-contract-core"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-hk-employment-guide",
+      "zoneIds": [
+        "labor-human-rights"
+      ],
+      "region": "中国香港",
+      "title": "按雇佣条件核对不同权益",
+      "summary": "雇佣条例包含工资、休假、终止合约与反工会歧视等保护。不同福利条件不完全相同，应结合连续性合约及具体条文判断，不能只查一份ESG声明。",
+      "evidenceIds": [
+        "hk-employment-guide"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-mo-labour-amendment-guide-2026",
+      "zoneIds": [
+        "labor-human-rights"
+      ],
+      "region": "中国澳门",
+      "title": "同次修法也可能分阶段适用",
+      "summary": "产假调整和年假安排有不同适用节点。企业应按员工类别及时间逐项核对，不将2027年开始的安排提前当作现行义务。",
+      "evidenceIds": [
+        "mo-labour-amendment-guide-2026"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-tw-forced-labour-reference",
+      "zoneIds": [
+        "labor-human-rights"
+      ],
+      "region": "中国台湾",
+      "title": "官方参考框架与劳动法规分开读",
+      "summary": "防制强迫劳动参考资料借助UNGPs理解企业责任；当地劳动、招聘及外籍劳动者保护规则仍须另查，不能把参考指南等同于新增法律。",
+      "evidenceIds": [
+        "tw-forced-labour-reference"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-de-lksg-core",
+      "zoneIds": [
+        "labor-human-rights",
+        "sustainable-supply-chain"
+      ],
+      "region": "德国",
+      "title": "尽调责任与改革安排分别核对",
+      "summary": "核心要求涉及风险管理、预防补救及申诉。报告和执法安排处于改革背景下；供应商信息请求也应适度，不能整体转嫁义务。",
+      "evidenceIds": [
+        "de-lksg-core",
+        "de-bafa-supplier-guidance"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-fr-vigilance-plan",
+      "zoneIds": [
+        "labor-human-rights",
+        "sustainable-supply-chain"
+      ],
+      "region": "法国",
+      "title": "警戒计划强调措施及跟踪",
+      "summary": "适用公司需围绕严重人权、健康安全与环境风险建立并落实计划。风险识别、预防措施及实施跟踪应连起来读，不只查看声明是否发布。",
+      "evidenceIds": [
+        "fr-vigilance-plan"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-eu-csddd-overview-2026",
+      "zoneIds": [
+        "labor-human-rights",
+        "sustainable-supply-chain"
+      ],
+      "region": "欧盟",
+      "title": "分清尽调框架与产品禁令",
+      "summary": "CSDDD及其修订与强迫劳动产品禁令处理不同问题，主体和适用时间亦不同；指令生效不能直接替代成员国转化及企业适用判断。",
+      "evidenceIds": [
+        "eu-csddd-overview-2026",
+        "eu-forced-labour-2024-3015"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-us-cbp-forced-labour-guide",
+      "zoneIds": [
+        "labor-human-rights",
+        "sustainable-supply-chain"
+      ],
+      "region": "美国",
+      "title": "进口产品风险需要具体证据",
+      "summary": "CBP进口限制关注产品与具体命令。供应链风险识别、暂扣、认定与解除程序须分别核查，不能凭风险标签下定论。",
+      "evidenceIds": [
+        "us-cbp-forced-labour-guide"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-ca-forced-child-labour-reporting",
+      "zoneIds": [
+        "labor-human-rights",
+        "sustainable-supply-chain"
+      ],
+      "region": "加拿大",
+      "title": "年度报告应说明实际采取的措施",
+      "summary": "先核实主体与活动是否适用，再报告上一财年预防及减少强迫劳动、童工风险的措施；报告本身不等于所有风险已经消除。",
+      "evidenceIds": [
+        "ca-forced-child-labour-reporting"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-au-modern-slavery-reporting",
+      "zoneIds": [
+        "labor-human-rights",
+        "sustainable-supply-chain"
+      ],
+      "region": "澳大利亚",
+      "title": "报告制度与改革建议分开",
+      "summary": "适用主体须围绕运营和供应链风险提交报告；法定审查建议不自动改变现有门槛和义务。",
+      "evidenceIds": [
+        "au-modern-slavery-reporting"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-jp-human-rights-supply-chain-guide",
+      "zoneIds": [
+        "labor-human-rights",
+        "sustainable-supply-chain"
+      ],
+      "region": "日本",
+      "title": "指南提供行动方法，法律另核",
+      "summary": "官方指南连接政策承诺、人权尽调与补救，适合搭建管理流程；不应将其写成覆盖全部企业的强制尽调法。",
+      "evidenceIds": [
+        "jp-human-rights-supply-chain-guide"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-kr-business-human-rights-guide",
+      "zoneIds": [
+        "labor-human-rights"
+      ],
+      "region": "韩国",
+      "title": "先搭建企业人权管理流程",
+      "summary": "法务部指南关注治理职责、政策声明、风险管理和实施路线图；采用方法并不等于已经满足一切劳动法律要求。",
+      "evidenceIds": [
+        "kr-business-human-rights-guide"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-in-ngrbc-human-rights",
+      "zoneIds": [
+        "labor-human-rights"
+      ],
+      "region": "印度",
+      "title": "员工福祉与人权是不同原则",
+      "summary": "NGRBC同时关注价值链员工福祉及人权。行为指南、证券披露要求与劳动法律应分别判断适用，不合并成统一强制认证。",
+      "evidenceIds": [
+        "in-ngrbc-human-rights"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-sg-employment-act-coverage",
+      "zoneIds": [
+        "labor-human-rights"
+      ],
+      "region": "新加坡",
+      "title": "基本覆盖不等于工时条款一律相同",
+      "summary": "雇佣法总体覆盖与第四部分关于工时、休息日的范围不同。人员类别、薪酬和法定例外会影响判断，外籍雇佣亦有配套规则。",
+      "evidenceIds": [
+        "sg-employment-act-coverage"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-no-transparency-act-guide",
+      "zoneIds": [
+        "labor-human-rights",
+        "sustainable-supply-chain"
+      ],
+      "region": "挪威",
+      "title": "尽调应落实到对不利影响的处理",
+      "summary": "透明度法关注识别和处理基本人权、体面工作风险，不只是发布可持续报告。公开说明及回应信息请求须按法条分别准备。",
+      "evidenceIds": [
+        "no-transparency-act-guide"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-za-employment-equity-2025",
+      "zoneIds": [
+        "labor-human-rights"
+      ],
+      "region": "南非",
+      "title": "就业公平计划要结合适用行业",
+      "summary": "指定雇主需结合行业目标、岗位层级等制定计划。目标不能简化为固定配额；具体适用及司法进展仍需核对。",
+      "evidenceIds": [
+        "za-employment-equity-2025"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-ke-employment-rights",
+      "zoneIds": [
+        "labor-human-rights"
+      ],
+      "region": "肯尼亚",
+      "title": "先查基本劳动权利条款",
+      "summary": "强迫劳动、歧视、性骚扰和儿童就业保护可作为风险核查起点，但本卡不构成工资、工时及全部劳动法规清单。",
+      "evidenceIds": [
+        "ke-employment-rights"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-ae-workplace-rights",
+      "zoneIds": [
+        "labor-human-rights"
+      ],
+      "region": "阿拉伯联合酋长国",
+      "title": "适用私营劳动制度后再核义务",
+      "summary": "平等与禁止强迫劳动条款有明确适用制度；政府、家政及特殊辖区情形不能直接照搬一般私营部门规则。",
+      "evidenceIds": [
+        "ae-workplace-rights"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-sa-worker-rights-guide",
+      "zoneIds": [
+        "labor-human-rights"
+      ],
+      "region": "沙特阿拉伯",
+      "title": "工资与劳动者尊严属于实际用工责任",
+      "summary": "官方说明列明禁止强迫劳动、无司法依据扣薪和侵犯尊严等义务；具体合同、招聘与人员例外须结合完整法条。",
+      "evidenceIds": [
+        "sa-worker-rights-guide"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-br-forced-labour-inspection",
+      "zoneIds": [
+        "labor-human-rights",
+        "sustainable-supply-chain"
+      ],
+      "region": "巴西",
+      "title": "监察、名录与司法结论分开",
+      "summary": "劳动监察、雇主名录与调整承诺提供不同的核查信息。名录记录不能直接替代刑事定罪判断，版本及程序状态应同步核对。",
+      "evidenceIds": [
+        "br-forced-labour-inspection"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "labor-characteristics-cl-karin-workplace",
+      "zoneIds": [
+        "labor-human-rights"
+      ],
+      "region": "智利",
+      "title": "职场风险治理需有预防及调查程序",
+      "summary": "Karin法要求预防协议和调查处理机制。企业需关注流程落实，不能将改革提案写成法律已经暂停。",
+      "evidenceIds": [
+        "cl-karin-workplace"
+      ],
+      "reviewedOn": "2026-12-09"
     }
   ]
 }

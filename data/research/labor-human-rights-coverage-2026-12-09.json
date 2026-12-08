@@ -1,0 +1,2291 @@
+{
+  "reviewedOn": "2026-12-09",
+  "zoneId": "labor-human-rights",
+  "scope": "International frameworks and a first cross-continent set of selected local requirements; not a complete labour-law survey of every navigation area.",
+  "beforeCount": 5,
+  "afterCount": 36,
+  "newReferences": 30,
+  "sharedReferencesAdded": [
+    "oecd-rbc-due-diligence-2018"
+  ],
+  "globalReferenceCount": 11,
+  "displayRegions": 20,
+  "readingGroups": 8,
+  "verifiedRelationshipCount": 6,
+  "globalObservations": 3,
+  "definitions": {
+    "partial_local_review": "At least one relevant local source reviewed within stated scope, not comprehensive coverage.",
+    "regional_reference_only": "EU common reference exists; no separately reviewed local regime.",
+    "not_individually_scanned": "No individual legal scan completed in this batch; not evidence of absence of law."
+  },
+  "sourceReview": {
+    "method": "Official publications, regulator explanations and indexed original document passages. Reviewed dates reflect content checked, not legal effective dates.",
+    "directFetchLimitations": [
+      {
+        "host": "www.ohchr.org",
+        "status": "403 on direct download; indexed official UNGP/interpretive passages checked, official URLs preserved"
+      },
+      {
+        "host": "www.legifrance.gouv.fr",
+        "status": "direct access restricted; indexed official current article version checked"
+      },
+      {
+        "host": "www.forbrukertilsynet.no",
+        "status": "406; replaced public card source with readable Norwegian government explanation"
+      },
+      {
+        "host": "laws.moj.gov.tw",
+        "status": "not retrieved; no claim of full local labour-code review"
+      },
+      {
+        "host": "www.mol.gov.tw",
+        "status": "guide PDF returned maintenance page; not added as a working download; indexed WDA official reference used instead"
+      }
+    ],
+    "additionalAuthorityCheck": [
+      {
+        "policyId": "cl-karin-workplace",
+        "sourceUrl": "https://www.dt.gob.cl/portal/1627/w3-article-129621.html",
+        "reviewedOn": "2026-12-09",
+        "scope": "2026-08-28 labour authority implementation report confirms continuing administration; not used as a new legal amendment."
+      }
+    ]
+  },
+  "followup": [
+    {
+      "region": "中国台湾",
+      "task": "补齐可读取的劳动基准法及劳动部门完整指引；当前仅参考框架说明"
+    },
+    {
+      "region": "瑞士",
+      "task": "现有NUFG是草案；另核现行童工及冲突矿产尽调法、豁免及年度说明"
+    },
+    {
+      "region": "马来西亚",
+      "task": "取得劳动主管部门现行雇佣法汇编；ILO资料不冒充本地法原文"
+    },
+    {
+      "region": "印度尼西亚",
+      "task": "核实国家工商企业与人权战略的当前版本及实施期限"
+    },
+    {
+      "region": "泰国",
+      "task": "核对国家工商企业与人权行动计划原文与企业实际义务"
+    },
+    {
+      "region": "新西兰",
+      "task": "区分现代奴隶制立法提议与已生效法律"
+    },
+    {
+      "region": "欧盟成员国",
+      "task": "逐国核对本地制度与CSDDD转化；共同框架不等于已完成全部成员国扫描"
+    }
+  ],
+  "policies": [
+    {
+      "id": "ch-nufg-dispatch-2026",
+      "region": "瑞士",
+      "status": "proposed",
+      "sourceUrl": "https://www.bj.admin.ch/de/newnsb/Prvb4ekrdHsH",
+      "reviewedOn": "2026-12-07",
+      "evidenceLocator": "公告页日期与通过咨文段落，Dokumente 中的草案第 4、9—10、13、44—45 条。"
+    },
+    {
+      "id": "eu-forced-labour-2024-3015",
+      "region": "欧盟",
+      "status": "adopted_future",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32024R3015",
+      "reviewedOn": "2026-12-07",
+      "evidenceLocator": "第 1、3、39 条与公报页眉。"
+    },
+    {
+      "id": "global-ilo-osh-resolution-2022",
+      "region": "全球",
+      "status": "guidance",
+      "sourceUrl": "https://www.ilo.org/resource/ilc/110/resolution-inclusion-safe-and-healthy-working-environment-ilo%E2%80%99s-framework",
+      "reviewedOn": "2026-12-07",
+      "evidenceLocator": "决议正文关于修订宣言第 2 段；ILO 当日会议公告确认通过日期。"
+    },
+    {
+      "id": "oecd-rbc-due-diligence-2018",
+      "region": "全球",
+      "status": "guidance",
+      "sourceUrl": "https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-business-conduct_15f5f4b3-en.html",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "第II部分六步尽调流程；并核对2023版OECD指南第II及IV章对实施工具的引用。"
+    },
+    {
+      "id": "ilo-fundamental-principles-2022",
+      "region": "全球",
+      "status": "guidance",
+      "sourceUrl": "https://www.ilo.org/sites/default/files/2024-04/ILO_1998_Declaration_EN.pdf",
+      "reviewedOn": "2026-12-02",
+      "evidenceLocator": "PDF封面版本说明、Preface关于2022新增第五项原则及宣言正文第2段。"
+    },
+    {
+      "id": "uk-modern-slavery-section54",
+      "region": "英国",
+      "status": "current",
+      "sourceUrl": "https://www.legislation.gov.uk/ukpga/2015/30/section/54",
+      "reviewedOn": "2026-12-02",
+      "evidenceLocator": "第54(1)—(7)、(12)款；Changes to legislation和Commencement Information。"
+    },
+    {
+      "id": "global-ungp-2011",
+      "region": "全球",
+      "status": "guidance",
+      "sourceUrl": "https://www.ohchr.org/documents/publications/guidingprinciplesbusinesshr_en.pdf",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "原文总则及原则11—24、25—31；主办机构PDF可检索正文。"
+    },
+    {
+      "id": "global-ungp-interpretive-2012",
+      "region": "全球",
+      "status": "guidance",
+      "sourceUrl": "https://www.ohchr.org/Documents/Issues/Business/RtRInterpretativeGuide.pdf",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "The purpose of this interpretive guide及关于原则15、17、22的问答。"
+    },
+    {
+      "id": "global-oecd-guidelines-2023",
+      "region": "全球",
+      "status": "guidance",
+      "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/oecd-guidelines-for-multinational-enterprises-on-responsible-business-conduct_a0b49990/81f92357-en.pdf",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "第II、IV、V章；IV章评注41及国家联络点实施程序。"
+    },
+    {
+      "id": "global-ilo-mne-2022",
+      "region": "全球",
+      "status": "guidance",
+      "sourceUrl": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@ed_emp/@emp_ent/@multi/documents/publication/wcms_094386.pdf",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "封面第六版2022；General policies与Employment、Conditions of work and life、Industrial relations。"
+    },
+    {
+      "id": "global-ungc-principles",
+      "region": "全球",
+      "status": "guidance",
+      "sourceUrl": "https://unglobalcompact.org/what-is-gc/mission/principles",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Ten Principles，原则来源说明及Human Rights、Labour部分。"
+    },
+    {
+      "id": "global-ilo-fair-recruitment-2019",
+      "region": "全球",
+      "status": "guidance",
+      "sourceUrl": "https://www.ilo.org/global/topics/labour-migration/publications/WCMS_536755/lang--en/index.htm",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "官方出版页对招聘费用、适用对象和两次专家会议的说明。"
+    },
+    {
+      "id": "global-unicef-business-principles",
+      "region": "全球",
+      "status": "guidance",
+      "sourceUrl": "https://www.unicef.org/documents/childrens-rights-and-business-principles",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "About部分关于制定机构、三类场景、政策承诺、尽调及补救。"
+    },
+    {
+      "id": "global-weps",
+      "region": "全球",
+      "status": "guidance",
+      "sourceUrl": "https://www.weps.org/about",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "What are the WEPs及Framework、Commitment & Progress。"
+    },
+    {
+      "id": "cn-labor-contract-core",
+      "region": "中国大陆",
+      "status": "current",
+      "sourceUrl": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_0abfdd261c03417b949df19d869add8d.html",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "第2、4、10、30条及劳动合同解除、劳务派遣章节。"
+    },
+    {
+      "id": "hk-employment-guide",
+      "region": "中国香港",
+      "status": "guidance",
+      "sourceUrl": "https://www.labour.gov.hk/eng/public/ConciseGuide.htm",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "目录第1—12章及前言关于条例为法律依据的说明。"
+    },
+    {
+      "id": "mo-labour-amendment-guide-2026",
+      "region": "中国澳门",
+      "status": "guidance",
+      "sourceUrl": "https://www.dsal.gov.mo/files/dei/9_2026_qa_en.pdf",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "FAQ第1—3题及年假章节；2026修法说明。"
+    },
+    {
+      "id": "tw-forced-labour-reference",
+      "region": "中国台湾",
+      "status": "guidance",
+      "sourceUrl": "https://etraining.wda.gov.tw/wda-employer/home/hcw/hcw-measures/2c95efb39d674a04019d678dd9090023",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "官方UNGPs页面关于31项原则及三支柱的说明；目录显示2026更新。"
+    },
+    {
+      "id": "us-cbp-forced-labour-guide",
+      "region": "美国",
+      "status": "guidance",
+      "sourceUrl": "https://www.cbp.gov/sites/default/files/2025-05/FLD_Withhold_Release_Order_and_Finding_Modifications_Guide.pdf",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Introduction对19 USC1307和WRO的说明及modification程序。"
+    },
+    {
+      "id": "ca-forced-child-labour-reporting",
+      "region": "加拿大",
+      "status": "guidance",
+      "sourceUrl": "https://www.publicsafety.gc.ca/cnt/cntrng-crm/frcd-lbr-cndn-spply-chns/rprtng-blgtns-en.aspx",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Reporting obligations关于生效、主体与年度报告内容、提交节点。"
+    },
+    {
+      "id": "au-modern-slavery-reporting",
+      "region": "澳大利亚",
+      "status": "guidance",
+      "sourceUrl": "https://www.ag.gov.au/crime/modern-slavery/modern-slavery-act",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "About the Modern Slavery Act及Statutory review分节。"
+    },
+    {
+      "id": "jp-human-rights-supply-chain-guide",
+      "region": "日本",
+      "status": "guidance",
+      "sourceUrl": "https://www.meti.go.jp/english/policy/economy/biz_human_rights/1004_001.pdf",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "封面翻译声明及政策、人权尽调、补救章节。"
+    },
+    {
+      "id": "kr-business-human-rights-guide",
+      "region": "韩国",
+      "status": "guidance",
+      "sourceUrl": "https://www.moj.go.kr/bbs/moj_eng/51/448579/download.do",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Introduction、Establishment of a Business and Human Rights Framework及翻译说明。"
+    },
+    {
+      "id": "in-ngrbc-human-rights",
+      "region": "印度",
+      "status": "guidance",
+      "sourceUrl": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1568750",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "2019-03-13公告的九项原则，尤其原则3、5。"
+    },
+    {
+      "id": "sg-employment-act-coverage",
+      "region": "新加坡",
+      "status": "guidance",
+      "sourceUrl": "https://www.mom.gov.sg/employment-practices/employment-act/who-is-covered",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Who is covered、Who is covered under Part4及排除类别。"
+    },
+    {
+      "id": "de-lksg-core",
+      "region": "德国",
+      "status": "guidance",
+      "sourceUrl": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/Gesetz-Unternehmerische-Sorgfaltspflichten-Lieferketten/gesetz-unternehmerische-sorgfaltspflichten-lieferketten.html",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Klar definierte Sorgfaltspflichten、Für wen gilt、Aktueller Stand。"
+    },
+    {
+      "id": "de-bafa-supplier-guidance",
+      "region": "德国",
+      "status": "guidance",
+      "sourceUrl": "https://www.bafa.de/SharedDocs/Downloads/DE/Lieferketten/handreichung_zusammenarbeit_in_der_lieferkette.pdf?__blob=publicationFile&v=4",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "引言及关于非义务供应商、信息请求与责任转嫁的章节。"
+    },
+    {
+      "id": "fr-vigilance-plan",
+      "region": "法国",
+      "status": "current",
+      "sourceUrl": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043978824/",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "条文I的主体条件、五类计划措施及计划公开。"
+    },
+    {
+      "id": "no-transparency-act-guide",
+      "region": "挪威",
+      "status": "guidance",
+      "sourceUrl": "https://www.regjeringen.no/no/tema/forbruker/apenhetsloven/id2947848/",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "政府页面Åpenhetsloven正文及其法案、监管机构链接。"
+    },
+    {
+      "id": "za-employment-equity-2025",
+      "region": "南非",
+      "status": "guidance",
+      "sourceUrl": "https://www.labour.gov.za/Media-Desk/Media-Statements/Pages/Designated-employers-when-developing-Employment-Equity-plans-must-use-numerical-targets-for-the-sectors-in-which-majority-o.aspx",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "正文对修法生效、2025规则及计划编制要求的说明。"
+    },
+    {
+      "id": "ke-employment-rights",
+      "region": "肯尼亚",
+      "status": "current",
+      "sourceUrl": "https://kenyalaw.org/akn/ke/act/2007/11/eng",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "第4—6条、儿童就业部分；不将汇编抓取日期当作法律修订日期。"
+    },
+    {
+      "id": "ae-workplace-rights",
+      "region": "阿拉伯联合酋长国",
+      "status": "current",
+      "sourceUrl": "https://www.mohre.gov.ae/assets/download/4224b3b5/Federal%20Decree-Law%20No.%2033%20of%202021%20Regarding%20the%20Regulation%20of%20Employment%20Relationship%20and%20its%20amendments_638990571068264034.pdf.aspx",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "第3、4、14条。"
+    },
+    {
+      "id": "sa-worker-rights-guide",
+      "region": "沙特阿拉伯",
+      "status": "guidance",
+      "sourceUrl": "https://www.hrsd.gov.sa/en/knowledge-centre/articles/64398",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "正文雇主义务与劳动者权利分节。"
+    },
+    {
+      "id": "br-forced-labour-inspection",
+      "region": "巴西",
+      "status": "guidance",
+      "sourceUrl": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/areas-de-atuacao/combate-ao-trabalho-escravo-e-analogo-ao-de-escravo",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Combate ao Trabalho Escravo正文、Cadastro及CEAC栏目。"
+    },
+    {
+      "id": "cl-karin-workplace",
+      "region": "智利",
+      "status": "current",
+      "sourceUrl": "https://www.bcn.cl/leychile/navegar?idNorma=1200096&idVersion=2024-08-01",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "第1条对劳动法典预防协议及调查程序的修改。"
+    },
+    {
+      "id": "eu-csddd-overview-2026",
+      "region": "欧盟",
+      "status": "guidance",
+      "sourceUrl": "https://commission.europa.eu/topics/business-and-industry/company-law-and-corporate-governance/corporate-sustainability-due-diligence_en",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "委员会页面开头修订说明、What are the obligations及Which companies章节。"
+    }
+  ],
+  "navigationAreas": [
+    {
+      "id": "ad",
+      "name": "安道尔",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ae",
+      "name": "阿拉伯联合酋长国",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "ae-workplace-rights"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "af",
+      "name": "阿富汗",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ag",
+      "name": "安提瓜和巴布达",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ai",
+      "name": "安圭拉",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "al",
+      "name": "阿尔巴尼亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "am",
+      "name": "亚美尼亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ao",
+      "name": "安哥拉",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ar",
+      "name": "阿根廷",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "as",
+      "name": "美属萨摩亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "at",
+      "name": "奥地利",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "au",
+      "name": "澳大利亚",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "au-modern-slavery-reporting"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "aw",
+      "name": "阿鲁巴",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ax",
+      "name": "奥兰群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "az",
+      "name": "阿塞拜疆",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ba",
+      "name": "波斯尼亚和黑塞哥维那",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bb",
+      "name": "巴巴多斯",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bd",
+      "name": "孟加拉国",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "be",
+      "name": "比利时",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "bf",
+      "name": "布基纳法索",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bg",
+      "name": "保加利亚",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "bh",
+      "name": "巴林",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bi",
+      "name": "布隆迪",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bj",
+      "name": "贝宁",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bl",
+      "name": "圣巴泰勒米",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bn",
+      "name": "文莱",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bo",
+      "name": "玻利维亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bm",
+      "name": "百慕大",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bq",
+      "name": "荷属加勒比区",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "br",
+      "name": "巴西",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "br-forced-labour-inspection"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bs",
+      "name": "巴哈马",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bt",
+      "name": "不丹",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bv",
+      "name": "布韦岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bw",
+      "name": "博茨瓦纳",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "by",
+      "name": "白俄罗斯",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "bz",
+      "name": "伯利兹",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ca",
+      "name": "加拿大",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "ca-forced-child-labour-reporting"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cc",
+      "name": "科科斯（基林）群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cd",
+      "name": "刚果（金）",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cf",
+      "name": "中非共和国",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cg",
+      "name": "刚果（布）",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ch",
+      "name": "瑞士",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "ch-nufg-dispatch-2026"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ci",
+      "name": "科特迪瓦",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ck",
+      "name": "库克群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cl",
+      "name": "智利",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "cl-karin-workplace"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cm",
+      "name": "喀麦隆",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cn",
+      "name": "中国",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "cn-labor-contract-core",
+        "hk-employment-guide",
+        "mo-labour-amendment-guide-2026",
+        "tw-forced-labour-reference"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "co",
+      "name": "哥伦比亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cr",
+      "name": "哥斯达黎加",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cu",
+      "name": "古巴",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cv",
+      "name": "佛得角",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cw",
+      "name": "库拉索",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cx",
+      "name": "圣诞岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "cy",
+      "name": "塞浦路斯",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "cz",
+      "name": "捷克",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "de",
+      "name": "德国",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "de-lksg-core",
+        "de-bafa-supplier-guidance"
+      ],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "dj",
+      "name": "吉布提",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "dk",
+      "name": "丹麦",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "dm",
+      "name": "多米尼克",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "do",
+      "name": "多米尼加共和国",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "dz",
+      "name": "阿尔及利亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ec",
+      "name": "厄瓜多尔",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "eg",
+      "name": "埃及",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ee",
+      "name": "爱沙尼亚",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "eh",
+      "name": "西撒哈拉",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "er",
+      "name": "厄立特里亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "es",
+      "name": "西班牙",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "et",
+      "name": "埃塞俄比亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "fi",
+      "name": "芬兰",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "fj",
+      "name": "斐济",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "fk",
+      "name": "福克兰群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "fm",
+      "name": "密克罗尼西亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "fo",
+      "name": "法罗群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "fr",
+      "name": "法国",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "fr-vigilance-plan"
+      ],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "ga",
+      "name": "加蓬",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gb",
+      "name": "英国",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "uk-modern-slavery-section54"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ge",
+      "name": "格鲁吉亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gd",
+      "name": "格林纳达",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gf",
+      "name": "法属圭亚那",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gg",
+      "name": "根西岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gh",
+      "name": "加纳",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gi",
+      "name": "直布罗陀",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gl",
+      "name": "格陵兰",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gm",
+      "name": "冈比亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gn",
+      "name": "几内亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "go",
+      "name": "格洛里厄斯群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gp",
+      "name": "瓜德罗普",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gq",
+      "name": "赤道几内亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gr",
+      "name": "希腊",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "gs",
+      "name": "南乔治亚和南桑威奇群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gt",
+      "name": "危地马拉",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gu",
+      "name": "关岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gw",
+      "name": "几内亚比绍",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "gy",
+      "name": "圭亚那",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "hm",
+      "name": "赫德岛和麦克唐纳群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "hn",
+      "name": "洪都拉斯",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "hr",
+      "name": "克罗地亚",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "ht",
+      "name": "海地",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "hu",
+      "name": "匈牙利",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "id",
+      "name": "印度尼西亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ie",
+      "name": "爱尔兰",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "il",
+      "name": "以色列",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "im",
+      "name": "马恩岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "in",
+      "name": "印度",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "in-ngrbc-human-rights"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "io",
+      "name": "英属印度洋领地",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "iq",
+      "name": "伊拉克",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ir",
+      "name": "伊朗",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "is",
+      "name": "冰岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "it",
+      "name": "意大利",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "je",
+      "name": "泽西岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "jm",
+      "name": "牙买加",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "jo",
+      "name": "约旦",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "jp",
+      "name": "日本",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "jp-human-rights-supply-chain-guide"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ju",
+      "name": "新胡安岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ke",
+      "name": "肯尼亚",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "ke-employment-rights"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "kg",
+      "name": "吉尔吉斯斯坦",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "kh",
+      "name": "柬埔寨",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ki",
+      "name": "基里巴斯",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "km",
+      "name": "科摩罗",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "kn",
+      "name": "圣基茨和尼维斯",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "kp",
+      "name": "朝鲜",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "kr",
+      "name": "韩国",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "kr-business-human-rights-guide"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "xk",
+      "name": "科索沃",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "kw",
+      "name": "科威特",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ky",
+      "name": "开曼群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "kz",
+      "name": "哈萨克斯坦",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "la",
+      "name": "老挝",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "lb",
+      "name": "黎巴嫩",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "lc",
+      "name": "圣卢西亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "li",
+      "name": "列支敦士登",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "lk",
+      "name": "斯里兰卡",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "lr",
+      "name": "利比里亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ls",
+      "name": "莱索托",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "lt",
+      "name": "立陶宛",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "lu",
+      "name": "卢森堡",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "lv",
+      "name": "拉脱维亚",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "ly",
+      "name": "利比亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ma",
+      "name": "摩洛哥",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mc",
+      "name": "摩纳哥",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "md",
+      "name": "摩尔多瓦",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mg",
+      "name": "马达加斯加",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "me",
+      "name": "黑山",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mf",
+      "name": "法属圣马丁",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mh",
+      "name": "马绍尔群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mk",
+      "name": "北马其顿",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ml",
+      "name": "马里",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mm",
+      "name": "缅甸",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mn",
+      "name": "蒙古",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mp",
+      "name": "北马里亚纳群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mq",
+      "name": "马提尼克",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mr",
+      "name": "毛里塔尼亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ms",
+      "name": "蒙特塞拉特",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mt",
+      "name": "马耳他",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "mu",
+      "name": "毛里求斯",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mv",
+      "name": "马尔代夫",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mw",
+      "name": "马拉维",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mx",
+      "name": "墨西哥",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "my",
+      "name": "马来西亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "mz",
+      "name": "莫桑比克",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "na",
+      "name": "纳米比亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "nc",
+      "name": "新喀里多尼亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ne",
+      "name": "尼日尔",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "nf",
+      "name": "诺福克岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ng",
+      "name": "尼日利亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ni",
+      "name": "尼加拉瓜",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "nl",
+      "name": "荷兰",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "no",
+      "name": "挪威",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "no-transparency-act-guide"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "np",
+      "name": "尼泊尔",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "nr",
+      "name": "瑙鲁",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "nu",
+      "name": "纽埃",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "nz",
+      "name": "新西兰",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "om",
+      "name": "阿曼",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "pa",
+      "name": "巴拿马",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "pe",
+      "name": "秘鲁",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "pf",
+      "name": "法属波利尼西亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "pg",
+      "name": "巴布亚新几内亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ph",
+      "name": "菲律宾",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "pk",
+      "name": "巴基斯坦",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "pl",
+      "name": "波兰",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "pm",
+      "name": "圣皮埃尔和密克隆群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "pn",
+      "name": "皮特凯恩群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "pr",
+      "name": "波多黎各",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ps",
+      "name": "巴勒斯坦领土",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "pt",
+      "name": "葡萄牙",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "pw",
+      "name": "帕劳",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "py",
+      "name": "巴拉圭",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "qa",
+      "name": "卡塔尔",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "re",
+      "name": "留尼汪",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ro",
+      "name": "罗马尼亚",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "rs",
+      "name": "塞尔维亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ru",
+      "name": "俄罗斯",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "rw",
+      "name": "卢旺达",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sa",
+      "name": "沙特阿拉伯",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "sa-worker-rights-guide"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sb",
+      "name": "所罗门群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sc",
+      "name": "塞舌尔",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sd",
+      "name": "苏丹",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "se",
+      "name": "瑞典",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "sg",
+      "name": "新加坡",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "sg-employment-act-coverage"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sh",
+      "name": "圣赫勒拿",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "si",
+      "name": "斯洛文尼亚",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "sj",
+      "name": "斯瓦尔巴和扬马延",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sk",
+      "name": "斯洛伐克",
+      "status": "regional_reference_only",
+      "localPolicyIds": [],
+      "sharedPolicyIds": [
+        "eu-forced-labour-2024-3015",
+        "eu-csddd-overview-2026"
+      ]
+    },
+    {
+      "id": "sl",
+      "name": "塞拉利昂",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sm",
+      "name": "圣马力诺",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sn",
+      "name": "塞内加尔",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "so",
+      "name": "索马里",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sr",
+      "name": "苏里南",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ss",
+      "name": "南苏丹",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "st",
+      "name": "圣多美和普林西比",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sv",
+      "name": "萨尔瓦多",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sx",
+      "name": "荷属圣马丁",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sy",
+      "name": "叙利亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "sz",
+      "name": "斯威士兰",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "tc",
+      "name": "特克斯和凯科斯群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "td",
+      "name": "乍得",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "tf",
+      "name": "法属南部领地",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "tg",
+      "name": "多哥",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "th",
+      "name": "泰国",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "tj",
+      "name": "塔吉克斯坦",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "tk",
+      "name": "托克劳",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "tl",
+      "name": "东帝汶",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "tm",
+      "name": "土库曼斯坦",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "tn",
+      "name": "突尼斯",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "to",
+      "name": "汤加",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "tr",
+      "name": "土耳其",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "tt",
+      "name": "特立尼达和多巴哥",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "tv",
+      "name": "图瓦卢",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "tz",
+      "name": "坦桑尼亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ua",
+      "name": "乌克兰",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ug",
+      "name": "乌干达",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "um-dq",
+      "name": "贾维斯岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "um-fq",
+      "name": "贝克岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "um-hq",
+      "name": "豪兰岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "um-jq",
+      "name": "约翰斯顿环礁",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "um-mq",
+      "name": "中途岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "um-wq",
+      "name": "威克岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "us",
+      "name": "美国",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "us-cbp-forced-labour-guide"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "uy",
+      "name": "乌拉圭",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "uz",
+      "name": "乌兹别克斯坦",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "va",
+      "name": "梵蒂冈",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "vc",
+      "name": "圣文森特和格林纳丁斯",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ve",
+      "name": "委内瑞拉",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "vg",
+      "name": "英属维尔京群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "vi",
+      "name": "美属维尔京群岛",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "vn",
+      "name": "越南",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "vu",
+      "name": "瓦努阿图",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "wf",
+      "name": "瓦利斯和富图纳",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ws",
+      "name": "萨摩亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "ye",
+      "name": "也门",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "yt",
+      "name": "马约特",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "za",
+      "name": "南非",
+      "status": "partial_local_review",
+      "localPolicyIds": [
+        "za-employment-equity-2025"
+      ],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "zm",
+      "name": "赞比亚",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    },
+    {
+      "id": "zw",
+      "name": "津巴布韦",
+      "status": "not_individually_scanned",
+      "localPolicyIds": [],
+      "sharedPolicyIds": []
+    }
+  ],
+  "validation": {
+    "testsPassed": 265,
+    "productionBuild": "passed",
+    "browserViewports": [
+      390,
+      1440
+    ],
+    "internationalGroups": 2,
+    "chinaGroups": 4,
+    "sourceRelationsVerified": 6,
+    "mapKeyboardSelection": "passed",
+    "regionFiltering": "passed",
+    "statusFiltering": "passed",
+    "loadMore": "passed",
+    "timeline": "passed",
+    "disclosureRegression": "passed",
+    "supplyChainSharedReferences": 21,
+    "supplyChainBrowserRegression": "passed",
+    "pageErrors": 0,
+    "dailyAndMonthlyAutomation": "updated and verified; existing cadence retained"
+  }
+}

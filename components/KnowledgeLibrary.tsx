@@ -20,8 +20,9 @@ export default function KnowledgeLibrary({ policies, selected, systems = [] }: {
   const timeline = knowledgeTimeline(shown);
   const datedIds = new Set(timeline.map((entry) => entry.policy.id));
   const undated = shown.filter((item) => !datedIds.has(item.id)).length;
-  const selectedIds = new Set(selectedPolicies.map((item) => item.id));
-  const localSystems = selected === "全球" ? [] : systems.filter((group) => group.sections.some((section) => section.policyIds.some((id) => selectedIds.has(id))));
+  const shownIds = new Set(shown.map((item) => item.id));
+  const localSystems = systems.filter((group) => (selected !== "全球" || group.region === "全球")
+    && group.sections.some((section) => section.policyIds.some((id) => shownIds.has(id))));
 
   return <section id="topic-library" className="mt-12 scroll-mt-28 border-t border-line-strong pt-8 sm:mt-16 sm:pt-10" aria-labelledby="topic-library-title">
     <div className="flex flex-col gap-4 md:flex-row md:flex-wrap md:items-center md:justify-between">
@@ -51,7 +52,7 @@ export default function KnowledgeLibrary({ policies, selected, systems = [] }: {
       </div>
     </div>
     {selected !== "全球" && !directPolicies.length && selectedPolicies.length > 0 && <p className="mt-4 text-xs leading-relaxed text-ink-soft">以下为地区共同框架；本地要求尚待核对。</p>}
-    {!shown.length && <p className="py-8 text-sm leading-relaxed text-ink-soft">{selectedPolicies.length ? "当前筛选下暂无已核对资料。" : "该地区当前要求尚待补充与核对；没有资料不代表没有披露义务。"}</p>}
+    {!shown.length && <p className="py-8 text-sm leading-relaxed text-ink-soft">{selectedPolicies.length ? "当前筛选下暂无已核对资料。" : "该地区当前要求尚待补充与核对；没有资料不代表没有适用要求。"}</p>}
     {view === "files" && localSystems.length > 0 && shown.length > 0 ? <KnowledgeSystemLibrary key={`${selected}:${filter}`} systems={localSystems} policies={shown} /> : view === "files" ? <>
       <div className="mt-5 grid gap-x-8 lg:grid-cols-2">
         {shown.slice(0, limit).map((item) => <KnowledgePolicyCard key={item.id} item={item} />)}

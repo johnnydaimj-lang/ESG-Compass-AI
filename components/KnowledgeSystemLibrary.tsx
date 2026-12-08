@@ -1,15 +1,21 @@
+"use client";
+
+import { useState } from "react";
 import { ChevronDown } from "lucide-react";
 import type { ResolvedKnowledgePolicy } from "@/lib/knowledge-policy";
 import type { KnowledgeSystem } from "@/lib/knowledge-systems";
 import KnowledgePolicyCard from "./KnowledgePolicyCard";
 
 export default function KnowledgeSystemLibrary({ systems, policies }: { systems: KnowledgeSystem[]; policies: ResolvedKnowledgePolicy[] }) {
+  const [remainingLimit, setRemainingLimit] = useState(6);
   const byId = new Map(policies.map((p) => [p.id, p]));
   const groups = systems.map((group) => ({ ...group, sections: group.sections.map((section) => ({ ...section, items: section.policyIds.flatMap((id) => byId.has(id) ? [byId.get(id)!] : []) })).filter((section) => section.items.length) })).filter((group) => group.sections.length);
   const groupedIds = new Set(groups.flatMap((group) => group.sections.flatMap((section) => section.items.map((p) => p.id))));
   const remaining = policies.filter((p) => !groupedIds.has(p.id));
   return <div className="mt-5">
-    <p className="max-w-prose text-sm leading-relaxed text-ink-soft">按机构与适用市场阅读：先判断报告要求，再找编制指南和配套文件。各机构文件可能并行适用。</p>
+    <p className="max-w-prose text-sm leading-relaxed text-ink-soft">{systems[0]?.zoneId === "esg-disclosure"
+      ? "按机构与适用市场阅读：先判断报告要求，再找编制指南和配套文件。各机构文件可能并行适用。"
+      : "先读国际原则与尽调方法，再按经营地区核对要求。倡议、指南与法律分别判断。"}</p>
     <div className="mt-5 border-t border-line">
       {groups.map((group) => <details key={group.id} name="knowledge-institution" id={`system-${group.id}`} className="group scroll-mt-36 border-b border-line px-4 py-1 open:my-3 open:rounded-xl open:border open:border-line-strong open:bg-surface sm:px-5">
         <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 py-4 focus-visible:outline-2 focus-visible:outline-brand [&::-webkit-details-marker]:hidden">
@@ -31,6 +37,8 @@ export default function KnowledgeSystemLibrary({ systems, policies }: { systems:
         </div>
       </details>)}
     </div>
-    {!!remaining.length && <div className="mt-8"><h3 className="text-sm font-semibold text-ink">其他资料与待复核文件</h3><div className="mt-4 grid gap-x-8 lg:grid-cols-2">{remaining.map((item) => <KnowledgePolicyCard key={item.id} item={item} />)}</div></div>}
+    {!!remaining.length && <div className="mt-8"><h3 className="text-sm font-semibold text-ink">{systems.some((group) => group.region === "全球") ? "各地区要求与官方说明" : "其他参考资料"}</h3><div className="mt-4 grid gap-x-8 lg:grid-cols-2">{remaining.slice(0, remainingLimit).map((item) => <KnowledgePolicyCard key={item.id} item={item} />)}</div>
+      {remaining.length > remainingLimit && <button type="button" onClick={() => setRemainingLimit(remainingLimit + 6)} className="mt-6 min-h-11 rounded-md border border-line px-4 text-sm font-semibold text-brand-deep hover:bg-brand-soft focus-visible:outline-2 focus-visible:outline-brand">查看更多资料（{remaining.length - remainingLimit}）</button>}
+    </div>}
   </div>;
 }

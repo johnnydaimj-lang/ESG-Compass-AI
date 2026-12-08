@@ -264,6 +264,376 @@
         }
       ],
       "relationships": []
+    },
+    {
+      "id": "labor-global-foundations",
+      "zoneId": "labor-human-rights",
+      "region": "全球",
+      "issuer": "国际原则与尽调方法",
+      "role": "联合国 · ILO · OECD",
+      "summary": "先理解企业应尊重什么，再读如何识别、预防和处理影响。以下文件相互衔接，但不是一套全球统一强制法律。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "1. 责任与权利基础",
+          "description": "UNGPs说明责任框架，ILO界定基本劳动权利，OECD连接负责任经营。",
+          "policyIds": [
+            "global-ungp-2011",
+            "ilo-fundamental-principles-2022",
+            "global-oecd-guidelines-2023"
+          ]
+        },
+        {
+          "title": "2. 理解与落实",
+          "description": "解释指南、三方宣言与六步尽调分别帮助理解责任、用工实践及管理流程。",
+          "policyIds": [
+            "global-ungp-interpretive-2012",
+            "global-ilo-mne-2022",
+            "oecd-rbc-due-diligence-2018"
+          ]
+        },
+        {
+          "title": "3. 企业承诺",
+          "description": "全球契约提供原则性承诺，不能代替尽调或法律合规。",
+          "policyIds": [
+            "global-ungc-principles"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "global-ungp-interpretive-2012",
+          "to": "global-ungp-2011",
+          "note": "OHCHR解释指南帮助理解UNGPs，不增改其条款。",
+          "sourceUrl": "https://www.ohchr.org/Documents/Issues/Business/RtRInterpretativeGuide.pdf",
+          "issuerHost": "www.ohchr.org",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "The purpose of this interpretive guide。"
+        },
+        {
+          "from": "global-oecd-guidelines-2023",
+          "to": "global-ungp-2011",
+          "note": "OECD人权章明确与UNGPs一致，属于框架衔接而非法规上下级。",
+          "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/oecd-guidelines-for-multinational-enterprises-on-responsible-business-conduct_a0b49990/81f92357-en.pdf",
+          "issuerHost": "www.oecd.org",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "第IV章评注41。"
+        },
+        {
+          "from": "global-oecd-guidelines-2023",
+          "to": "global-ilo-mne-2022",
+          "note": "OECD人权章同时明确其与ILO三方宣言的衔接。",
+          "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/oecd-guidelines-for-multinational-enterprises-on-responsible-business-conduct_a0b49990/81f92357-en.pdf",
+          "issuerHost": "www.oecd.org",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "第IV章评注41。"
+        },
+        {
+          "from": "oecd-rbc-due-diligence-2018",
+          "to": "global-oecd-guidelines-2023",
+          "note": "2023指南引用OECD尽调指导作为实施工具；2018工具不能替代后续修订。",
+          "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/oecd-guidelines-for-multinational-enterprises-on-responsible-business-conduct_a0b49990/81f92357-en.pdf",
+          "issuerHost": "www.oecd.org",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "第II章尽调评注及第IV章评注45。"
+        },
+        {
+          "from": "global-ungc-principles",
+          "to": "ilo-fundamental-principles-2022",
+          "note": "全球契约说明其原则来源包括ILO劳工基本原则与权利宣言。",
+          "sourceUrl": "https://unglobalcompact.org/what-is-gc/mission/principles",
+          "issuerHost": "unglobalcompact.org",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "Ten Principles开头关于原则来源的说明。"
+        }
+      ]
+    },
+    {
+      "id": "labor-global-tools",
+      "zoneId": "labor-human-rights",
+      "region": "全球",
+      "issuer": "专题行动工具",
+      "role": "安全健康 · 招聘 · 儿童 · 性别",
+      "summary": "从实际风险选择工具；专题指南与企业承诺均不能代替所在市场的法律要求。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "工作环境与招聘",
+          "description": "聚焦职业安全健康的原则更新与招聘费用风险。",
+          "policyIds": [
+            "global-ilo-osh-resolution-2022",
+            "global-ilo-fair-recruitment-2019"
+          ]
+        },
+        {
+          "title": "特定群体及经营场景",
+          "description": "儿童权利覆盖工作场所、产品与社区；性别平等需要治理及实际行动。",
+          "policyIds": [
+            "global-unicef-business-principles",
+            "global-weps"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "labor-cn-labor-contract-core-system",
+      "zoneId": "labor-human-rights",
+      "region": "中国大陆",
+      "issuer": "中国大陆：用工与人权参考",
+      "role": "适用要求与官方说明",
+      "summary": "结合本市场适用范围阅读，国际原则不替代当地法律。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "阅读入口",
+          "description": "法条、解释与具体适用阶段分别判断。",
+          "policyIds": [
+            "cn-labor-contract-core"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "labor-hk-employment-guide-system",
+      "zoneId": "labor-human-rights",
+      "region": "中国香港",
+      "issuer": "中国香港：用工与人权参考",
+      "role": "适用要求与官方说明",
+      "summary": "结合本市场适用范围阅读，国际原则不替代当地法律。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "阅读入口",
+          "description": "法条、解释与具体适用阶段分别判断。",
+          "policyIds": [
+            "hk-employment-guide"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "labor-mo-labour-amendment-guide-2026-system",
+      "zoneId": "labor-human-rights",
+      "region": "中国澳门",
+      "issuer": "中国澳门：用工与人权参考",
+      "role": "适用要求与官方说明",
+      "summary": "结合本市场适用范围阅读，国际原则不替代当地法律。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "阅读入口",
+          "description": "法条、解释与具体适用阶段分别判断。",
+          "policyIds": [
+            "mo-labour-amendment-guide-2026"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "labor-tw-forced-labour-reference-system",
+      "zoneId": "labor-human-rights",
+      "region": "中国台湾",
+      "issuer": "中国台湾：用工与人权参考",
+      "role": "适用要求与官方说明",
+      "summary": "结合本市场适用范围阅读，国际原则不替代当地法律。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "阅读入口",
+          "description": "法条、解释与具体适用阶段分别判断。",
+          "policyIds": [
+            "tw-forced-labour-reference"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "labor-eu-csddd-overview-2026-system",
+      "zoneId": "labor-human-rights",
+      "region": "欧盟",
+      "issuer": "欧盟：尽调与产品准入",
+      "role": "适用要求与官方说明",
+      "summary": "尽调框架与强迫劳动产品禁令并行阅读，分别核对主体与适用阶段。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "阅读入口",
+          "description": "法条、解释与具体适用阶段分别判断。",
+          "policyIds": [
+            "eu-csddd-overview-2026",
+            "eu-forced-labour-2024-3015"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "labor-de-lksg-core-system",
+      "zoneId": "labor-human-rights",
+      "region": "德国",
+      "issuer": "德国：制度与实施指南",
+      "role": "适用要求与官方说明",
+      "summary": "先看受约束企业的责任，再看与供应商合作的边界。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "阅读入口",
+          "description": "法条、解释与具体适用阶段分别判断。",
+          "policyIds": [
+            "de-lksg-core",
+            "de-bafa-supplier-guidance"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "de-bafa-supplier-guidance",
+          "to": "de-lksg-core",
+          "note": "BAFA指导解释LkSG下的供应链合作，不把全部直接义务转嫁给供应商。",
+          "sourceUrl": "https://www.bafa.de/SharedDocs/Downloads/DE/Lieferketten/handreichung_zusammenarbeit_in_der_lieferkette.pdf?__blob=publicationFile&v=4",
+          "issuerHost": "www.bafa.de",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "引言与非义务供应商、责任分配章节。"
+        }
+      ]
+    },
+    {
+      "id": "supply-global-foundations",
+      "zoneId": "sustainable-supply-chain",
+      "region": "全球",
+      "issuer": "国际原则与尽调方法",
+      "role": "联合国 · ILO · OECD",
+      "summary": "先理解企业应尊重什么，再读如何识别、预防和处理影响。以下文件相互衔接，但不是一套全球统一强制法律。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "1. 责任与权利基础",
+          "description": "UNGPs说明责任框架，ILO界定基本劳动权利，OECD连接负责任经营。",
+          "policyIds": [
+            "global-ungp-2011",
+            "ilo-fundamental-principles-2022",
+            "global-oecd-guidelines-2023"
+          ]
+        },
+        {
+          "title": "2. 理解与落实",
+          "description": "解释指南、三方宣言与六步尽调分别帮助理解责任、用工实践及管理流程。",
+          "policyIds": [
+            "global-ungp-interpretive-2012",
+            "global-ilo-mne-2022",
+            "oecd-rbc-due-diligence-2018"
+          ]
+        },
+        {
+          "title": "3. 企业承诺",
+          "description": "全球契约提供原则性承诺，不能代替尽调或法律合规。",
+          "policyIds": [
+            "global-ungc-principles"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "global-ungp-interpretive-2012",
+          "to": "global-ungp-2011",
+          "note": "OHCHR解释指南帮助理解UNGPs，不增改其条款。",
+          "sourceUrl": "https://www.ohchr.org/Documents/Issues/Business/RtRInterpretativeGuide.pdf",
+          "issuerHost": "www.ohchr.org",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "The purpose of this interpretive guide。"
+        },
+        {
+          "from": "global-oecd-guidelines-2023",
+          "to": "global-ungp-2011",
+          "note": "OECD人权章明确与UNGPs一致，属于框架衔接而非法规上下级。",
+          "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/oecd-guidelines-for-multinational-enterprises-on-responsible-business-conduct_a0b49990/81f92357-en.pdf",
+          "issuerHost": "www.oecd.org",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "第IV章评注41。"
+        },
+        {
+          "from": "global-oecd-guidelines-2023",
+          "to": "global-ilo-mne-2022",
+          "note": "OECD人权章同时明确其与ILO三方宣言的衔接。",
+          "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/oecd-guidelines-for-multinational-enterprises-on-responsible-business-conduct_a0b49990/81f92357-en.pdf",
+          "issuerHost": "www.oecd.org",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "第IV章评注41。"
+        },
+        {
+          "from": "oecd-rbc-due-diligence-2018",
+          "to": "global-oecd-guidelines-2023",
+          "note": "2023指南引用OECD尽调指导作为实施工具；2018工具不能替代后续修订。",
+          "sourceUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/oecd-guidelines-for-multinational-enterprises-on-responsible-business-conduct_a0b49990/81f92357-en.pdf",
+          "issuerHost": "www.oecd.org",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "第II章尽调评注及第IV章评注45。"
+        },
+        {
+          "from": "global-ungc-principles",
+          "to": "ilo-fundamental-principles-2022",
+          "note": "全球契约说明其原则来源包括ILO劳工基本原则与权利宣言。",
+          "sourceUrl": "https://unglobalcompact.org/what-is-gc/mission/principles",
+          "issuerHost": "unglobalcompact.org",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "Ten Principles开头关于原则来源的说明。"
+        }
+      ]
+    },
+    {
+      "id": "supply-de-lksg-core-system",
+      "zoneId": "sustainable-supply-chain",
+      "region": "德国",
+      "issuer": "德国：制度与实施指南",
+      "role": "适用要求与官方说明",
+      "summary": "先看受约束企业的责任，再看与供应商合作的边界。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "阅读入口",
+          "description": "法条、解释与具体适用阶段分别判断。",
+          "policyIds": [
+            "de-lksg-core",
+            "de-bafa-supplier-guidance"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "de-bafa-supplier-guidance",
+          "to": "de-lksg-core",
+          "note": "BAFA指导解释LkSG下的供应链合作，不把全部直接义务转嫁给供应商。",
+          "sourceUrl": "https://www.bafa.de/SharedDocs/Downloads/DE/Lieferketten/handreichung_zusammenarbeit_in_der_lieferkette.pdf?__blob=publicationFile&v=4",
+          "issuerHost": "www.bafa.de",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "引言与非义务供应商、责任分配章节。"
+        }
+      ]
+    },
+    {
+      "id": "supply-eu-csddd-overview-2026-system",
+      "zoneId": "sustainable-supply-chain",
+      "region": "欧盟",
+      "issuer": "欧盟：尽调与产品准入",
+      "role": "适用要求与官方说明",
+      "summary": "尽调框架与强迫劳动产品禁令并行阅读，分别核对主体与适用阶段。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "阅读入口",
+          "description": "法条、解释与具体适用阶段分别判断。",
+          "policyIds": [
+            "eu-csddd-overview-2026",
+            "eu-forced-labour-2024-3015"
+          ]
+        }
+      ],
+      "relationships": []
     }
   ]
 }

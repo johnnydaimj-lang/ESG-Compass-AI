@@ -11,7 +11,7 @@ import { getAllZones } from "../lib/zones-store";
 
 const data = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
 const audit = JSON.parse(readFileSync("data/research/legacy-knowledge-link-audit.json", "utf8"));
-const resolve = (zone: string) => resolveKnowledgeEvidence(data, zone, "2026-12-07").policies;
+const resolve = (zone: string) => resolveKnowledgeEvidence(data, zone, "2026-12-09").policies;
 
 test("every old link placement has an explicit disposition and migrated evidence resolves in its topic", () => {
   const zones = getAllZones();

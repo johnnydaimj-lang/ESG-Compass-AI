@@ -7,7 +7,7 @@ import { selectKnowledgePolicies } from "../lib/knowledge-browser";
 import { countryIdForRegion } from "../lib/world-regions";
 
 const raw = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
-const asOf = "2026-12-08";
+const asOf = "2026-12-09";
 const policies = resolveKnowledgeEvidence(raw, "esg-disclosure", asOf).policies;
 const insights = resolveRegionalInsights(raw, "esg-disclosure", policies, asOf);
 
@@ -32,7 +32,7 @@ test("regional editorial content has same-region, current-topic, fresh reviewed 
 
 test("cross-region, future, invalid or refreshed evidence cannot support a local interpretation", () => {
   const au = insights.find((item) => item.region === "澳大利亚")!;
-  for (const patch of [{ region: "法国" }, { reviewedOn: "2026-12-09" }, { reviewedOn: "2026-02-30" }, { evidenceIds: ["au-climate-reporting-cohorts", "hk-climate-reporting-phases"] }, { evidenceIds: ["missing"] }]) {
+  for (const patch of [{ region: "法国" }, { reviewedOn: "2026-12-10" }, { reviewedOn: "2026-02-30" }, { evidenceIds: ["au-climate-reporting-cohorts", "hk-climate-reporting-phases"] }, { evidenceIds: ["missing"] }]) {
     assert.deepEqual(resolveRegionalInsights({ regionalInsights: [{ ...au, ...patch }] }, "esg-disclosure", policies, asOf), []);
   }
   const expired = resolveKnowledgeEvidence(raw, "esg-disclosure", "2027-03-01").policies;

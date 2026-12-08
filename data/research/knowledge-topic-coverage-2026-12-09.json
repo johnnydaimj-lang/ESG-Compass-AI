@@ -1,0 +1,162 @@
+{
+  "asOf": "2026-12-09",
+  "note": "Reference inventory across topics, not a claim that all jurisdictions in every topic were researched. Labour sources are reused in supply-chain only where substantively relevant; no unrelated employment laws copied there.",
+  "topics": [
+    {
+      "zoneId": "esg-disclosure",
+      "name": "ESG 信息披露",
+      "referenceCount": 48,
+      "globalReferences": 6,
+      "localRegions": [
+        "瑞士",
+        "智利",
+        "墨西哥",
+        "肯尼亚",
+        "新西兰",
+        "新加坡",
+        "中国",
+        "欧盟",
+        "澳大利亚",
+        "日本",
+        "巴西",
+        "英国",
+        "美国",
+        "加拿大",
+        "韩国",
+        "马来西亚",
+        "印度",
+        "印度尼西亚"
+      ],
+      "readingGroups": 7,
+      "scanStatus": "inventory_only_no_new_legal_scan_this_batch"
+    },
+    {
+      "zoneId": "esg-rating",
+      "name": "ESG 评级",
+      "referenceCount": 2,
+      "globalReferences": 0,
+      "localRegions": [
+        "欧盟"
+      ],
+      "readingGroups": 0,
+      "scanStatus": "inventory_only_no_new_legal_scan_this_batch"
+    },
+    {
+      "zoneId": "sustainable-supply-chain",
+      "name": "可持续供应链",
+      "referenceCount": 21,
+      "globalReferences": 8,
+      "localRegions": [
+        "瑞士",
+        "欧盟",
+        "英国",
+        "美国",
+        "加拿大",
+        "澳大利亚",
+        "日本",
+        "德国",
+        "法国",
+        "挪威",
+        "巴西"
+      ],
+      "readingGroups": 3,
+      "scanStatus": "expanded_with_scoped_sources_this_batch"
+    },
+    {
+      "zoneId": "labor-human-rights",
+      "name": "劳工与人权",
+      "referenceCount": 36,
+      "globalReferences": 11,
+      "localRegions": [
+        "瑞士",
+        "欧盟",
+        "英国",
+        "中国",
+        "美国",
+        "加拿大",
+        "澳大利亚",
+        "日本",
+        "韩国",
+        "印度",
+        "新加坡",
+        "德国",
+        "法国",
+        "挪威",
+        "南非",
+        "肯尼亚",
+        "阿拉伯联合酋长国",
+        "沙特阿拉伯",
+        "巴西",
+        "智利"
+      ],
+      "readingGroups": 8,
+      "scanStatus": "expanded_with_scoped_sources_this_batch"
+    },
+    {
+      "zoneId": "green-finance",
+      "name": "绿色金融",
+      "referenceCount": 2,
+      "globalReferences": 1,
+      "localRegions": [
+        "欧盟"
+      ],
+      "readingGroups": 0,
+      "scanStatus": "inventory_only_no_new_legal_scan_this_batch"
+    },
+    {
+      "zoneId": "climate-risk",
+      "name": "气候风险",
+      "referenceCount": 11,
+      "globalReferences": 2,
+      "localRegions": [
+        "新西兰",
+        "新加坡",
+        "中国",
+        "澳大利亚",
+        "英国"
+      ],
+      "readingGroups": 0,
+      "scanStatus": "inventory_only_no_new_legal_scan_this_batch"
+    },
+    {
+      "zoneId": "biodiversity",
+      "name": "生物多样性",
+      "referenceCount": 4,
+      "globalReferences": 2,
+      "localRegions": [
+        "欧盟",
+        "中国"
+      ],
+      "readingGroups": 0,
+      "scanStatus": "inventory_only_no_new_legal_scan_this_batch"
+    },
+    {
+      "zoneId": "circular-economy",
+      "name": "产品可持续与循环经济",
+      "referenceCount": 4,
+      "globalReferences": 0,
+      "localRegions": [
+        "欧盟"
+      ],
+      "readingGroups": 0,
+      "scanStatus": "inventory_only_no_new_legal_scan_this_batch"
+    },
+    {
+      "zoneId": "esg-events",
+      "name": "ESG 活动",
+      "referenceCount": 1,
+      "globalReferences": 1,
+      "localRegions": [],
+      "readingGroups": 0,
+      "scanStatus": "inventory_only_no_new_legal_scan_this_batch"
+    }
+  ],
+  "followupOrder": [
+    "biodiversity",
+    "green-finance",
+    "circular-economy",
+    "esg-rating",
+    "climate-risk"
+  ],
+  "method": "Follow the same official-source, jurisdiction, stage and document-system rules; complete each topic in continent batches."
+}
