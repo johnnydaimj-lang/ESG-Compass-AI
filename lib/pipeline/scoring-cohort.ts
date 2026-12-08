@@ -17,6 +17,12 @@ export interface ScoringAssignment {
   reason: string;
 }
 const LEGACY = "legacy-selection";
+function articleIdentity(item: ContentItem): string {
+  const key = sourceKey(item.articleUrl || item.sourceUrl || "");
+  if (!key) return "";
+  const url = new URL(key);
+  return url.pathname === "/" && !url.search ? "" : key;
+}
 const validTime = (value: unknown): value is string => typeof value === "string"
   && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/.test(value) && Number.isFinite(Date.parse(value));
 function baselineHash(value: Omit<ScoringBaseline, "hash">): string {
@@ -27,15 +33,15 @@ export function createScoringBaseline(items: readonly ContentItem[], cutoverAt: 
   if (!validTime(cutoverAt)) throw new Error("Invalid scoring cutover time");
   const baseline: Omit<ScoringBaseline, "hash"> = { version: "forward-only-v1", cutoverAt,
     contentIds: [...new Set(items.map(i => i.id))].sort(),
-    articleUrls: [...new Set(items.map(i => sourceKey(i.articleUrl || "")).filter(Boolean))].sort() };
+    articleUrls: [...new Set(items.map(articleIdentity).filter(Boolean))].sort() };
   return { ...baseline, hash: baselineHash(baseline) };
 }
 
 /** New collection time is independent of publication/translation/last-fetch time. */
 export function firstCollectionTime(item: ContentItem, known: readonly ContentItem[], observedAt: string): string | undefined {
   if (!validTime(observedAt)) throw new Error("Invalid observation time");
-  const url = sourceKey(item.articleUrl || "");
-  const matches = known.filter(i => i.id === item.id || (!!url && sourceKey(i.articleUrl || "") === url));
+  const url = articleIdentity(item);
+  const matches = known.filter(i => i.id === item.id || (!!url && articleIdentity(i) === url));
   if (matches.length) {
     const dates = matches.map(i => i.firstCollectedAt).filter(validTime).sort((a,b) => Date.parse(a)-Date.parse(b));
     return dates[0]; // Legacy records stay undated; do not fabricate a first-seen time today.
@@ -48,7 +54,7 @@ export function assignScoringCohort(item: ContentItem, options: {
   baseline?: ScoringBaseline; candidateVersion: string; activationAt?: string;
   now: string; previous?: ScoringAssignment;
 }): ScoringAssignment {
-  const articleUrl = sourceKey(item.articleUrl || "");
+  const articleUrl = articleIdentity(item);
   const decision = (cohort: ScoringAssignment["cohort"], reason: string): ScoringAssignment => ({ contentId: item.id,
     articleUrl, cohort, modelVersion: cohort === "legacy" ? LEGACY : cohort === "candidate" ? options.candidateVersion : null, reason });
   if (options.previous) {

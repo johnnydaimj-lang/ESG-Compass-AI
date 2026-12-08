@@ -10,6 +10,9 @@ const options={candidateVersion:"candidate-frozen-test",activationAt:cutoff,base
 test("legacy IDs and canonical URL aliases keep old scoring after body/date changes",()=>{
  assert.equal(assignScoringCohort({...old,body:"new body",publishedAt:fresh.publishedAt,firstCollectedAt:now},options).cohort,"legacy");
  assert.equal(assignScoringCohort({...fresh,articleUrl:"https://example.com/old?utm_source=search"},options).cohort,"legacy");
+ const sourceOnly={...old,articleUrl:undefined,sourceUrl:"https://example.com/old"};
+ assert.equal(assignScoringCohort({...fresh,articleUrl:sourceOnly.sourceUrl},{...options,baseline:createScoringBaseline([sourceOnly],cutoff)}).cohort,"legacy");
+ assert.equal(firstCollectionTime({...fresh,articleUrl:sourceOnly.sourceUrl},[sourceOnly],now),undefined);
 });
 test("only post-activation new policy publications with first collection times are candidates",()=>{
  assert.equal(assignScoringCohort(fresh,options).cohort,"candidate");
