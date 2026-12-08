@@ -30,7 +30,7 @@ test('global reading begins with international systems and bounds the remaining 
 });
 test('supply-chain reuses relevant human-rights evidence without importing unrelated local employment laws',()=>{
  const supply=resolveKnowledgeEvidence(evidence,'sustainable-supply-chain',asOf).policies;
- assert.equal(supply.length,21);assert.equal(resolveKnowledgeSystems(raw,'sustainable-supply-chain',supply,asOf).length,3);
+ assert.equal(supply.length,40);assert.equal(resolveKnowledgeSystems(raw,'sustainable-supply-chain',supply,asOf).length,7);
  for(const id of ['global-ungp-2011','de-lksg-core','fr-vigilance-plan','eu-csddd-overview-2026']){
   assert.equal(supply.find(p=>p.id===id)?.sourceUrl,policies.find(p=>p.id===id)?.sourceUrl);
  }

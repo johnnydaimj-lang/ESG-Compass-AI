@@ -44,8 +44,8 @@
     {
       "zoneId": "sustainable-supply-chain",
       "name": "可持续供应链",
-      "referenceCount": 21,
-      "globalReferences": 8,
+      "referenceCount": 40,
+      "globalReferences": 25,
       "localRegions": [
         "瑞士",
         "欧盟",
@@ -59,8 +59,8 @@
         "挪威",
         "巴西"
       ],
-      "readingGroups": 3,
-      "scanStatus": "expanded_with_scoped_sources_this_batch"
+      "readingGroups": 7,
+      "scanStatus": "selected_supply_chain_tools_and_regulatory_sources_reviewed_see_dedicated_inventory"
     },
     {
       "zoneId": "labor-human-rights",

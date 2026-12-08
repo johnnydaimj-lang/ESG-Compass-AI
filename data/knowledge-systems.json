@@ -535,6 +535,13 @@
           "policyIds": [
             "global-ungc-principles"
           ]
+        },
+        {
+          "title": "招聘风险工具",
+          "description": "识别供应链招聘费用及中介风险，结合尽调采取应对。",
+          "policyIds": [
+            "global-ilo-fair-recruitment-2019"
+          ]
         }
       ],
       "relationships": [
@@ -621,7 +628,7 @@
       "region": "欧盟",
       "issuer": "欧盟：尽调与产品准入",
       "role": "适用要求与官方说明",
-      "summary": "尽调框架与强迫劳动产品禁令并行阅读，分别核对主体与适用阶段。",
+      "summary": "企业尽调、产品禁令与矿产进口义务各有范围和时间表；先看主体与节点，再判断供应商需要提供什么证据。",
       "reviewedOn": "2026-12-09",
       "sections": [
         {
@@ -630,6 +637,162 @@
           "policyIds": [
             "eu-csddd-overview-2026",
             "eu-forced-labour-2024-3015"
+          ]
+        },
+        {
+          "title": "原文与专项进口义务",
+          "description": "CSDDD未来适用节点与已适用的矿产进口要求分别判断。",
+          "policyIds": [
+            "eu-csddd-amendment-2026",
+            "eu-conflict-minerals-2017"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "supply-industry-tools",
+      "zoneId": "sustainable-supply-chain",
+      "region": "全球",
+      "issuer": "EcoVadis · PSCI · RBA · Sedex",
+      "role": "行业倡议与调查工具",
+      "summary": "问卷用于收集证据，评级用于管理体系评估，现场审核用于核查场所；三者不能互相替代。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "管理体系评级",
+          "description": "适合客户评级及证据准备，正式问卷由平台按企业情况配置。",
+          "policyIds": [
+            "ecovadis-methodology-2026"
+          ]
+        },
+        {
+          "title": "制药与电子行业",
+          "description": "先理解原则，再选行业自评和审核路径。",
+          "policyIds": [
+            "psci-principles-2023",
+            "psci-audit-saq",
+            "rba-code-8"
+          ]
+        },
+        {
+          "title": "跨行业自评与现场核查",
+          "description": "先自评识别缺口，再按风险安排核查和整改。",
+          "policyIds": [
+            "sedex-saq-esaq",
+            "sedex-smeta"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "psci-audit-saq",
+          "to": "psci-principles-2023",
+          "note": "PSCI自评与审核以PSCI原则为评价基准。",
+          "sourceUrl": "https://www.pscinitiative.org/psci-for-auditors",
+          "issuerHost": "www.pscinitiative.org",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "What is the PSCI Audit明确assesses performance against the PSCI Principles。"
+        },
+        {
+          "from": "sedex-saq-esaq",
+          "to": "sedex-smeta",
+          "note": "SAQ自报信息可由SMETA现场审核等额外评估核实。",
+          "sourceUrl": "https://www.sedex.com/solutions/sedex-platform/self-assessment-questionnaire/",
+          "issuerHost": "www.sedex.com",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "FAQ：self-reported information can be validated through additional assessments，例如SMETA audit。"
+        }
+      ]
+    },
+    {
+      "id": "supply-minerals",
+      "zoneId": "sustainable-supply-chain",
+      "region": "全球",
+      "issuer": "OECD · RMI",
+      "role": "矿产尽调与申报模板",
+      "summary": "先确定矿种和供应链角色，再选模板；申报后仍需风险查证与应对。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "尽调方法",
+          "description": "五步框架说明如何采取行动，不止于收集问卷。",
+          "policyIds": [
+            "oecd-minerals-dd-2016"
+          ]
+        },
+        {
+          "title": "按矿种选择模板",
+          "description": "CMRT覆盖3TG，EMRT覆盖六类矿产，AMRT覆盖其余选定矿产。",
+          "policyIds": [
+            "rmi-cmrt",
+            "rmi-emrt",
+            "rmi-amrt"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "supply-customer-examples",
+      "zoneId": "sustainable-supply-chain",
+      "region": "全球",
+      "issuer": "Apple · Microsoft · Unilever · Nestlé",
+      "role": "链主企业要求示例",
+      "summary": "了解客户如何把责任要求落实到准则、自评、培训与审核；这些示例不构成通用法规。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "科技供应链",
+          "description": "关注准则、细化责任标准及培训确认。",
+          "policyIds": [
+            "apple-supplier-requirements",
+            "microsoft-supplier-conduct"
+          ]
+        },
+        {
+          "title": "消费品供应链",
+          "description": "关注政策如何传递到直接供应商及更上游。",
+          "policyIds": [
+            "unilever-rpp-2022",
+            "unilever-audit-2025",
+            "nestle-core-2024"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "unilever-audit-2025",
+          "to": "unilever-rpp-2022",
+          "note": "审核说明将RPP要求落实为声明、自评与风险触发审核。",
+          "sourceUrl": "https://www.unilever.com/files/unilever-audit-requirements.pdf",
+          "issuerHost": "www.unilever.com",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "第1页Background及Declaration / SAQ / Audit明确依据RPP。"
+        }
+      ]
+    },
+    {
+      "id": "supply-investor-guidance",
+      "zoneId": "sustainable-supply-chain",
+      "region": "全球",
+      "issuer": "PRI · IFC",
+      "role": "投融资方供应链指南",
+      "summary": "投资者关注投前识别与投后改进；融资标准的适用条件另行判断。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "投资全周期",
+          "description": "GP、LP及被投企业按风险建立资料清单和改善安排。",
+          "policyIds": [
+            "pri-supply-private-2025"
+          ]
+        },
+        {
+          "title": "融资项目要求",
+          "description": "重点识别主要供应链的严重劳工和安全风险。",
+          "policyIds": [
+            "ifc-ps2-primary-suppliers"
           ]
         }
       ],

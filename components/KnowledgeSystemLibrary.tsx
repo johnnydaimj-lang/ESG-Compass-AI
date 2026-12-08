@@ -15,6 +15,8 @@ export default function KnowledgeSystemLibrary({ systems, policies }: { systems:
   return <div className="mt-5">
     <p className="max-w-prose text-sm leading-relaxed text-ink-soft">{systems[0]?.zoneId === "esg-disclosure"
       ? "按机构与适用市场阅读：先判断报告要求，再找编制指南和配套文件。各机构文件可能并行适用。"
+      : systems[0]?.zoneId === "sustainable-supply-chain"
+      ? "先按经营地区判断义务，再选择行业工具、矿产模板或客户要求。问卷、评级与审核各有用途。"
       : "先读国际原则与尽调方法，再按经营地区核对要求。倡议、指南与法律分别判断。"}</p>
     <div className="mt-5 border-t border-line">
       {groups.map((group) => <details key={group.id} name="knowledge-institution" id={`system-${group.id}`} className="group scroll-mt-36 border-b border-line px-4 py-1 open:my-3 open:rounded-xl open:border open:border-line-strong open:bg-surface sm:px-5">

@@ -504,3 +504,9 @@ ContentItem增加可选firstCollectedAt；管道接收真正新身份时记录�
 覆盖台账逐导航区标partial_local_review/regional_reference_only/not_individually_scanned，记录官方索引原文核对及访问限制，不制造全量覆盖。趋势、地区解读按现有鲜度/证据门禁，国际倡议均guidance，欧盟产品禁令保留未来适用、瑞士NUFG保留proposed，不根据日期或相关标签转换法律状态。原新闻、分数、事件进展和sources.json均不修改。
 
 劳工与供应链通过additionalZoneIds共享同一资料及同一原文；供应链仅复制阅读组的导航定义，不复制法规数据。国际、欧盟及德国分组继续经过原范围/新鲜度/关系门禁。knowledge-topic-coverage-2026-12-09.json区分本批扩展与仅盘点的议题，防止一次内容复用被统计为两次独立法律核对。
+
+## 2026-12-09 供应链证据与用途导航
+
+沿用KnowledgePolicy/KnowledgeSystem数据合同，未增加采集API或评分逻辑。供应链40项通过同一证据解析器和60天鲜度门禁；7个组包含5个全球用途组、德国与欧盟组。新增PSCI原则→审核、SAQ→SMETA、RPP→审核三条原文支持关系；不跨司法辖区推断层级。国际及商业工具均guidance，CSDDD修订保留adopted_future/2029-07-26，不随日期自动转现行。
+
+KnowledgeSystemLibrary仅增加供应链专用阅读导语，复用单展开与分页。中文PDF附件绑定原发布页及经核对的发布方/CDN地址，继续执行现有类型、日期、来源校验。专门研究台账记录新增ID、版本、访问限制及暂缓资料；跨议题覆盖表同步40项/25全球/7组，劳工及信披资料不重塑。

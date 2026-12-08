@@ -1,0 +1,168 @@
+{
+  "asOf": "2026-12-09",
+  "scope": "Selected official-source references and reusable tools, not exhaustive global legal coverage.",
+  "addedIds": [
+    "eu-csddd-amendment-2026",
+    "eu-conflict-minerals-2017",
+    "oecd-minerals-dd-2016",
+    "rmi-cmrt",
+    "rmi-emrt",
+    "rmi-amrt",
+    "ecovadis-methodology-2026",
+    "psci-principles-2023",
+    "psci-audit-saq",
+    "rba-code-8",
+    "sedex-saq-esaq",
+    "sedex-smeta",
+    "apple-supplier-requirements",
+    "microsoft-supplier-conduct",
+    "unilever-rpp-2022",
+    "unilever-audit-2025",
+    "nestle-core-2024",
+    "pri-supply-private-2025",
+    "ifc-ps2-primary-suppliers"
+  ],
+  "totalReferences": 40,
+  "layers": [
+    "地区监管要求",
+    "国际原则与尽调方法",
+    "行业倡议和调查工具",
+    "矿产尽调及申报",
+    "链主企业要求示例",
+    "投融资指南"
+  ],
+  "accessLimits": [
+    "EcoVadis仅公开方法学，不转载付费定制问卷",
+    "Sedex正式问卷需成员平台；PSCI部分工具需登录",
+    "RMI模板入口保留，动态页限制未伪造固定下载",
+    "PRI、EUR-Lex等部分正文以官方索引交叉核对，不声称完成受限链接下载"
+  ],
+  "deferred": [
+    {
+      "name": "ILPA ESG Assessment Framework",
+      "sourceUrl": "https://ilpa.org/wp-content/uploads/2024/09/240901-ESG-Assessment-Framework-FAQ.pdf",
+      "reason": "主要评估GP整体ESG整合，非供应链专项；本批优先PRI专门指南，避免资料堆积。"
+    },
+    {
+      "name": "OECD服装鞋类、农业行业指南及其他链主模板",
+      "reason": "后续按行业需求扩充，本批不声称完整覆盖。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "eu-csddd-amendment-2026",
+      "sourceUrl": "https://eur-lex.europa.eu/eli/dir/2026/470/oj/eng",
+      "version": "Directive (EU) 2026/470，第4条",
+      "evidenceLocator": "第4条对2024/1760第37条的修订；委员会CSDDD说明中Timeline。正文索引与官方说明交叉核对，未声称通过反机器人页面下载全文。"
+    },
+    {
+      "id": "eu-conflict-minerals-2017",
+      "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32017R0821",
+      "version": "Regulation (EU) 2017/821",
+      "evidenceLocator": "第1条适用范围、第4—7条义务、附件I与第20条适用日期。官方原文索引核对；直连可能触发浏览器验证。"
+    },
+    {
+      "id": "oecd-minerals-dd-2016",
+      "sourceUrl": "https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-supply-chains-of-minerals-from-conflict-affected-and-high-risk-areas_9789264252479-en.html",
+      "version": "第三版，2016",
+      "evidenceLocator": "第三版附件I五步框架、附件II示范政策、附件III风险缓释；锡钽钨与黄金补充文件。"
+    },
+    {
+      "id": "rmi-cmrt",
+      "sourceUrl": "https://www.responsiblemineralsinitiative.org/reporting-templates/cmrt/",
+      "version": "2026-04-17功能版本；10月品牌标识更新",
+      "evidenceLocator": "RMI MRT Introduction：Mineral Scope、News and Updates、FAQ；各模板官方入口。介绍页官方索引可读，部分模板页正文受动态加载限制，未伪造固定下载链接。"
+    },
+    {
+      "id": "rmi-emrt",
+      "sourceUrl": "https://www.responsiblemineralsinitiative.org/reporting-templates/emrt/",
+      "version": "2026-04-17功能版本；10月品牌标识更新",
+      "evidenceLocator": "RMI MRT Introduction：Mineral Scope、News and Updates、FAQ；各模板官方入口。介绍页官方索引可读，部分模板页正文受动态加载限制，未伪造固定下载链接。"
+    },
+    {
+      "id": "rmi-amrt",
+      "sourceUrl": "https://www.responsiblemineralsinitiative.org/reporting-templates/amrt/",
+      "version": "AMRT，2026-10-30功能更新",
+      "evidenceLocator": "RMI MRT Introduction：Mineral Scope、News and Updates、FAQ；各模板官方入口。介绍页官方索引可读，部分模板页正文受动态加载限制，未伪造固定下载链接。"
+    },
+    {
+      "id": "ecovadis-methodology-2026",
+      "sourceUrl": "https://ecovadis.com/wp-content/uploads/2026/08/EcoVadis-Sustainability-Rating-Methodology-disclosure-document-for-the-public-rating-users-and-rated-items.pdf",
+      "version": "2026年8月公开方法学",
+      "evidenceLocator": "第1节目标与21项准则；第2节问卷、管理体系指标和证据；第3节局限。"
+    },
+    {
+      "id": "psci-principles-2023",
+      "sourceUrl": "https://www.pscinitiative.org/the-principles",
+      "version": "PSCI Principles v3.0，2023",
+      "evidenceLocator": "PSCI Principles v3.0（2023）五部分；官方资源页记载2023年5月23日通过，2026年复审仍须查正式发布。"
+    },
+    {
+      "id": "psci-audit-saq",
+      "sourceUrl": "https://www.pscinitiative.org/psci-for-auditors",
+      "version": "官方审核及SAQ说明，2026年核对",
+      "evidenceLocator": "What is the PSCI Audit与Carrying out a PSCI Audit；明确SAQ、protocol、site-specific及against the PSCI Principles。"
+    },
+    {
+      "id": "rba-code-8",
+      "sourceUrl": "https://www.responsiblebusiness.org/code-of-conduct/",
+      "version": "Code of Conduct 8.0",
+      "evidenceLocator": "Code 8.0 effective Jan. 1, 2024；英文及简繁中文下载列表。"
+    },
+    {
+      "id": "sedex-saq-esaq",
+      "sourceUrl": "https://www.sedex.com/solutions/sedex-platform/self-assessment-questionnaire/",
+      "version": "官方SAQ / ESAQ产品说明，2026年核对",
+      "evidenceLocator": "What topics do the SAQ and ESAQ cover；How the SAQ works步骤1—7；FAQ额外评估核实。"
+    },
+    {
+      "id": "sedex-smeta",
+      "sourceUrl": "https://www.sedex.com/solutions/smeta.audit/",
+      "version": "官方SMETA审核说明，2026年核对",
+      "evidenceLocator": "现场审核流程；关于certification与持续due diligence的说明。"
+    },
+    {
+      "id": "apple-supplier-requirements",
+      "sourceUrl": "https://www.apple.com/supply-chain/",
+      "version": "2025年更新准则及官方报告入口",
+      "evidenceLocator": "People / High standards at every step及Code of Conduct、官方供应链报告链接。"
+    },
+    {
+      "id": "microsoft-supplier-conduct",
+      "sourceUrl": "https://www.microsoft.com/en-us/procurement/supplier-conduct",
+      "version": "Supplier Code of Conduct，2026年公开版本",
+      "evidenceLocator": "Supplier Code of Conduct下载列表（含简体中文）；Annual supplier managed training requirements；FAQ分包范围。"
+    },
+    {
+      "id": "unilever-rpp-2022",
+      "sourceUrl": "https://www.unilever.com/files/56455dcf-0f8f-41cb-a3a9-2f77bf8a6291/unilever-responsible-partner-policy.pdf",
+      "version": "Responsible Partner Policy，2022",
+      "evidenceLocator": "Introduction及Fundamental Principles；明确2022年RPP替代2017年两项政策。"
+    },
+    {
+      "id": "unilever-audit-2025",
+      "sourceUrl": "https://www.unilever.com/files/unilever-audit-requirements.pdf",
+      "version": "Audit Requirements，2025年5月",
+      "evidenceLocator": "第1页Background、Declaration / SAQ / Audit与Audit types；第2页整改要求。"
+    },
+    {
+      "id": "nestle-core-2024",
+      "sourceUrl": "https://www.nestle.com/sites/default/files/asset-library/documents/library/documents/suppliers/nestle-responsible-sourcing-standard-english.pdf",
+      "version": "Responsible Sourcing Core Requirements，2024",
+      "evidenceLocator": "Introduction、II Applicability；IV供应商管理及1.6.4。"
+    },
+    {
+      "id": "pri-supply-private-2025",
+      "sourceUrl": "https://www.unpri.org/download?ac=23958",
+      "version": "Sustainability in Supply Chains，2025",
+      "evidenceLocator": "第7页About this guide（PRI与LRQA合作、GP/LP及投前/持有期用途）；第41页管理步骤。官方PDF索引核对，直连未成功提取。"
+    },
+    {
+      "id": "ifc-ps2-primary-suppliers",
+      "sourceUrl": "https://www.ifc.org/content/dam/ifc/doc/2010/2012-ifc-performance-standard-2-en.pdf",
+      "version": "Performance Standard 2，2012",
+      "evidenceLocator": "Supply Chain第27—29段及主要供应商定义；第1页版本2012年1月1日。"
+    }
+  ],
+  "maintenance": "Daily official change detection and monthly version/access review through existing knowledge maintenance tasks; no news scores or source enablement changed."
+}
