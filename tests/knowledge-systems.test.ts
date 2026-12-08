@@ -7,6 +7,7 @@ import { resolveKnowledgeEvidence } from "../lib/knowledge-policy";
 import { resolveKnowledgeSystems } from "../lib/knowledge-systems";
 import { selectKnowledgePolicies, knowledgeTimeline } from "../lib/knowledge-browser";
 import KnowledgeLibrary from "../components/KnowledgeLibrary";
+import KnowledgePolicyCard from "../components/KnowledgePolicyCard";
 
 const asOf = "2026-12-08";
 const evidence = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
@@ -61,4 +62,16 @@ test("institution groups only affect matching regions and filtering never leaves
   assert.equal([...global.matchAll(/id="policy-/g)].length, 6);
   const hongkong = renderToStaticMarkup(createElement(KnowledgeLibrary, { policies, selected: "中国香港", systems }));
   assert.ok(hongkong.includes('id="system-hk-hkex-system"') && !hongkong.includes('id="system-cn-sse-system"'));
+});
+
+test("the reviewed SSE rule attachment has a usable download link in both card presentations", () => {
+  const rule = policies.find((p) => p.id === "cn-sse-sustainability-rule-14")!;
+  const url = "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/10779150/files/428e7f14e15e4b42ae71a5bb01647460.docx";
+  assert.equal(rule.attachments?.[0].sourceUrl, url);
+  assert.equal(rule.attachments?.[0].sourcePageUrl, rule.sourceUrl);
+  for (const showAttachments of [false, true]) {
+    const html = renderToStaticMarkup(createElement(KnowledgePolicyCard, { item: rule, showAttachments }));
+    assert.ok(html.includes(`href="${url}"`) && html.includes("（DOCX）"));
+    assert.ok(!html.includes("下载该页附件428e7f14"));
+  }
 });

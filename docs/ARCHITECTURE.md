@@ -476,3 +476,7 @@ KnowledgePolicy增加attachments（title/sourceUrl/issuerHost/sourcePageUrl/revi
 ## 2026-12-08 机构展开态样式
 
 KnowledgeSystemLibrary使用原生details的open样式与group-open标题色，形成统一内容容器；固定水平内边距减少开合时的横向跳动，展开态增加上下间距、1px边框及surface背景。移除父级divide-y以免与展开外框冲突。不新增状态、依赖、网络请求或资料关系；SSR与键盘原生展开行为保留。
+
+## 2026-12-08 第14号指引附件补录
+
+沿用attachments协议，将上交所原始目录列出的428e7f14e15e4b42ae71a5bb01647460.docx登记为已验证附件；实测原文和DOCX均HTTP 200且下载为有效DOCX，核对第3—5条和第20—23条。刷新父文及关联地区解读的复核日期，机构关系核查日期保持匹配；evidenceLocator改为可读条文定位。两种资料卡均渲染真实下载链接，不从说明文字或文件名猜测地址，不产生新发布节点。

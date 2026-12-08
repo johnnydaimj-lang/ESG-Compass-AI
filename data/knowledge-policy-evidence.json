@@ -1096,9 +1096,19 @@
       "documentVersion": "上证发〔2024〕33号 / 第14号指引（试行）",
       "publishedOn": "2024-04-12",
       "effectiveOn": "2024-05-01",
-      "evidenceLocator": "官方规则页标注发布日期、生效日及现行有效；下载该页附件428e7f14e15e4b42ae71a5bb01647460.docx，核对第3条主体、第4条时限、第5条重要性及第三章第20—23条气候相关事项。",
-      "reviewedOn": "2026-12-02",
-      "reviewMethod": "assistant_source_check"
+      "evidenceLocator": "官方规则页及正式指引附件：第3条披露主体、第4条披露时限、第5条重要性评估，以及第三章第20—23条气候相关事项。",
+      "reviewedOn": "2026-12-08",
+      "reviewMethod": "assistant_source_check",
+      "attachments": [
+        {
+          "title": "上海证券交易所上市公司自律监管指引第14号——可持续发展报告（试行）（DOCX）",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/10779150/files/428e7f14e15e4b42ae71a5bb01647460.docx",
+          "issuerHost": "www.sse.com.cn",
+          "sourcePageUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/c_20250516_10779150.shtml",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "从官方规则页附件目录逐项核对题名及地址；下载确认DOCX格式，并核对第3—5条及第20—23条。"
+        }
+      ]
     },
     {
       "id": "tw-twse-sustainability-rules-2026",
@@ -2225,7 +2235,7 @@
         "cn-mof-basic-application-guide-2025",
         "cn-sse-sustainability-rule-14"
       ],
-      "reviewedOn": "2026-12-03"
+      "reviewedOn": "2026-12-08"
     },
     {
       "id": "cn-climate-characteristics",
@@ -2240,7 +2250,7 @@
         "cn-sse-sustainability-rule-14",
         "cn-mof-climate-guides-consultation-2026"
       ],
-      "reviewedOn": "2026-12-03"
+      "reviewedOn": "2026-12-08"
     },
     {
       "id": "eu-reporting-characteristics",
