@@ -870,10 +870,10 @@
       "countryIds": [
         "cn"
       ],
-      "title": "上交所报告编制指南更新环境议题应用说明",
+      "title": "上交所主板第4号指南：可持续发展报告编制",
       "status": "guidance",
       "summary": "2026年修订增加污染物排放、能源利用和水资源利用三项应用指南，并替代2025年版本。",
-      "appliesTo": "上交所上市公司报告编制参考；强制披露主体范围须另核第14号指引，不据此认定全部A股公司均强制披露。",
+      "appliesTo": "上交所主板报告编制参考，涵盖强制和自愿披露主体；科创板使用其第13号编制指南。",
       "timing": "上证函〔2026〕484号，2026-01-30发布并施行；页面路径中的日期不替代正文发文日期。",
       "limitation": "此处仅核对上交所指南版本变化，不覆盖深交所、北交所或全国完整要求。",
       "issuer": "上海证券交易所",
@@ -882,9 +882,51 @@
       "documentKind": "官方指引",
       "documentVersion": "上证函〔2026〕484号 / 2026年1月修订",
       "publishedOn": "2026-01-30",
-      "reviewedOn": "2026-11-30",
-      "evidenceLocator": "文号、发布日期、生效日期、现行有效字段；发布通知说明新增三项指南及旧版本废止，附件链接另列。",
-      "reviewMethod": "assistant_source_check"
+      "reviewedOn": "2026-12-08",
+      "evidenceLocator": "文号、发布日期、生效日期、现行有效字段；发布通知说明新增三项指南及旧版本废止，附件链接另列。 本轮另下载指南总文，核对第1—3条及页面五项应用指南附件；附件均来源于本页。",
+      "reviewMethod": "assistant_source_check",
+      "attachments": [
+        {
+          "title": "第一号 总体要求与披露框架",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/10807819/files/982bed516e1445eba9d6f3d3340e4316.docx",
+          "issuerHost": "www.sse.com.cn",
+          "sourcePageUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/c_20260202_10807819.shtml",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "第二号 应对气候变化",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/10807819/files/dbe1c7a355b94453af9065576f27d915.docx",
+          "issuerHost": "www.sse.com.cn",
+          "sourcePageUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/c_20260202_10807819.shtml",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "第三号 污染物排放",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/10807819/files/208ce0979c7d45c7a30b0fad278b763b.docx",
+          "issuerHost": "www.sse.com.cn",
+          "sourcePageUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/c_20260202_10807819.shtml",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "第四号 能源利用",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/10807819/files/c6351dddc26c4b54a6738dbc14cfb725.docx",
+          "issuerHost": "www.sse.com.cn",
+          "sourcePageUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/c_20260202_10807819.shtml",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "第五号 水资源利用",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/10807819/files/506be66ab8a54c1c9424d617df3f84e1.docx",
+          "issuerHost": "www.sse.com.cn",
+          "sourcePageUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/c_20260202_10807819.shtml",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        }
+      ]
     },
     {
       "id": "eu-omnibus-adoption-announcement",
@@ -1663,6 +1705,336 @@
       "documentVersion": "OJK public consultation on POJK 51/2017 amendment",
       "evidenceLocator": "页面日期、RPOJK/RPADK拟议范围及Written responses截止日；未沿用不一致FGD年份。",
       "issuerHost": "keuanganberkelanjutan.ojk.go.id"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "reviewedOn": "2026-12-08",
+      "reviewMethod": "assistant_source_check",
+      "issuer": "上海证券交易所",
+      "issuerHost": "www.sse.com.cn",
+      "id": "cn-sse-listing-rules-2026",
+      "title": "上交所主板《股票上市规则》：报告与重大事项披露",
+      "status": "current",
+      "documentKind": "法规原文",
+      "summary": "主板上市基础规则要求按规定编制、披露社会责任和可持续发展报告；重大社会责任事项还需评估影响并及时披露。",
+      "appliesTo": "上交所主板上市公司；科创板适用其独立上市规则。",
+      "timing": "上证发〔2026〕42号，2026-04-24发布施行，部分董秘条款另设衔接；本处核对可持续报告相关条款。",
+      "limitation": "上市规则提供基础义务；谁必须编制可持续报告，仍须结合第14号指引等具体规则，不外推全部A股。",
+      "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/c_20260424_10816589.shtml",
+      "documentVersion": "上证发〔2026〕42号 / 2026年4月修订",
+      "publishedOn": "2026-04-24",
+      "evidenceLocator": "官方规则页的主板类别、日期及现行有效标识；附件第4.1.4条关于社会责任、可持续报告和重大事项。"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "reviewedOn": "2026-12-08",
+      "reviewMethod": "assistant_source_check",
+      "issuer": "上海证券交易所",
+      "issuerHost": "www.sse.com.cn",
+      "id": "cn-sse-governance-rule-1-2026",
+      "title": "上交所主板《第1号——规范运作》：社会责任配套要求",
+      "status": "current",
+      "documentKind": "法规原文",
+      "summary": "第八章规范主板公司社会责任战略及报告；特定主体的社会责任报告安排需要与可持续报告专项规则一并判断。",
+      "appliesTo": "上交所主板上市公司；第8.4条涉及指定治理板块样本、境内外同时上市及金融类公司，并保留本所另有规定例外。",
+      "timing": "上证发〔2026〕44号，2026-04-24修订发布，部分董秘条款设衔接。",
+      "limitation": "社会责任报告与可持续发展报告不简单等同；不能将第8.4条直接当成第14号指引的主体名单，也不覆盖科创板规范运作规则。",
+      "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/mainipo/c/c_20260424_10816605.shtml",
+      "documentVersion": "上证发〔2026〕44号 / 2026年4月修订",
+      "publishedOn": "2026-04-24",
+      "evidenceLocator": "规则页主板类别、文号及日期；附件第八章，重点核对8.1—8.6条及8.4另有规定例外。"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "reviewedOn": "2026-12-08",
+      "reviewMethod": "assistant_source_check",
+      "issuer": "上海证券交易所",
+      "issuerHost": "www.sse.com.cn",
+      "id": "cn-sse-star-listing-rules-2026",
+      "title": "科创板《股票上市规则》：科创板适用基础",
+      "status": "current",
+      "documentKind": "法规原文",
+      "summary": "科创板有独立上市及持续监管规则；其可持续报告编制指南明确同时依据该规则和第14号指引。",
+      "appliesTo": "上交所科创板上市公司，不与主板股票上市规则互相替代。",
+      "timing": "上证发〔2026〕43号，2026-04-24修订发布，部分条款另有衔接。",
+      "limitation": "本处用于说明科创板报告制度的依据入口，不据此新增报告强制主体；具体主体按第14号指引核对。",
+      "sourceUrl": "https://www.sse.com.cn/lawandrules/sselawsrules2025/stocks/staripo/c/c_20260424_10816592.shtml",
+      "documentVersion": "上证发〔2026〕43号 / 2026年4月修订",
+      "publishedOn": "2026-04-24",
+      "evidenceLocator": "官方发布通知及第1.1条适用框架；科创板第13号编制指南第一条对本科创板上市规则的明确引用。"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "reviewedOn": "2026-12-08",
+      "reviewMethod": "assistant_source_check",
+      "issuer": "上海证券交易所",
+      "issuerHost": "www.sse.com.cn",
+      "id": "cn-sse-star-reporting-guide-2026",
+      "title": "科创板第13号指南：可持续发展报告编制",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "用于科创板强制或自愿报告主体的编制参考，配套总体框架、气候、排放、能源及水资源五项应用指南。",
+      "appliesTo": "科创板上市公司；本条是科创板第13号指南，区别于主板第4号指南。",
+      "timing": "上证函〔2026〕485号，2026-01-30发布施行。",
+      "limitation": "指南细化编制方法，不扩大第14号指引的强制主体范围；五项附件不计作五项独立法定义务。",
+      "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/c_20260202_10807815.shtml",
+      "documentVersion": "上证函〔2026〕485号 / 2026年1月修订",
+      "publishedOn": "2026-01-30",
+      "evidenceLocator": "规则页及第1—3条明确与科创板上市规则、第14号指引的关系，页面列五项附件。",
+      "attachments": [
+        {
+          "title": "第一号 总体要求与披露框架",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/10807815/files/5a31799e44824608b9fb2b521e8f9727.docx",
+          "issuerHost": "www.sse.com.cn",
+          "sourcePageUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/c_20260202_10807815.shtml",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "第二号 应对气候变化",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/10807815/files/b10ac69108a24f1e8e18a78d3e0a4f6b.docx",
+          "issuerHost": "www.sse.com.cn",
+          "sourcePageUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/c_20260202_10807815.shtml",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "第三号 污染物排放",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/10807815/files/5dce3fcbbd90498db9fa27e08bf06346.docx",
+          "issuerHost": "www.sse.com.cn",
+          "sourcePageUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/c_20260202_10807815.shtml",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "第四号 能源利用",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/10807815/files/0397c4f45d16417e9875570f2ca6cfff.docx",
+          "issuerHost": "www.sse.com.cn",
+          "sourcePageUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/c_20260202_10807815.shtml",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "第五号 水资源利用",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/10807815/files/7244ad313ad7464fb13c63ac9918280d.docx",
+          "issuerHost": "www.sse.com.cn",
+          "sourcePageUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/c_20260202_10807815.shtml",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        }
+      ]
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "reviewedOn": "2026-12-08",
+      "reviewMethod": "assistant_source_check",
+      "id": "cn-szse-sustainability-rule-17",
+      "issuer": "深圳证券交易所",
+      "issuerHost": "www.szse.cn",
+      "title": "深交所第17号指引：主板与创业板报告要求",
+      "status": "current",
+      "documentKind": "法规原文",
+      "summary": "对报告期持续纳入深证100、创业板指数的样本公司及境内外同时上市公司设置报告要求，其他公司可自愿披露。",
+      "appliesTo": "深交所主板及创业板上市公司，指数样本须在整个报告期持续纳入；具体企业须逐一核对。",
+      "timing": "深证上〔2024〕284号，2024-04-12发布，2024-05-01施行；披露应在年度结束后4个月内，经董事会审议且不早于年报。",
+      "limitation": "不代表深交所所有公司都强制报告，也不能直接套用上交所指数范围；涉及内容须遵守相应指引要求。",
+      "sourceUrl": "https://www.szse.cn/lawrules/rule/allrules/bussiness/t20240412_606839.html",
+      "documentVersion": "深证上〔2024〕284号 / 第17号指引（试行）",
+      "publishedOn": "2024-04-12",
+      "effectiveOn": "2024-05-01",
+      "evidenceLocator": "官方通知文号及生效安排；下载附件核对第1条制定依据、第3条主体、第4条时限。",
+      "attachments": [
+        {
+          "title": "深圳证券交易所上市公司自律监管指引第17号——可持续发展报告（试行）",
+          "sourceUrl": "https://docs.static.szse.cn/www/lawrules/rule/allrules/bussiness/W020240412665980274720.docx",
+          "issuerHost": "docs.static.szse.cn",
+          "sourcePageUrl": "https://www.szse.cn/lawrules/rule/allrules/bussiness/t20240412_606839.html",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        }
+      ]
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "reviewedOn": "2026-12-08",
+      "reviewMethod": "assistant_source_check",
+      "id": "cn-szse-reporting-guide-2026",
+      "issuer": "深圳证券交易所",
+      "issuerHost": "www.szse.cn",
+      "title": "深交所第3号编制指南：主板与创业板分别适用",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "2026版编制指南分别提供主板及创业板文件，细化总体框架、气候、排放、能源、水资源等议题的操作方法。",
+      "appliesTo": "按第17号指引编报的深交所上市公司；须选择对应主板或创业板指南。",
+      "timing": "深证上〔2026〕133号，2026-01-30发布施行，并废止2025年版本。",
+      "limitation": "指南不另行扩大强制报告主体；两个板块的原始文件分别保留，不能因为名称相近而合并适用。",
+      "sourceUrl": "https://www.szse.cn/lawrules/service/share/t20260130_618858.html",
+      "documentVersion": "深证上〔2026〕133号 / 2026年修订",
+      "publishedOn": "2026-01-30",
+      "evidenceLocator": "官方发布通知的版本、废止旧版及两个板块附件；主板指南总文的目录和报告主体部分。",
+      "attachments": [
+        {
+          "title": "深圳证券交易所上市公司自律监管指南第3号——可持续发展报告编制（2026年修订）",
+          "sourceUrl": "https://docs.static.szse.cn/www/lawrules/service/share/W020260130575244547677.docx",
+          "issuerHost": "docs.static.szse.cn",
+          "sourcePageUrl": "https://www.szse.cn/lawrules/service/share/t20260130_618858.html",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "深圳证券交易所创业板上市公司自律监管指南第3号——可持续发展报告编制（2026年修订）",
+          "sourceUrl": "https://docs.static.szse.cn/www/lawrules/service/share/W020260130575244775393.docx",
+          "issuerHost": "docs.static.szse.cn",
+          "sourcePageUrl": "https://www.szse.cn/lawrules/service/share/t20260130_618858.html",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        }
+      ]
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "reviewedOn": "2026-12-08",
+      "reviewMethod": "assistant_source_check",
+      "id": "cn-bse-sustainability-rule-11",
+      "issuer": "北京证券交易所",
+      "issuerHost": "www.bse.cn",
+      "title": "北交所第11号指引：自愿披露及内容要求",
+      "status": "guidance",
+      "documentKind": "法规原文",
+      "summary": "北交所上市公司可自愿披露可持续发展报告；一旦披露涉及本指引规范的内容，相关内容需与指引要求保持一致。",
+      "appliesTo": "北交所上市公司，自愿编报主体须遵循相应内容和程序规定。",
+      "timing": "当前规则页为北证公告〔2025〕21号，页面日期2025-04-25，正文第62条规定自发布日起施行。",
+      "limitation": "不可套用沪深重点指数公司的强制披露范围；自愿编报不等于披露内容无需符合规则。",
+      "sourceUrl": "https://www.bse.cn/cxjg_list/200025662.html",
+      "documentVersion": "北证公告〔2025〕21号 / 第11号指引",
+      "publishedOn": "2025-04-25",
+      "evidenceLocator": "官方规则正文第1条依据、第3条自愿披露、第4条报告程序及第62条施行安排，页面文号和日期。"
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "reviewedOn": "2026-12-08",
+      "reviewMethod": "assistant_source_check",
+      "id": "cn-bse-reporting-guide-2026",
+      "issuer": "北京证券交易所",
+      "issuerHost": "www.bse.cn",
+      "title": "北交所编制指南：总体框架与五项专题附件",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "对照第11号指引提供编报参考，2026年新增排放、能源及水资源三项指南，与总体框架、气候指南配套。",
+      "appliesTo": "北交所编制可持续发展报告的上市公司；适用主体由第11号指引判断。",
+      "timing": "官网指南页标注2026-01-30，北证办发〔2026〕6号同日新增三项附件；总文仍链接2025年原文件，不能将全部附件当作2026年新发布。",
+      "limitation": "这里按官网当前指南目录汇集五项附件，不虚构五个2026发布节点，也不据指南认定强制披露。",
+      "sourceUrl": "https://www.bse.cn/Service_info/200024724.html",
+      "documentVersion": "北交所编制指南 / 2026-01-30目录更新",
+      "publishedOn": "2026-01-30",
+      "evidenceLocator": "官方指南第1—3条及附件目录；另核2026修订通知200027672.html明确新增第3—5号指南。",
+      "attachments": [
+        {
+          "title": "第一号 总体要求与披露框架",
+          "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202501/20250117184156_fgxmojeidl.pdf",
+          "issuerHost": "www.bse.cn",
+          "sourcePageUrl": "https://www.bse.cn/Service_info/200024724.html",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "第二号 应对气候变化",
+          "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202501/20250117184157_1p6rf35b2u.pdf",
+          "issuerHost": "www.bse.cn",
+          "sourcePageUrl": "https://www.bse.cn/Service_info/200024724.html",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "第三号 污染物排放",
+          "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202601/20260130164142_0eakoyrtb3.pdf",
+          "issuerHost": "www.bse.cn",
+          "sourcePageUrl": "https://www.bse.cn/Service_info/200024724.html",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "第四号 能源利用",
+          "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202601/20260130164142_oyuh8d5k39.pdf",
+          "issuerHost": "www.bse.cn",
+          "sourcePageUrl": "https://www.bse.cn/Service_info/200024724.html",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        },
+        {
+          "title": "第五号 水资源利用",
+          "sourceUrl": "https://www.bse.cn/uploads/6/file/public/202601/20260130164142_310v8u3g3s.pdf",
+          "issuerHost": "www.bse.cn",
+          "sourcePageUrl": "https://www.bse.cn/Service_info/200024724.html",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        }
+      ]
+    },
+    {
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "reviewedOn": "2026-12-08",
+      "reviewMethod": "assistant_source_check",
+      "id": "cn-csrc-digital-sustainability-2026",
+      "issuer": "中国证券监督管理委员会",
+      "issuerHost": "www.csrc.gov.cn",
+      "title": "证监会：上市公司可持续发展报告电子化规范",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "公布JR/T 0356—2026金融行业推荐性标准，为可持续发展报告电子化提供技术规范；不据此扩大强制报告主体。",
+      "appliesTo": "涉及上市公司可持续发展报告电子化的编报与技术工作；主体义务仍按适用监管和交易所规则判断。",
+      "timing": "证监会公告〔2026〕13号，2026-10-26成文，网页元数据2026-10-30发布；通知规定自公布日起施行。",
+      "limitation": "推荐性技术标准与必须编制报告的主体规则不同；该公告同时发布的其他两项IT标准与本议题无直接关系，不在本卡片附列。",
+      "sourceUrl": "https://www.csrc.gov.cn/csrc/c101954/c7667691/content.shtml",
+      "documentVersion": "证监会公告〔2026〕13号 / JR/T 0356—2026",
+      "publishedOn": "2026-10-30",
+      "evidenceLocator": "公告正文“金融行业推荐性标准”、JR/T编号及落款；网页PubDate；附件1题名。",
+      "attachments": [
+        {
+          "title": "附件1：《上市公司可持续发展报告电子化规范》.pdf",
+          "sourceUrl": "https://www.csrc.gov.cn/csrc/c101954/c7667691/7667691/files/%E9%99%84%E4%BB%B61%EF%BC%9A%E3%80%8A%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E5%8F%AF%E6%8C%81%E7%BB%AD%E5%8F%91%E5%B1%95%E6%8A%A5%E5%91%8A%E7%94%B5%E5%AD%90%E5%8C%96%E8%A7%84%E8%8C%83%E3%80%8B.pdf",
+          "issuerHost": "www.csrc.gov.cn",
+          "sourcePageUrl": "https://www.csrc.gov.cn/csrc/c101954/c7667691/content.shtml",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "官方原文页面附件链接，标题与下载地址逐项核对。"
+        }
+      ]
     }
   ],
   "trends": [

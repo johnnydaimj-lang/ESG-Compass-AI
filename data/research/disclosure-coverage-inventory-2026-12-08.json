@@ -1,0 +1,2453 @@
+{
+  "version": 1,
+  "asOf": "2026-12-08",
+  "registryUrl": "https://www.ifrs.org/ifrs-sustainability-disclosure-standards-around-the-world/use-by-jurisdiction/",
+  "scope": "全球信披官方索引、国际标准与框架、地图导航地区缺口与各专区已登记资料的时间线盘点。辖区索引仅供发现，国际标准及欧盟共同制度不计为国家本地完成。",
+  "catalogue": [
+    {
+      "label": "Australia",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/australia-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "au",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Bangladesh",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "bd",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Brazil",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/brazil-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "br",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Chile",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/chile-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "cl",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Ghana",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/ghana-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "gh",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Hong Kong SAR",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/hong-kong-sar-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "hk",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Japan",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/japan-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "jp",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Jordan",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/jordan-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "jo",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Kenya",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/kenya-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "ke",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Malaysia",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/malaysia-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "my",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Mexico",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/mexico-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "mx",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Nigeria",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/nigeria-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "ng",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Pakistan",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/pakistan-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "pk",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Philippines",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/philippines-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "ph",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Qatar",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/qatar-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "qa",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Rwanda",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/rwanda-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "rw",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Singapore",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/singapore-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "sg",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Sri Lanka",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/sri-lanka-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "lk",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Türkiye",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/turkiye-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "tr",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Zambia",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/zambia-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "zm",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Zimbabwe",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/zimbabwe-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "zw",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Chinese Taipei",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/chinese-taipei-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "tw",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Tanzania",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/tanzania-ifrs-profile.pdf",
+      "type": "profile",
+      "countryId": "tz",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Bolivia",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/bolivia-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "bo",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Canada",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/canada-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "ca",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "China",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/china-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "cn",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Kyrgyzstan",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/kyrgyzstan-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "kg",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Panama",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/panama-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "pa",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Peru",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/peru-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "pe",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Uganda",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/uganda-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "ug",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "United Kingdom",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/united-kingdom-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "gb",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Costa Rica",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/costa-rica-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "cr",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "El Salvador",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/el-salvador-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "sv",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Indonesia",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/indonesia-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "id",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "South Korea",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/south-korea-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "kr",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Switzerland",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/switzerland-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "ch",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    },
+    {
+      "label": "Thailand",
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/thailand-ifrs-snapshot.pdf",
+      "type": "snapshot",
+      "countryId": "th",
+      "reviewState": "indexed_only",
+      "note": "仅核对索引，未将profile/snapshot当作当地法条或完整现行义务。"
+    }
+  ],
+  "globalReferences": [
+    {
+      "id": "global-gri-universal-2021",
+      "title": "GRI通用标准：影响披露与重要议题识别",
+      "issuer": "全球报告倡议组织（GRI）／全球可持续发展标准委员会（GSSB）",
+      "sourceUrl": "https://www.globalreporting.org/standards/",
+      "documentVersion": "GRI Universal Standards 2021 / GRI 1、2、3",
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "global-ifrs-s1-2023",
+      "title": "ISSB／IFRS S1：可持续相关财务信息披露一般要求",
+      "issuer": "国际可持续准则理事会（ISSB） · IFRS基金会",
+      "sourceUrl": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s1-general-requirements/",
+      "documentVersion": "IFRS S1 · 2023年发布",
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "global-ifrs-s2-2023",
+      "title": "ISSB／IFRS S2：气候相关披露",
+      "issuer": "国际可持续准则理事会（ISSB） · IFRS 基金会",
+      "sourceUrl": "https://www.ifrs.org/issued-standards/ifrs-sustainability-standards-navigator/ifrs-s2-climate-related-disclosures/",
+      "documentVersion": "IFRS S2 · 2023年首次发布 / 含2025年排放修订说明",
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "global-sasb-industry-standards",
+      "title": "SASB行业标准：识别行业相关披露指标",
+      "issuer": "ISSB · IFRS基金会（SASB行业标准）",
+      "sourceUrl": "https://www.ifrs.org/issued-standards/sasb-standards/",
+      "documentVersion": "SASB Standards / 官方行业标准入口",
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "tnfd-recommendations-2026",
+      "title": "TNFD自然相关披露建议：2026年10月更新",
+      "issuer": "自然相关财务信息披露工作组（TNFD）",
+      "sourceUrl": "https://tnfd.global/publication/recommendations-of-the-taskforce-on-nature-related-financial-disclosures/",
+      "documentVersion": "TNFD Recommendations · October 2026",
+      "reviewedOn": "2026-12-07"
+    },
+    {
+      "id": "global-issa5000-assurance",
+      "title": "ISSA 5000：可持续信息鉴证标准与各地采纳",
+      "issuer": "国际审计与鉴证准则理事会（IAASB）",
+      "sourceUrl": "https://www.iaasb.org/focus-areas/understanding-international-standard-sustainability-assurance-5000",
+      "documentVersion": "ISSA 5000 implementation and jurisdictional adoption resources · September 2026",
+      "reviewedOn": "2026-12-03"
+    }
+  ],
+  "targets": [
+    {
+      "countryId": "ad",
+      "region": "安道尔",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ae",
+      "region": "阿拉伯联合酋长国",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "af",
+      "region": "阿富汗",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ag",
+      "region": "安提瓜和巴布达",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ai",
+      "region": "安圭拉",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "al",
+      "region": "阿尔巴尼亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "am",
+      "region": "亚美尼亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ao",
+      "region": "安哥拉",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ar",
+      "region": "阿根廷",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "as",
+      "region": "美属萨摩亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "at",
+      "region": "奥地利",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "au",
+      "region": "澳大利亚",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "au-climate-reporting-cohorts"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/australia-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "aw",
+      "region": "阿鲁巴",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ax",
+      "region": "奥兰群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "az",
+      "region": "阿塞拜疆",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ba",
+      "region": "波斯尼亚和黑塞哥维那",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bb",
+      "region": "巴巴多斯",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bd",
+      "region": "孟加拉国",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "be",
+      "region": "比利时",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bf",
+      "region": "布基纳法索",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bg",
+      "region": "保加利亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bh",
+      "region": "巴林",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bi",
+      "region": "布隆迪",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bj",
+      "region": "贝宁",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bl",
+      "region": "圣巴泰勒米",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bn",
+      "region": "文莱",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bo",
+      "region": "玻利维亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/bolivia-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "bm",
+      "region": "百慕大",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bq",
+      "region": "荷属加勒比区",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "br",
+      "region": "巴西",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "br-cvm-disclosure-guidance"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/brazil-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "bs",
+      "region": "巴哈马",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bt",
+      "region": "不丹",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bv",
+      "region": "布韦岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bw",
+      "region": "博茨瓦纳",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "by",
+      "region": "白俄罗斯",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "bz",
+      "region": "伯利兹",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ca",
+      "region": "加拿大",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "ca-csa-climate-pause-2025",
+        "ca-osfi-b15-climate-disclosure"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/canada-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "cc",
+      "region": "科科斯（基林）群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "cd",
+      "region": "刚果（金）",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "cf",
+      "region": "中非共和国",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "cg",
+      "region": "刚果（布）",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ch",
+      "region": "瑞士",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "ch-nufg-dispatch-2026"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/switzerland-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "ci",
+      "region": "科特迪瓦",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ck",
+      "region": "库克群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "cl",
+      "region": "智利",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "cl-cmf-ncg519-issb"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/chile-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "cm",
+      "region": "喀麦隆",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "cn",
+      "region": "中国",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "cn-mof-basic-standard-2024",
+        "cn-mof-basic-application-guide-2025",
+        "cn-mof-climate-standard-2025",
+        "cn-mof-biodiversity-consultation-2026",
+        "cn-mof-climate-guides-consultation-2026",
+        "cn-mof-assurance-6101-2026",
+        "cn-sse-reporting-guide-2026",
+        "hk-climate-reporting-phases",
+        "cn-sse-sustainability-rule-14",
+        "tw-twse-sustainability-rules-2026",
+        "cn-sse-listing-rules-2026",
+        "cn-sse-governance-rule-1-2026",
+        "cn-sse-star-listing-rules-2026",
+        "cn-sse-star-reporting-guide-2026",
+        "cn-szse-sustainability-rule-17",
+        "cn-szse-reporting-guide-2026",
+        "cn-bse-sustainability-rule-11",
+        "cn-bse-reporting-guide-2026",
+        "cn-csrc-digital-sustainability-2026"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/hong-kong-sar-ifrs-profile.pdf",
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/chinese-taipei-ifrs-profile.pdf",
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/china-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "co",
+      "region": "哥伦比亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "cr",
+      "region": "哥斯达黎加",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/costa-rica-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "cu",
+      "region": "古巴",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "cv",
+      "region": "佛得角",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "cw",
+      "region": "库拉索",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "cx",
+      "region": "圣诞岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "cy",
+      "region": "塞浦路斯",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "cz",
+      "region": "捷克",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "de",
+      "region": "德国",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "dj",
+      "region": "吉布提",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "dk",
+      "region": "丹麦",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "dm",
+      "region": "多米尼克",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "do",
+      "region": "多米尼加共和国",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "dz",
+      "region": "阿尔及利亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ec",
+      "region": "厄瓜多尔",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "eg",
+      "region": "埃及",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ee",
+      "region": "爱沙尼亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "eh",
+      "region": "西撒哈拉",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "er",
+      "region": "厄立特里亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "es",
+      "region": "西班牙",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "et",
+      "region": "埃塞俄比亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "fi",
+      "region": "芬兰",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "fj",
+      "region": "斐济",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "fk",
+      "region": "福克兰群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "fm",
+      "region": "密克罗尼西亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "fo",
+      "region": "法罗群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "fr",
+      "region": "法国",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ga",
+      "region": "加蓬",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gb",
+      "region": "英国",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "uk-fca-ps26-19-uk-srs"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/united-kingdom-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "ge",
+      "region": "格鲁吉亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gd",
+      "region": "格林纳达",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gf",
+      "region": "法属圭亚那",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gg",
+      "region": "根西岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gh",
+      "region": "加纳",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/ghana-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "gi",
+      "region": "直布罗陀",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gl",
+      "region": "格陵兰",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gm",
+      "region": "冈比亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gn",
+      "region": "几内亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "go",
+      "region": "格洛里厄斯群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gp",
+      "region": "瓜德罗普",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gq",
+      "region": "赤道几内亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gr",
+      "region": "希腊",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gs",
+      "region": "南乔治亚和南桑威奇群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gt",
+      "region": "危地马拉",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gu",
+      "region": "关岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gw",
+      "region": "几内亚比绍",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "gy",
+      "region": "圭亚那",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "hm",
+      "region": "赫德岛和麦克唐纳群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "hn",
+      "region": "洪都拉斯",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "hr",
+      "region": "克罗地亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ht",
+      "region": "海地",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "hu",
+      "region": "匈牙利",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "id",
+      "region": "印度尼西亚",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "id-iai-pspk-standards",
+        "id-ojk-sustainability-consultation-2026"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/indonesia-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "ie",
+      "region": "爱尔兰",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "il",
+      "region": "以色列",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "im",
+      "region": "马恩岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "in",
+      "region": "印度",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "in-sebi-brsr-assessment-2025"
+      ],
+      "registryUrls": []
+    },
+    {
+      "countryId": "io",
+      "region": "英属印度洋领地",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "iq",
+      "region": "伊拉克",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ir",
+      "region": "伊朗",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "is",
+      "region": "冰岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "it",
+      "region": "意大利",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "je",
+      "region": "泽西岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "jm",
+      "region": "牙买加",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "jo",
+      "region": "约旦",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/jordan-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "jp",
+      "region": "日本",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "jp-sustainability-disclosure-draft",
+        "jp-ssbj-standards-amendment-2026"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/japan-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "ju",
+      "region": "新胡安岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ke",
+      "region": "肯尼亚",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "ke-icpak-issb-roadmap"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/kenya-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "kg",
+      "region": "吉尔吉斯斯坦",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/kyrgyzstan-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "kh",
+      "region": "柬埔寨",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ki",
+      "region": "基里巴斯",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "km",
+      "region": "科摩罗",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "kn",
+      "region": "圣基茨和尼维斯",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "kp",
+      "region": "朝鲜",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "kr",
+      "region": "韩国",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "kr-fsc-disclosure-roadmap-2026"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/south-korea-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "xk",
+      "region": "科索沃",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "kw",
+      "region": "科威特",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ky",
+      "region": "开曼群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "kz",
+      "region": "哈萨克斯坦",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "la",
+      "region": "老挝",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "lb",
+      "region": "黎巴嫩",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "lc",
+      "region": "圣卢西亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "li",
+      "region": "列支敦士登",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "lk",
+      "region": "斯里兰卡",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/sri-lanka-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "lr",
+      "region": "利比里亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ls",
+      "region": "莱索托",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "lt",
+      "region": "立陶宛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "lu",
+      "region": "卢森堡",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "lv",
+      "region": "拉脱维亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ly",
+      "region": "利比亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ma",
+      "region": "摩洛哥",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mc",
+      "region": "摩纳哥",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "md",
+      "region": "摩尔多瓦",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mg",
+      "region": "马达加斯加",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "me",
+      "region": "黑山",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mf",
+      "region": "法属圣马丁",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mh",
+      "region": "马绍尔群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mk",
+      "region": "北马其顿",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ml",
+      "region": "马里",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mm",
+      "region": "缅甸",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mn",
+      "region": "蒙古",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mp",
+      "region": "北马里亚纳群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mq",
+      "region": "马提尼克",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mr",
+      "region": "毛里塔尼亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ms",
+      "region": "蒙特塞拉特",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mt",
+      "region": "马耳他",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mu",
+      "region": "毛里求斯",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mv",
+      "region": "马尔代夫",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mw",
+      "region": "马拉维",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "mx",
+      "region": "墨西哥",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "mx-cnbv-issuer-sustainability-2025"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/mexico-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "my",
+      "region": "马来西亚",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "my-nsrf-framework"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/malaysia-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "mz",
+      "region": "莫桑比克",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "na",
+      "region": "纳米比亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "nc",
+      "region": "新喀里多尼亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ne",
+      "region": "尼日尔",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "nf",
+      "region": "诺福克岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ng",
+      "region": "尼日利亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/nigeria-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "ni",
+      "region": "尼加拉瓜",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "nl",
+      "region": "荷兰",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "no",
+      "region": "挪威",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "np",
+      "region": "尼泊尔",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "nr",
+      "region": "瑙鲁",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "nu",
+      "region": "纽埃",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "nz",
+      "region": "新西兰",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "nz-cs1-amendment-2026"
+      ],
+      "registryUrls": []
+    },
+    {
+      "countryId": "om",
+      "region": "阿曼",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "pa",
+      "region": "巴拿马",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/panama-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "pe",
+      "region": "秘鲁",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/peru-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "pf",
+      "region": "法属波利尼西亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "pg",
+      "region": "巴布亚新几内亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ph",
+      "region": "菲律宾",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/philippines-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "pk",
+      "region": "巴基斯坦",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/pakistan-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "pl",
+      "region": "波兰",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "pm",
+      "region": "圣皮埃尔和密克隆群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "pn",
+      "region": "皮特凯恩群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "pr",
+      "region": "波多黎各",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ps",
+      "region": "巴勒斯坦领土",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "pt",
+      "region": "葡萄牙",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "pw",
+      "region": "帕劳",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "py",
+      "region": "巴拉圭",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "qa",
+      "region": "卡塔尔",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/qatar-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "re",
+      "region": "留尼汪",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ro",
+      "region": "罗马尼亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "rs",
+      "region": "塞尔维亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ru",
+      "region": "俄罗斯",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "rw",
+      "region": "卢旺达",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/rwanda-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "sa",
+      "region": "沙特阿拉伯",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sb",
+      "region": "所罗门群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sc",
+      "region": "塞舌尔",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sd",
+      "region": "苏丹",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "se",
+      "region": "瑞典",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sg",
+      "region": "新加坡",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "sg-climate-reporting-timeline"
+      ],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/singapore-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "sh",
+      "region": "圣赫勒拿",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "si",
+      "region": "斯洛文尼亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sj",
+      "region": "斯瓦尔巴和扬马延",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sk",
+      "region": "斯洛伐克",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sl",
+      "region": "塞拉利昂",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sm",
+      "region": "圣马力诺",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sn",
+      "region": "塞内加尔",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "so",
+      "region": "索马里",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sr",
+      "region": "苏里南",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ss",
+      "region": "南苏丹",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "st",
+      "region": "圣多美和普林西比",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sv",
+      "region": "萨尔瓦多",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/el-salvador-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "sx",
+      "region": "荷属圣马丁",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sy",
+      "region": "叙利亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "sz",
+      "region": "斯威士兰",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "tc",
+      "region": "特克斯和凯科斯群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "td",
+      "region": "乍得",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "tf",
+      "region": "法属南部领地",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "tg",
+      "region": "多哥",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "th",
+      "region": "泰国",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/thailand-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "tj",
+      "region": "塔吉克斯坦",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "tk",
+      "region": "托克劳",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "tl",
+      "region": "东帝汶",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "tm",
+      "region": "土库曼斯坦",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "tn",
+      "region": "突尼斯",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "to",
+      "region": "汤加",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "tr",
+      "region": "土耳其",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/turkiye-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "tt",
+      "region": "特立尼达和多巴哥",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "tv",
+      "region": "图瓦卢",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "tz",
+      "region": "坦桑尼亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/tanzania-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "ua",
+      "region": "乌克兰",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ug",
+      "region": "乌干达",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-snapshots/uganda-ifrs-snapshot.pdf"
+      ]
+    },
+    {
+      "countryId": "um-dq",
+      "region": "贾维斯岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "um-fq",
+      "region": "贝克岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "um-hq",
+      "region": "豪兰岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "um-jq",
+      "region": "约翰斯顿环礁",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "um-mq",
+      "region": "中途岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "um-wq",
+      "region": "威克岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "us",
+      "region": "美国",
+      "state": "partial_verified",
+      "evidenceIds": [
+        "us-sec-materiality-guidance",
+        "us-sec-climate-rescission-2026",
+        "us-ca-sb253-reporting-2026",
+        "us-ca-sb261-enforcement-status"
+      ],
+      "registryUrls": []
+    },
+    {
+      "countryId": "uy",
+      "region": "乌拉圭",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "uz",
+      "region": "乌兹别克斯坦",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "va",
+      "region": "梵蒂冈",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "vc",
+      "region": "圣文森特和格林纳丁斯",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ve",
+      "region": "委内瑞拉",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "vg",
+      "region": "英属维尔京群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "vi",
+      "region": "美属维尔京群岛",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "vn",
+      "region": "越南",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "vu",
+      "region": "瓦努阿图",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "wf",
+      "region": "瓦利斯和富图纳",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ws",
+      "region": "萨摩亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "ye",
+      "region": "也门",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "yt",
+      "region": "马约特",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "za",
+      "region": "南非",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": []
+    },
+    {
+      "countryId": "zm",
+      "region": "赞比亚",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/zambia-ifrs-profile.pdf"
+      ]
+    },
+    {
+      "countryId": "zw",
+      "region": "津巴布韦",
+      "state": "not_locally_reviewed",
+      "evidenceIds": [],
+      "registryUrls": [
+        "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/zimbabwe-ifrs-profile.pdf"
+      ]
+    }
+  ],
+  "zoneCoverage": [
+    {
+      "zoneId": "esg-disclosure",
+      "references": 48,
+      "documentSystems": 7,
+      "officialAttachments": 19,
+      "needsReviewSystemIds": [],
+      "reviewedRegions": [
+        "中国台湾",
+        "中国大陆",
+        "中国香港",
+        "加拿大",
+        "印度",
+        "印度尼西亚",
+        "墨西哥",
+        "巴西",
+        "新加坡",
+        "新西兰",
+        "日本",
+        "智利",
+        "欧盟",
+        "澳大利亚",
+        "瑞士",
+        "美国",
+        "肯尼亚",
+        "英国",
+        "韩国",
+        "马来西亚"
+      ],
+      "historicalNodes": 37,
+      "earliestNode": "2023-06-26",
+      "undatedEvidenceIds": [
+        "global-gri-universal-2021",
+        "global-ifrs-s1-2023",
+        "global-sasb-industry-standards",
+        "tnfd-recommendations-2026",
+        "global-issa5000-assurance",
+        "ke-icpak-issb-roadmap",
+        "sg-climate-reporting-timeline",
+        "au-climate-reporting-cohorts",
+        "hk-climate-reporting-phases",
+        "us-sec-materiality-guidance",
+        "us-ca-sb253-reporting-2026",
+        "us-ca-sb261-enforcement-status",
+        "my-nsrf-framework"
+      ],
+      "needsReviewEvidenceIds": []
+    },
+    {
+      "zoneId": "esg-rating",
+      "references": 2,
+      "documentSystems": 0,
+      "officialAttachments": 0,
+      "needsReviewSystemIds": [],
+      "reviewedRegions": [
+        "欧盟"
+      ],
+      "historicalNodes": 1,
+      "earliestNode": "2024-12-12",
+      "undatedEvidenceIds": [
+        "eu-esg-rating-official-overview"
+      ],
+      "needsReviewEvidenceIds": []
+    },
+    {
+      "zoneId": "sustainable-supply-chain",
+      "references": 4,
+      "documentSystems": 0,
+      "officialAttachments": 0,
+      "needsReviewSystemIds": [],
+      "reviewedRegions": [
+        "欧盟",
+        "瑞士",
+        "英国"
+      ],
+      "historicalNodes": 2,
+      "earliestNode": "2024-12-12",
+      "undatedEvidenceIds": [
+        "oecd-rbc-due-diligence-2018",
+        "uk-modern-slavery-section54"
+      ],
+      "needsReviewEvidenceIds": []
+    },
+    {
+      "zoneId": "labor-human-rights",
+      "references": 5,
+      "documentSystems": 0,
+      "officialAttachments": 0,
+      "needsReviewSystemIds": [],
+      "reviewedRegions": [
+        "欧盟",
+        "瑞士",
+        "英国"
+      ],
+      "historicalNodes": 4,
+      "earliestNode": "2022-06-10",
+      "undatedEvidenceIds": [
+        "ilo-fundamental-principles-2022",
+        "uk-modern-slavery-section54"
+      ],
+      "needsReviewEvidenceIds": []
+    },
+    {
+      "zoneId": "green-finance",
+      "references": 2,
+      "documentSystems": 0,
+      "officialAttachments": 0,
+      "needsReviewSystemIds": [],
+      "reviewedRegions": [
+        "欧盟"
+      ],
+      "historicalNodes": 1,
+      "earliestNode": "2023-11-30",
+      "undatedEvidenceIds": [
+        "icma-green-bond-principles-2025"
+      ],
+      "needsReviewEvidenceIds": []
+    },
+    {
+      "zoneId": "climate-risk",
+      "references": 11,
+      "documentSystems": 0,
+      "officialAttachments": 0,
+      "needsReviewSystemIds": [],
+      "reviewedRegions": [
+        "中国台湾",
+        "中国大陆",
+        "中国香港",
+        "新加坡",
+        "新西兰",
+        "澳大利亚",
+        "英国"
+      ],
+      "historicalNodes": 8,
+      "earliestNode": "2023-06-26",
+      "undatedEvidenceIds": [
+        "sg-climate-reporting-timeline",
+        "au-climate-reporting-cohorts",
+        "hk-climate-reporting-phases",
+        "ngfs-scenarios-reference"
+      ],
+      "needsReviewEvidenceIds": []
+    },
+    {
+      "zoneId": "biodiversity",
+      "references": 4,
+      "documentSystems": 0,
+      "officialAttachments": 0,
+      "needsReviewSystemIds": [],
+      "reviewedRegions": [
+        "中国大陆",
+        "欧盟"
+      ],
+      "historicalNodes": 2,
+      "earliestNode": "2024-07-29",
+      "undatedEvidenceIds": [
+        "tnfd-recommendations-2026",
+        "cbd-global-biodiversity-framework"
+      ],
+      "needsReviewEvidenceIds": []
+    },
+    {
+      "zoneId": "circular-economy",
+      "references": 4,
+      "documentSystems": 0,
+      "officialAttachments": 0,
+      "needsReviewSystemIds": [],
+      "reviewedRegions": [
+        "欧盟"
+      ],
+      "historicalNodes": 3,
+      "earliestNode": "2024-06-28",
+      "undatedEvidenceIds": [
+        "eu-espr-uba-guidance"
+      ],
+      "needsReviewEvidenceIds": []
+    },
+    {
+      "zoneId": "esg-events",
+      "references": 1,
+      "documentSystems": 0,
+      "officialAttachments": 0,
+      "needsReviewSystemIds": [],
+      "reviewedRegions": [],
+      "historicalNodes": 1,
+      "earliestNode": "2022-12-19",
+      "undatedEvidenceIds": [],
+      "needsReviewEvidenceIds": []
+    }
+  ],
+  "phases": [
+    "第一批：亚洲、北美重点市场及既有欧盟/英国/大洋洲基线",
+    "第二批：其余亚洲、欧洲成员国及大洋洲本地要求",
+    "第三批：非洲、拉丁美洲、中东与其余地区"
+  ],
+  "monthlyRule": "每月复核全部已登记官方依据并重扫官方索引；未覆盖地区按大洲补齐，未完成项保留缺口，不填造完成日期。"
+}

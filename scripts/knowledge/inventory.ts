@@ -5,6 +5,8 @@ import { countryLabel } from "../../lib/world-regions";
 import { getAllZones } from "../../lib/zones-store";
 import { resolveKnowledgeEvidence } from "../../lib/knowledge-policy";
 import { knowledgeTimeline } from "../../lib/knowledge-browser";
+import systemsEvidence from "../../data/knowledge-systems.json";
+import { resolveKnowledgeSystems } from "../../lib/knowledge-systems";
 
 async function main() {
   const url = "https://www.ifrs.org/ifrs-sustainability-disclosure-standards-around-the-world/use-by-jurisdiction/";
@@ -37,11 +39,15 @@ async function main() {
   });
   const zoneCoverage = getAllZones().map(({ id }) => {
     const { policies } = resolveKnowledgeEvidence(evidence, id, asOf);
+    const systems = resolveKnowledgeSystems(systemsEvidence, id, policies, asOf);
     const dated = knowledgeTimeline(policies);
     const datedIds = new Set(dated.map((entry) => entry.policy.id));
     return {
       zoneId: id,
       references: policies.length,
+      documentSystems: systems.length,
+      officialAttachments: policies.reduce((n, item) => n + (item.fresh ? item.attachments?.length || 0 : 0), 0),
+      needsReviewSystemIds: systemsEvidence.groups.filter((g) => g.zoneId === id && !systems.some((s) => s.id === g.id)).map((g) => g.id),
       reviewedRegions: [...new Set(policies.filter((entry) => entry.fresh && entry.countryIds.length).map((entry) => entry.region))].sort(),
       historicalNodes: dated.length,
       earliestNode: dated.at(-1)?.date ?? null,

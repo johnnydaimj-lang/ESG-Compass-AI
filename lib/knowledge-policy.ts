@@ -14,9 +14,11 @@ export interface KnowledgePolicy {
   effectiveOn?: string; applicationStartsOn?: string;
   reviewMethod: "assistant_source_check";
   officialReadings?: KnowledgeOfficialReading[];
+  attachments?: KnowledgeAttachment[];
   evolution?: KnowledgeEvolution[];
 }
 export interface KnowledgeOfficialReading { title: string; sourceUrl: string; issuerHost: string; reviewedOn: string; evidenceLocator: string }
+export interface KnowledgeAttachment extends KnowledgeOfficialReading { sourcePageUrl: string }
 export interface KnowledgeEvolution { id: string; occurredOn: string; stage: "consultation_closed" | "issued" | "amended"; change: string; sourceUrl: string; issuerHost: string; reviewedOn: string; evidenceLocator: string }
 export interface KnowledgeTrend { id: string; zoneId: string; title: string; summary: string; evidenceIds: string[] }
 export interface ResolvedKnowledgePolicy extends KnowledgePolicy { fresh: boolean }
@@ -69,8 +71,19 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
       if (readingUrl.protocol !== "https:" || readingUrl.hostname !== reading.issuerHost || readingUrl.pathname === "/") continue;
       readingUrls.add(readingKey); officialReadings.push(reading as unknown as KnowledgeOfficialReading);
     }
+    const attachments: KnowledgeAttachment[] = [], attachmentUrls = new Set<string>();
+    for (const attachment of Array.isArray(item.attachments) ? item.attachments : []) {
+      if (!object(attachment) || !text(attachment.title) || !text(attachment.evidenceLocator) || !text(attachment.sourceUrl)
+        || !text(attachment.sourcePageUrl) || sourceKey(attachment.sourcePageUrl) !== key || !text(attachment.issuerHost)
+        || !date(attachment.reviewedOn) || attachment.reviewedOn > item.reviewedOn
+        || (Date.parse(asOf) - Date.parse(attachment.reviewedOn)) / 86400000 > 60) continue;
+      const attachmentKey = sourceKey(attachment.sourceUrl); if (!attachmentKey || attachmentUrls.has(attachmentKey)) continue;
+      const attachmentUrl = new URL(attachmentKey);
+      if (attachmentUrl.protocol !== "https:" || attachmentUrl.hostname !== attachment.issuerHost || !/\.(docx?|pdf)$/i.test(attachmentUrl.pathname)) continue;
+      attachmentUrls.add(attachmentKey); attachments.push(attachment as unknown as KnowledgeAttachment);
+    }
     ids.add(item.id as string);
-    policies.push({ ...(item as unknown as KnowledgePolicy), region: normalizeRegion(item.region as string), evolution, officialReadings, fresh: (Date.parse(asOf) - Date.parse(item.reviewedOn)) / 86400000 <= 60
+    policies.push({ ...(item as unknown as KnowledgePolicy), region: normalizeRegion(item.region as string), evolution, officialReadings, attachments, fresh: (Date.parse(asOf) - Date.parse(item.reviewedOn)) / 86400000 <= 60
       && !(item.status === "adopted_future" && String(item.applicationStartsOn) <= asOf) });
   }
   const freshIds = new Set(policies.filter((item) => item.fresh).map((item) => item.id));

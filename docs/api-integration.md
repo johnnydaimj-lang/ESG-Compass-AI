@@ -226,3 +226,9 @@ knowledge-policy-evidence.json可选officialReadings数组记录已明确核对�
 ## 2026-12-07 第一手信息采用
 
 公开内容查询从publication-store应用primary-adoptions，采用原文日期、来源、正文和独立评分。原事件ID保留，媒体字段由独立一手记录整体替换。新增命令node --import tsx scripts/adopt-primary.ts --review=<核验JSON>，执行前先补齐sources.json并回放验证。
+
+## 2026-12-08 机构体系与附件维护
+
+新增知识附件及knowledge-systems元数据，不变更新闻采集或评分。维护官方文件时须同时核对机构组、板块/辖区、阅读分层、关系证据及附件目录。sourcePageUrl是附件归属的明确原始目录，不用文件名猜来源；规范运作与专项报告规则不得自动串成效力上下级。附件版本可以不同，北交所2025原总文与2026新增附件分别说明，截图文件名不当作当前状态证明。
+
+inventory的zoneCoverage新增documentSystems、officialAttachments、needsReviewSystemIds；无效体系保留复核提示，不自动修复关联。既有每月全量复核须读取knowledge-systems及其contextSource/关系证据、父文附件；父文修订导致体系核查落后时，重新核对并更新组，不能只批量刷新日期。新闻sources.json、门槛及事件时间线规则保持原样。

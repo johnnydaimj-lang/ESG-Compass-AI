@@ -8,11 +8,13 @@ import { countryIdForRegion, normalizeRegion } from "@/lib/world-regions";
 import { selectKnowledgePolicies } from "@/lib/knowledge-browser";
 import { selectRegionalInsights, type KnowledgeRegionalInsight } from "@/lib/knowledge-regional-insights";
 import type { KnowledgeTrend, ResolvedKnowledgePolicy } from "@/lib/knowledge-policy";
+import type { KnowledgeSystem } from "@/lib/knowledge-systems";
 
-export default function KnowledgeTopicBrowser({ regions, zoneId, zoneName, policies, trends, insights, updates }: {
+export default function KnowledgeTopicBrowser({ regions, zoneId, zoneName, policies, trends, insights, updates, systems = [] }: {
   regions: { name: string }[]; zoneId: string; zoneName: string;
   policies: ResolvedKnowledgePolicy[]; trends: KnowledgeTrend[]; insights: KnowledgeRegionalInsight[];
   updates?: Record<string, KnowledgeUpdates>;
+  systems?: KnowledgeSystem[];
 }) {
   const [selected, setSelected] = useState("全球");
   const localInsights = selectRegionalInsights(insights, selected);
@@ -44,6 +46,6 @@ export default function KnowledgeTopicBrowser({ regions, zoneId, zoneName, polic
       </> : localInsights.length ? <div key={selected} className="mt-5 divide-y divide-line rounded-xl border border-line bg-surface px-5">{localInsights.map((item) => <details key={item.id} className="py-3"><summary className="min-h-10 cursor-pointer py-2 text-sm font-semibold leading-relaxed text-ink focus-visible:outline-2 focus-visible:outline-brand">{selected === "中国" ? `${item.region} · ` : ""}{item.title}</summary><p className="mt-2 max-w-prose text-sm leading-relaxed text-ink-soft">{item.summary}</p><div className="mt-2 flex flex-wrap gap-3 text-xs font-medium text-brand-deep">{item.evidenceIds.map((id) => { const source = policies.find((policy) => policy.id === id)!; return <a key={id} href={source.sourceUrl} target="_blank" rel="noreferrer" className="py-2 hover:underline focus-visible:outline-2 focus-visible:outline-brand">{source.issuer}原文 ↗</a>; })}</div><p className="mt-2 text-xs text-ink-soft">编辑解读 · 核对 {item.reviewedOn} · 适用边界见对应资料</p></details>)}</div> : <div className="mt-5 rounded-xl border border-line bg-surface p-5 text-sm leading-relaxed text-ink-soft"><p>暂无已核对的{selected}本地特点解读。</p>{shared.length > 0 && selected !== "中国" && <div className="mt-2"><p>可参考以下共同框架，不能代替当地实施要求的核对。</p><div className="mt-2 flex flex-wrap gap-3 text-xs text-brand-deep">{shared.map((source) => <a key={source.id} href={source.sourceUrl} target="_blank" rel="noreferrer" className="py-2 hover:underline focus-visible:outline-2 focus-visible:outline-brand">{source.region}共同框架原文 ↗</a>)}</div></div>}</div>}
     </section>
 
-    <KnowledgeLibrary policies={policies} selected={selected} />
+    <KnowledgeLibrary policies={policies} selected={selected} systems={systems} />
   </div>;
 }

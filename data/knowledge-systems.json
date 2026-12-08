@@ -1,0 +1,269 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "cn-mof-system",
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "issuer": "财政部等部门",
+      "role": "国家披露与鉴证准则",
+      "summary": "国家统一准则明确披露框架；现阶段自愿实施安排与交易所报告义务分别判断。",
+      "reviewedOn": "2026-12-08",
+      "sections": [
+        {
+          "title": "披露基础",
+          "description": "先理解重要性、报告主体和信息质量，再看应用方法。",
+          "policyIds": [
+            "cn-mof-basic-standard-2024",
+            "cn-mof-basic-application-guide-2025"
+          ]
+        },
+        {
+          "title": "具体议题与拟议变化",
+          "description": "气候准则已发布；应用指南和生物多样性草案保留各自阶段。",
+          "policyIds": [
+            "cn-mof-climate-standard-2025",
+            "cn-mof-climate-guides-consultation-2026",
+            "cn-mof-biodiversity-consultation-2026"
+          ]
+        },
+        {
+          "title": "鉴证业务",
+          "description": "鉴证方法要求不等于全部企业必须取得鉴证报告。",
+          "policyIds": [
+            "cn-mof-assurance-6101-2026"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "cn-mof-basic-application-guide-2025",
+          "to": "cn-mof-basic-standard-2024",
+          "note": "应用指南解释和细化基本准则。",
+          "sourceUrl": "https://kjs.mof.gov.cn/zhengcefabu/202509/t20250912_3972190.htm",
+          "issuerHost": "kjs.mof.gov.cn",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "通知开头明确根据基本准则制定指南。"
+        },
+        {
+          "from": "cn-mof-climate-standard-2025",
+          "to": "cn-mof-basic-standard-2024",
+          "note": "气候具体准则以基本准则为制定依据。",
+          "sourceUrl": "https://kjs.mof.gov.cn/zhengcefabu/202512/t20251225_3980202.htm",
+          "issuerHost": "kjs.mof.gov.cn",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "气候准则第一条明确根据基本准则制定。"
+        }
+      ]
+    },
+    {
+      "id": "cn-csrc-system",
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "issuer": "中国证监会",
+      "role": "证券监管与报告电子化",
+      "summary": "证监会指导沪深北可持续披露安排；电子化规范解决报告技术表达，不扩大报告主体。",
+      "reviewedOn": "2026-12-08",
+      "sections": [
+        {
+          "title": "技术标准",
+          "description": "推荐性技术标准与交易所披露主体要求分开判断。",
+          "policyIds": [
+            "cn-csrc-digital-sustainability-2026"
+          ]
+        }
+      ],
+      "relationships": [],
+      "contextSource": {
+        "title": "证监会关于交易所指引与指南的官方说明",
+        "sourceUrl": "https://www.csrc.gov.cn/csrc/c101983/c7617079/content.shtml",
+        "issuerHost": "www.csrc.gov.cn",
+        "reviewedOn": "2026-12-08",
+        "evidenceLocator": "答复函第一部分明确证监会指导沪深北于2024年发布指引、2025年发布编制指南；不将指导关系外推为财政部或其他中国辖区机构的隶属关系。"
+      }
+    },
+    {
+      "id": "cn-sse-system",
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "issuer": "上海证券交易所",
+      "role": "主板与科创板分别编报",
+      "summary": "第14号指引明确专项要求；主板第4号、科创板第13号指南分别细化编报。通用治理规则须同时核对。",
+      "reviewedOn": "2026-12-08",
+      "sections": [
+        {
+          "title": "报告主体与专项要求",
+          "description": "先确定是否属于强制主体，以及需要披露什么。",
+          "policyIds": [
+            "cn-sse-sustainability-rule-14"
+          ]
+        },
+        {
+          "title": "编制方法与专题附件",
+          "description": "两个板块的指南分别提供总体框架及五项专题附件。",
+          "policyIds": [
+            "cn-sse-reporting-guide-2026",
+            "cn-sse-star-reporting-guide-2026"
+          ]
+        },
+        {
+          "title": "基础与配套规则",
+          "description": "上市规则与规范运作指引提供不同层面的约束，并非与专项指引简单替代。",
+          "policyIds": [
+            "cn-sse-listing-rules-2026",
+            "cn-sse-governance-rule-1-2026",
+            "cn-sse-star-listing-rules-2026"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "cn-sse-reporting-guide-2026",
+          "to": "cn-sse-sustainability-rule-14",
+          "note": "主板第4号指南细化第14号专项指引的报告编制。",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/c_20260202_10807819.shtml",
+          "issuerHost": "www.sse.com.cn",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "指南总文第一条明确引用第14号指引，第二至三条说明编制适用与参考附件。"
+        },
+        {
+          "from": "cn-sse-reporting-guide-2026",
+          "to": "cn-sse-listing-rules-2026",
+          "note": "主板指南引用《股票上市规则》这一制度；此处连接当前核对的2026年4月版，不表示1月指南已引用后续版本。",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/zbxxpljg/ssgszljg/c/c_20260202_10807819.shtml",
+          "issuerHost": "www.sse.com.cn",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "指南总文第一条明确引用主板股票上市规则；具体使用需另核其最新版本。"
+        },
+        {
+          "from": "cn-sse-star-reporting-guide-2026",
+          "to": "cn-sse-sustainability-rule-14",
+          "note": "科创板第13号指南同样衔接第14号专项指引。",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/c_20260202_10807815.shtml",
+          "issuerHost": "www.sse.com.cn",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "指南第一条明确引用第14号指引。"
+        },
+        {
+          "from": "cn-sse-star-reporting-guide-2026",
+          "to": "cn-sse-star-listing-rules-2026",
+          "note": "科创板指南引用本科创板《股票上市规则》；此处连接当前核对版本，非宣称1月指南引用4月修订版。",
+          "sourceUrl": "https://www.sse.com.cn/lawandrules/guide2025/stock/kcbxxpljg/c/c_20260202_10807815.shtml",
+          "issuerHost": "www.sse.com.cn",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "指南第一条明确引用科创板股票上市规则；当前版本另核。"
+        }
+      ]
+    },
+    {
+      "id": "cn-szse-system",
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "issuer": "深圳证券交易所",
+      "role": "主板与创业板分别编报",
+      "summary": "第17号指引适用于主板与创业板；第3号编制指南为两个板块分别提供文件。",
+      "reviewedOn": "2026-12-08",
+      "sections": [
+        {
+          "title": "报告主体与专项要求",
+          "description": "须核对指数持续纳入条件及境内外同时上市等主体条件。",
+          "policyIds": [
+            "cn-szse-sustainability-rule-17"
+          ]
+        },
+        {
+          "title": "编制方法与板块文件",
+          "description": "主板、创业板指南分别下载，不相互替代。",
+          "policyIds": [
+            "cn-szse-reporting-guide-2026"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "cn-szse-reporting-guide-2026",
+          "to": "cn-szse-sustainability-rule-17",
+          "note": "2026编制指南支持第17号指引落地编报。",
+          "sourceUrl": "https://www.szse.cn/lawrules/service/share/t20260130_618858.html",
+          "issuerHost": "www.szse.cn",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "指南主板总文第一章报告披露主体按《指引》界定，官方修订通知与2026-01-30新闻说明配套关系。"
+        }
+      ]
+    },
+    {
+      "id": "cn-bse-system",
+      "zoneId": "esg-disclosure",
+      "region": "中国大陆",
+      "issuer": "北京证券交易所",
+      "role": "自愿披露与内容规范",
+      "summary": "第11号指引允许自愿报告，已披露内容仍需符合规则；编制指南提供操作参考。",
+      "reviewedOn": "2026-12-08",
+      "sections": [
+        {
+          "title": "报告主体与专项要求",
+          "description": "不直接套用沪深重点指数公司的强制披露范围。",
+          "policyIds": [
+            "cn-bse-sustainability-rule-11"
+          ]
+        },
+        {
+          "title": "编制方法与专题附件",
+          "description": "保留总体框架、气候及2026新增三项指南的不同版本。",
+          "policyIds": [
+            "cn-bse-reporting-guide-2026"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "cn-bse-reporting-guide-2026",
+          "to": "cn-bse-sustainability-rule-11",
+          "note": "北交所编制指南以第11号指引为依据。",
+          "sourceUrl": "https://www.bse.cn/Service_info/200024724.html",
+          "issuerHost": "www.bse.cn",
+          "reviewedOn": "2026-12-08",
+          "evidenceLocator": "指南第一条明确引用第11号指引及股票上市规则。"
+        }
+      ]
+    },
+    {
+      "id": "hk-hkex-system",
+      "zoneId": "esg-disclosure",
+      "region": "中国香港",
+      "issuer": "香港交易所",
+      "role": "上市规则与分期气候披露",
+      "summary": "按香港市场的发行人类别和适用财年判断，不套用中国大陆交易所的主体名单。",
+      "reviewedOn": "2026-12-08",
+      "sections": [
+        {
+          "title": "现有已核对资料",
+          "description": "此处展示已核对的气候披露规则入口，尚不代表香港完整规则目录。",
+          "policyIds": [
+            "hk-climate-reporting-phases"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "tw-twse-system",
+      "zoneId": "esg-disclosure",
+      "region": "中国台湾",
+      "issuer": "台湾证券交易所",
+      "role": "永续报告与气候信息安排",
+      "summary": "按当地适用主体及分期要求判断，不与其他中国辖区的报告义务混同。",
+      "reviewedOn": "2026-12-08",
+      "sections": [
+        {
+          "title": "现有已核对资料",
+          "description": "此处为上市公司办法，尚不覆盖所有市场和完整配套文件。",
+          "policyIds": [
+            "tw-twse-sustainability-rules-2026"
+          ]
+        }
+      ],
+      "relationships": []
+    }
+  ]
+}

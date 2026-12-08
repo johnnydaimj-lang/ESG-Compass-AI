@@ -13,6 +13,8 @@ import { recentKnowledgeReports, resolveKnowledgeEvidence } from "@/lib/knowledg
 import evidence from "@/data/knowledge-policy-evidence.json";
 import { normalizeRegion, regionDisplayName } from "@/lib/world-regions";
 import { resolveRegionalInsights } from "@/lib/knowledge-regional-insights";
+import systemEvidence from "@/data/knowledge-systems.json";
+import { resolveKnowledgeSystems } from "@/lib/knowledge-systems";
 
 interface Props { params: Promise<{ id: string }> }
 export const dynamic = "force-dynamic";
@@ -28,6 +30,7 @@ export default async function ZoneDetailPage({ params }: Props) {
   const asOf = publicationDate(new Date().toISOString());
   const reference = resolveKnowledgeEvidence(evidence, zone.id, asOf);
   const insights = resolveRegionalInsights(evidence, zone.id, reference.policies, asOf);
+  const systems = resolveKnowledgeSystems(systemEvidence, zone.id, reference.policies, asOf);
   const matterLinks = new Set(matters.map((matter) => matter.href.split("#")[0]));
   const candidates = getRegulationsForZone(zone.id, 100, "recent-updates")
     .filter((item) => !matterLinks.has(`/events/${encodeURIComponent(item.id)}`))
@@ -60,7 +63,7 @@ export default async function ZoneDetailPage({ params }: Props) {
     </header>
 
     <div className="mt-8">
-      <KnowledgeTopicBrowser regions={(zone.regions || []).map(({ name }) => ({ name }))}
+      <KnowledgeTopicBrowser systems={systems} regions={(zone.regions || []).map(({ name }) => ({ name }))}
         zoneId={zone.id} zoneName={zone.name} policies={reference.policies} trends={reference.trends}
         insights={insights} updates={updates} />
     </div>

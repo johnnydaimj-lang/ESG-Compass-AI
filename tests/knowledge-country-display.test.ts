@@ -10,7 +10,7 @@ import { selectKnowledgePolicies } from "../lib/knowledge-browser";
 import WorldMapSection from "../components/WorldMapSection";
 
 const data = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
-const policies = resolveKnowledgeEvidence(data, "esg-disclosure", "2026-12-03").policies;
+const policies = resolveKnowledgeEvidence(data, "esg-disclosure", "2026-12-08").policies;
 
 test("every map shape has a Chinese label, including non-ISO island identifiers", () => {
   for (const id of world.countryIds) {
@@ -30,10 +30,10 @@ test("China navigation groups geometry and evidence while preserving document ap
   }
   for (const region of CHINA_REGIONS) assert.equal(regionDisplayName(region), "中国");
   const grouped = selectKnowledgePolicies(policies, "中国", "cn");
-  assert.equal(grouped.length, 10);
+  assert.equal(grouped.length, 19);
   assert.deepEqual(new Set(grouped.map((item) => item.region)), new Set(["中国大陆", "中国香港", "中国台湾"]));
   assert.equal(knowledgeRegionCount(grouped), 1);
-  assert.equal(knowledgeRegionCount(policies), 14);
+  assert.equal(knowledgeRegionCount(policies), 18);
   assert.equal(selectKnowledgePolicies(policies, "中国香港", "hk").length, 1);
   assert.equal(selectKnowledgePolicies(policies, "中国澳门", "mo").length, 0);
   const invalid = { ...grouped[0], id: "mismatched", region: "中国香港", countryIds: ["cn"] };

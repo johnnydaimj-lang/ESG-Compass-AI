@@ -7,8 +7,10 @@ import type { ResolvedKnowledgePolicy } from "@/lib/knowledge-policy";
 import { knowledgeTimeline, selectKnowledgePolicies } from "@/lib/knowledge-browser";
 import KnowledgePolicyCard from "./KnowledgePolicyCard";
 import KnowledgeTimeline from "./KnowledgeTimeline";
+import KnowledgeSystemLibrary from "./KnowledgeSystemLibrary";
+import type { KnowledgeSystem } from "@/lib/knowledge-systems";
 
-export default function KnowledgeLibrary({ policies, selected }: { policies: ResolvedKnowledgePolicy[]; selected: string }) {
+export default function KnowledgeLibrary({ policies, selected, systems = [] }: { policies: ResolvedKnowledgePolicy[]; selected: string; systems?: KnowledgeSystem[] }) {
   const [filter, setFilter] = useState("all");
   const [view, setView] = useState<"files" | "timeline">("files");
   const [limit, setLimit] = useState(6);
@@ -18,6 +20,8 @@ export default function KnowledgeLibrary({ policies, selected }: { policies: Res
   const timeline = knowledgeTimeline(shown);
   const datedIds = new Set(timeline.map((entry) => entry.policy.id));
   const undated = shown.filter((item) => !datedIds.has(item.id)).length;
+  const selectedIds = new Set(selectedPolicies.map((item) => item.id));
+  const localSystems = selected === "全球" ? [] : systems.filter((group) => group.sections.some((section) => section.policyIds.some((id) => selectedIds.has(id))));
 
   return <section id="topic-library" className="mt-12 scroll-mt-28 border-t border-line-strong pt-8 sm:mt-16 sm:pt-10" aria-labelledby="topic-library-title">
     <div className="flex flex-col gap-4 md:flex-row md:flex-wrap md:items-center md:justify-between">
@@ -35,7 +39,7 @@ export default function KnowledgeLibrary({ policies, selected }: { policies: Res
         </div>
         <label className="flex max-w-full items-center gap-2 text-xs font-medium text-ink-soft">
           <span className="shrink-0">资料状态</span>
-          <select value={filter} onChange={(event) => { setFilter(event.target.value); setLimit(6); }}
+          <select aria-label="资料状态" value={filter} onChange={(event) => { setFilter(event.target.value); setLimit(6); }}
             className="min-h-11 min-w-0 rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink focus-visible:outline-2 focus-visible:outline-brand">
             <option value="all">全部核对资料</option>
             <option value="current">现行要求</option>
@@ -48,7 +52,7 @@ export default function KnowledgeLibrary({ policies, selected }: { policies: Res
     </div>
     {selected !== "全球" && !directPolicies.length && selectedPolicies.length > 0 && <p className="mt-4 text-xs leading-relaxed text-ink-soft">以下为地区共同框架；本地要求尚待核对。</p>}
     {!shown.length && <p className="py-8 text-sm leading-relaxed text-ink-soft">{selectedPolicies.length ? "当前筛选下暂无已核对资料。" : "该地区当前要求尚待补充与核对；没有资料不代表没有披露义务。"}</p>}
-    {view === "files" ? <>
+    {view === "files" && localSystems.length > 0 && shown.length > 0 ? <KnowledgeSystemLibrary key={`${selected}:${filter}`} systems={localSystems} policies={shown} /> : view === "files" ? <>
       <div className="mt-5 grid gap-x-8 lg:grid-cols-2">
         {shown.slice(0, limit).map((item) => <KnowledgePolicyCard key={item.id} item={item} />)}
       </div>

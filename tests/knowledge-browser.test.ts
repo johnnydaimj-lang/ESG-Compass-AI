@@ -10,7 +10,7 @@ import WorldMapSection from "../components/WorldMapSection";
 import KnowledgeLibrary from "../components/KnowledgeLibrary";
 
 const evidence = JSON.parse(readFileSync("data/knowledge-policy-evidence.json", "utf8"));
-const { policies } = resolveKnowledgeEvidence(evidence, "esg-disclosure", "2026-12-03");
+const { policies } = resolveKnowledgeEvidence(evidence, "esg-disclosure", "2026-12-08");
 
 test("Chinese document jurisdictions retain canonical labels while map labels unify", () => {
   for (const [id, name] of [["cn", "中国大陆"], ["hk", "中国香港"], ["mo", "中国澳门"], ["tw", "中国台湾"]]) {
@@ -37,7 +37,7 @@ test("local policies never bleed across the four Chinese jurisdictions", () => {
     assert.ok(selected.every((item) => item.region === region && item.countryIds.length === 1 && item.countryIds[0] === code));
   }
   assert.equal(selectKnowledgePolicies(policies, "中国澳门", "mo").length, 0);
-  assert.equal(selectKnowledgePolicies(policies, "中国大陆", "cn").length, 8);
+  assert.equal(selectKnowledgePolicies(policies, "中国大陆", "cn").length, 17);
   assert.equal(selectKnowledgePolicies(policies, "中国台湾", "tw").length, 1);
   assert.ok(selectKnowledgePolicies(policies, "法国", "fr").some((item) => item.region === "欧盟"));
 });
@@ -58,8 +58,8 @@ test("timeline uses exact reviewed events, deduplicates publication and never ad
 
 test("new evidence is reviewed in full, correctly versioned and stays outside unrelated topics", () => {
   assert.equal(policies.length, evidence.policies.filter((item: { zoneId: string; additionalZoneIds?: string[]; reviewedOn: string }) =>
-    item.reviewedOn <= "2026-12-03" && (item.zoneId === "esg-disclosure" || item.additionalZoneIds?.includes("esg-disclosure"))).length);
-  assert.equal(policies.length, 30);
+    item.reviewedOn <= "2026-12-08" && (item.zoneId === "esg-disclosure" || item.additionalZoneIds?.includes("esg-disclosure"))).length);
+  assert.equal(policies.length, 48);
   assert.equal(resolveKnowledgeEvidence(evidence, "climate-risk", "2026-12-03").policies.length, 10);
   assert.equal(resolveKnowledgeEvidence(evidence, "biodiversity", "2026-12-07").policies.length, 4);
   const uk = policies.find((item) => item.id === "uk-fca-ps26-19-uk-srs")!;
