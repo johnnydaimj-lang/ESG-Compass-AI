@@ -492,3 +492,7 @@ matchesRecentUpdates对esg-disclosure采用标题的实质报告信号；通用�
 lib/hotspots.ts 的 selectHotspots 同时用于管道发布和 publication-store 读取。实际文章URL用 tldts Public Suffix List 识别发布站点，搜索/社交/未解析记录不贡献关注；同站、规范URL、相同原标题或长正文通过连通分组保守去重，最早出版时间阻止重复导入刷新。仅公开合格、非SIGNAL、根节点或高置信SAME_OCCURRENCE参与；至少两组且含recommended/scorePass精选，复用现有48小时/24小时衰减。宽泛SAME_STORY及sourceRefs不提供关注证据。域名/同稿分组不是所有权、真实性或独立核实证明。
 
 公开读取重新计算，旧hotspots快照不能绕过门槛；日报按自身generatedAt复核既有热点条目，保留其他栏目。新管道日报仅接收合格hotspots。新增可选hotspotRuleVersion/attentionReason字段；本轮趋势unknown、trendPct=null、badges空，首页及事件详情移除增长箭头及旧曲线并停止传热度历史。旧stories/heat-history留作历史内部数据，不作为新热点证据。完整边界见HOTSPOT_OPTIMIZATION_PLAN.md。
+
+## 2026-12-09 首次采集时间与评分版本边界
+
+ContentItem增加可选firstCollectedAt；管道接收真正新身份时记录本机观察时间，原ID/规范文章URL重抓沿用首次值，旧记录无值不补为今天。scoring-cohort.ts提供清单hash、ID/文章URL别名防回刷、政策范围、发布时间与首次接收双时间门槛、缺失/未来日期及未解析搜索地址待审、先前版本归属保留的纯函数。实际切换时须无在途抓取并冻结当时完整历史清单，今日计划不能作为切换清单。此函数尚不是active生产适配器；版本归属持久账本、阈值校准及回退验收须在实际接管前完成。旧生产模型、评分及历史内容保持原链路；影子基线与r8开发样本分开统计。

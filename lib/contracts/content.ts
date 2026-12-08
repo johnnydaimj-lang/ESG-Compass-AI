@@ -107,6 +107,8 @@ export interface ContentItem {
   region: string;
   publishedAt: string;
   importanceLevel: ImportanceLevel;
+  /** Actual first ingestion, never inferred from publication or a later retry. */
+  firstCollectedAt?: string;
   summary: string;
   titleZh?: string;
   summaryZh?: string;

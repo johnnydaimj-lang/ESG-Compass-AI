@@ -24,6 +24,7 @@ import { closeBrowserRender, collectBrowserRenderSource, collectCrossrefSource, 
 import { buildDailyReport } from "@/lib/pipeline/daily";
 import { calculateHeat } from "@/lib/pipeline/heat";
 import { selectHotspots } from "@/lib/hotspots";
+import { firstCollectionTime } from "@/lib/pipeline/scoring-cohort";
 import { prefilterMaterial } from "@/lib/pipeline/prefilter";
 import { promptVersion, promptVersions } from "@/lib/pipeline/prompt";
 import { toPublishedItem, type ProcessedMaterial } from "@/lib/pipeline/publication";
@@ -383,8 +384,11 @@ async function acquireMaterials(
 
   // 实时结果优先，快照材料补齐尚未实现适配器的信源，避免公开内容在切换时消失。
   const byId = new Map<string, RawMaterial>();
+  const snapshotContents = snapshot.map((item) => item.content);
+  const observedAt = new Date().toISOString();
   for (const material of snapshot) byId.set(material.id, material);
   for (const material of collected) {
+    material.content.firstCollectedAt = firstCollectionTime(material.content, snapshotContents, observedAt);
     const existing = byId.get(material.id);
     if (existing) {
       retainOriginalBody(material, existing);

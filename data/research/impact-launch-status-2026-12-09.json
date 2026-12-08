@@ -1,0 +1,93 @@
+{
+  "asOf": "2026-12-09",
+  "targetLaunch": "2026-12-18T14:00:00+08:00",
+  "readinessReview": "2026-12-17T14:00:00+08:00",
+  "activationAt": null,
+  "state": "shadow_not_activated",
+  "scope": "newly collected and newly published policy materials only; historical records and backfills retain legacy scoring",
+  "dailyBaseline": {
+    "lastObservedAt": "2026-12-08T06:18:48.865Z",
+    "sampleCount": 21,
+    "observedDays": [
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-07",
+      "2026-12-08"
+    ],
+    "needsReview": 21,
+    "shortInputs": 20,
+    "validQuotes": {
+      "valid": 47,
+      "total": 47,
+      "rate": 1
+    },
+    "stability": {
+      "pairedRuns": 19,
+      "meanAbsoluteScoreDifference": 1.9473684210526316
+    },
+    "independentReview": "not_verified"
+  },
+  "candidateR8": {
+    "positiveDevelopmentCases": 2,
+    "acceptedScores": [
+      61,
+      63
+    ],
+    "validNegativeCases": 1,
+    "negativeRejected": true,
+    "excludedMixedInputAttempts": 1,
+    "independentAccuracy": null,
+    "productionActive": false,
+    "pairAlignment": "SAF61/storage63 does not establish agreement with earlier SAF preference; bounded official inputs differ from earlier editorial cards, so matched-input review is required."
+  },
+  "holdout": {
+    "caseCount": 50,
+    "reviewerOne": 0,
+    "reviewerTwo": 0,
+    "adjudication": 0,
+    "firstBatch": 10,
+    "firstBatchBodiesPresent": 0,
+    "firstBatchStatus": "draft_input_triage_only; source supplementation required before formal review"
+  },
+  "userFeedback": {
+    "recordedOn": "2026-12-09",
+    "rawAnswers": [
+      "不设默认偏好，逐例判断",
+      "人工快速判断后再决定",
+      "我先复核一批，并另安排第二位复核者"
+    ],
+    "appliedToProduction": false,
+    "policy": "No blanket region/scope/severity boosts. Human review for ambiguous evidence; two independent reviewers before adoption."
+  },
+  "blockers": [
+    "Input completeness and event consistency",
+    "Frozen candidate validated on new independent samples",
+    "50-case independent double review and disagreement adjudication",
+    "New-score threshold calibration, not automatic reuse of legacy cutoff",
+    "Active model adapter and routing, immutable cohort ledger and rollback drill"
+  ],
+  "implementation": {
+    "collectionTimestamp": "firstCollectedAt for genuinely newly collected identities only",
+    "routingGuard": "offline-tested; not an active production model adapter",
+    "cutoverBaseline": "must be frozen at actual activation, not on plan date"
+  },
+  "note": "47 exact quote matches are not 47 verified conclusions; r8 development cases and baseline daily cohort are not pooled. Target date is conditional, not an activation timer.",
+  "validation": {
+    "fullRegressionTests": 259,
+    "cohortBoundaryTests": 6,
+    "productionBuild": "passed",
+    "publicScoringChanged": false,
+    "publicationRecordsChanged": false,
+    "automation": {
+      "id": "esg-compass",
+      "state": "ACTIVE",
+      "cadence": "08:00/14:00/20:00 Asia/Shanghai",
+      "sameChat": true,
+      "planUpdatedAndVerified": true,
+      "futureExecutionGuaranteed": false
+    }
+  }
+}
