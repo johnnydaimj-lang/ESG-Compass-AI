@@ -2966,7 +2966,10 @@
       "documentVersion": "2026年8月公开方法学",
       "reviewedOn": "2026-12-09",
       "evidenceLocator": "第1节目标与21项准则；第2节问卷、管理体系指标和证据；第3节局限。",
-      "reviewMethod": "assistant_source_check"
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "esg-rating"
+      ]
     },
     {
       "id": "psci-principles-2023",
@@ -3687,7 +3690,10 @@
       "documentVersion": "官方奖牌规则，2026年核对",
       "reviewedOn": "2026-12-09",
       "evidenceLocator": "Medals：Silver Top15%、percentile publication及eligibility criteria。",
-      "reviewMethod": "assistant_source_check"
+      "reviewMethod": "assistant_source_check",
+      "additionalZoneIds": [
+        "esg-rating"
+      ]
     },
     {
       "id": "tnfd-leap-v2-2026",
@@ -4631,6 +4637,875 @@
       "evidenceLocator": "2026-01-29公司公告：Buyback service sourced almost686500，FY24为495000。",
       "reviewMethod": "assistant_source_check",
       "publishedOn": "2026-01-29"
+    },
+    {
+      "id": "icma-slbp-2024",
+      "zoneId": "green-finance",
+      "region": "全球",
+      "countryIds": [],
+      "title": "ICMA：可持续发展挂钩债券原则",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "围绕关键绩效指标、目标、债券特征、报告与核验组织挂钩融资。",
+      "appliesTo": "采用可持续发展挂钩债券结构的发行人及参与机构。",
+      "timing": "当前原则为2024版；KPI示例库另有2025更新。",
+      "limitation": "不是要求所有资金用于绿色项目；示例指标不等于适合所有发行人，合同后果须核对条款。",
+      "issuer": "国际资本市场协会（ICMA）",
+      "sourceUrl": "https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/sustainability-linked-bond-principles-slbp/",
+      "issuerHost": "www.icmagroup.org",
+      "documentVersion": "SLBP 2024；KPI Registry 2025",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "SLBP版本、Illustrative KPIs Registry、五项核心内容。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "icma-transition-handbook-2025",
+      "zoneId": "green-finance",
+      "region": "全球",
+      "countryIds": [],
+      "title": "ICMA：企业层面的气候转型融资手册",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "将转型战略、治理、业务重要性、科学路径与实施透明度作为企业融资的解释基础。",
+      "appliesTo": "希望通过债务市场支持气候转型的发行人。",
+      "timing": "2025年11月版；部分旧中文译本仍为2023版。",
+      "limitation": "企业层面指引，不是独立的绿色项目目录；转型计划不等于已经实现减排。",
+      "issuer": "国际资本市场协会（ICMA）",
+      "sourceUrl": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2025-updates/Climate-Transition-Finance-Handbook-November-2025.pdf",
+      "issuerHost": "www.icmagroup.org",
+      "documentVersion": "CTFH · November 2025",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "四项要素及新增转型计划附件。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "icma-transition-bonds-2025",
+      "zoneId": "green-finance",
+      "region": "全球",
+      "countryIds": [],
+      "title": "ICMA：气候转型债券发行指引",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "为高排放活动转型项目提供资金用途、项目选择、资金管理、报告及避免碳锁定的指引。",
+      "appliesTo": "考虑采用CTB标签或转型主题挂钩债券的发行人。",
+      "timing": "2025年11月发布；2026年6月另有FAQ解释。",
+      "limitation": "自愿原则，不将化石能源项目自动视为绿色，也不自动重分类已发行债券。",
+      "issuer": "国际资本市场协会（ICMA）",
+      "sourceUrl": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2025-updates/Climate-Transition-Bond-Guidelines-CTBG-November-2025.pdf",
+      "issuerHost": "www.icmagroup.org",
+      "documentVersion": "CTBG · November 2025",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "第1节与第2.1节：对CTFH的补充、转型项目定义和防护条件。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "icma-guidance-handbook-2026",
+      "zoneId": "green-finance",
+      "region": "全球",
+      "countryIds": [],
+      "title": "ICMA：可持续债券应用问答",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "帮助解释不同可持续债券原则及转型债券标签在实际交易中的使用。",
+      "appliesTo": "发行人、安排人、投资者与外部评审机构。",
+      "timing": "2026年6月更新，转型债券另有专门FAQ。",
+      "limitation": "应用解释不能代替发行文件、当地规则或完整外部评审；译本年份须单独核对。",
+      "issuer": "国际资本市场协会（ICMA）",
+      "sourceUrl": "https://www.icmagroup.org/sustainable-finance/the-principles-guidelines-and-handbooks/guidance-handbook-and-q-and-a/",
+      "issuerHost": "www.icmagroup.org",
+      "documentVersion": "Guidance Handbook · June 2026",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "2026 edition及Climate Transition Bond Guidelines FAQs。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "lma-green-loans-2025",
+      "zoneId": "green-finance",
+      "region": "全球",
+      "countryIds": [],
+      "title": "LMA／APLMA／LSTA：绿色贷款原则",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "围绕绿色项目的资金用途、项目评估选择、资金管理与报告设置贷款框架。",
+      "appliesTo": "绿色贷款借款人、贷款行及安排机构。",
+      "timing": "原则为2025年3月版；配套绿色与社会贷款应用指南已在2026年11月更新。",
+      "limitation": "不是一般企业贷款全部自动变绿；原则、最新解释和具体合同需分别核对。",
+      "issuer": "LMA／APLMA／LSTA",
+      "sourceUrl": "https://www.lma.eu.com/application/files/1917/4298/0817/Green_Loan_Principles_-_26_March_2025.pdf",
+      "issuerHost": "www.lma.eu.com",
+      "documentVersion": "GLP · 26 March 2025",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "GLP四项核心要素；LMA资源页列明配套指南更新。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "lma-linked-loans-2025",
+      "zoneId": "green-finance",
+      "region": "全球",
+      "countryIds": [],
+      "title": "LMA／APLMA／LSTA：可持续发展挂钩贷款原则",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "将贷款经济特征与借款人的重要且具挑战性的可持续绩效目标联系。",
+      "appliesTo": "采用SLL结构的借款人、贷款行及安排机构。",
+      "timing": "2025年3月版，后续配套解释须另行核对。",
+      "limitation": "不因设置一个容易达成的指标就证明融资可信；不是资金用途型绿贷，也不保证利率降低。",
+      "issuer": "LMA／APLMA／LSTA",
+      "sourceUrl": "https://www.lma.eu.com/application/files/2317/4481/8026/Sustainability-Linked_Loan_Principles_-_26_March_2025_.pdf",
+      "issuerHost": "www.lma.eu.com",
+      "documentVersion": "SLLP · 26 March 2025",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "KPI选择、SPT校准、贷款特征、报告与核验。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "ifc-green-bond-reporting",
+      "zoneId": "green-finance",
+      "region": "全球",
+      "countryIds": [],
+      "title": "IFC：绿债框架与资金及影响报告",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "以发行框架、年度报告与项目资料展示绿债资金及预期环境影响。",
+      "appliesTo": "拟建立绿债资金分配和影响报告流程的发行人。",
+      "timing": "页面提供截至2026年6月30日的发行及年度报告入口。",
+      "limitation": "IFC自身融资实践，不是所有企业的法定义务；发行额、项目分配额和环境成果不可混同。",
+      "issuer": "国际金融公司（IFC）",
+      "sourceUrl": "https://www.ifc.org/en/about/funding-and-investor-relations/green-bonds",
+      "issuerHost": "www.ifc.org",
+      "documentVersion": "Green Bonds · 截至2026财年公开资料",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "Green Bond Framework、年度报告及Cumulative Green Bond Issuance。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "eu-taxonomy-navigation",
+      "zoneId": "green-finance",
+      "region": "欧盟",
+      "countryIds": [
+        "at",
+        "be",
+        "bg",
+        "hr",
+        "cy",
+        "cz",
+        "dk",
+        "ee",
+        "fi",
+        "fr",
+        "de",
+        "gr",
+        "hu",
+        "ie",
+        "it",
+        "lv",
+        "lt",
+        "lu",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "si",
+        "es",
+        "se"
+      ],
+      "title": "欧盟：绿色分类标准与适用工具",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "区分活动是否被覆盖、是否符合筛选条件，以及重大贡献、无重大损害和最低保障。",
+      "appliesTo": "需要判断欧盟活动分类或相关披露的金融与非金融企业。",
+      "timing": "框架法规2020年生效，具体活动和披露依配套法案及主体适用范围。",
+      "limitation": "此卡为官方导航，不把所有成员国本地法及最新授权法案逐项审查视为完成；被分类覆盖不等于符合。",
+      "issuer": "欧盟委员会 · DG FISMA",
+      "sourceUrl": "https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/eu-taxonomy-sustainable-activities_en",
+      "issuerHost": "finance.ec.europa.eu",
+      "documentVersion": "Taxonomy Regulation及配套法案导航 · 2026-11-26",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "What the EU is doing、四项条件、Navigator和配套法案入口。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "cn-green-finance-catalogue-2025",
+      "zoneId": "green-finance",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "title": "中国大陆：绿色金融支持项目目录（2025年版）",
+      "status": "current",
+      "documentKind": "法规原文",
+      "summary": "统一各类绿色金融产品的项目识别基础，并明确历史贷款、债券的衔接安排。",
+      "appliesTo": "适用绿色金融产品相关主体；通知明确暂不适用沪深北上市和股票发行、新三板挂牌和股票发行。",
+      "timing": "2025-10-01起施行；存量及已申报债券按通知第三条分别判断。",
+      "limitation": "进入目录不等于自动获贷、发行获批或获得优惠；不将新目录追溯覆盖所有存量产品。",
+      "issuer": "中国人民银行／金融监管总局／中国证监会（中国政府网公开通知）",
+      "sourceUrl": "https://app.www.gov.cn/govdata/gov/202507/15/532790/article.html",
+      "issuerHost": "app.www.gov.cn",
+      "documentVersion": "联合通知及2025版目录",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "通知第一、三、五条；央行173页原始目录已另核对。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2025-07-15",
+      "applicationStartsOn": "2025-10-01"
+    },
+    {
+      "id": "cn-green-bond-principles-2022",
+      "zoneId": "green-finance",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "title": "中国大陆：中国绿色债券原则",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "以募集资金用途、项目评估选择、资金管理和信息披露组织绿债发行。",
+      "appliesTo": "境内绿色债券发行人及相关机构，按具体市场和产品规则使用。",
+      "timing": "2022年发布，项目认定另与2025版目录及其衔接规则核对。",
+      "limitation": "原则与项目目录作用不同，不替代发行审批及具体市场规则；本次可核对官方索引，PDF正文访问受限。",
+      "issuer": "绿色债券标准委员会 · 交易商协会官网",
+      "sourceUrl": "https://www.nafmii.org.cn/ggtz/gg/202207/P020220801631427094313.pdf",
+      "issuerHost": "www.nafmii.org.cn",
+      "documentVersion": "2022年第1号公告及原则",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "官方公告索引、原则四项机制；未声称本次完整下载PDF。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "hk-taxonomy-phase2a-2026",
+      "zoneId": "green-finance",
+      "region": "中国香港",
+      "countryIds": [
+        "hk"
+      ],
+      "title": "中国香港：可持续金融分类目录第二阶段A",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "扩展分类覆盖，加入转型和气候适应元素，帮助判断绿色及可持续融资活动。",
+      "appliesTo": "使用香港分类目录的银行、企业及市场参与方。",
+      "timing": "2026-01-22发布Phase 2A；后续Phase 2B不能与该版本混同。",
+      "limitation": "分类参考不等于自动获融资；适用范围为香港市场，不能作为中国大陆或港澳台共同制度。",
+      "issuer": "香港金融管理局（香港政府新闻公报）",
+      "sourceUrl": "https://www.info.gov.hk/gia/general/202601/22/P2026012200254p.htm",
+      "issuerHost": "www.info.gov.hk",
+      "documentVersion": "Hong Kong Taxonomy · Phase 2A",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "官方公报全文及Phase 2A原始文件入口。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2026-01-22"
+    },
+    {
+      "id": "sg-asia-taxonomy-2026",
+      "zoneId": "green-finance",
+      "region": "新加坡",
+      "countryIds": [
+        "sg"
+      ],
+      "title": "新加坡：亚洲可持续金融分类标准第二版",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "更新能源、水运、钢铁和数据中心等技术筛选，并配套价值链赋能活动的应用说明。",
+      "appliesTo": "在新加坡及亚洲市场使用该分类的金融机构和企业。",
+      "timing": "官方资料页发布日期为2026-11-10；不再仅展示2023首版。",
+      "limitation": "MAS支持的市场分类指引，不是所有东盟国家统一法律；逐项核对技术阈值和当地要求。",
+      "issuer": "新加坡可持续金融协会（SSFA，MAS支持）",
+      "sourceUrl": "https://www.ssfa.org.sg/ssfa-resources/sg-asia-taxonomy/",
+      "issuerHost": "www.ssfa.org.sg",
+      "documentVersion": "SAT Second Edition · 2026",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "Introduction、Second edition与2026配套Guidance。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2026-11-10"
+    },
+    {
+      "id": "jp-transition-finance-2025",
+      "zoneId": "green-finance",
+      "region": "日本",
+      "countryIds": [
+        "jp"
+      ],
+      "title": "日本：气候转型融资基本指针（2025版）",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "将融资与企业长期战略、科学路径及实施透明度联系，支持转型活动的可信判断。",
+      "appliesTo": "在日本开展转型融资的企业及金融机构。",
+      "timing": "2025-03-31修订；原发布页同时保留2021旧版，阅读时选择2025附件。",
+      "limitation": "不是为所有高排放项目提供绿色认定；融资安排仍需符合适用法律及产品条款。",
+      "issuer": "日本金融厅／经济产业省／环境省",
+      "sourceUrl": "https://www.fsa.go.jp/news/r2/singi/20210507_2.html",
+      "issuerHost": "www.fsa.go.jp",
+      "documentVersion": "基本指针2025版",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "令和7年部分修订说明、2025版附件及修订要点。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "au-sustainable-taxonomy",
+      "zoneId": "green-finance",
+      "region": "澳大利亚",
+      "countryIds": [
+        "au"
+      ],
+      "title": "澳大利亚：可持续金融分类标准",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "为绿色与转型融资提供结合本地经济特征的分类及技术标准。",
+      "appliesTo": "采用澳洲分类标准的投资者、金融机构及企业。",
+      "timing": "2025年6月发布，ASFI负责后续维护和扩展。",
+      "limitation": "属于市场应用分类工具，不是所有企业统一法定义务；后续扩展、部门阈值和验证分别核对。",
+      "issuer": "澳大利亚可持续金融研究院（ASFI）",
+      "sourceUrl": "https://www.asfi.org.au/australian-taxonomy/",
+      "issuerHost": "www.asfi.org.au",
+      "documentVersion": "Australian Sustainable Finance Taxonomy · June 2025",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "Australian Taxonomy、发布及custodian/implementation说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "za-taxonomy-implementation",
+      "zoneId": "green-finance",
+      "region": "南非",
+      "countryIds": [
+        "za"
+      ],
+      "title": "南非：绿色金融分类的应用与改进",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "指出分类应用中无重大损害、最低社会保障和本地化操作仍需完善。",
+      "appliesTo": "参考南非绿色金融分类的金融机构与企业。",
+      "timing": "2025-03-26公布技术报告说明，基于既有分类。",
+      "limitation": "这是官方应用评估，不是新修订分类法已生效的证明；逐行业标准仍须回到正式目录。",
+      "issuer": "南非国库（政府官网）",
+      "sourceUrl": "https://www.gov.za/news/media-statements/treasury-assessing-international-interoperability-and-usability-south-african",
+      "issuerHost": "www.gov.za",
+      "documentVersion": "2025年官方互操作性与可用性说明",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "报告主要结论及DNSH/MSS应用挑战。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2025-03-26"
+    },
+    {
+      "id": "mx-sustainable-taxonomy",
+      "zoneId": "green-finance",
+      "region": "墨西哥",
+      "countryIds": [
+        "mx"
+      ],
+      "title": "墨西哥：可持续分类标准与更新",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "将环境和社会目标纳入活动识别，包含性别平等指标，并展示后续修订工作。",
+      "appliesTo": "在墨西哥使用该分类的金融机构与企业。",
+      "timing": "首版2023发布；2026生物多样性等更新工作不自动视为最终标准。",
+      "limitation": "本次核对官方可检索内容，动态页面正文访问不稳定；不推断2026草案已全部定稿。",
+      "issuer": "墨西哥财政与公共信贷部（SHCP）",
+      "sourceUrl": "https://www.finanzassostenibles.hacienda.gob.mx/es/finanzassostenibles/taxonomia",
+      "issuerHost": "www.finanzassostenibles.hacienda.gob.mx",
+      "documentVersion": "2023首版及2026更新工作入口",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "官方平台Taxonomía、IIG及Revisión y actualización检索定位。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "br-sustainable-taxonomy",
+      "zoneId": "green-finance",
+      "region": "巴西",
+      "countryIds": [
+        "br"
+      ],
+      "title": "巴西：可持续分类标准的制度与实施",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "通过跨机构委员会维护分类体系，为可持续活动识别提供制度基础。",
+      "appliesTo": "使用巴西分类标准的金融机构、企业和公共部门。",
+      "timing": "2025年11月公布制度说明；后续章节及2026修订应另行核对。",
+      "limitation": "本页为官方说明，不把成立制度等同每项活动标准或全部企业义务已适用。",
+      "issuer": "巴西财政部",
+      "sourceUrl": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2025/novembro/governo-publica-decreto-que-institui-a-taxonomia-sustentavel-brasileira",
+      "issuerHost": "www.gov.br",
+      "documentVersion": "Decreto 12.705及第一版制度说明",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "Decreto 12.705、CITSB及分类文件入口。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "uk-taxonomy-outcome-2025",
+      "zoneId": "green-finance",
+      "region": "英国",
+      "countryIds": [
+        "gb"
+      ],
+      "title": "英国：不推进本国绿色分类标准的咨询结论",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "政府在咨询后决定不将英国绿色分类标准作为其可持续金融框架的一部分。",
+      "appliesTo": "原拟使用英国本国分类标准的企业及金融市场参与者。",
+      "timing": "2025-07-15公布结论，原2024咨询不是现行分类标准。",
+      "limitation": "不推进该工具不等于撤销所有可持续金融、披露或反漂绿规则。",
+      "issuer": "英国财政部",
+      "sourceUrl": "https://www.gov.uk/government/consultations/uk-green-taxonomy",
+      "issuerHost": "www.gov.uk",
+      "documentVersion": "Consultation outcome · 15 July 2025",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "Detail of outcome和Consultation Response。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2025-07-15"
+    },
+    {
+      "id": "us-dws-esg-enforcement-2023",
+      "zoneId": "green-finance",
+      "region": "美国",
+      "countryIds": [
+        "us"
+      ],
+      "title": "美国：DWS投资流程ESG声明执法案例",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "SEC就DWS的ESG投资流程表述作出独立执法，ESG事项和解罚款1900万美元。",
+      "appliesTo": "作出ESG投资流程或控制声明的投资管理机构。",
+      "timing": "2023-09-25历史执法公告。",
+      "limitation": "同日总罚款2500万美元还含600万美元反洗钱事项，不能全部算ESG罚款；当事方未承认或否认认定。",
+      "issuer": "美国证券交易委员会（SEC）",
+      "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2023-194",
+      "issuerHost": "www.sec.gov",
+      "documentVersion": "2023-194 · 2023-09-25",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "ESG与AML两项独立行动及罚款段。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2023-09-25"
+    },
+    {
+      "id": "iosco-rating-recommendations",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "countryIds": [],
+      "title": "IOSCO：评级与数据产品十项建议",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "围绕方法透明、质量、利益冲突、保密、使用方尽调及企业沟通提出建议。",
+      "appliesTo": "评级和数据提供方、使用方、受评企业及监管机构。",
+      "timing": "2021年建议；各市场的落实形式和适用时间不同。",
+      "limitation": "国际建议不是全球统一强制牌照。当前读取FSB收录的十项建议，IOSCO原始PDF访问受限。",
+      "issuer": "IOSCO建议 · 金融稳定理事会（FSB）收录",
+      "sourceUrl": "https://www.fsb.org/2021/11/environmental-social-and-governance-esg-ratings-and-data-products-providers/",
+      "issuerHost": "www.fsb.org",
+      "documentVersion": "2021年最终建议 · FSB官方标准条目",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "FSB条目Recommendation 1—10及View the Standard链接。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "msci-esg-methodology-2026",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "countryIds": [],
+      "title": "MSCI：行业相对的ESG财务风险与机遇评级",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "结合行业重要议题、风险暴露与管理能力，形成AAA至CCC的行业相对评级。",
+      "appliesTo": "MSCI覆盖企业及评级使用方。",
+      "timing": "本次按当前原始PDF的2026年11月版核对，不沿用搜索结果中的3月版。",
+      "limitation": "财务重要性与行业相对表现不是企业对社会环境全部影响，也不能与其他机构分数直接换算。",
+      "issuer": "MSCI Sustainability & Climate",
+      "sourceUrl": "https://www.msci.com/downloads/documents/access/sustainability-and-climate-resources-and-disclosures/msci-sustainability-and-climate-methodologies/esg-ratings/core-methodologies/esg-ratings-methodology.pdf",
+      "issuerHost": "www.msci.com",
+      "documentVersion": "ESG Ratings Methodology · November 2026",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "第1.1节Objective/Key features、第2节评级与分数及版本封面。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "msci-issuer-feedback",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "countryIds": [],
+      "title": "MSCI：企业数据核对与沟通入口",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "受评企业可通过MSCI ONE查看相关资料、提交数据反馈并获取公开方法资源。",
+      "appliesTo": "已纳入MSCI相关产品覆盖范围的发行人。",
+      "timing": "按当前入口与账户权限使用；不是统一的年度填报截止日。",
+      "limitation": "反馈不保证评级提升；不得用编造数据或购买咨询替代可核验事实。",
+      "issuer": "MSCI",
+      "sourceUrl": "https://www.msci.com/discover-msci/resources-for-issuers",
+      "issuerHost": "www.msci.com",
+      "documentVersion": "Resources for Issuers · 2026-12核对",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "Our commitment to you、MSCI ONE和Issuer Academy。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "msci-formal-complaints",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "countryIds": [],
+      "title": "MSCI：正式投诉与数据反馈的区别",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "对方法在个别评级中的应用等正式异议设置专门投诉程序。",
+      "appliesTo": "符合程序范围的用户、受评对象及发行人。",
+      "timing": "依当前投诉政策和指定渠道处理。",
+      "limitation": "正式投诉与日常数据纠错分开；意见不同不意味着机构必须改变评级。",
+      "issuer": "MSCI",
+      "sourceUrl": "https://www.msci.com/legal/sustainability-and-climate-resources-and-disclosures/formal-sustainability-and-climate-complaints",
+      "issuerHost": "www.msci.com",
+      "documentVersion": "Formal S&C Complaints · 2026-12核对",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "Formal Complaint Handling Policy、适用主体及投诉事项。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "sustainalytics-risk-methodology",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "countryIds": [],
+      "title": "Sustainalytics：未管理ESG风险评级",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "以企业价值面临的未管理ESG风险为核心，区分风险暴露与风险管理。",
+      "appliesTo": "使用ESG Risk Ratings的企业及投资者。",
+      "timing": "索引列有2026-12-01等版本；历史归档不等于已完成所有当前参数核对。",
+      "limitation": "风险分通常越低越好，不与MSCI字母评级直接换算；风险、争议、转型等不同产品分别阅读。",
+      "issuer": "Morningstar Sustainalytics",
+      "sourceUrl": "https://www.sustainalytics.com/morningstar-sustainalytics-ratings-transparency/methodology-disclosure-archive",
+      "issuerHost": "www.sustainalytics.com",
+      "documentVersion": "ESG Risk Ratings · 2026-12公开方法及历史版本索引",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "ESG Risk Ratings定义及历史方法/披露表索引。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "sp-csa-results-2026",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "countryIds": [],
+      "title": "S&P Global：CSA评分、同行比较与年度版本",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "解释CSA分数、同行百分位及当年与上年数据混用情况下的比较。",
+      "appliesTo": "参加CSA及使用相关分数的企业、研究者。",
+      "timing": "2026周期分数滚动发布，同行基准中可能仍包含2025分数。",
+      "limitation": "方法逐年更新，跨年分数不完全可比；不能将评分、入选年鉴和指数纳入视为同一结果。",
+      "issuer": "S&P Global Sustainable1",
+      "sourceUrl": "https://www.spglobal.com/sustainable1/en/csa/tutorials/how-to-access-and-interpret-your-csa-results",
+      "issuerHost": "www.spglobal.com",
+      "documentVersion": "CSA results tutorial · 2026周期",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "2025/2026混合基准、not fully comparable及percentile说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "sp-csa-company-concerns",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "countryIds": [],
+      "title": "S&P Global：CSA查询与重新评估程序",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "区分评分解释查询与潜在评估遗漏的重新评估请求，要求通过指定门户提交。",
+      "appliesTo": "参加CSA且符合对应程序的企业。",
+      "timing": "2026版列明该周期查询截至2027-03-31；年鉴或指数另有相关安排。",
+      "limitation": "查询数量、范围和期限有限，提交请求不保证加分；不能用咨询合作代替正式复核程序。",
+      "issuer": "S&P Global Sustainable1",
+      "sourceUrl": "https://portal.s1.spglobal.com/survey/documents/SPGlobal_CSA_CompanyConcerns.pdf",
+      "issuerHost": "portal.s1.spglobal.com",
+      "documentVersion": "Company Concerns · December 2026",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "Assessment Queries、Reassessment Requests及2026周期日期。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "ftse-esg-scores-method",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "countryIds": [],
+      "title": "FTSE Russell：ESG评分与公开信息核对",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "按议题暴露加权形成评分，企业可核对公开资料；该研究流程不向发行人发送问卷。",
+      "appliesTo": "FTSE Russell覆盖企业、投资者及指数使用方。",
+      "timing": "具体方法版本以页面原始文件为准，企业反馈窗口依当期安排。",
+      "limitation": "FTSE Russell数据模型不能与LSEG其他ESG Scores产品混同；指数纳入另按指数方法。",
+      "issuer": "LSEG · FTSE Russell",
+      "sourceUrl": "https://www.lseg.com/en/ftse-russell/esg-scores",
+      "issuerHost": "www.lseg.com",
+      "documentVersion": "ESG Scores公开说明及Data Model Methodology入口",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "Key features、Data collection and corporate engagement及方法链接。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "cdp-scoring-2026",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "countryIds": [],
+      "title": "CDP：环境披露评分与A级名单",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "围绕环境披露及相应管理行动评分，气候、森林和水等议题分别看待。",
+      "appliesTo": "向CDP披露或使用其评分的企业及利益相关方。",
+      "timing": "2026评分及方法入口已公开；具体方法与响应内容按账户权限获取。",
+      "limitation": "评分只反映企业所报告的内容，不是完整可持续性衡量；A级不等于全企业ESG合规认证。",
+      "issuer": "CDP",
+      "sourceUrl": "https://www.cdp.net/en/data/scores",
+      "issuerHost": "www.cdp.net",
+      "documentVersion": "CDP Scores and A Lists · 2026",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "What is a CDP score、评分范围和not a full measure说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "uk-esg-ratings-final-2026",
+      "zoneId": "esg-rating",
+      "region": "英国",
+      "countryIds": [
+        "gb"
+      ],
+      "title": "英国：ESG评级监管最终规则与准备期",
+      "status": "adopted_future",
+      "documentKind": "官方公告",
+      "summary": "确定评级提供方准入、透明度及治理要求，并说明申请与实施准备。",
+      "appliesTo": "落入英国制度范围的评级提供者；使用者与受评企业需了解其权利和边界。",
+      "timing": "最终规则2026-11-03发布；申请入口2027-06-24开放，主要制度2028-06-29实施。",
+      "limitation": "已定稿不等于当前所有评级服务已须持牌；部分规则先行生效，豁免及过渡须单独查阅。",
+      "issuer": "英国金融行为监管局（FCA）",
+      "sourceUrl": "https://www.fca.org.uk/publications/policy-statements/ps26-22-esg-ratings-final-regime",
+      "issuerHost": "www.fca.org.uk",
+      "documentVersion": "PS26/22 · 2026-11-03",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "What we are changing、Next steps、申请与生效时间。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2026-11-03",
+      "applicationStartsOn": "2028-06-29"
+    },
+    {
+      "id": "jp-esg-provider-code",
+      "zoneId": "esg-rating",
+      "region": "日本",
+      "countryIds": [
+        "jp"
+      ],
+      "title": "日本：ESG评价与数据提供方行为准则",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "以质量、独立性、利益冲突、透明度和沟通等原则促进评级数据可信。",
+      "appliesTo": "在日本提供相关服务并自愿支持守则的机构。",
+      "timing": "2022-12-15定稿，支持名单后续另行更新。",
+      "limitation": "行为准则采用自愿支持方式，不是全部机构已经获监管认证的证明。",
+      "issuer": "日本金融厅（FSA）",
+      "sourceUrl": "https://www.fsa.go.jp/en/news/2022/20221215/20221215.html",
+      "issuerHost": "www.fsa.go.jp",
+      "documentVersion": "Final Code of Conduct · December 2022",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "Finalization、Code附件及Notification of Endorsement。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2022-12-15"
+    },
+    {
+      "id": "sg-esg-provider-code",
+      "zoneId": "esg-rating",
+      "region": "新加坡",
+      "countryIds": [
+        "sg"
+      ],
+      "title": "新加坡：ESG评级与数据提供方守则",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "为方法与数据透明、治理及利益冲突管理设定行业基础要求。",
+      "appliesTo": "在新加坡提供ESG评级与数据产品的机构及使用方。",
+      "timing": "2023年发布，自愿承诺与自我声明须按当前守则执行。",
+      "limitation": "自我声明不是MAS逐项认证；不推断已建立与欧盟相同的统一牌照制度。",
+      "issuer": "MAS与行业共创 · ICMA维护入口",
+      "sourceUrl": "https://www.icmagroup.org/sustainable-finance/icma-and-other-sustainable-finance-initiatives/mas-code-of-conduct-for-esg-rating-and-data-product-providers-2",
+      "issuerHost": "www.icmagroup.org",
+      "documentVersion": "Singapore Code of Conduct · 2023",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "Code概述、签署及Self-attestation说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "hk-esg-provider-code",
+      "zoneId": "esg-rating",
+      "region": "中国香港",
+      "countryIds": [
+        "hk"
+      ],
+      "title": "中国香港：ESG评级与数据产品自愿守则",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "通过治理、透明度、利益冲突及企业沟通原则提升市场信任。",
+      "appliesTo": "向香港市场提供ESG评级与数据服务的机构。",
+      "timing": "2024-10-03定稿，评级与数据提供方实施期不同，自我声明至少每年复核。",
+      "limitation": "ICMA明确不调查或确认每家签署方的实际采用；签署名单不是认证名单。",
+      "issuer": "香港证监会支持的行业工作组 · ICMA维护",
+      "sourceUrl": "https://www.icmagroup.org/sustainable-finance/icma-and-other-sustainable-finance-initiatives/the-hong-kong-esg-ratings-and-data-code-of-conduct-working-group-2/",
+      "issuerHost": "www.icmagroup.org",
+      "documentVersion": "Hong Kong VCoC · 3 October 2024",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "Signing up/applying、实施期及签署名单免责声明。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2024-10-03"
+    },
+    {
+      "id": "in-esg-provider-master-2025",
+      "zoneId": "esg-rating",
+      "region": "印度",
+      "countryIds": [
+        "in"
+      ],
+      "title": "印度：ESG评级提供方综合通函",
+      "status": "current",
+      "documentKind": "法规原文",
+      "summary": "整合评级提供者登记、评级运营、利益冲突、信息披露、复核与内部审计要求。",
+      "appliesTo": "SEBI登记的ESG评级提供方及通函明确涉及的上市实体等。",
+      "timing": "2025-07-11发布即适用；2026设立复审工作组不等于通函已被替代。",
+      "limitation": "属于适用主体监管要求，不是要求全球所有企业必须购买印度ESG评级。",
+      "issuer": "印度证券交易委员会（SEBI）",
+      "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1752231702474.pdf",
+      "issuerHost": "www.sebi.gov.in",
+      "documentVersion": "SEBI/HO/DDHS/DDHS-POD-2/P/CIR/2025/100",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "首页I—VII、第I—IV章和发行人review/appeal小节。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2025-07-11",
+      "applicationStartsOn": "2025-07-11"
+    },
+    {
+      "id": "cn-huazheng-esg-method",
+      "zoneId": "esg-rating",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "title": "中国大陆：华证ESG评级公开方法与范围",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "结合国际方法与中国资本市场特点，分析企业环境、社会及治理表现。",
+      "appliesTo": "使用华证对A股、港股等证券发行人评价的企业和研究者。",
+      "timing": "方法、数据和不同产品入口分别发布，历史结果按评价时点解释。",
+      "limitation": "商业方法学不是监管统一打分标准；完整数据和报告按服务许可使用。",
+      "issuer": "上海华证指数信息服务有限公司",
+      "sourceUrl": "https://www.chindices.com/esg-ratings.html",
+      "issuerHost": "www.chindices.com",
+      "documentVersion": "股票ESG评级公开介绍 · 2026-12核对",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "评级体系、股票方法入口、评价报告及数据服务说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "cn-guozheng-esg-method",
+      "zoneId": "esg-rating",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "title": "中国大陆：国证ESG评价方法",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "从E、S、G分析本地企业实践与绩效，结合分行业定权、公开数据及重大负面因素更新。",
+      "appliesTo": "国证ESG覆盖的A股企业及评价使用方。",
+      "timing": "公开页面说明季度更新，重大负面因素及时评估。",
+      "limitation": "评价方法和交易所法定披露要求不是同一制度；不能把评价分数作为无违法的证明。",
+      "issuer": "深圳证券信息有限公司 · 国证指数",
+      "sourceUrl": "https://www.cnindex.com.cn/zh_analytics/esg_ratings/index.html?act_menu=3",
+      "issuerHost": "www.cnindex.com.cn",
+      "documentVersion": "国证ESG公开方法入口 · 2026-12核对",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "评价方法、行业中性处理与评级更新说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "tw-esg-evaluation-2026",
+      "zoneId": "esg-rating",
+      "region": "中国台湾",
+      "countryIds": [
+        "tw"
+      ],
+      "title": "中国台湾：公司治理评鉴转为ESG评鉴",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "原公司治理评鉴调整为环境、社会、治理三构面，以比较引导上市柜公司改善。",
+      "appliesTo": "台湾市场适用评鉴的上市柜公司。",
+      "timing": "2026年转型更名；具体当年指标与作业方式应另查证券交易所原始文件。",
+      "limitation": "评鉴含超越法规的实践指标，不等同强制法条；不能将其作为中国全部市场的同一评级制度。",
+      "issuer": "台湾金融监督管理委员会 · 永续金融网",
+      "sourceUrl": "https://esg.fsc.gov.tw/SinglePage/Evaluation/",
+      "issuerHost": "esg.fsc.gov.tw",
+      "documentVersion": "ESG评鉴官方制度说明 · 2026",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "ESG评鉴段及三构面/2026更名说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "eu-esg-rating-distribution-2026",
+      "zoneId": "esg-rating",
+      "region": "欧盟",
+      "countryIds": [
+        "at",
+        "be",
+        "bg",
+        "hr",
+        "cy",
+        "cz",
+        "dk",
+        "ee",
+        "fi",
+        "fr",
+        "de",
+        "gr",
+        "hu",
+        "ie",
+        "it",
+        "lv",
+        "lt",
+        "lu",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "si",
+        "es",
+        "se"
+      ],
+      "title": "欧盟：评级第三方分发与过渡期说明",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "解释评级提供者申请期间，第三方继续发布或分发评级的条件。",
+      "appliesTo": "使用或分发欧盟制度范围内ESG评级的第三方及提供者。",
+      "timing": "2026-11-02之后须核对申请/通知及第14条登记册条件。",
+      "limitation": "过渡名单不等于最终获批；本次核对官方可检索声明，不代替逐机构实时登记查询。",
+      "issuer": "欧洲证券和市场管理局（ESMA）",
+      "sourceUrl": "https://www.esma.europa.eu/sites/default/files/2026-07/ESMA84-1427279869-1396_Public_Statement_on_Publication_or_distribution_of_ESG_ratings_by_third_parties_in_the_period_from_2_July_2026_until_authorisation__recogniti.pdf",
+      "issuerHost": "www.esma.europa.eu",
+      "documentVersion": "Public Statement · July 2026",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "官方声明第2页：2 November 2026与Article 14 register。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "us-tesla-esg-index-2022",
+      "zoneId": "esg-rating",
+      "region": "美国",
+      "countryIds": [
+        "us"
+      ],
+      "title": "美国：特斯拉2022年ESG指数剔除说明",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "指数提供方以2022年调仓说明行业相对评分与指数筛选如何影响成分股。",
+      "appliesTo": "分析ESG指数纳入或排除原因的企业及投资者。",
+      "timing": "2022年历史指数案例，不作为当前评级或当前指数成分结论。",
+      "limitation": "指数剔除不是行政处罚，也不是否定全部产品的环境贡献；本文面向机构，不转载完整报告。",
+      "issuer": "S&P Dow Jones Indices",
+      "sourceUrl": "https://www.spglobal.com/spdji/en/documents/education/education-sp-500-esg-index-defining-the-sustainable-core.pdf",
+      "issuerHost": "www.spglobal.com",
+      "documentVersion": "Index Education · November 2022",
+      "reviewedOn": "2026-12-10",
+      "evidenceLocator": "2022年调仓、Exhibit成分变化及Tesla条目。",
+      "reviewMethod": "assistant_source_check"
     }
   ],
   "trends": [
@@ -4822,6 +5697,74 @@
         "us-ftc-green-guides",
         "au-clorox-ocean-plastic",
         "fr-durability-index"
+      ]
+    },
+    {
+      "id": "finance-use-and-target",
+      "zoneId": "green-finance",
+      "title": "先分清融资结构，再谈绿色价值",
+      "summary": "绿债和绿贷关注项目资金用途，挂钩融资关注绩效目标与经济条款；选错结构会使报告和核验失焦。",
+      "evidenceIds": [
+        "icma-green-bond-principles-2025",
+        "lma-green-loans-2025",
+        "lma-linked-loans-2025"
+      ]
+    },
+    {
+      "id": "finance-local-pathways",
+      "zoneId": "green-finance",
+      "title": "分类标准在扩展，但没有全球通行认定",
+      "summary": "中国目录、亚洲和澳洲分类各有范围与技术要求；跨市场融资仍需逐项核对，不能凭一个绿色标签通用。",
+      "evidenceIds": [
+        "cn-green-finance-catalogue-2025",
+        "sg-asia-taxonomy-2026",
+        "au-sustainable-taxonomy"
+      ]
+    },
+    {
+      "id": "finance-evidence-matters",
+      "zoneId": "green-finance",
+      "title": "融资标签要有持续证据支撑",
+      "summary": "转型计划、资金分配和实际环境结果分别说明；外部评价与发行成功不能替代后续数据管理。",
+      "evidenceIds": [
+        "icma-transition-bonds-2025",
+        "ifc-green-bond-reporting",
+        "us-dws-esg-enforcement-2023"
+      ]
+    },
+    {
+      "id": "rating-purpose-first",
+      "zoneId": "esg-rating",
+      "title": "同为评级，回答的问题不同",
+      "summary": "行业相对的财务风险、未管理风险、环境披露和供应商管理体系不可按字母或百分数直接排列。",
+      "evidenceIds": [
+        "msci-esg-methodology-2026",
+        "sustainalytics-risk-methodology",
+        "cdp-scoring-2026",
+        "ecovadis-methodology-2026"
+      ]
+    },
+    {
+      "id": "rating-governance-shift",
+      "zoneId": "esg-rating",
+      "title": "评级监管与自愿守则并行",
+      "summary": "欧盟已适用监管，英国最终规则有准备期，日本和亚洲部分市场采用自愿守则；提供方与受评企业的义务不同。",
+      "evidenceIds": [
+        "eu-esg-rating-2024-3005",
+        "uk-esg-ratings-final-2026",
+        "jp-esg-provider-code",
+        "hk-esg-provider-code"
+      ]
+    },
+    {
+      "id": "rating-data-review",
+      "zoneId": "esg-rating",
+      "title": "关注版本和事实，少做单一分数比较",
+      "summary": "年度方法与同行样本变化会改变可比性；企业应维护证据，使用正式核对和异议渠道。",
+      "evidenceIds": [
+        "sp-csa-results-2026",
+        "sp-csa-company-concerns",
+        "msci-issuer-feedback"
       ]
     }
   ],
@@ -5758,6 +6701,270 @@
         "au-clorox-ocean-plastic"
       ],
       "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "finance-cn-path",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "region": "中国大陆",
+      "title": "先目录识别，再匹配产品要求",
+      "summary": "2025目录统一项目识别基础，存量衔接及股票业务例外仍须区分；绿债原则负责发行流程，不能替代审批。",
+      "evidenceIds": [
+        "cn-green-finance-catalogue-2025",
+        "cn-green-bond-principles-2022"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "finance-hk-path",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "region": "中国香港",
+      "title": "分类目录分期扩展",
+      "summary": "Phase 2A是已发布版本，后续原型和咨询不得当成同一最终要求；技术条件与实际融资资格分开。",
+      "evidenceIds": [
+        "hk-taxonomy-phase2a-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "finance-eu-path",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "region": "欧盟",
+      "title": "分类符合与债券标签分两步",
+      "summary": "活动被分类覆盖不等于符合标准；EuGB发行还须满足专门的募集资金、披露和评审要求。",
+      "evidenceIds": [
+        "eu-taxonomy-navigation",
+        "eu-eugb-2023-2631"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "finance-local-sg-asia-taxonomy-2026",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "region": "新加坡",
+      "title": "采用2026第二版并核对活动阈值",
+      "summary": "分类按活动和转型路径判断，不是所有亚洲企业统一法定义务。",
+      "evidenceIds": [
+        "sg-asia-taxonomy-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "finance-local-jp-transition-finance-2025",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "region": "日本",
+      "title": "以企业转型路径解释融资",
+      "summary": "官方页面保留新旧附件，应选2025版，并核对可信路径及实施信息。",
+      "evidenceIds": [
+        "jp-transition-finance-2025"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "finance-local-au-sustainable-taxonomy",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "region": "澳大利亚",
+      "title": "使用本地分类与转型条件",
+      "summary": "市场分类工具帮助项目识别，不能替代法律、授信审查或核验。",
+      "evidenceIds": [
+        "au-sustainable-taxonomy"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "finance-local-za-taxonomy-implementation",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "region": "南非",
+      "title": "应用仍需落实保障条件",
+      "summary": "官方评估强调无重大损害、最低社会保障及本地化操作，不能只看绿色活动名称。",
+      "evidenceIds": [
+        "za-taxonomy-implementation"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "finance-local-mx-sustainable-taxonomy",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "region": "墨西哥",
+      "title": "环境与社会目标并看",
+      "summary": "分类包含社会目标；2026更新工作和草案须与已发布标准分开。",
+      "evidenceIds": [
+        "mx-sustainable-taxonomy"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "finance-local-br-sustainable-taxonomy",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "region": "巴西",
+      "title": "区分制度建立与活动标准",
+      "summary": "委员会维护、分类章节、后续修订及具体使用义务分别核对。",
+      "evidenceIds": [
+        "br-sustainable-taxonomy"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "finance-local-uk-taxonomy-outcome-2025",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "region": "英国",
+      "title": "本国分类未推进，其他制度仍需核对",
+      "summary": "2025咨询结论不是现行绿色分类标准，也不能推断所有可持续金融要求退出。",
+      "evidenceIds": [
+        "uk-taxonomy-outcome-2025"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "finance-local-us-dws-esg-enforcement-2023",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "region": "美国",
+      "title": "投资流程声明须与实际控制一致",
+      "summary": "DWS案例是历史执法；宣传、方法、记录和实际执行应能相互验证。",
+      "evidenceIds": [
+        "us-dws-esg-enforcement-2023"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "rating-local-中国大陆",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "region": "中国大陆",
+      "title": "比较方法与覆盖，不把商业分数当监管结论",
+      "summary": "本地评价反映不同方法取向；披露要求、评级及指数纳入应分别管理。",
+      "evidenceIds": [
+        "cn-huazheng-esg-method",
+        "cn-guozheng-esg-method"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "rating-local-中国香港",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "region": "中国香港",
+      "title": "自愿守则重视透明度与自我声明",
+      "summary": "签署方自我声明不是监管认证或已完整执行的保证，使用方仍需尽调。",
+      "evidenceIds": [
+        "hk-esg-provider-code"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "rating-local-中国台湾",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "region": "中国台湾",
+      "title": "2026从治理评鉴扩展至E、S、G",
+      "summary": "评鉴含超越法定义务的实践，不等同某一家国际评级，也不适用于中国全部市场。",
+      "evidenceIds": [
+        "tw-esg-evaluation-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "rating-local-欧盟",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "region": "欧盟",
+      "title": "监管提供者，使用者核对分发条件",
+      "summary": "需区分申请、登记、最终授权及过渡；不能要求普通企业必须取得某机构的评级。",
+      "evidenceIds": [
+        "eu-esg-rating-2024-3005",
+        "eu-esg-rating-distribution-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "rating-local-英国",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "region": "英国",
+      "title": "最终规则已定，主要制度尚在准备期",
+      "summary": "主要制度2028-06-29实施，申请与部分规则节点不同，不能把已发布写成全面当前持牌要求。",
+      "evidenceIds": [
+        "uk-esg-ratings-final-2026"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "rating-local-日本",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "region": "日本",
+      "title": "自愿支持准则，重视治理和沟通",
+      "summary": "守则支持名单与法律许可、产品质量认证不是一回事。",
+      "evidenceIds": [
+        "jp-esg-provider-code"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "rating-local-新加坡",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "region": "新加坡",
+      "title": "守则与自我声明支持市场可信",
+      "summary": "方法透明和利益冲突管理仍需实际查证，声明不替代使用方尽调。",
+      "evidenceIds": [
+        "sg-esg-provider-code"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "rating-local-印度",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "region": "印度",
+      "title": "登记、运营与申诉程序有明确规定",
+      "summary": "按SEBI适用范围核对机构和具体评级产品；2026复审工作不能自行替代已发布通函。",
+      "evidenceIds": [
+        "in-esg-provider-master-2025"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "rating-local-美国",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "region": "美国",
+      "title": "区分历史指数筛选与当前评级",
+      "summary": "特斯拉案例说明指数纳入依赖当时方法和行业相对结果，剔除不是行政处罚。",
+      "evidenceIds": [
+        "us-tesla-esg-index-2022"
+      ],
+      "reviewedOn": "2026-12-10"
     }
   ]
 }

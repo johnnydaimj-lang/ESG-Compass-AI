@@ -1194,6 +1194,296 @@
           "evidenceLocator": "公告开头The measure introduced under ESPR。"
         }
       ]
+    },
+    {
+      "id": "finance-bond-principles",
+      "zoneId": "green-finance",
+      "region": "全球",
+      "issuer": "全球 · 债券融资原则",
+      "role": "先辨资金用途与绩效挂钩",
+      "summary": "先确定融资结构，再准备框架、资金记录、目标与核验材料。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "资金用途型与绩效挂钩型",
+          "description": "两类结构不能互相替代。",
+          "policyIds": [
+            "icma-green-bond-principles-2025",
+            "icma-slbp-2024"
+          ]
+        },
+        {
+          "title": "应用解释",
+          "description": "解释原则，不能取代交易条款。",
+          "policyIds": [
+            "icma-guidance-handbook-2026"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "finance-transition",
+      "zoneId": "green-finance",
+      "region": "全球",
+      "issuer": "全球 · 转型战略与发行",
+      "role": "企业计划与项目融资衔接",
+      "summary": "转型融资须能解释路径、实施及碳锁定风险。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "企业层面",
+          "description": "说明长期战略与实施透明度。",
+          "policyIds": [
+            "icma-transition-handbook-2025"
+          ]
+        },
+        {
+          "title": "发行层面",
+          "description": "说明转型项目及融资结构。",
+          "policyIds": [
+            "icma-transition-bonds-2025"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "icma-transition-bonds-2025",
+          "to": "icma-transition-handbook-2025",
+          "note": "CTBG明确在发行层面补充CTFH企业层面的实践和披露建议，不是替代手册。",
+          "sourceUrl": "https://www.icmagroup.org/assets/documents/Sustainable-finance/2025-updates/Climate-Transition-Bond-Guidelines-CTBG-November-2025.pdf",
+          "issuerHost": "www.icmagroup.org",
+          "reviewedOn": "2026-12-10",
+          "evidenceLocator": "第1节与第2.1节：对CTFH的补充、转型项目定义和防护条件。"
+        }
+      ]
+    },
+    {
+      "id": "finance-loans-reporting",
+      "zoneId": "green-finance",
+      "region": "全球",
+      "issuer": "全球 · 贷款与报告实践",
+      "role": "从合同落实到证据",
+      "summary": "区分融资条件、资金分配和环境效果。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "贷款结构",
+          "description": "绿贷关注项目资金用途，SLL关注绩效与经济特征。",
+          "policyIds": [
+            "lma-green-loans-2025",
+            "lma-linked-loans-2025"
+          ]
+        },
+        {
+          "title": "公开实践",
+          "description": "参考发行人的框架和报告。",
+          "policyIds": [
+            "ifc-green-bond-reporting"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "finance-china",
+      "zoneId": "green-finance",
+      "region": "中国大陆",
+      "issuer": "中国大陆 · 项目识别与债券流程",
+      "role": "目录与产品要求分别判断",
+      "summary": "先核对目录条目与历史衔接，再核对绿债原则和具体市场要求。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "项目目录",
+          "description": "识别活动及适用衔接。",
+          "policyIds": [
+            "cn-green-finance-catalogue-2025"
+          ]
+        },
+        {
+          "title": "债券原则",
+          "description": "用于组织发行与存续披露流程。",
+          "policyIds": [
+            "cn-green-bond-principles-2022"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "finance-eu",
+      "zoneId": "green-finance",
+      "region": "欧盟",
+      "issuer": "欧盟 · 分类标准与EuGB",
+      "role": "分类与标签分别判断",
+      "summary": "项目符合分类标准和债券获得EuGB标签各有条件。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "活动分类",
+          "description": "回到活动、技术条件及主体范围。",
+          "policyIds": [
+            "eu-taxonomy-navigation"
+          ]
+        },
+        {
+          "title": "债券标签",
+          "description": "采用EuGB须符合专门法规。",
+          "policyIds": [
+            "eu-eugb-2023-2631"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "ratings-global-principles",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "issuer": "全球 · 评级治理与使用",
+      "role": "先看产品目的与方法边界",
+      "summary": "国际建议帮助判断透明度及尽调，不能替代各市场法律。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "共同原则",
+          "description": "覆盖提供方、使用方与受评企业。",
+          "policyIds": [
+            "iosco-rating-recommendations"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "ratings-investment-methods",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "issuer": "全球 · 投资分析与企业评价",
+      "role": "理解评分究竟衡量什么",
+      "summary": "财务风险、行业相对表现与管理评价各有侧重，不做跨机构分数换算。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "风险暴露与管理",
+          "description": "MSCI与Sustainalytics的结果含义不同。",
+          "policyIds": [
+            "msci-esg-methodology-2026",
+            "sustainalytics-risk-methodology"
+          ]
+        },
+        {
+          "title": "企业表现与同行比较",
+          "description": "分清评分、百分位、指数与年份。",
+          "policyIds": [
+            "sp-csa-results-2026",
+            "ftse-esg-scores-method"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "ratings-disclosure-supply",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "issuer": "全球 · 环境披露与供应商评估",
+      "role": "按用途选择工具",
+      "summary": "环境问卷评分与供应商管理体系评级不能代替全面尽调。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "环境披露",
+          "description": "CDP按环境议题解释结果。",
+          "policyIds": [
+            "cdp-scoring-2026"
+          ]
+        },
+        {
+          "title": "供应商管理",
+          "description": "方法与奖牌条件分别核对。",
+          "policyIds": [
+            "ecovadis-methodology-2026",
+            "ecovadis-medal-rules"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "ratings-feedback",
+      "zoneId": "esg-rating",
+      "region": "全球",
+      "issuer": "全球 · 企业核对与异议处理",
+      "role": "用可验证事实沟通",
+      "summary": "区分日常数据纠错、评分解释与正式投诉。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "MSCI",
+          "description": "先核对资料，再按正式程序处理异议。",
+          "policyIds": [
+            "msci-issuer-feedback",
+            "msci-formal-complaints"
+          ]
+        },
+        {
+          "title": "S&P Global",
+          "description": "按当期入口、范围及期限提交。",
+          "policyIds": [
+            "sp-csa-company-concerns"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "ratings-cn",
+      "zoneId": "esg-rating",
+      "region": "中国大陆",
+      "issuer": "中国大陆 · 公开评价方法",
+      "role": "商业评价与披露法规分开",
+      "summary": "比较覆盖、时点、议题和行业处理方法，不追求统一分数。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "本地方法示例",
+          "description": "仅展示公开方法，商业数据遵守许可。",
+          "policyIds": [
+            "cn-huazheng-esg-method",
+            "cn-guozheng-esg-method"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "ratings-eu",
+      "zoneId": "esg-rating",
+      "region": "欧盟",
+      "issuer": "欧盟 · 评级服务监管",
+      "role": "提供方准入与使用边界",
+      "summary": "监管重点是评级服务的透明、独立与诚信，不是规定企业必须取得某分数。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "法规及制度说明",
+          "description": "现行框架与具体范围。",
+          "policyIds": [
+            "eu-esg-rating-2024-3005",
+            "eu-esg-rating-official-overview"
+          ]
+        },
+        {
+          "title": "分发与过渡",
+          "description": "使用前核对登记和申请状态。",
+          "policyIds": [
+            "eu-esg-rating-distribution-2026"
+          ]
+        }
+      ],
+      "relationships": []
     }
   ]
 }

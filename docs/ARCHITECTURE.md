@@ -534,3 +534,11 @@ ISO全文/IBAT商业数据不内嵌，未完成版本核对的国家或条约线
 lib/regulations.ts的recent-updates分支为biodiversity增加标题实质信号；只有严格的无主题公告标题允许摘要辅助，esgTopic标签及综合政策摘要中的附带词不能建立主题关联。筛选在limit之前执行，不按已知ID硬删，重抓换ID的会计规划仍被排除；默认政策查询及公开资格门禁保持原样。page-performance回归覆盖规划三条记录、其他误匹配、换ID、直接相关草案和不合格分数。
 
 2026-12-10：每日全站流程纳入knowledge:updates并核查知识总览、全部配置专区页面及公共zones API；快讯采集、故事热点与每日速览重建保持原流程。知识扫描失败不阻断合格新闻发布，但整轮不得记成功。扫描只生成待核队列，官方原文审阅与正式知识变更仍独立进行，不能以扫描冒充更新。
+
+## 2026-12-10 融资与评级知识证据扩展
+
+复用knowledge-policy/systems/learning/regional-insights解析，不新增API、模型或依赖。新增38项证据及EcoVadis两项additionalZoneIds引用，最终绿色金融21项/5组，评级23项/6组。新增6条trends、20条地区特点和6条learning；商业方法按产品用途分组，地区入口不按提供者总部推导。CTBG→CTFH的补充关系据原始PDF单独记录，其他阅读分组不建立无依据法律关系。
+
+KnowledgeSystemLibrary只增加两议题专用导语；法规阶段、60天鲜度、中国导航合并、默认全球+全部资料、原生分组和分页保持。lib/regulations.ts仅在两个recent-updates分支要求标题实质融资/ESG评价信号，无主题公告方以摘要辅助，筛选先于limit；技术性数字分类法及信用评级不靠附带词进入。默认查询、新闻数据、评分、isFeedEligible及sources.json不改。
+
+研究台账记录版本/定位、政府与机构公开原文、受限访问及下一批；KNOWLEDGE_FINANCE_RATING_MAINTENANCE记录维护流程。knowledge-finance-rating回归验证版本/阶段、用途、跨年可比性、许可、China边界、实际罚款、历史指数和误匹配；相关新鲜度与公开门禁沿用。其他本地模型/气候/运营草稿不随本批发布。

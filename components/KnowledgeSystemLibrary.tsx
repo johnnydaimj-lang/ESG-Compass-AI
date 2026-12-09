@@ -22,6 +22,10 @@ export default function KnowledgeSystemLibrary({ systems, policies, learning = [
       ? "从地点和业务活动识别自然依赖与影响，再选择目标、应对和披露方法。项目许可另行核对。"
       : systems[0]?.zoneId === "circular-economy"
       ? "沿设计、使用、回收及材料流转核对要求。按产品和市场判断阶段，环境声明须有对应证据。"
+      : systems[0]?.zoneId === "green-finance"
+      ? "先辨资金用途与绩效挂钩，再核对项目分类、转型路径和报告。融资标签须有持续证据支持。"
+      : systems[0]?.zoneId === "esg-rating"
+      ? "先看评级衡量什么，再比较方法、年份与同行。数据核对和正式异议分别处理，分数不直接换算。"
       : "先读国际原则与尽调方法，再按经营地区核对要求。倡议、指南与法律分别判断。"}</p>
     <div className="mt-5 border-t border-line">
       {groups.map((group) => <details key={group.id} name="knowledge-institution" id={`system-${group.id}`} className="group scroll-mt-36 border-b border-line px-4 py-1 open:my-3 open:rounded-xl open:border open:border-line-strong open:bg-surface sm:px-5">

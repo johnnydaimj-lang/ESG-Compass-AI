@@ -17,6 +17,14 @@ const DISCLOSURE_REPORT_EXCLUSIONS = new Set([
 ]);
 
 function matchesRecentUpdates(zoneId: string, item: ContentItem, keywordMatch: boolean) {
+  if (zoneId === "green-finance" || zoneId === "esg-rating") {
+    const signal = zoneId === "green-finance"
+      ? /绿色金融|可持续金融|转型(?:金融|融资|债券)|(?:绿色|可持续(?:发展)?|社会责任|气候|碳中和).{0,8}(?:债券|贷款|融资|信贷)|(?:ESG|碳|可持续发展).{0,4}挂钩.{0,6}(?:债券|贷款|融资)|\b(?:green|social|sustainability|sustainable|transition|climate)[- ](?:bond|loan|financ|invest)|\bsustainability[- ]linked[- ](?:bond|loan|financ)|\b(?:EuGB|SLBP|SLLP)\b|(?:金融|融资|投资|绿色).{0,8}分类(?:法|标准|目录)/i
+      : /(?:ESG|可持续(?:发展)?|环境|气候).{0,12}(?:评级|评分|评鉴|评鑑)|(?:评级|评分).{0,12}(?:ESG|可持续)|\b(?:ESG|sustainability|climate|environmental).{0,24}(?:rating|score|assessment)|\b(?:MSCI|Sustainalytics|EcoVadis|CDP|CSA)\b.{0,30}(?:评级|评分|方法|奖牌|问卷|rating|score|methodolog|medal)|\b(?:FTSE|S&P).{0,20}ESG/i;
+    if ([item.title, item.titleZh].some((text) => typeof text === "string" && signal.test(text))) return true;
+    return /^(?:通知|公告|征求意见(?:通知)?|Notice|Consultation)[：:\s\d年第号.\-]*$/i.test(item.titleZh || item.title)
+      && [item.summary, item.summaryZh].some((text) => typeof text === "string" && signal.test(text));
+  }
   if (zoneId === "biodiversity") {
     // A passing mention in a broad reform plan does not make nature the
     // subject of the event. Topic tags cannot establish that subject either.

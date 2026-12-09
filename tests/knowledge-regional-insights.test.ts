@@ -13,9 +13,10 @@ const insights = resolveRegionalInsights(raw, "esg-disclosure", policies, asOf);
 
 test("regional editorial content has same-region, current-topic, fresh reviewed evidence", () => {
   assert.equal(insights.length, 22);
+  const inventoryAsOf = "2026-12-10";
   for (const item of raw.regionalInsights) for (const zone of item.zoneIds) {
-    const references = resolveKnowledgeEvidence(raw, zone, asOf).policies;
-    assert.ok(resolveRegionalInsights(raw, zone, references, asOf).some((resolved) => resolved.id === item.id));
+    const references = resolveKnowledgeEvidence(raw, zone, inventoryAsOf).policies;
+    assert.ok(resolveRegionalInsights(raw, zone, references, inventoryAsOf).some((resolved) => resolved.id === item.id), item.id);
   }
   const au = selectRegionalInsights(insights, "澳大利亚");
   assert.equal(au.length, 1);

@@ -1,0 +1,187 @@
+{
+  "asOf": "2026-12-10",
+  "note": "各专区登记盘点；本批仅扫描绿色金融及ESG评级，地区入口可包含指南或历史案例，不是完整本地法覆盖。ESG活动留待下一批。",
+  "topics": [
+    {
+      "zoneId": "esg-disclosure",
+      "name": "ESG 信息披露",
+      "referenceCount": 48,
+      "globalReferences": 6,
+      "localRegions": [
+        "瑞士",
+        "智利",
+        "墨西哥",
+        "肯尼亚",
+        "新西兰",
+        "新加坡",
+        "中国",
+        "欧盟",
+        "澳大利亚",
+        "日本",
+        "巴西",
+        "英国",
+        "美国",
+        "加拿大",
+        "韩国",
+        "马来西亚",
+        "印度",
+        "印度尼西亚"
+      ],
+      "readingGroups": 7,
+      "scanStatus": "inventory_only_no_new_scan_this_batch"
+    },
+    {
+      "zoneId": "esg-rating",
+      "name": "ESG 评级",
+      "referenceCount": 23,
+      "globalReferences": 11,
+      "localRegions": [
+        "欧盟",
+        "英国",
+        "日本",
+        "新加坡",
+        "中国",
+        "印度",
+        "美国"
+      ],
+      "readingGroups": 6,
+      "scanStatus": "targeted_official_sources_and_public_methods_reviewed"
+    },
+    {
+      "zoneId": "sustainable-supply-chain",
+      "name": "可持续供应链",
+      "referenceCount": 60,
+      "globalReferences": 40,
+      "localRegions": [
+        "瑞士",
+        "欧盟",
+        "英国",
+        "美国",
+        "加拿大",
+        "澳大利亚",
+        "日本",
+        "德国",
+        "法国",
+        "挪威",
+        "巴西",
+        "中国",
+        "马来西亚"
+      ],
+      "readingGroups": 7,
+      "scanStatus": "inventory_only_no_new_scan_this_batch"
+    },
+    {
+      "zoneId": "labor-human-rights",
+      "name": "劳工与人权",
+      "referenceCount": 42,
+      "globalReferences": 13,
+      "localRegions": [
+        "瑞士",
+        "欧盟",
+        "英国",
+        "中国",
+        "美国",
+        "加拿大",
+        "澳大利亚",
+        "日本",
+        "韩国",
+        "印度",
+        "新加坡",
+        "德国",
+        "法国",
+        "挪威",
+        "南非",
+        "肯尼亚",
+        "阿拉伯联合酋长国",
+        "沙特阿拉伯",
+        "巴西",
+        "智利",
+        "马来西亚"
+      ],
+      "readingGroups": 8,
+      "scanStatus": "inventory_only_no_new_scan_this_batch"
+    },
+    {
+      "zoneId": "green-finance",
+      "name": "绿色金融",
+      "referenceCount": 21,
+      "globalReferences": 8,
+      "localRegions": [
+        "欧盟",
+        "中国",
+        "新加坡",
+        "日本",
+        "澳大利亚",
+        "南非",
+        "墨西哥",
+        "巴西",
+        "英国",
+        "美国"
+      ],
+      "readingGroups": 5,
+      "scanStatus": "targeted_official_sources_and_public_methods_reviewed"
+    },
+    {
+      "zoneId": "climate-risk",
+      "name": "气候风险",
+      "referenceCount": 11,
+      "globalReferences": 2,
+      "localRegions": [
+        "新西兰",
+        "新加坡",
+        "中国",
+        "澳大利亚",
+        "英国"
+      ],
+      "readingGroups": 0,
+      "scanStatus": "inventory_only_no_new_scan_this_batch"
+    },
+    {
+      "zoneId": "biodiversity",
+      "name": "生物多样性",
+      "referenceCount": 21,
+      "globalReferences": 9,
+      "localRegions": [
+        "欧盟",
+        "中国",
+        "英国",
+        "日本",
+        "澳大利亚",
+        "美国",
+        "巴西",
+        "哥伦比亚"
+      ],
+      "readingGroups": 6,
+      "scanStatus": "inventory_only_no_new_scan_this_batch"
+    },
+    {
+      "zoneId": "circular-economy",
+      "name": "产品可持续与循环经济",
+      "referenceCount": 27,
+      "globalReferences": 5,
+      "localRegions": [
+        "欧盟",
+        "中国",
+        "英国",
+        "日本",
+        "新加坡",
+        "印度",
+        "加拿大",
+        "美国",
+        "法国",
+        "澳大利亚"
+      ],
+      "readingGroups": 5,
+      "scanStatus": "inventory_only_no_new_scan_this_batch"
+    },
+    {
+      "zoneId": "esg-events",
+      "name": "ESG 活动",
+      "referenceCount": 1,
+      "globalReferences": 1,
+      "localRegions": [],
+      "readingGroups": 0,
+      "scanStatus": "inventory_only_no_new_scan_this_batch"
+    }
+  ]
+}

@@ -271,6 +271,128 @@
       "stage": "2026年新规及配套调整",
       "reviewedOn": "2026-12-09",
       "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "dws-esg-controls",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "kind": "warning",
+      "title": "ESG投资流程承诺须落实到实际控制",
+      "summary": "SEC在2023年就DWS的ESG流程误导表述作出执法，相关和解罚款1900万美元。",
+      "scope": "对外宣称将ESG因素纳入投资流程的管理机构。",
+      "action": "逐项核对宣传表述、研究记录、职责和抽查证据，发现执行差异及时更正。",
+      "boundary": "同日2500万美元合计还含反洗钱事项；1900万美元仅是ESG部分，和解未承认或否认认定，不扩展成所有绿色融资违法。",
+      "stage": "历史执法与和解",
+      "evidenceIds": [
+        "us-dws-esg-enforcement-2023"
+      ],
+      "countryIds": [
+        "us"
+      ],
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check",
+      "sourceDate": "2023-09-25"
+    },
+    {
+      "id": "ifc-reporting-practice",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "kind": "practice",
+      "title": "把绿债资金分配和影响报告串起来",
+      "summary": "IFC公开框架、发行资料与年度报告，提供资金去向及环境影响说明的阅读路径。",
+      "scope": "建立可持续债务存续期报告流程的发行人。",
+      "action": "为项目保留资格依据、资金分配台账、计算边界和报告周期，并说明未分配余额。",
+      "boundary": "这是发行人报告实践，不保证本企业能融资或降低成本；预期影响、实测成果和融资规模分别记录。",
+      "stage": "发行人公开报告实践",
+      "evidenceIds": [
+        "ifc-green-bond-reporting"
+      ],
+      "countryIds": [],
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "green-v-linked-structure",
+      "zoneIds": [
+        "green-finance"
+      ],
+      "kind": "warning",
+      "title": "资金用途型和绩效挂钩型不要混用",
+      "summary": "绿贷与挂钩贷款对应不同结构，不能只改产品名称就使用同一套证明。",
+      "scope": "拟设计绿色或挂钩融资的企业和金融机构。",
+      "action": "先确认资金用途及SPT和合同安排，再匹配资金台账、绩效数据、报告与核验。",
+      "boundary": "这是结构应用提醒，不是某企业处罚，也不意味着达标必然降息。",
+      "stage": "原则应用提醒",
+      "evidenceIds": [
+        "lma-green-loans-2025",
+        "lma-linked-loans-2025"
+      ],
+      "countryIds": [],
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "tesla-index-boundary",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "kind": "warning",
+      "title": "电动车业务不自动保证进入ESG指数",
+      "summary": "S&P DJI的2022年指数教育材料列出特斯拉因当时ESG评分筛选被排除的案例。",
+      "scope": "希望理解ESG指数筛选的受评企业及使用者。",
+      "action": "同时检查产品贡献、经营管理、行业同行和指数筛选条款，按当年方法解释结果。",
+      "boundary": "2022年历史案例，不代表当前评级；指数剔除不是行政处罚，也不能归结为电动车没有环境价值。",
+      "stage": "历史指数调仓案例",
+      "evidenceIds": [
+        "us-tesla-esg-index-2022"
+      ],
+      "countryIds": [
+        "us"
+      ],
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check",
+      "sourceDate": "2022"
+    },
+    {
+      "id": "csa-year-comparison",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "kind": "warning",
+      "title": "分数上升或下降前，先核对年份和样本",
+      "summary": "S&P Global说明CSA年度方法变化，滚动发布期间同行比较可能混有新旧年度分数。",
+      "scope": "参加CSA或分析跨年评级变化的企业和研究者。",
+      "action": "保存方法年份、评估范围和同行样本，先拆解差异再判断管理是否改善。",
+      "boundary": "方法应用提醒，不是某企业评级下调；不把分数变化全部归因为经营表现变化。",
+      "stage": "方法应用提醒",
+      "evidenceIds": [
+        "sp-csa-results-2026"
+      ],
+      "countryIds": [],
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "issuer-fact-feedback",
+      "zoneIds": [
+        "esg-rating"
+      ],
+      "kind": "practice",
+      "title": "先把数据核对做好，再讨论评级异议",
+      "summary": "MSCI公开受评企业入口，支持资料反馈；正式投诉另有专门程序。",
+      "scope": "MSCI覆盖企业的可持续发展、财务及投资者关系团队。",
+      "action": "建立原始证据台账，逐条提交可验证纠错，保留处理记录；需要时按正式投诉程序提出。",
+      "boundary": "这是可用沟通流程，不是已实现评级或融资收益的企业案例，不承诺补资料必然加分。",
+      "stage": "企业沟通工具应用",
+      "evidenceIds": [
+        "msci-issuer-feedback",
+        "msci-formal-complaints"
+      ],
+      "countryIds": [],
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check"
     }
   ]
 }
