@@ -17,6 +17,17 @@ const DISCLOSURE_REPORT_EXCLUSIONS = new Set([
 ]);
 
 function matchesRecentUpdates(zoneId: string, item: ContentItem, keywordMatch: boolean) {
+  if (zoneId === "biodiversity") {
+    // A passing mention in a broad reform plan does not make nature the
+    // subject of the event. Topic tags cannot establish that subject either.
+    const signal = (text: string) => /生物多样性|自然(?:相关|保护|行动|信息|报告|目标)|生态(?:保护|修复|恢复)|物种|遗传资源|毁林|森林|\b(?:TNFD|SBTN|GBF)\b|biodiversity|nature[- ](?:related|positive|report|disclos|conserv|restor)|deforestation|ecosystem|genetic resources|\bforest\b/i.test(text);
+    if ([item.title, item.titleZh].some((text) => typeof text === "string" && signal(text))) return true;
+    // Only a genuinely unspecified notice may rely on its summary. A named
+    // accounting, insurance or supply-chain policy is not an unspecified notice.
+    const title = item.titleZh || item.title;
+    return /^(?:通知|公告|征求意见(?:通知)?|Notice|Consultation)[：:\s\d年第号.\-]*$/i.test(title)
+      && [item.summary, item.summaryZh].some((text) => typeof text === "string" && signal(text));
+  }
   if (zoneId === "esg-disclosure") {
     if (DISCLOSURE_REPORT_EXCLUSIONS.has(item.id)) return false;
     // Generic disclosure wording, topic tags and a regulator's name do not

@@ -528,3 +528,7 @@ ZoneDetailPage解析后传入KnowledgeTopicBrowser，selectKnowledgeLearning沿�
 新增6条趋势、17条本地特点、6条learning，沿原解析器由新鲜参考派生来源。具体报告/指南并非法律，旧案例不是新事件；历史判决、规则提醒及融资/运营实践分别表述。KnowledgeSystemLibrary只增加两议题专用简短导语，既有中国归并、状态筛选、6条分页及3条案例展示不改。Ingka跨市场运营资料保留全球范围，不按总部增加国家覆盖。
 
 ISO全文/IBAT商业数据不内嵌，未完成版本核对的国家或条约线索进入研究待核，不假称全量法律扫描。nature-circular-coverage-2026-12-09.json记录原文、定位、许可及缺口；knowledge-topic-coverage同步21/27项。评分、feed门槛和sources.json不改，原本地气候自动化草稿不纳入本批发布。
+
+## 2026-12-09 自然议题近期动态主题门禁
+
+lib/regulations.ts的recent-updates分支为biodiversity增加标题实质信号；只有严格的无主题公告标题允许摘要辅助，esgTopic标签及综合政策摘要中的附带词不能建立主题关联。筛选在limit之前执行，不按已知ID硬删，重抓换ID的会计规划仍被排除；默认政策查询及公开资格门禁保持原样。page-performance回归覆盖规划三条记录、其他误匹配、换ID、直接相关草案和不合格分数。

@@ -68,6 +68,24 @@ test("recent updates apply editorial exclusions before the limit and route UK co
   assert.equal(createRegulationLookup([{ ...commentary, pipeline: { ...commentary.pipeline!, score: 0 } }])("labor-human-rights", 100, "recent-updates").length, 0);
 });
 
+test("nature recent updates require a substantive event subject rather than incidental summary mentions", () => {
+  const lookup = createRegulationLookup(contents);
+  const reports = lookup("biodiversity", Infinity, "recent-updates");
+  for (const id of ["src-kr2sdj", "src-1dpcx1e", "src-1rw4b3g", "src-1fvsbvv", "src-1m28zw1"]) {
+    assert.ok(!reports.some((item) => item.id === id), id);
+  }
+  for (const id of ["src-13vfu8t", "src-c31jon", "src-web-search-farm-exports-urged-to-prepare-for-united-kingdom-d394"]) {
+    assert.ok(reports.some((item) => item.id === id), id);
+  }
+  const plan = contents.find((item) => item.id === "src-kr2sdj")!;
+  const copy = { ...plan, id: "recollected-accounting-plan" };
+  assert.deepEqual(createRegulationLookup([copy])("biodiversity", 8, "recent-updates"), []);
+  assert.equal(createRegulationLookup([copy])("biodiversity", 8).length, 1);
+  const nature = { ...copy, title: "关于征求生物多样性披露准则意见的通知", titleZh: "关于征求生物多样性披露准则意见的通知" };
+  assert.equal(createRegulationLookup([nature])("biodiversity", 8, "recent-updates").length, 1);
+  assert.equal(createRegulationLookup([{ ...nature, pipeline: { ...nature.pipeline!, score: 0 } }])("biodiversity", 8, "recent-updates").length, 0);
+});
+
 test("world sprite is fingerprinted, complete and independently cacheable", () => {
   const svg = readFileSync(`public${asset.src}`, "utf8");
   assert.ok(asset.src.includes(createHash("sha256").update(svg).digest("hex").slice(0, 12)));
