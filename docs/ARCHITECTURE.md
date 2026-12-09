@@ -512,3 +512,11 @@ ContentItem增加可选firstCollectedAt；管道接收真正新身份时记录�
 KnowledgeSystemLibrary仅增加供应链专用阅读导语，复用单展开与分页。中文PDF附件绑定原发布页及经核对的发布方/CDN地址，继续执行现有类型、日期、来源校验。专门研究台账记录新增ID、版本、访问限制及暂缓资料；跨议题覆盖表同步40项/25全球/7组，劳工及信披资料不重塑。
 
 2026-12-09：定时刷新仅在身份、原文日期及readingCopyBasis完全匹配时保留既有导语/详情与背景引用，内容变化仍失效；不复制历史分数。
+
+## 2026-12-09 知识案例证据与行业渐进展开
+
+新增knowledge-learning.json与resolveKnowledgeLearning：人工明确证据ID绑定同议题新鲜KnowledgePolicy；校验来源方法、必备边界、日期精度及未来日期、60天鲜度、去重和地区ID。来源链接与定位从已验证参考派生，标题/评分/相同主题不构成关系。无效或过期整条隐藏，其他议题没有已核对案例则不出现空模块。案例与新闻内容表、评分、事件进展完全独立，不制造当日事件。
+
+ZoneDetailPage解析后传入KnowledgeTopicBrowser，selectKnowledgeLearning沿既有地区选择过滤，中国聚合四辖区ID；KnowledgeLearningCases以原生details展示行动/边界/来源，3条递增。KnowledgeSystemLibrary按案例systemIds仅在RBA行业工具、矿产组旁显示明确反制提醒；链主组以8个原生单展开行业分区复用KnowledgePolicyCard，不改变法规组的同司法辖区门禁。SICS原始分类链接单独展示，编辑归类无官方认证含义。
+
+继续复用additionalZoneIds，补充资料/本地解读及分层阅读；跨地区法规与商业标准不因此形成法律层级。sourceDate为依据版本/发布精度，不冒充事件发生日。历史诉讼仅表述当时指控，不推定最终裁判；合作入口不推定收入或订单。新增合同主体/期限、争议原文、行业分组、过期失败关闭及界面验证，PRD和维护台账同步。

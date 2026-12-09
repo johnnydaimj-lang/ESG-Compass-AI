@@ -9,8 +9,9 @@ import KnowledgePolicyCard from "./KnowledgePolicyCard";
 import KnowledgeTimeline from "./KnowledgeTimeline";
 import KnowledgeSystemLibrary from "./KnowledgeSystemLibrary";
 import type { KnowledgeSystem } from "@/lib/knowledge-systems";
+import type { KnowledgeLearning } from "@/lib/knowledge-learning";
 
-export default function KnowledgeLibrary({ policies, selected, systems = [] }: { policies: ResolvedKnowledgePolicy[]; selected: string; systems?: KnowledgeSystem[] }) {
+export default function KnowledgeLibrary({ policies, selected, systems = [], learning = [] }: { policies: ResolvedKnowledgePolicy[]; selected: string; systems?: KnowledgeSystem[]; learning?: KnowledgeLearning[] }) {
   const [filter, setFilter] = useState("all");
   const [view, setView] = useState<"files" | "timeline">("files");
   const [limit, setLimit] = useState(6);
@@ -53,7 +54,7 @@ export default function KnowledgeLibrary({ policies, selected, systems = [] }: {
     </div>
     {selected !== "全球" && !directPolicies.length && selectedPolicies.length > 0 && <p className="mt-4 text-xs leading-relaxed text-ink-soft">以下为地区共同框架；本地要求尚待核对。</p>}
     {!shown.length && <p className="py-8 text-sm leading-relaxed text-ink-soft">{selectedPolicies.length ? "当前筛选下暂无已核对资料。" : "该地区当前要求尚待补充与核对；没有资料不代表没有适用要求。"}</p>}
-    {view === "files" && localSystems.length > 0 && shown.length > 0 ? <KnowledgeSystemLibrary key={`${selected}:${filter}`} systems={localSystems} policies={shown} /> : view === "files" ? <>
+    {view === "files" && localSystems.length > 0 && shown.length > 0 ? <KnowledgeSystemLibrary key={`${selected}:${filter}`} systems={localSystems} policies={shown} learning={learning} /> : view === "files" ? <>
       <div className="mt-5 grid gap-x-8 lg:grid-cols-2">
         {shown.slice(0, limit).map((item) => <KnowledgePolicyCard key={item.id} item={item} />)}
       </div>

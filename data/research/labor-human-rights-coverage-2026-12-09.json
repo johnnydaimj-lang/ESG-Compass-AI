@@ -2287,5 +2287,11 @@
     "supplyChainBrowserRegression": "passed",
     "pageErrors": 0,
     "dailyAndMonthlyAutomation": "updated and verified; existing cadence retained"
+  },
+  "round2": {
+    "referenceCount": 42,
+    "globalReferences": 13,
+    "note": "Original scan preserved above. Added China countermeasure context, Malaysia forced-labour clause, Swiss current minerals/child-labour explanation, two OECD sector guides and one historical enforcement notice. Not a complete new scan of all regions.",
+    "sourceInventory": "supply-labor-round2-2026-12-09.json"
   }
 }

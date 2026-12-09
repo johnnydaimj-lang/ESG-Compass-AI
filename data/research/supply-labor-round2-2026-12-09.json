@@ -1,0 +1,197 @@
+{
+  "asOf": "2026-12-09",
+  "addedIds": [
+    "tesla-sourcing-policies",
+    "bmw-supplier-saq-2025",
+    "vw-resc-srating-2025",
+    "vestas-supplier-code",
+    "longi-supplier-code",
+    "siemens-supplier-code",
+    "schneider-supplier-code-2026",
+    "novartis-third-party-v4",
+    "roche-supplier-sustainability",
+    "biomerieux-purchasing-2024",
+    "deloitte-be-supplier-v3",
+    "drive-saq-2025",
+    "oecd-garment-dd-2018",
+    "oecd-fao-agri-dd-2016",
+    "cn-rba-countermeasure-2026",
+    "my-employment-forced-labour",
+    "ch-minerals-child-dd",
+    "eu-battery-dd-delay-2025",
+    "us-dol-auto-child-complaint-2024",
+    "ecovadis-medal-rules"
+  ],
+  "classification": {
+    "framework": "SASB SICS, 2025-10-10 official list",
+    "sourceUrl": "https://www.ifrs.org/content/dam/ifrs/sasb/general/sics-industry-list-10102025.pdf",
+    "basis": "Editorial reading index, not company-specific classification certified by SASB. Multi-business companies may span industries.",
+    "coveredSectors": [
+      "Transportation",
+      "Renewable Resources & Alternative Energy",
+      "Resource Transformation",
+      "Health Care",
+      "Technology & Communications",
+      "Consumer Goods",
+      "Food & Beverage",
+      "Services"
+    ],
+    "nextSectors": [
+      "Extractives & Minerals Processing",
+      "Financials",
+      "Infrastructure"
+    ],
+    "companyCount": 15
+  },
+  "cases": [
+    "rba-china-countermeasure",
+    "deloitte-be-silver-contract",
+    "vw-srating-contract-award",
+    "biomerieux-medal-version",
+    "roche-supplier-collaboration",
+    "auto-child-labour-litigation"
+  ],
+  "regulatoryBoundary": "RBA is on the countermeasures list, not the unreliable entity list. No corresponding suspension/repeal located in reviewed 2026 MOFCOM order index; absence from search is not proof of permanent status.",
+  "deferred": [
+    {
+      "name": "CCCMC矿产尽责指南第二版",
+      "url": "https://www.cccmc.org.cn/kcxfzzx/zyzx/bg/ff8080818b809d13018cc2d8b85a311f.html",
+      "reason": "官方正文入口未成功读取；第三方及企业报告线索不能替代发布方版本核验，暂不作为已核对指南公开。"
+    },
+    {
+      "name": "CATL等其他链主",
+      "reason": "后续按行业继续核对原始供应商文件，不用企业获奖或泛化ESG宣传补齐。"
+    },
+    {
+      "name": "DS Smith内部管理政策",
+      "reason": "搜索发现银牌改进目标，但文件标注INTERNAL，且不等于普遍准入；本批不转载或作为现行门槛发布。"
+    }
+  ],
+  "limitations": [
+    "精选扫描，不宣称劳工人权全球法律完整覆盖",
+    "客户文件版本与实际合同可不同；将期望、合同期限、选择规则和实际处罚分别标记",
+    "机遇只展示可验证的协作机制，不凭项目入口推断收益"
+  ],
+  "sources": [
+    {
+      "id": "tesla-sourcing-policies",
+      "url": "https://www.tesla.com/legal/additional-resources",
+      "version": "官方政策集合；供应商准则标注2021年7月",
+      "locator": "Tesla Responsible Sourcing / Policies / Scope及Contractually bound；Supplier Code更新时间。"
+    },
+    {
+      "id": "bmw-supplier-saq-2025",
+      "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2025/bericht/BMW-Group-CDP-Climate-and-Water-Security-Questionnaire-2025.pdf",
+      "version": "2025年公开CDP答卷，PDF第241页",
+      "locator": "5.11.5.3 Comment，PDF第241页：Supplier Code、SAQ、traffic light及start of production。"
+    },
+    {
+      "id": "vw-resc-srating-2025",
+      "url": "https://annualreport2025.volkswagen-group.com/sustainability-report/social-information/sustainability-in-the-supplychain.html",
+      "version": "2025年报，Sustainability in the Supply Chain",
+      "locator": "Responsible Supply Chain System及Sustainability Rating段，negative S-Rating and not eligible to be awarded contracts。"
+    },
+    {
+      "id": "vestas-supplier-code",
+      "url": "https://www.vestas.com/en/about/our-partners/Suppliers",
+      "version": "官方供应商准则及采购入口，2026年核对",
+      "locator": "Business Partner Code、Supplier Code及General Purchasing Terms段。"
+    },
+    {
+      "id": "longi-supplier-code",
+      "url": "https://www.longi.com/en/suppliers/guideline/",
+      "version": "官方供应商行为准则入口，2026年核对",
+      "locator": "供应商准则开头适用、sub-suppliers及contractual documents段。"
+    },
+    {
+      "id": "siemens-supplier-code",
+      "url": "https://www.siemens.com/en-gb/company/about/supply-chain-management/scm-downloadcenter/",
+      "version": "官方SCM下载中心，2026年核对",
+      "locator": "Code of conduct for Siemens suppliers and third-party intermediaries及Sustainability in the supply chain段。"
+    },
+    {
+      "id": "schneider-supplier-code-2026",
+      "url": "https://www.se.com/ww/en/download/document/Supplier-code-of-conduct/",
+      "version": "SCoC v1.1，2026-09-10",
+      "locator": "官方文件页：Release date 10 Sept 2026、Version 1.1、document reference及fundamental requirements。"
+    },
+    {
+      "id": "novartis-third-party-v4",
+      "url": "https://www.novartis.com/sites/novartis_com/files/novartis-third-party-code-v-4.pdf",
+      "version": "Third Party Code v4.0，2025-07-01",
+      "locator": "PDF第3—4页Introduction/Monitoring及第18页版本；官方Reporting hub关于合同日期的版本说明。"
+    },
+    {
+      "id": "roche-supplier-sustainability",
+      "url": "https://suppliers.roche.com/sustainability",
+      "version": "官方供应商可持续采购页面，2026年核对",
+      "locator": "PSCI、Supplier Selection / Contracting / Supplier Engagement / Supplier Innovation段。"
+    },
+    {
+      "id": "biomerieux-purchasing-2024",
+      "url": "https://www.biomerieux.com/content/dam/biomerieux-com/04---our-responsibility/05---extended-company/SUSTAINABLE%20PURCHASING%20GUIDELINES%20-%20PUBLIC.pdf",
+      "version": "Sustainable Purchasing Guidelines，2024年6月",
+      "locator": "第2—6页范围、5.1评估工具、5.2预期及5.3整改；版本首页June 2024。"
+    },
+    {
+      "id": "deloitte-be-supplier-v3",
+      "url": "https://www.deloitte.com/content/dam/assets-zone2/be/en/docs/about/2024/be-deloitte-belgium-supplier-code-of-conduct.pdf",
+      "version": "Supplier Code v3，2024年7月",
+      "locator": "PDF第2页第1节范围与版本；第4页5.3 EcoVadis Label条款。"
+    },
+    {
+      "id": "drive-saq-2025",
+      "url": "https://www.drivesustainability.org/wp-content/uploads/2025/05/FAQs-2025.pdf",
+      "version": "SAQ FAQ，2025",
+      "locator": "FAQ第1—7问及2025年非生产供应商模块说明。"
+    },
+    {
+      "id": "oecd-garment-dd-2018",
+      "url": "https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-responsible-supply-chains-in-the-garment-and-footwear-sector_9789264290587-en.html",
+      "version": "2018年指南",
+      "locator": "官方摘要及Overview；明确与UNGPs、ILO及OECD指南衔接。"
+    },
+    {
+      "id": "oecd-fao-agri-dd-2016",
+      "url": "https://www.oecd.org/en/publications/oecd-fao-guidance-for-responsible-agricultural-supply-chains_9789264251052-en.html",
+      "version": "2016年指南",
+      "locator": "官方摘要列明model policy、five steps、major risks及indigenous peoples。"
+    },
+    {
+      "id": "cn-rba-countermeasure-2026",
+      "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_bd62c275eb144ba7bc6a50716ab823b6.html",
+      "version": "商务部令2026年第2号",
+      "locator": "正文禁止措施、2026-08-05施行条款及附件第4项RBA；12月9日复核当年部令目录，未发现本决定被暂停或撤销的对应文件。"
+    },
+    {
+      "id": "my-employment-forced-labour",
+      "url": "https://jtksm.mohr.gov.my/sites/default/files/2023-03/1.%20Employment%20%28Amendment%29%20Act%20A1651%20BI%20%281%29.pdf",
+      "version": "Employment (Amendment) Act 2022，A1651",
+      "locator": "A1651 PDF第18页新增90B；官方2023年雇佣法重印本第2页记载修订2023-01-01施行。"
+    },
+    {
+      "id": "ch-minerals-child-dd",
+      "url": "https://www.eda.admin.ch/dam/en/sd-web/TSYyMeEFDt0M/NAP%202024-2027%20EN.pdf",
+      "version": "NAP 2024–2027，现行专项义务说明",
+      "locator": "PDF第5页（印刷第3页）法规概览：CO 964a ff及DDTrO。"
+    },
+    {
+      "id": "eu-battery-dd-delay-2025",
+      "url": "https://eur-lex.europa.eu/eli/reg/2025/1561/oj",
+      "version": "Regulation (EU) 2025/1561",
+      "locator": "2025/1561第1条明确替换第48条日期；关联2023/1542第七章。"
+    },
+    {
+      "id": "us-dol-auto-child-complaint-2024",
+      "url": "https://www.dol.gov/newsroom/releases/whd/whd20240530",
+      "version": "2024-05-30起诉公告（历史执法材料）",
+      "locator": "2024-05-30公告：three defendants、alleged joint employment及seeks relief。"
+    },
+    {
+      "id": "ecovadis-medal-rules",
+      "url": "https://ecovadis.com/suppliers/ecovadis-medals-and-badges/",
+      "version": "官方奖牌规则，2026年核对",
+      "locator": "Medals：Silver Top15%、percentile publication及eligibility criteria。"
+    }
+  ]
+}

@@ -13,7 +13,7 @@ const {policies,trends}=resolveKnowledgeEvidence(evidence,zone,asOf);
 const groups=resolveKnowledgeSystems(raw,zone,policies,asOf);
 const ref=(id:string)=>{const p=policies.find(p=>p.id===id);assert.ok(p,id);return p;};
 test('selected supply-chain sources resolve without inventing laws from customer or industry tools',()=>{
- assert.equal(policies.length,40);assert.equal(policies.filter(p=>p.region==='全球').length,25);assert.ok(policies.every(p=>p.fresh));
+ assert.equal(policies.length,60);assert.equal(policies.filter(p=>p.region==='全球').length,40);assert.ok(policies.every(p=>p.fresh));
  for(const id of ['ecovadis-methodology-2026','psci-principles-2023','rba-code-8','sedex-saq-esaq','apple-supplier-requirements','microsoft-supplier-conduct','unilever-rpp-2022','nestle-core-2024','pri-supply-private-2025','ifc-ps2-primary-suppliers']){
   assert.equal(ref(id).status,'guidance');assert.equal(ref(id).region,'全球');assert.deepEqual(ref(id).countryIds,[]);assert.ok(ref(id).limitation);
  }
@@ -41,6 +41,6 @@ test('purpose groups are unique, source-backed and preserve jurisdiction boundar
 test('global view starts with five compact purpose groups and paginates regional references',()=>{
  const html=renderToStaticMarkup(createElement(KnowledgeLibrary,{policies,selected:'全球',systems:groups}));
  for(const id of ['supply-global-foundations','supply-industry-tools','supply-minerals','supply-customer-examples','supply-investor-guidance'])assert.ok(html.includes('system-'+id));
- assert.ok(html.includes('问卷、评级与审核各有用途'));assert.ok(html.includes('查看更多资料（9）'));assert.ok(!html.includes('system-supply-eu-csddd-overview-2026-system'));
+ assert.ok(html.includes('问卷、评级与审核各有用途'));assert.ok(html.includes('查看更多资料（14）'));assert.ok(!html.includes('system-supply-eu-csddd-overview-2026-system'));
  assert.ok(!html.includes('name="knowledge-institution" open'));
 });

@@ -44,8 +44,8 @@
     {
       "zoneId": "sustainable-supply-chain",
       "name": "可持续供应链",
-      "referenceCount": 40,
-      "globalReferences": 25,
+      "referenceCount": 60,
+      "globalReferences": 40,
       "localRegions": [
         "瑞士",
         "欧盟",
@@ -57,16 +57,18 @@
         "德国",
         "法国",
         "挪威",
-        "巴西"
+        "巴西",
+        "中国",
+        "马来西亚"
       ],
       "readingGroups": 7,
-      "scanStatus": "selected_supply_chain_tools_and_regulatory_sources_reviewed_see_dedicated_inventory"
+      "scanStatus": "targeted_round_2_official_sources_and_customer_requirements_reviewed"
     },
     {
       "zoneId": "labor-human-rights",
       "name": "劳工与人权",
-      "referenceCount": 36,
-      "globalReferences": 11,
+      "referenceCount": 42,
+      "globalReferences": 13,
       "localRegions": [
         "瑞士",
         "欧盟",
@@ -87,10 +89,11 @@
         "阿拉伯联合酋长国",
         "沙特阿拉伯",
         "巴西",
-        "智利"
+        "智利",
+        "马来西亚"
       ],
       "readingGroups": 8,
-      "scanStatus": "expanded_with_scoped_sources_this_batch"
+      "scanStatus": "targeted_round_2_official_sources_and_customer_requirements_reviewed"
     },
     {
       "zoneId": "green-finance",

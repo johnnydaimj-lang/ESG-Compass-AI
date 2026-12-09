@@ -15,6 +15,8 @@ import { normalizeRegion, regionDisplayName } from "@/lib/world-regions";
 import { resolveRegionalInsights } from "@/lib/knowledge-regional-insights";
 import systemEvidence from "@/data/knowledge-systems.json";
 import { resolveKnowledgeSystems } from "@/lib/knowledge-systems";
+import learningEvidence from "@/data/knowledge-learning.json";
+import { resolveKnowledgeLearning } from "@/lib/knowledge-learning";
 
 interface Props { params: Promise<{ id: string }> }
 export const dynamic = "force-dynamic";
@@ -31,6 +33,7 @@ export default async function ZoneDetailPage({ params }: Props) {
   const reference = resolveKnowledgeEvidence(evidence, zone.id, asOf);
   const insights = resolveRegionalInsights(evidence, zone.id, reference.policies, asOf);
   const systems = resolveKnowledgeSystems(systemEvidence, zone.id, reference.policies, asOf);
+  const learning = resolveKnowledgeLearning(learningEvidence, zone.id, reference.policies, asOf);
   const matterLinks = new Set(matters.map((matter) => matter.href.split("#")[0]));
   const candidates = getRegulationsForZone(zone.id, 100, "recent-updates")
     .filter((item) => !matterLinks.has(`/events/${encodeURIComponent(item.id)}`))
@@ -65,7 +68,7 @@ export default async function ZoneDetailPage({ params }: Props) {
     <div className="mt-8">
       <KnowledgeTopicBrowser systems={systems} regions={(zone.regions || []).map(({ name }) => ({ name }))}
         zoneId={zone.id} zoneName={zone.name} policies={reference.policies} trends={reference.trends}
-        insights={insights} updates={updates} />
+        insights={insights} updates={updates} learning={learning} />
     </div>
 
   </div>;

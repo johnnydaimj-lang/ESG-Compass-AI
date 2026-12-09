@@ -372,6 +372,14 @@
             "global-unicef-business-principles",
             "global-weps"
           ]
+        },
+        {
+          "title": "行业尽调方法",
+          "description": "将国际原则落实到服装鞋类、农业等具体供应链。",
+          "policyIds": [
+            "oecd-garment-dd-2018",
+            "oecd-fao-agri-dd-2016"
+          ]
         }
       ],
       "relationships": []
@@ -542,6 +550,14 @@
           "policyIds": [
             "global-ilo-fair-recruitment-2019"
           ]
+        },
+        {
+          "title": "行业尽调方法",
+          "description": "将国际原则落实到服装鞋类、农业等具体供应链。",
+          "policyIds": [
+            "oecd-garment-dd-2018",
+            "oecd-fao-agri-dd-2016"
+          ]
         }
       ],
       "relationships": [
@@ -646,6 +662,13 @@
             "eu-csddd-amendment-2026",
             "eu-conflict-minerals-2017"
           ]
+        },
+        {
+          "title": "电池原材料专项",
+          "description": "按电池条例主体和原材料范围核对未来义务。",
+          "policyIds": [
+            "eu-battery-dd-delay-2025"
+          ]
         }
       ],
       "relationships": []
@@ -663,7 +686,8 @@
           "title": "管理体系评级",
           "description": "适合客户评级及证据准备，正式问卷由平台按企业情况配置。",
           "policyIds": [
-            "ecovadis-methodology-2026"
+            "ecovadis-methodology-2026",
+            "ecovadis-medal-rules"
           ]
         },
         {
@@ -681,6 +705,13 @@
           "policyIds": [
             "sedex-saq-esaq",
             "sedex-smeta"
+          ]
+        },
+        {
+          "title": "汽车共用场所问卷",
+          "description": "共用SAQ可减少重复填报，但各OEM保留自身判断。",
+          "policyIds": [
+            "drive-saq-2025"
           ]
         }
       ],
@@ -737,26 +768,73 @@
       "id": "supply-customer-examples",
       "zoneId": "sustainable-supply-chain",
       "region": "全球",
-      "issuer": "Apple · Microsoft · Unilever · Nestlé",
+      "issuer": "按行业浏览链主企业",
       "role": "链主企业要求示例",
-      "summary": "了解客户如何把责任要求落实到准则、自评、培训与审核；这些示例不构成通用法规。",
+      "summary": "参考SASB SICS行业结构组织阅读；分组为编辑索引，不是SASB对企业的官方归类。客户要求须结合签约实体、采购范围及版本判断。",
       "reviewedOn": "2026-12-09",
       "sections": [
         {
-          "title": "科技供应链",
-          "description": "关注准则、细化责任标准及培训确认。",
+          "title": "汽车 · 交通运输",
+          "description": "Automobiles：关注场所调查、准则与合同授予。",
+          "policyIds": [
+            "tesla-sourcing-policies",
+            "bmw-supplier-saq-2025",
+            "vw-resc-srating-2025"
+          ]
+        },
+        {
+          "title": "新能源 · 可再生资源与替代能源",
+          "description": "Wind / Solar Technology & Project Developers：从准则到分供方管理。",
+          "policyIds": [
+            "vestas-supplier-code",
+            "longi-supplier-code"
+          ]
+        },
+        {
+          "title": "工业制造 · 资源转化",
+          "description": "Electrical & Electronic Equipment / Industrial Machinery & Goods：核对供应商及中介要求。",
+          "policyIds": [
+            "siemens-supplier-code",
+            "schneider-supplier-code-2026"
+          ]
+        },
+        {
+          "title": "生物医药 · 医疗健康",
+          "description": "Biotechnology & Pharmaceuticals / Medical Equipment & Supplies：区分质量与ESG要求。",
+          "policyIds": [
+            "novartis-third-party-v4",
+            "roche-supplier-sustainability",
+            "biomerieux-purchasing-2024"
+          ]
+        },
+        {
+          "title": "科技 · 技术与通信",
+          "description": "Hardware / Software & IT Services：细化责任标准及培训。",
           "policyIds": [
             "apple-supplier-requirements",
             "microsoft-supplier-conduct"
           ]
         },
         {
-          "title": "消费品供应链",
-          "description": "关注政策如何传递到直接供应商及更上游。",
+          "title": "消费品",
+          "description": "Household & Personal Products：政策、自评及风险触发审核。",
           "policyIds": [
             "unilever-rpp-2022",
-            "unilever-audit-2025",
+            "unilever-audit-2025"
+          ]
+        },
+        {
+          "title": "食品 · 食品与饮料",
+          "description": "Processed Foods：直接供应商与原产端的传递。",
+          "policyIds": [
             "nestle-core-2024"
+          ]
+        },
+        {
+          "title": "专业服务 · 服务业",
+          "description": "Professional & Commercial Services：注意地区实体及合同后履约节点。",
+          "policyIds": [
+            "deloitte-be-supplier-v3"
           ]
         }
       ],

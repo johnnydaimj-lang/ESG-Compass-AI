@@ -5,8 +5,9 @@ import { ChevronDown } from "lucide-react";
 import type { ResolvedKnowledgePolicy } from "@/lib/knowledge-policy";
 import type { KnowledgeSystem } from "@/lib/knowledge-systems";
 import KnowledgePolicyCard from "./KnowledgePolicyCard";
+import type { KnowledgeLearning } from "@/lib/knowledge-learning";
 
-export default function KnowledgeSystemLibrary({ systems, policies }: { systems: KnowledgeSystem[]; policies: ResolvedKnowledgePolicy[] }) {
+export default function KnowledgeSystemLibrary({ systems, policies, learning = [] }: { systems: KnowledgeSystem[]; policies: ResolvedKnowledgePolicy[]; learning?: KnowledgeLearning[] }) {
   const [remainingLimit, setRemainingLimit] = useState(6);
   const byId = new Map(policies.map((p) => [p.id, p]));
   const groups = systems.map((group) => ({ ...group, sections: group.sections.map((section) => ({ ...section, items: section.policyIds.flatMap((id) => byId.has(id) ? [byId.get(id)!] : []) })).filter((section) => section.items.length) })).filter((group) => group.sections.length);
@@ -26,16 +27,22 @@ export default function KnowledgeSystemLibrary({ systems, policies }: { systems:
         </summary>
         <div className="pb-6">
           <p className="max-w-prose text-sm leading-relaxed text-ink-soft">{group.summary}</p>
+          {group.id === "supply-customer-examples" && <a href="https://www.ifrs.org/content/dam/ifrs/sasb/general/sics-industry-list-10102025.pdf" target="_blank" rel="noreferrer" className="mt-1 inline-block min-h-10 py-2 text-xs text-brand-deep hover:underline">行业分类依据 · SASB SICS ↗</a>}
+          {learning.filter((entry) => entry.kind === "warning" && entry.systemIds?.includes(group.id)).map((entry) => <aside key={entry.id} aria-label="相关合规提醒" className="mt-4 rounded-lg border border-line-strong bg-paper px-4 py-3 text-xs leading-relaxed text-ink-soft">
+            <p className="font-semibold text-ink">中国业务 · RBA反制措施</p><p className="mt-1 max-w-prose">{entry.summary}</p>
+            <div className="mt-2 flex flex-wrap gap-x-4"><a href={entry.sources[0].href} target="_blank" rel="noreferrer" className="inline-block min-h-9 py-2 text-brand-deep hover:underline">中国商务部原文 ↗</a><a href="#topic-learning" className="inline-block min-h-9 py-2 text-brand-deep hover:underline">查看适用边界与管理启发</a></div>
+          </aside>)}
           {group.contextSource && <a href={group.contextSource.sourceUrl} target="_blank" rel="noreferrer" className="mt-1 inline-block py-2 text-xs text-brand-deep hover:underline">机构角色依据 ↗</a>}
           {group.relationships.some((link) => byId.has(link.from) && byId.has(link.to)) && <details className="mt-3 text-xs leading-relaxed text-ink-soft">
             <summary className="min-h-10 cursor-pointer py-2 font-medium text-brand-deep">文件之间如何衔接</summary>
             <ul className="mt-1 space-y-2">{group.relationships.filter((link) => byId.has(link.from) && byId.has(link.to)).map((link) => <li key={`${link.from}:${link.to}`}>{link.note}<a href={link.sourceUrl} target="_blank" rel="noreferrer" className="ml-2 inline-block py-1 text-brand-deep hover:underline">关系依据 ↗</a></li>)}</ul>
           </details>}
-          {group.sections.map((section) => <section key={section.title} className="mt-6 border-t border-line pt-5">
-            <h3 className="text-sm font-semibold text-ink">{section.title}</h3>
-            <p className="mt-1 text-xs leading-relaxed text-ink-soft">{section.description}</p>
-            <div className="mt-4 grid gap-x-8 gap-y-6 lg:grid-cols-2 [&>article]:border-0 [&>article]:pt-0">{section.items.map((item) => <KnowledgePolicyCard key={item.id} item={item} showAttachments />)}</div>
-          </section>)}
+          {group.sections.map((section) => {
+            const body = <><p className="mt-1 text-xs leading-relaxed text-ink-soft">{section.description}</p><div className="mt-4 grid gap-x-8 gap-y-6 lg:grid-cols-2 [&>article]:border-0 [&>article]:pt-0">{section.items.map((item) => <KnowledgePolicyCard key={item.id} item={item} showAttachments />)}</div></>;
+            return group.id === "supply-customer-examples" ? <details key={section.title} name="knowledge-customer-industry" className="mt-3 border-t border-line py-2">
+              <summary className="flex min-h-11 cursor-pointer items-center justify-between gap-3 py-2 text-sm font-semibold text-ink focus-visible:outline-2 focus-visible:outline-brand">{section.title}<span className="inline-flex shrink-0 items-center gap-2 text-xs font-normal text-brand-deep">{section.items.length}项<ChevronDown size={14} aria-hidden="true" /></span></summary>{body}
+            </details> : <section key={section.title} className="mt-6 border-t border-line pt-5"><h3 className="text-sm font-semibold text-ink">{section.title}</h3>{body}</section>;
+          })}
         </div>
       </details>)}
     </div>
