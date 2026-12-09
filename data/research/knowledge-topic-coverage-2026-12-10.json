@@ -181,7 +181,10 @@
       "globalReferences": 1,
       "localRegions": [],
       "readingGroups": 0,
-      "scanStatus": "inventory_only_no_new_scan_this_batch"
+      "scanStatus": "reviewed_substantive_activity_selections_not_legal_jurisdiction_scan",
+      "curatedActivityCount": 4,
+      "verifiedPublicReports": 1,
+      "qualifiedAwards": 0
     }
   ]
 }

@@ -1,0 +1,217 @@
+{
+  "asOf": "2026-12-10",
+  "selection": "初批4条，不按会议级别、人物身份、参会人数或材料数量选取。报告仅保留已匿名下载的WEF全文；BIS文件是讲话而非报告。",
+  "sources": [
+    {
+      "id": "cop31-unfccc",
+      "title": "COP31闭幕官方说明",
+      "issuer": "UNFCCC",
+      "url": "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but",
+      "locator": "2026-11-23；Cover Decision未达成、Just transition、Adaptation及行动议程段。",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "cop31-eu",
+      "title": "欧盟对COP31结果的立场",
+      "issuer": "欧盟委员会",
+      "url": "https://europa.eu/newsroom/ecpc-failover/pdf/jp-26-2538_en.pdf",
+      "locator": "2026-11-23；第1页化石燃料与科学依据、第2页适应和公正转型、第3页具名立场。",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "cop17-cbd",
+      "title": "COP17官方成果页",
+      "issuer": "生物多样性公约秘书处（CBD）",
+      "url": "https://www.cbd.int/conferences/2026",
+      "locator": "Yerevan Pathway、首次全球集体进展审查、High-Level Segment outcomes及有害补贴段。",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "panetta-green-swan",
+      "title": "气候冲击韧性讲话原文",
+      "issuer": "Fabio Panetta · BIS公开收录",
+      "url": "https://www.bis.org/speeches/20261021-dont-stop-thinking-about-tomorrow-building-resilience-climate-shocks-today.pdf",
+      "locator": "Green Swan Conference 2026，讲话日期2026-10-19；第2—4页风险识别、金融风险整合、保险可负担性与保护缺口。",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "wef-cso-publication",
+      "title": "Chief Sustainability Officers’ Outlook September 2026",
+      "issuer": "世界经济论坛（WEF）",
+      "url": "https://www.weforum.org/publications/chief-sustainability-officers-outlook-september-2026",
+      "locator": "2026-09-15；103位社区成员、63%预期进展持平或加速、商业/技术动力与短期压力；完整PDF另经匿名GET核验。",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "wef-sdim-context",
+      "title": "可持续发展影响力会议成果说明",
+      "issuer": "世界经济论坛（WEF）",
+      "url": "https://www.weforum.org/media/sustainable-development-impact-meetings-2026-advance-progress-on-planet-technology-and-investment",
+      "locator": "2026-09-24发布、10-21更新；Economic growth and sustainable development段明确讨论该份Outlook。",
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "cop17-iisd",
+      "title": "COP17闭幕会议记录",
+      "issuer": "IISD Earth Negotiations Bulletin（独立会议观察）",
+      "url": "https://enb.iisd.org/un-biodiversity-conference-cbd-cop17-summary",
+      "locator": "Summary report 19–31 October 2026；会议记录用于核对延时闭幕日期，不把观察报告当正式法律决定。",
+      "reviewedOn": "2026-12-10"
+    }
+  ],
+  "documentAttempts": [
+    {
+      "id": "unep-egr",
+      "url": "https://wedocs.unep.org/server/api/core/bitstreams/3b59cfb3-7b48-404e-9dbb-3774aaa4876d/content",
+      "finalUrl": "https://wedocs.unep.org/server/api/core/bitstreams/3b59cfb3-7b48-404e-9dbb-3774aaa4876d/content",
+      "httpStatus": 403,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5378,
+      "pdfSignature": false,
+      "sha256": null,
+      "checkedOn": "2026-12-10",
+      "anonymous": true
+    },
+    {
+      "id": "cbd-global",
+      "url": "https://www.cbd.int/global-report/global-report-2026-full.pdf",
+      "error": "The operation was aborted due to timeout",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "zayed-2026-rules",
+      "url": "https://zayedsustainabilityprize.com/-/media/new-zsp/download/2025/corporate-brochure---english-2025-26.pdf",
+      "finalUrl": "https://zayedsustainabilityprize.com/sitecore/service/notfound.aspx",
+      "httpStatus": 500,
+      "contentType": "text/html",
+      "bytes": 1208,
+      "pdfSignature": false,
+      "sha256": null,
+      "checkedOn": "2026-12-10",
+      "anonymous": true
+    },
+    {
+      "id": "unep-egr-alt",
+      "url": "https://wedocs.unep.org/bitstreams/3b59cfb3-7b48-404e-9dbb-3774aaa4876d/download",
+      "finalUrl": "https://wedocs.unep.org/bitstreams/3b59cfb3-7b48-404e-9dbb-3774aaa4876d/download",
+      "httpStatus": 403,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5316,
+      "pdfSignature": false,
+      "sha256": null,
+      "checkedOn": "2026-12-10",
+      "anonymous": true
+    },
+    {
+      "id": "wmo-full",
+      "url": "https://digitallibrary.un.org/record/4130847/files/WMO-1391-2025_en.pdf",
+      "error": "The operation was aborted due to timeout",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "cbd-retry",
+      "url": "https://www.cbd.int/global-report/global-report-2026-full.pdf",
+      "error": "The operation was aborted due to timeout",
+      "checkedOn": "2026-12-10"
+    },
+    {
+      "id": "cop31-briefing",
+      "url": "https://researchbriefings.files.parliament.uk/documents/CBP-12303/CBP-12303.pdf",
+      "finalUrl": "https://researchbriefings.files.parliament.uk/documents/CBP-12303/CBP-12303.pdf",
+      "httpStatus": 403,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5303,
+      "pdfSignature": false,
+      "sha256": null,
+      "checkedOn": "2026-12-10",
+      "anonymous": true
+    },
+    {
+      "id": "bis-speech",
+      "url": "https://www.bis.org/speeches/20261021-dont-stop-thinking-about-tomorrow-building-resilience-climate-shocks-today.pdf",
+      "finalUrl": "https://www.bis.org/speeches/20261021-dont-stop-thinking-about-tomorrow-building-resilience-climate-shocks-today.pdf",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 195984,
+      "pdfSignature": true,
+      "sha256": "58ecf6aa437ec5b1fe5509776b072a759eb50a5cdd7e1187743c4f7f93f285e6",
+      "checkedOn": "2026-12-10",
+      "anonymous": true
+    },
+    {
+      "id": "wmo-publisher",
+      "url": "https://wmo.int/sites/default/files/2026-03/WMO-1391-2025_en.pdf",
+      "finalUrl": "https://wmo.int/sites/default/files/2026-03/WMO-1391-2025_en.pdf",
+      "httpStatus": 404,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 3701,
+      "pdfSignature": false,
+      "sha256": null,
+      "checkedOn": "2026-12-10",
+      "anonymous": true
+    },
+    {
+      "id": "oecd-rbc",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/oecd-responsible-business-outlook-2026_e1db7f05/2b15370f-en.pdf",
+      "finalUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/oecd-responsible-business-outlook-2026_e1db7f05/2b15370f-en.pdf",
+      "httpStatus": 403,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5536,
+      "pdfSignature": false,
+      "sha256": null,
+      "checkedOn": "2026-12-10",
+      "anonymous": true
+    },
+    {
+      "id": "wef-cso",
+      "url": "https://reports.weforum.org/docs/WEF_Chief_Sustainability_Officers_Outlook_September_2026.pdf",
+      "finalUrl": "https://reports.weforum.org/docs/WEF_Chief_Sustainability_Officers_Outlook_September_2026.pdf",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 3366270,
+      "pdfSignature": true,
+      "sha256": "6739a1af50596580353da145413737c9cdb89e89b1368efe415fefedb33c286b",
+      "checkedOn": "2026-12-10",
+      "anonymous": true
+    },
+    {
+      "id": "oecd-development",
+      "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/international-development-co-operation-outlook_29d67560/84c05bf5-en.pdf",
+      "finalUrl": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/12/international-development-co-operation-outlook_29d67560/84c05bf5-en.pdf",
+      "httpStatus": 403,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 5575,
+      "pdfSignature": false,
+      "sha256": null,
+      "checkedOn": "2026-12-10",
+      "anonymous": true
+    }
+  ],
+  "held": [
+    {
+      "item": "Zayed Sustainability Prize 2026",
+      "reason": "同届公开报名和获奖报道已找到，但当届完整评分说明PDF入口返回500；当前FAQ内容含下一届变化，不能拼成2026届完整透明评分证据。暂不展示奖项。",
+      "urls": [
+        "https://zayedsustainabilityprize.com/en/news/news-folder/2025-zayed-sustainability-prize-opens-global-call-for-transformative-solutions",
+        "https://zayedsustainabilityprize.com/en/news/news-folder/2026-zayed-sustainability-prize-winners-announcement"
+      ]
+    },
+    {
+      "item": "Earthshot Prize",
+      "reason": "已找到提名、评选流程和2026获奖入口；尚未完成同届完整评审说明核查，不能为凑数量标成符合条件。"
+    },
+    {
+      "item": "UN Forum on Business and Human Rights 2026",
+      "reason": "联合国自动转写可见，有价值的救济/跨辖区实施讨论保留线索；本轮未充分核对具名发言与正式原文，不将自动转写当正式讲话稿。"
+    },
+    {
+      "item": "UNEP EGR、CBD全球报告、WMO报告、OECD两份报告、英国议会COP31研究简报",
+      "reason": "检索工具部分可解析全文，但本轮实际匿名GET为403/404/超时或无可核验下载，不进入公开报告列表；失败不等于报告永久不公开，后续按官方入口复核。"
+    }
+  ],
+  "limitations": [
+    "初批主题以气候和自然为主，劳工人权、供应链及其他地区活动仍待扩展。",
+    "报告链接14天核验期，资料60天核对期；失败或到期不维持下载标记。",
+    "不新增信源配置、不改新闻评分、不将知识整理或历史会议重新作为当日新闻。"
+  ]
+}

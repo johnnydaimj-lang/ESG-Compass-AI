@@ -17,6 +17,9 @@ const DISCLOSURE_REPORT_EXCLUSIONS = new Set([
 ]);
 
 function matchesRecentUpdates(zoneId: string, item: ContentItem, keywordMatch: boolean) {
+  // Activity selections have their own reviewed evidence contract. Never
+  // repopulate that panel from broad conference keywords or policy articles.
+  if (zoneId === "esg-events") return false;
   if (zoneId === "green-finance" || zoneId === "esg-rating") {
     const signal = zoneId === "green-finance"
       ? /绿色金融|可持续金融|转型(?:金融|融资|债券)|(?:绿色|可持续(?:发展)?|社会责任|气候|碳中和).{0,8}(?:债券|贷款|融资|信贷)|(?:ESG|碳|可持续发展).{0,4}挂钩.{0,6}(?:债券|贷款|融资)|\b(?:green|social|sustainability|sustainable|transition|climate)[- ](?:bond|loan|financ|invest)|\bsustainability[- ]linked[- ](?:bond|loan|financ)|\b(?:EuGB|SLBP|SLLP)\b|(?:金融|融资|投资|绿色).{0,8}分类(?:法|标准|目录)/i

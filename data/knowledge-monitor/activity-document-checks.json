@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "checks": [
+    {
+      "url": "https://reports.weforum.org/docs/WEF_Chief_Sustainability_Officers_Outlook_September_2026.pdf",
+      "checkedOn": "2026-12-10",
+      "anonymous": true,
+      "finalUrl": "https://reports.weforum.org/docs/WEF_Chief_Sustainability_Officers_Outlook_September_2026.pdf",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 3366270,
+      "pdfSignature": true,
+      "sha256": "6739a1af50596580353da145413737c9cdb89e89b1368efe415fefedb33c286b"
+    }
+  ]
+}

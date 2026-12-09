@@ -542,3 +542,11 @@ lib/regulations.ts的recent-updates分支为biodiversity增加标题实质信号
 KnowledgeSystemLibrary只增加两议题专用导语；法规阶段、60天鲜度、中国导航合并、默认全球+全部资料、原生分组和分页保持。lib/regulations.ts仅在两个recent-updates分支要求标题实质融资/ESG评价信号，无主题公告方以摘要辅助，筛选先于limit；技术性数字分类法及信用评级不靠附带词进入。默认查询、新闻数据、评分、isFeedEligible及sources.json不改。
 
 研究台账记录版本/定位、政府与机构公开原文、受限访问及下一批；KNOWLEDGE_FINANCE_RATING_MAINTENANCE记录维护流程。knowledge-finance-rating回归验证版本/阶段、用途、跨年可比性、许可、China边界、实际罚款、历史指数和误匹配；相关新鲜度与公开门禁沿用。其他本地模型/气候/运营草稿不随本批发布。
+
+## 2026-12-10 活动证据合同与成果浏览
+
+新增knowledge-activities.json显式来源/条目、knowledge-activities解析器、KnowledgeActivities客户端简洁浏览；esg-events路由提前走专用分支，不调用通用法规/进展列表，不按关键词重建成果。regulations仅在esg-events的recent-updates范围返回空，默认查询兼容；专区目录卡显示实际已审成果与报告数。其余六专区仍走原地图/分组流程。
+
+条目类型固定discussion/insight/report/award，逐类型校验必需证据、明确日期依据、来源60天新鲜度、互斥载荷与同活动同议题去重。报告需发布/活动关系、全文标记及唯一14天内成功匿名文件检查；正文获取失败、重复冲突检查或未审主机不放行。奖项同届三角色证据和评分说明缺一隐藏；结构门禁不能替代专业内容审阅。历史会议决定独立背景入口保留。
+
+activity-document-check以有界匿名GET、已审主机白名单、最多3次安全跳转、20秒/20MiB和PDF/EOF/SHA256检验真实文件。knowledge:activity-documents原子写入当前检查，失败亦写入并非零退出，同日URL复用；页面仅导入本地快照，不请求外站。下载原文只本地验证不入库全文。API新闻合同、pipeline与评分路由不改；existing public zones API仍描述新闻关联，不冒充新活动成果集合。

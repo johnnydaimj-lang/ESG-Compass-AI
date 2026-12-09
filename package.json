@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "knowledge:updates": "tsx scripts/knowledge/updates.ts",
+    "knowledge:activity-documents": "tsx scripts/knowledge/activity-documents.ts",
     "knowledge:inventory": "tsx scripts/knowledge/inventory.ts",
     "dev": "next dev",
     "build": "next build",
