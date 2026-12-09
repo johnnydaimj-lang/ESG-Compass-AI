@@ -1,14 +1,15 @@
 "use client";
 
 import { useState } from "react";
-import { ACTIVITY_KINDS, type ActivityKind, type ResolvedActivity } from "@/lib/knowledge-activities";
+import { ACTIVITY_KINDS, groupActivityConferences, type ActivityKind, type ResolvedActivity } from "@/lib/knowledge-activities";
 
 export default function KnowledgeActivities({ entries, background }: { entries: ResolvedActivity[]; background?: { title: string; url: string } }) {
   const [kind, setKind] = useState<ActivityKind | "all">("all");
   const [topic, setTopic] = useState("all");
   const [limit, setLimit] = useState(6);
   const topics = [...new Set(entries.map(x => x.topic))];
-  const selected = entries.filter(x => (kind === "all" || x.kind === kind) && (topic === "all" || x.topic === topic));
+  const groups = groupActivityConferences(entries).map(group => ({ ...group, items: group.items.filter(x => (kind === "all" || x.kind === kind) && (topic === "all" || x.topic === topic)) })).filter(group => group.items.length);
+  const selectedCount = groups.reduce((n, group) => n + group.items.length, 0);
   const reset = () => { setKind("all"); setTopic("all"); setLimit(6); };
   return <div>
     <p className="max-w-2xl text-sm leading-relaxed text-ink-soft">看清讨论的分歧、可参考的观点和能够研究的成果。</p>
@@ -25,11 +26,16 @@ export default function KnowledgeActivities({ entries, background }: { entries: 
       </select></label>
       {(kind !== "all" || topic !== "all") && <button type="button" onClick={reset} className="min-h-11 px-2 text-sm text-brand-deep hover:underline">清除筛选</button>}
     </div>
-    <div aria-live="polite" className="mt-3 text-xs text-ink-soft">{selected.length}条精选成果 · 按成果资料日期排列</div>
-    <div id="activity-results" className="divide-y divide-line">
-      {selected.slice(0, limit).map(item => <article key={item.id} id={`activity-${item.id}`} className="py-7">
+    <div aria-live="polite" className="mt-3 text-xs text-ink-soft">{groups.length}场活动 · {selectedCount}条精选成果 · 按活动时间由近到远</div>
+    <div id="activity-results" className="mt-7 space-y-10">
+      {groups.slice(0, limit).map(group => <section key={group.id} data-activity-conference={group.id} aria-labelledby={`conference-${encodeURIComponent(group.id)}`} className="relative border-l border-line pl-5 sm:pl-7">
+        <header className="relative pb-2 before:absolute before:-left-[25px] before:top-1.5 before:size-2 before:rounded-full before:bg-brand-deep sm:before:-left-[33px]">
+          <p className="text-xs text-brand-deep">活动日期 <time dateTime={group.date}>{group.date}</time></p>
+          <h2 id={`conference-${encodeURIComponent(group.id)}`} className="mt-2 break-words text-lg font-semibold leading-relaxed text-ink">{group.event}</h2>
+        </header>
+        <div className="divide-y divide-line">{group.items.map(item => <article key={item.id} id={`activity-${item.id}`} className="py-6">
         <p className="text-xs leading-relaxed text-brand-deep">{ACTIVITY_KINDS[item.kind]} · {item.topic} · {item.dateKind === "outcome" ? "成果日期 " : "发布 "}<time dateTime={item.date}>{item.date}</time></p>
-        <h2 className="mt-2 max-w-3xl text-lg font-semibold leading-relaxed text-ink">{item.title}</h2>
+        <h3 className="mt-2 max-w-3xl text-base font-semibold leading-relaxed text-ink">{item.title}</h3>
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-soft">{item.summary}</p>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink"><span className="font-medium">值得关注：</span>{item.significance}</p>
         {item.report && <a href={item.report.downloadUrl} target="_blank" rel="noreferrer" className="mt-3 inline-flex min-h-11 items-center text-sm font-medium text-brand-deep hover:underline">下载报告全文（PDF · {item.report.language}）↗</a>}
@@ -44,10 +50,10 @@ export default function KnowledgeActivities({ entries, background }: { entries: 
           <ul className="mt-4 space-y-3 text-xs">{item.sources.map(source => <li key={source.id}><a href={source.url} target="_blank" rel="noreferrer" className="inline-flex min-h-9 items-center text-brand-deep hover:underline">{source.issuer} · {source.title} ↗</a><p className="max-w-3xl">{source.locator}</p></li>)}</ul>
           <p className="mt-3 text-xs">资料核对 {item.reviewedOn} · 以上“值得关注”及管理启发为编辑分析。</p>
         </details>
-      </article>)}
+      </article>)}</div></section>)}
     </div>
-    {!selected.length && <div className="py-10 text-sm text-ink-soft"><p>{kind === "award" ? "暂无符合条件的奖项。" : "暂无符合筛选条件的成果。"}</p><button type="button" onClick={reset} className="mt-2 min-h-11 text-brand-deep hover:underline">查看全部成果</button></div>}
-    {selected.length > limit && <button type="button" onClick={() => setLimit(limit + 6)} className="mt-6 min-h-11 rounded-md border border-line px-4 text-sm font-medium text-brand-deep">查看更多成果（{selected.length - limit}）</button>}
+    {!groups.length && <div className="py-10 text-sm text-ink-soft"><p>{kind === "award" ? "暂无符合条件的奖项。" : "暂无符合筛选条件的成果。"}</p><button type="button" onClick={reset} className="mt-2 min-h-11 text-brand-deep hover:underline">查看全部成果</button></div>}
+    {groups.length > limit && <button type="button" onClick={() => setLimit(limit + 6)} className="mt-6 min-h-11 rounded-md border border-line px-4 text-sm font-medium text-brand-deep">查看更多活动（{groups.length - limit}）</button>}
     {background && <details className="mt-10 border-t border-line pt-4 text-xs text-ink-soft"><summary className="min-h-11 cursor-pointer py-2">历史成果背景</summary><a href={background.url} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center text-brand-deep hover:underline">{background.title} ↗</a><p>历史会议文件，供理解后续讨论；不作为近期动态或企业直接适用要求。</p></details>}
   </div>;
 }

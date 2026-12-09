@@ -19,6 +19,21 @@ export interface ActivityDocumentCheck {
   contentType?: string | null; bytes?: number; pdfSignature?: boolean; sha256?: string | null; error?: string;
 }
 export interface ResolvedActivity extends KnowledgeActivity { sources: ActivitySource[] }
+export interface ActivityConference { id: string; event: string; date: string; items: ResolvedActivity[] }
+
+// Use the activity date to position conferences. Material publication dates
+// only order the results within a conference; filtering must not move it.
+export function groupActivityConferences(entries: readonly ResolvedActivity[]): ActivityConference[] {
+  const groups = new Map<string, ActivityConference>();
+  for (const entry of entries) {
+    const id = `${entry.eventDate.slice(0, 4)}:${entry.event}`;
+    const group = groups.get(id) || { id, event: entry.event, date: entry.eventDate, items: [] };
+    if (entry.eventDate > group.date) group.date = entry.eventDate;
+    group.items.push(entry); groups.set(id, group);
+  }
+  return [...groups.values()].map(group => ({ ...group, items: group.items.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id)) }))
+    .sort((a, b) => b.date.localeCompare(a.date) || a.event.localeCompare(b.event, "zh-CN"));
+}
 const object = (x: unknown): x is Record<string, any> => !!x && typeof x === "object" && !Array.isArray(x);
 const text = (x: unknown, max = 420): x is string => typeof x === "string" && !!x.trim() && x.length <= max;
 const date = (x: unknown): x is string => typeof x === "string" && /^\d{4}-\d{2}-\d{2}$/.test(x) && Number.isFinite(Date.parse(x)) && new Date(x).toISOString().slice(0, 10) === x;

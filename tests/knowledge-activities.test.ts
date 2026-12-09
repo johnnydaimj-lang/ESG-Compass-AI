@@ -4,7 +4,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import raw from '../data/knowledge-activities.json';
 import checks from '../data/knowledge-monitor/activity-document-checks.json';
-import { resolveKnowledgeActivities, publicActivityUrl } from '../lib/knowledge-activities';
+import { resolveKnowledgeActivities, publicActivityUrl, groupActivityConferences } from '../lib/knowledge-activities';
 import { checkActivityDocument } from '../lib/activity-document-check';
 import KnowledgeActivities from '../components/KnowledgeActivities';
 import { createRegulationLookup } from '../lib/regulations';
@@ -74,4 +74,23 @@ test('document checker restricts redirects to reviewed public publishers and per
 
 test('activity UI foregrounds the issue and editorial reason with one report action and optional evidence',()=>{
  const html=renderToStaticMarkup(createElement(KnowledgeActivities,{entries:resolve()}));assert.ok(html.includes('值得关注'));assert.ok(html.includes('下载报告全文'));assert.ok(html.includes('成果类型'));assert.ok(html.includes('活动议题'));assert.ok(html.includes('查看依据与适用边界'));assert.ok(!html.includes('国家 / 地区'));assert.ok(!html.includes('评分规则公开的奖项已获认证'));assert.equal((html.match(/下载报告全文/g)||[]).length,1);
+});
+
+test('conference timeline uses activity dates, keeps one conference together and separates annual editions',()=>{
+ const base=resolve()[0];
+ const entries=[
+  {...base,id:'late-publication',event:'大会A',eventDate:'2026-10-10',date:'2026-12-01'},
+  {...base,id:'recent-conference',event:'大会B',eventDate:'2026-11-10',date:'2026-11-11'},
+  {...base,id:'same-conference',event:'大会A',eventDate:'2026-10-11',date:'2026-10-12'},
+  {...base,id:'previous-edition',event:'大会A',eventDate:'2025-12-10',date:'2026-01-01'},
+ ];
+ const original=entries.map(x=>x.id), groups=groupActivityConferences(entries);
+ assert.deepEqual(groups.map(g=>g.id),['2026:大会B','2026:大会A','2025:大会A']);
+ assert.equal(groups[1].date,'2026-10-11');
+ assert.deepEqual(groups[1].items.map(x=>x.id),['late-publication','same-conference']);
+ assert.deepEqual(entries.map(x=>x.id),original);
+ const html=renderToStaticMarkup(createElement(KnowledgeActivities,{entries}));
+ assert.equal((html.match(/data-activity-conference=/g)||[]).length,3);
+ assert.ok(html.indexOf('2026:大会B')<html.indexOf('2026:大会A'));
+ assert.ok(html.includes('按活动时间由近到远'));
 });

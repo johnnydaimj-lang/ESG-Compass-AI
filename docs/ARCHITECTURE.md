@@ -550,3 +550,7 @@ KnowledgeSystemLibrary只增加两议题专用导语；法规阶段、60天鲜�
 条目类型固定discussion/insight/report/award，逐类型校验必需证据、明确日期依据、来源60天新鲜度、互斥载荷与同活动同议题去重。报告需发布/活动关系、全文标记及唯一14天内成功匿名文件检查；正文获取失败、重复冲突检查或未审主机不放行。奖项同届三角色证据和评分说明缺一隐藏；结构门禁不能替代专业内容审阅。历史会议决定独立背景入口保留。
 
 activity-document-check以有界匿名GET、已审主机白名单、最多3次安全跳转、20秒/20MiB和PDF/EOF/SHA256检验真实文件。knowledge:activity-documents原子写入当前检查，失败亦写入并非零退出，同日URL复用；页面仅导入本地快照，不请求外站。下载原文只本地验证不入库全文。API新闻合同、pipeline与评分路由不改；existing public zones API仍描述新闻关联，不冒充新活动成果集合。
+
+## 2026-12-10 活动按大会分组排序
+
+groupActivityConferences从已通过准入的ResolvedActivity派生大会组，key为活动年份及完整大会名，锚点为组内最新已核对eventDate，组内材料按原date排序；不推断完整会期、不写回原始数据。KnowledgeActivities先分组再过滤组内条目，去空组后每次展示6场，避免筛选重排大会或分页拆散同场内容。语义section/h2标识大会，h3标识成果，保留原下载/来源门禁和其他专区。
