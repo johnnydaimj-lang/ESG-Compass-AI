@@ -1,0 +1,409 @@
+{
+  "asOf": "2026-12-09",
+  "scope": "Targeted official-source expansion of two topics, not exhaustive global legal or jurisdiction-by-jurisdiction clearance.",
+  "addedIds": [
+    "tnfd-leap-v2-2026",
+    "sbtn-nature-targets-2026",
+    "encore-nature-screening",
+    "ibat-biodiversity-data",
+    "ifc-ps6-biodiversity",
+    "gri101-biodiversity-2024",
+    "cbd-nagoya-abs",
+    "cn-biodiversity-action-2030",
+    "cn-eia-ecology-hj19",
+    "uk-england-bng",
+    "jp-business-biodiversity-v3",
+    "au-epbc-project-referral",
+    "us-esa-section7",
+    "br-genetic-resources-sisgen",
+    "eu-eudr-implementation",
+    "us-esi-eagle-sentencing-2022",
+    "co-bbva-biodiversity-bond",
+    "iso59004-circular-2024",
+    "emf-circular-design-guide",
+    "gri306-waste-2020",
+    "basel-plastic-waste",
+    "cn-circular-economy-law",
+    "cn-waste-circular-system-2024",
+    "cn-battery-recycling-order73",
+    "cn-battery-cascade-policy-2026",
+    "eu-battery-passport-2027",
+    "eu-right-to-repair",
+    "eu-unsold-textiles-2026",
+    "uk-packaging-epr",
+    "jp-plastic-circulation",
+    "sg-packaging-reporting",
+    "in-plastic-epr",
+    "ca-federal-plastics-register",
+    "us-ftc-green-guides",
+    "us-epa-waste-hierarchy",
+    "fr-durability-index",
+    "au-environmental-claims",
+    "au-clorox-ocean-plastic",
+    "ingka-buyback-fy25"
+  ],
+  "sourceInventory": [
+    {
+      "id": "tnfd-leap-v2-2026",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "url": "https://tnfd.global/publication/additional-guidance-on-assessment-of-nature-related-issues-the-leap-approach/",
+      "version": "LEAP v2.0，2026年10月",
+      "locator": "Version v2.0 October 2026；四阶段及Key updates，明确支持TNFD披露。"
+    },
+    {
+      "id": "sbtn-nature-targets-2026",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "url": "https://sciencebasedtargetsnetwork.org/how-it-works/",
+      "version": "五步方法入口；土地技术指南2026年v2另核",
+      "locator": "How it works五步；2026年土地v2指南更新线索。未把所有领域统一标为同一版本。"
+    },
+    {
+      "id": "encore-nature-screening",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "url": "https://encorenature.org/en/data-and-methodology/methodology",
+      "version": "官方公开材料，2026-12-09核对",
+      "locator": "Methodology中的Dependency pathway、Impact pathway及2024知识库更新。"
+    },
+    {
+      "id": "ibat-biodiversity-data",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "url": "https://www.ibat-alliance.org/pricing",
+      "version": "官方公开材料，2026-12-09核对",
+      "locator": "官方套餐页列示数据、报告及商业/非商业使用条件。仅引导到发布方，不复制数据或报价。"
+    },
+    {
+      "id": "ifc-ps6-biodiversity",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "url": "https://www.ifc.org/en/insights-reports/2012/ifc-performance-standard-6",
+      "version": "Performance Standard 6（2012）；GN6（2019）",
+      "locator": "PS6 2012及Guidance Note6入口，后者标注2019-06-27更新。"
+    },
+    {
+      "id": "gri101-biodiversity-2024",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "url": "https://www.globalreporting.org/publications/documents/english/gri-101-biodiversity-2024-english/",
+      "version": "GRI 101: Biodiversity 2024",
+      "locator": "Effective date 1 January 2026；Introduction及101-1—101-8结构。"
+    },
+    {
+      "id": "cbd-nagoya-abs",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "url": "https://www.cbd.int/abs/about",
+      "version": "官方公开材料，2026-12-09核对",
+      "locator": "What does the Protocol cover及core obligations、implementation mechanisms。"
+    },
+    {
+      "id": "cn-biodiversity-action-2030",
+      "zoneId": "biodiversity",
+      "region": "中国大陆",
+      "url": "https://www.mee.gov.cn/xxgk/hjyw/202401/t20240118_1064111.shtml",
+      "version": "中国生物多样性保护战略与行动计划（2023—2030年）",
+      "locator": "2024-01-18官方发布说明及四个优先领域。"
+    },
+    {
+      "id": "cn-eia-ecology-hj19",
+      "zoneId": "biodiversity",
+      "region": "中国大陆",
+      "url": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/pjjsdz/202203/t20220323_972428.shtml",
+      "version": "HJ 19—2022",
+      "locator": "官方标准页：HJ19—2022替代2011版、2022-07-01实施及标准范围。"
+    },
+    {
+      "id": "uk-england-bng",
+      "zoneId": "biodiversity",
+      "region": "英国",
+      "url": "https://www.gov.uk/guidance/understanding-biodiversity-net-gain",
+      "version": "英格兰BNG官方现行说明",
+      "locator": "What developers have to do；statutory metric、10%及至少30年维护说明。"
+    },
+    {
+      "id": "jp-business-biodiversity-v3",
+      "zoneId": "biodiversity",
+      "region": "日本",
+      "url": "https://www.env.go.jp/nature/business/",
+      "version": "生物多样性民间参与指南第三版及官方配套资料",
+      "locator": "官方页面列第三版指南、参考资料、英文摘要及路线图。"
+    },
+    {
+      "id": "au-epbc-project-referral",
+      "zoneId": "biodiversity",
+      "region": "澳大利亚",
+      "url": "https://www.dcceew.gov.au/environment/epbc/advice/referral-applications-and-proposals",
+      "version": "官方公开材料，2026-12-09核对",
+      "locator": "Referral applications and proposals：self-assessment、protected matters及机构迁移提示。"
+    },
+    {
+      "id": "us-esa-section7",
+      "zoneId": "biodiversity",
+      "region": "美国",
+      "url": "https://www.fws.gov/service/esa-section-7-consultation",
+      "version": "官方公开材料，2026-12-09核对",
+      "locator": "2026-08-03更新页：Section7、Determination及Formal Consultation。"
+    },
+    {
+      "id": "br-genetic-resources-sisgen",
+      "zoneId": "biodiversity",
+      "region": "巴西",
+      "url": "https://www.gov.br/mma/pt-br/assuntos/bioeconomia/patrimonio-genetico/perguntas-frequentes",
+      "version": "官方公开材料，2026-12-09核对",
+      "locator": "FAQ关于Lei13.123/2015、SisGen及采集授权/SISBio说明。"
+    },
+    {
+      "id": "eu-eudr-implementation",
+      "zoneId": "biodiversity",
+      "region": "欧盟",
+      "url": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+      "version": "EUDR官方实施概览，2026年12月核对",
+      "locator": "Application dates及2026年附件更新说明；官方页面和理事会信息交叉核对。"
+    },
+    {
+      "id": "us-esi-eagle-sentencing-2022",
+      "zoneId": "biodiversity",
+      "region": "美国",
+      "url": "https://www.justice.gov/usao-edca/pr/esi-energy-llc-wholly-owned-subsidiary-nextera-energy-resources-llc-sentenced-after",
+      "version": "2022-04-05历史判决公告",
+      "locator": "2022-04-05公告：three counts、fine、restitution及Eagle Management Plan。"
+    },
+    {
+      "id": "co-bbva-biodiversity-bond",
+      "zoneId": "biodiversity",
+      "region": "哥伦比亚",
+      "url": "https://www.ifc.org/en/pressroom/2024/28298",
+      "version": "2024-07-12融资公告",
+      "locator": "2024-07-12公告：US$15 million first tranche、US$70 million及eligibility/reporting支持。"
+    },
+    {
+      "id": "iso59004-circular-2024",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "url": "https://www.iso.org/standard/80648.html",
+      "version": "ISO 59004:2024，公开简介",
+      "locator": "官方目录：ISO59004:2024、Published、2024-05及under-development修订状态。"
+    },
+    {
+      "id": "emf-circular-design-guide",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "url": "https://www.ellenmacarthurfoundation.org/circular-design-guide/overview",
+      "version": "官方公开材料，2026-12-09核对",
+      "locator": "The Circular Design Guide概览及Explore methods / workshops；EMF与IDEO合作说明。"
+    },
+    {
+      "id": "gri306-waste-2020",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "url": "https://www.globalreporting.org/publications/documents/english/gri-306-waste-2020",
+      "version": "GRI 306: Waste 2020",
+      "locator": "Introduction、306-1至306-5及Appendix模板。"
+    },
+    {
+      "id": "basel-plastic-waste",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "url": "https://www.basel.int/implementation/plasticwaste/amendments/overview",
+      "version": "官方公开材料，2026-12-09核对",
+      "locator": "2019年修订A3210/B3011/Y48及2021-01-01生效说明。"
+    },
+    {
+      "id": "cn-circular-economy-law",
+      "zoneId": "circular-economy",
+      "region": "中国大陆",
+      "url": "https://www.mee.gov.cn/ywgz/fgbz/fl/201811/t20181114_673624.shtml",
+      "version": "循环经济促进法，2018年修正",
+      "locator": "2018修正文首部、第二条定义和第四条减量优先。"
+    },
+    {
+      "id": "cn-waste-circular-system-2024",
+      "zoneId": "circular-economy",
+      "region": "中国大陆",
+      "url": "https://www.mee.gov.cn/zcwj/gwywj/202402/t20240220_1066422.shtml",
+      "version": "国办发〔2024〕7号",
+      "locator": "国办发〔2024〕7号，生产生活废弃物、再生材料推广及政策机制段。"
+    },
+    {
+      "id": "cn-battery-recycling-order73",
+      "zoneId": "circular-economy",
+      "region": "中国大陆",
+      "url": "https://www.miit.gov.cn/zcfg/jdcjxl/art/2026/art_640a0abfac6549feb6ead9c591b7680d.html",
+      "version": "六部门令第73号",
+      "locator": "第2、14—22、45—50条；第50条施行及旧文件废止。"
+    },
+    {
+      "id": "cn-battery-cascade-policy-2026",
+      "zoneId": "circular-economy",
+      "region": "中国大陆",
+      "url": "https://wap.miit.gov.cn/jgsj/jns/zhlyh/art/2026/art_68252019ef6648f886b2c070ef8ced02.html",
+      "version": "工信部2026年梯次利用政策标准调整公告",
+      "locator": "公告第1项：废止梯次利用相关条款、停止相应企业公告管理；开头明确落实新暂行办法。"
+    },
+    {
+      "id": "eu-battery-passport-2027",
+      "zoneId": "circular-economy",
+      "region": "欧盟",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
+      "version": "电池护照官方说明，含2026-11-19数据点更新",
+      "locator": "官方Batteries页面Implementation timelines；FAQ7.1—7.2说明不同字段生效。"
+    },
+    {
+      "id": "eu-right-to-repair",
+      "zoneId": "circular-economy",
+      "region": "欧盟",
+      "url": "https://commission.europa.eu/news-and-media/news/right-repair-new-consumer-rights-easy-and-attractive-repairs-2026-07-31_en",
+      "version": "2024/1799维修权官方实施说明",
+      "locator": "官方2026-07-31说明；2024/1799第5—6条及附件II限定适用产品。"
+    },
+    {
+      "id": "eu-unsold-textiles-2026",
+      "zoneId": "circular-economy",
+      "region": "欧盟",
+      "url": "https://environment.ec.europa.eu/news/ban-destruction-unsold-clothes-and-shoes-enters-application-2026-07-17_en",
+      "version": "ESPR未售服装鞋类限制实施公告",
+      "locator": "2026-07-17官方公告：19 July、large companies及medium-sized from2030。"
+    },
+    {
+      "id": "uk-packaging-epr",
+      "zoneId": "circular-economy",
+      "region": "英国",
+      "url": "https://www.gov.uk/guidance/check-if-you-must-comply-with-epr-for-packaging--2",
+      "version": "官方EPR指南，2026-12-08更新",
+      "locator": "2026-12-08更新页：producer activities、obligated producer、large/small及exemptions。"
+    },
+    {
+      "id": "jp-plastic-circulation",
+      "zoneId": "circular-economy",
+      "region": "日本",
+      "url": "https://www.env.go.jp/content/000050290.pdf",
+      "version": "Plastic Resource Circulation Act官方英文说明",
+      "locator": "官方说明首页：2021-06-11公布、2022-04-01实施及生命周期措施。"
+    },
+    {
+      "id": "sg-packaging-reporting",
+      "zoneId": "circular-economy",
+      "region": "新加坡",
+      "url": "https://www.nea.gov.sg/our-services/waste-management/mandatory-packaging-reporting",
+      "version": "NEA强制包装报告现行说明",
+      "locator": "MPR requirements、threshold及年度T/T+1/T+2例示、5年记录要求。"
+    },
+    {
+      "id": "in-plastic-epr",
+      "zoneId": "circular-economy",
+      "region": "印度",
+      "url": "https://eprplastic.cpcb.gov.in/plastic/downloads/FAQs.pdf",
+      "version": "CPCB EPR官方FAQ及现行修订入口",
+      "locator": "CPCB FAQ关于集中登记、包装类别与重量口径；2024主体范围变化另查。"
+    },
+    {
+      "id": "ca-federal-plastics-register",
+      "zoneId": "circular-economy",
+      "region": "加拿大",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/managing-reducing-waste/reduce-plastic-waste/federal-plastics-registry.html",
+      "version": "FPR官方页面，2026年12月核对",
+      "locator": "Phase1、2024—2026报告年度、Beyond2027表及2026-10-31起系统维护提示。"
+    },
+    {
+      "id": "us-ftc-green-guides",
+      "zoneId": "circular-economy",
+      "region": "美国",
+      "url": "https://www.ftc.gov/business-guidance/resources/environmental-claims-summary-green-guides",
+      "version": "FTC Green Guides公开摘要，现行入口",
+      "locator": "General Environmental Benefit Claims及recycled/recyclable等分类说明。"
+    },
+    {
+      "id": "us-epa-waste-hierarchy",
+      "zoneId": "circular-economy",
+      "region": "美国",
+      "url": "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+      "version": "官方公开材料，2026-12-09核对",
+      "locator": "Source Reduction and Reuse及non-hazardous hierarchy范围说明。"
+    },
+    {
+      "id": "fr-durability-index",
+      "zoneId": "circular-economy",
+      "region": "法国",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/indice-durabilite",
+      "version": "Indice de durabilité官方实施资料",
+      "locator": "官方指数页及计算/展示文件；电视2025-01-01、洗衣机2025-04-08实施线索。"
+    },
+    {
+      "id": "au-environmental-claims",
+      "zoneId": "circular-economy",
+      "region": "澳大利亚",
+      "url": "https://www.accc.gov.au/business/advertising-and-promotions/environmental-and-sustainability-claims",
+      "version": "官方公开材料，2026-12-09核对",
+      "locator": "Environmental and sustainability claims官方商业指引及相关原则。"
+    },
+    {
+      "id": "au-clorox-ocean-plastic",
+      "zoneId": "circular-economy",
+      "region": "澳大利亚",
+      "url": "https://www.accc.gov.au/media-release/clorox-ordered-to-pay-825m-in-penalties-for-misleading-ocean-plastic-claims-about-certain-glad-products",
+      "version": "2025-04-14法院判罚公告",
+      "locator": "2025-04-14公告：court ordered penalty、2021—2023包装及来源差异。"
+    },
+    {
+      "id": "ingka-buyback-fy25",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "url": "https://www.ingka.com/newsroom/ingka-group-scales-buyback-by-39-achieves-60-zero-emission-home-deliveries-and-95-renewable-electricity-sourcing/",
+      "version": "FY25运营摘要；2026-01-29披露",
+      "locator": "2026-01-29公司公告：Buyback service sourced almost686500，FY24为495000。"
+    }
+  ],
+  "versions": [
+    "TNFD recommendations and LEAP October2026, LEAPv2.0",
+    "SBTN land2026v2 separate from other natural-target domains",
+    "GRI101:2024 applicable to reports from2026-01-01",
+    "ISO59004:2024 published while revision under development",
+    "UK packaging guide updated2026-12-08"
+  ],
+  "accessLimits": [
+    "IBAT business data and reports subject to licence/payment; no data embedded",
+    "ISO only public summary reviewed, not paid standard text",
+    "ENCORE download requires account and permitted use",
+    "Official indexed extracts used where full-body tool extraction is unavailable, with locators; not a claim of full legal review"
+  ],
+  "deferred": [
+    {
+      "name": "南非生物资源与EPR、加拿大自然战略、CITES等",
+      "reason": "本轮检索存在旧文本、草案或正文核对不足，保留下一批，不用不确定版本补齐地图。"
+    },
+    {
+      "name": "欧盟Green Claims拟议指令及全球塑料条约",
+      "reason": "谈判/草案不能标为已经统一生效；本批优先已核对实施框架和各地现行说明。"
+    },
+    {
+      "name": "中国香港、澳门、台湾及其他地区专题原文",
+      "reason": "本批中国新增卡仅中国大陆范围；中国导航归并不表示其他辖区已扫描。"
+    }
+  ],
+  "caseEvidence": [
+    "us-esi-eagle-sentencing-2022",
+    "co-bbva-biodiversity-bond",
+    "au-clorox-ocean-plastic",
+    "ingka-buyback-fy25"
+  ],
+  "publicationBoundary": "No old guide or historical case inserted into news; existing scores and source enablement unchanged.",
+  "totals": {
+    "biodiversity": {
+      "references": 21,
+      "global": 9,
+      "regionEntrances": 8,
+      "readingGroups": 6,
+      "cases": 3
+    },
+    "circularEconomy": {
+      "references": 27,
+      "global": 5,
+      "regionEntrances": 10,
+      "readingGroups": 5,
+      "cases": 3
+    }
+  }
+}

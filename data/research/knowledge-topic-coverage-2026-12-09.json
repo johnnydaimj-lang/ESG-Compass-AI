@@ -124,25 +124,40 @@
     {
       "zoneId": "biodiversity",
       "name": "生物多样性",
-      "referenceCount": 4,
-      "globalReferences": 2,
+      "referenceCount": 21,
+      "globalReferences": 9,
       "localRegions": [
         "欧盟",
-        "中国"
+        "中国",
+        "英国",
+        "日本",
+        "澳大利亚",
+        "美国",
+        "巴西",
+        "哥伦比亚"
       ],
-      "readingGroups": 0,
-      "scanStatus": "inventory_only_no_new_legal_scan_this_batch"
+      "readingGroups": 6,
+      "scanStatus": "targeted_official_framework_tools_regional_and_case_review_2026_12_09"
     },
     {
       "zoneId": "circular-economy",
       "name": "产品可持续与循环经济",
-      "referenceCount": 4,
-      "globalReferences": 0,
+      "referenceCount": 27,
+      "globalReferences": 5,
       "localRegions": [
-        "欧盟"
+        "欧盟",
+        "中国",
+        "英国",
+        "日本",
+        "新加坡",
+        "印度",
+        "加拿大",
+        "美国",
+        "法国",
+        "澳大利亚"
       ],
-      "readingGroups": 0,
-      "scanStatus": "inventory_only_no_new_legal_scan_this_batch"
+      "readingGroups": 5,
+      "scanStatus": "targeted_official_framework_tools_regional_and_case_review_2026_12_09"
     },
     {
       "zoneId": "esg-events",

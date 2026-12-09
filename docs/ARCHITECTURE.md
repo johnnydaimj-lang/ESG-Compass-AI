@@ -520,3 +520,11 @@ KnowledgeSystemLibrary仅增加供应链专用阅读导语，复用单展开与�
 ZoneDetailPage解析后传入KnowledgeTopicBrowser，selectKnowledgeLearning沿既有地区选择过滤，中国聚合四辖区ID；KnowledgeLearningCases以原生details展示行动/边界/来源，3条递增。KnowledgeSystemLibrary按案例systemIds仅在RBA行业工具、矿产组旁显示明确反制提醒；链主组以8个原生单展开行业分区复用KnowledgePolicyCard，不改变法规组的同司法辖区门禁。SICS原始分类链接单独展示，编辑归类无官方认证含义。
 
 继续复用additionalZoneIds，补充资料/本地解读及分层阅读；跨地区法规与商业标准不因此形成法律层级。sourceDate为依据版本/发布精度，不冒充事件发生日。历史诉讼仅表述当时指控，不推定最终裁判；合作入口不推定收入或订单。新增合同主体/期限、争议原文、行业分组、过期失败关闭及界面验证，PRD和维护台账同步。
+
+## 2026-12-09 两议题复用知识证据与导航
+
+无新增引擎或API。知识证据新增39项，原电池尽调通过additionalZoneIds供循环议题复用，其他议题数目及原始资料不重塑。knowledge-systems新增生物6组（4全球）、循环5组（3全球），同区域分组、唯一成员、日期及明确关系门禁保留；LEAP→TNFD、工信部配套调整→电池规章、欧盟未售品公告→ESPR均据原文，不推断跨国法律层级。
+
+新增6条趋势、17条本地特点、6条learning，沿原解析器由新鲜参考派生来源。具体报告/指南并非法律，旧案例不是新事件；历史判决、规则提醒及融资/运营实践分别表述。KnowledgeSystemLibrary只增加两议题专用简短导语，既有中国归并、状态筛选、6条分页及3条案例展示不改。Ingka跨市场运营资料保留全球范围，不按总部增加国家覆盖。
+
+ISO全文/IBAT商业数据不内嵌，未完成版本核对的国家或条约线索进入研究待核，不假称全量法律扫描。nature-circular-coverage-2026-12-09.json记录原文、定位、许可及缺口；knowledge-topic-coverage同步21/27项。评分、feed门槛和sources.json不改，原本地气候自动化草稿不纳入本批发布。

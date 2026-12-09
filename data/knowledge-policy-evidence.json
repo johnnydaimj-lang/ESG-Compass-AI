@@ -3638,7 +3638,10 @@
       "reviewedOn": "2026-12-09",
       "evidenceLocator": "2025/1561第1条明确替换第48条日期；关联2023/1542第七章。",
       "reviewMethod": "assistant_source_check",
-      "applicationStartsOn": "2027-08-18"
+      "applicationStartsOn": "2027-08-18",
+      "additionalZoneIds": [
+        "circular-economy"
+      ]
     },
     {
       "id": "us-dol-auto-child-complaint-2024",
@@ -3685,6 +3688,949 @@
       "reviewedOn": "2026-12-09",
       "evidenceLocator": "Medals：Silver Top15%、percentile publication及eligibility criteria。",
       "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "tnfd-leap-v2-2026",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "countryIds": [],
+      "title": "TNFD LEAP：定位、评估与应对",
+      "status": "guidance",
+      "summary": "以Locate、Evaluate、Assess、Prepare四阶段识别自然依赖、影响、风险和机遇，为管理及披露提供依据。",
+      "appliesTo": "开展自然相关评估的企业及金融机构，按业务、价值链与地点确定范围。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "LEAP不是单一风险分数、审计认证或环评许可；不能以行业筛查替代现场调查。",
+      "issuer": "TNFD",
+      "issuerHost": "tnfd.global",
+      "sourceUrl": "https://tnfd.global/publication/additional-guidance-on-assessment-of-nature-related-issues-the-leap-approach/",
+      "documentKind": "官方指引",
+      "documentVersion": "LEAP v2.0，2026年10月",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Version v2.0 October 2026；四阶段及Key updates，明确支持TNFD披露。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "sbtn-nature-targets-2026",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "countryIds": [],
+      "title": "SBTN：科学自然目标与行动路径",
+      "status": "guidance",
+      "summary": "通过评估、排序、设定目标、行动及跟踪组织自然管理；土地、淡水等方法分别处理。",
+      "appliesTo": "需要制定自然目标并准备验证的企业，按具体方法适用范围和数据条件选择。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "不能把SBTi气候目标等同于SBTN自然目标；不同自然领域方法和版本各异，目标验证不等于已实现自然改善。",
+      "issuer": "Science Based Targets Network",
+      "issuerHost": "sciencebasedtargetsnetwork.org",
+      "sourceUrl": "https://sciencebasedtargetsnetwork.org/how-it-works/",
+      "documentKind": "官方指引",
+      "documentVersion": "五步方法入口；土地技术指南2026年v2另核",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "How it works五步；2026年土地v2指南更新线索。未把所有领域统一标为同一版本。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "encore-nature-screening",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "countryIds": [],
+      "title": "ENCORE：行业自然依赖与影响初筛",
+      "status": "guidance",
+      "summary": "以经济活动、生态系统服务和影响驱动因素之间的关系，帮助企业初筛可能重要的自然议题。",
+      "appliesTo": "企业和金融机构开展行业或组合层面的自然风险识别与排序。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "行业层面关系不是厂址实测、发生概率或财务损失；无数据不等于无风险。数据下载需注册并遵守许可。",
+      "issuer": "Global Canopy / UNEP FI / UNEP-WCMC",
+      "issuerHost": "encorenature.org",
+      "sourceUrl": "https://encorenature.org/en/data-and-methodology/methodology",
+      "documentKind": "官方指引",
+      "documentVersion": "官方公开材料，2026-12-09核对",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Methodology中的Dependency pathway、Impact pathway及2024知识库更新。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "ibat-biodiversity-data",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "countryIds": [],
+      "title": "IBAT：保护地、物种与地点筛查",
+      "status": "guidance",
+      "summary": "提供保护与保育地、关键生物多样性区域及物种等资料的地图和场址报告，用于项目筛查。",
+      "appliesTo": "企业厂址、项目和供应链地点的早期筛查与进一步调查准备。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "商业报告及GIS数据有订阅、按次付费和再利用限制；地图未显示风险不等于许可或现场生态安全结论。",
+      "issuer": "IBAT Alliance",
+      "issuerHost": "www.ibat-alliance.org",
+      "sourceUrl": "https://www.ibat-alliance.org/pricing",
+      "documentKind": "官方指引",
+      "documentVersion": "官方公开材料，2026-12-09核对",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "官方套餐页列示数据、报告及商业/非商业使用条件。仅引导到发布方，不复制数据或报价。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "ifc-ps6-biodiversity",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "countryIds": [],
+      "title": "IFC PS6：自然生境、关键生境及减缓措施",
+      "status": "guidance",
+      "summary": "融资标准强调生物多样性、生态系统服务和生物资源管理，区分生境情境并组织避免、减缓及恢复措施。",
+      "appliesTo": "适用IFC绩效标准的项目及其客户，结合项目评估与融资协议判断。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "不是所有企业的统一法规；关键生境要求不能简化成购买抵消即可开发。旧2006版与2012版须区分。",
+      "issuer": "International Finance Corporation",
+      "issuerHost": "www.ifc.org",
+      "sourceUrl": "https://www.ifc.org/en/insights-reports/2012/ifc-performance-standard-6",
+      "documentKind": "官方指引",
+      "documentVersion": "Performance Standard 6（2012）；GN6（2019）",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "PS6 2012及Guidance Note6入口，后者标注2019-06-27更新。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "gri101-biodiversity-2024",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "countryIds": [],
+      "title": "GRI 101：生物多样性影响披露",
+      "status": "guidance",
+      "summary": "围绕政策、影响管理和生物多样性相关影响提供披露要求，重视地点、价值链及变化的证据。",
+      "appliesTo": "采用GRI并将生物多样性识别为重大议题的组织，按适用条款报告。",
+      "timing": "适用于2026年1月1日及以后发布的报告或其他材料，按GRI适用规则判断。",
+      "limitation": "自2026年起适用的GRI报告标准不等于各国法律要求所有企业披露；影响重大性与财务风险视角需区分。",
+      "issuer": "Global Reporting Initiative",
+      "issuerHost": "www.globalreporting.org",
+      "sourceUrl": "https://www.globalreporting.org/publications/documents/english/gri-101-biodiversity-2024-english/",
+      "documentKind": "官方指引",
+      "documentVersion": "GRI 101: Biodiversity 2024",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Effective date 1 January 2026；Introduction及101-1—101-8结构。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "cbd-nagoya-abs",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "countryIds": [],
+      "title": "名古屋议定书：遗传资源获取与惠益分享",
+      "status": "guidance",
+      "summary": "说明遗传资源及相关传统知识的获取、利用和惠益分享框架，支持识别研发与采购的来源合规问题。",
+      "appliesTo": "生物医药、农业、化妆品及其他使用相关遗传资源或传统知识的组织。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "实际许可、事先知情同意和惠益分享程序依资源提供国及利用地实施规则；不能将普通商品采购全部等同于遗传资源利用。",
+      "issuer": "CBD Secretariat",
+      "issuerHost": "www.cbd.int",
+      "sourceUrl": "https://www.cbd.int/abs/about",
+      "documentKind": "官方指引",
+      "documentVersion": "官方公开材料，2026-12-09核对",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "What does the Protocol cover及core obligations、implementation mechanisms。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "cn-biodiversity-action-2030",
+      "zoneId": "biodiversity",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "title": "中国生物多样性战略与行动计划",
+      "status": "guidance",
+      "summary": "围绕主流化、威胁应对、可持续利用与惠益分享、治理能力等领域部署保护行动。",
+      "appliesTo": "用于理解中国大陆自然保护政策方向及企业参与场景。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "国家行动计划不是每家企业统一的量化处罚或披露清单；具体项目义务依法律、许可及地方措施。",
+      "issuer": "生态环境部",
+      "issuerHost": "www.mee.gov.cn",
+      "sourceUrl": "https://www.mee.gov.cn/xxgk/hjyw/202401/t20240118_1064111.shtml",
+      "documentKind": "官方指引",
+      "documentVersion": "中国生物多样性保护战略与行动计划（2023—2030年）",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "2024-01-18官方发布说明及四个优先领域。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "cn-eia-ecology-hj19",
+      "zoneId": "biodiversity",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "title": "生态影响环评：HJ 19—2022",
+      "status": "current",
+      "summary": "规范生态影响评价的原则、程序、内容和方法，是项目识别及评价生态影响的重要技术依据。",
+      "appliesTo": "涉及生态影响评价的建设项目及评价机构，具体等级与工作范围按标准判断。",
+      "timing": "2022年7月1日起实施；项目工作按现行标准及具体适用规则。",
+      "limitation": "企业TNFD或GRI报告不能替代项目环评；不能只凭企业总量指标判断厂址生态影响。",
+      "issuer": "生态环境部",
+      "issuerHost": "www.mee.gov.cn",
+      "sourceUrl": "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/pjjsdz/202203/t20220323_972428.shtml",
+      "documentKind": "官方指引",
+      "documentVersion": "HJ 19—2022",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "官方标准页：HJ19—2022替代2011版、2022-07-01实施及标准范围。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "uk-england-bng",
+      "zoneId": "biodiversity",
+      "region": "英国",
+      "countryIds": [
+        "gb"
+      ],
+      "title": "英格兰：项目生物多样性净增益",
+      "status": "current",
+      "summary": "对非豁免开发项目要求至少10%生物多样性净增益，按法定指标计算；重要场内及场外增益需长期管理。",
+      "appliesTo": "英格兰纳入制度的开发项目及土地管理方，按项目类别、申请时间和豁免判断。",
+      "timing": "依项目类别和过渡/豁免安排判断；非整个英国统一适用。",
+      "limitation": "不覆盖英国所有地区及所有项目；10%是生物多样性价值变化，不是新增10%绿地面积，不能跳过避免和减缓顺序。",
+      "issuer": "英国政府 / Defra",
+      "issuerHost": "www.gov.uk",
+      "sourceUrl": "https://www.gov.uk/guidance/understanding-biodiversity-net-gain",
+      "documentKind": "官方指引",
+      "documentVersion": "英格兰BNG官方现行说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "What developers have to do；statutory metric、10%及至少30年维护说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "jp-business-biodiversity-v3",
+      "zoneId": "biodiversity",
+      "region": "日本",
+      "countryIds": [
+        "jp"
+      ],
+      "title": "日本：企业生物多样性参与指南",
+      "status": "guidance",
+      "summary": "提供企业参与生物多样性管理的指南、案例及自然向好转型资料，连接战略与实际业务行动。",
+      "appliesTo": "在日本经营或参考日本方法开展自然管理的企业。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "指南为管理参考，不表示所有企业必须通过某项认证；2025—2030路线图与第三版指南分开阅读。",
+      "issuer": "日本环境省",
+      "issuerHost": "www.env.go.jp",
+      "sourceUrl": "https://www.env.go.jp/nature/business/",
+      "documentKind": "官方指引",
+      "documentVersion": "生物多样性民间参与指南第三版及官方配套资料",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "官方页面列第三版指南、参考资料、英文摘要及路线图。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "au-epbc-project-referral",
+      "zoneId": "biodiversity",
+      "region": "澳大利亚",
+      "countryIds": [
+        "au"
+      ],
+      "title": "澳大利亚：EPBC项目筛查与转介",
+      "status": "guidance",
+      "summary": "说明受保护物种、植物、生境及地点可能受影响时的项目自评、转介及后续审批路径。",
+      "appliesTo": "可能影响受保护事项的项目提出方；根据影响重要性及制度适用性判断。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "并非所有项目都必须转介；PMST等筛查工具不能替代审批。页面提示2026年机构调整，办理时须核对主管机构与过渡安排。",
+      "issuer": "澳大利亚DCCEEW",
+      "issuerHost": "www.dcceew.gov.au",
+      "sourceUrl": "https://www.dcceew.gov.au/environment/epbc/advice/referral-applications-and-proposals",
+      "documentKind": "官方指引",
+      "documentVersion": "官方公开材料，2026-12-09核对",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Referral applications and proposals：self-assessment、protected matters及机构迁移提示。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "us-esa-section7",
+      "zoneId": "biodiversity",
+      "region": "美国",
+      "countryIds": [
+        "us"
+      ],
+      "title": "美国：联邦相关项目的物种保护协商",
+      "status": "guidance",
+      "summary": "说明联邦机构实施、资助或批准行动时，对濒危物种及关键生境的影响筛查与协商。",
+      "appliesTo": "具有相应联邦行动连接点的项目及机构，不是所有企业的一般报告义务。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "第7节联邦协商与其他物种许可要求不同；不能将本页当作企业全部野生动物合规清单。",
+      "issuer": "美国鱼类及野生动物管理局",
+      "issuerHost": "www.fws.gov",
+      "sourceUrl": "https://www.fws.gov/service/esa-section-7-consultation",
+      "documentKind": "官方指引",
+      "documentVersion": "官方公开材料，2026-12-09核对",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "2026-08-03更新页：Section7、Determination及Formal Consultation。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "br-genetic-resources-sisgen",
+      "zoneId": "biodiversity",
+      "region": "巴西",
+      "countryIds": [
+        "br"
+      ],
+      "title": "巴西：遗传资源与传统知识利用登记",
+      "status": "guidance",
+      "summary": "以官方问答说明遗传资源和相关传统知识利用、SisGen登记及其他授权之间的区别。",
+      "appliesTo": "涉及巴西遗传资源或相关传统知识的研发、利用及相关机构。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "采集许可与利用登记不是同一程序；按物种、活动、机构及商业利用判断，不能笼统认为所有样品采购均须同一许可。",
+      "issuer": "巴西环境与气候变化部",
+      "issuerHost": "www.gov.br",
+      "sourceUrl": "https://www.gov.br/mma/pt-br/assuntos/bioeconomia/patrimonio-genetico/perguntas-frequentes",
+      "documentKind": "官方指引",
+      "documentVersion": "官方公开材料，2026-12-09核对",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "FAQ关于Lei13.123/2015、SisGen及采集授权/SISBio说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "eu-eudr-implementation",
+      "zoneId": "biodiversity",
+      "region": "欧盟",
+      "countryIds": [
+        "at",
+        "be",
+        "bg",
+        "hr",
+        "cy",
+        "cz",
+        "dk",
+        "ee",
+        "fi",
+        "fr",
+        "de",
+        "gr",
+        "hu",
+        "ie",
+        "it",
+        "lv",
+        "lt",
+        "lu",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "si",
+        "es",
+        "se"
+      ],
+      "title": "欧盟零毁林：产品范围与分期适用",
+      "status": "guidance",
+      "summary": "将特定商品及产品的森林风险与市场投放、出口及尽调连接，适用节点按主体和产品范围区分。",
+      "appliesTo": "牛、可可、咖啡、油棕、大豆、木材、橡胶及附件产品相关经营者，按角色判断。",
+      "timing": "常规及特定既受EUTR覆盖主体2026-12-30；其他微小主体2027-06-30；新增附件产品另按2027-12-30。",
+      "limitation": "不能以一般供应商承诺替代所需尽调；2027年新增产品节点不同于2026年常规经营者节点。",
+      "issuer": "欧盟委员会",
+      "issuerHost": "environment.ec.europa.eu",
+      "sourceUrl": "https://environment.ec.europa.eu/topics/forests/eu-deforestation-regulation-eudr_en",
+      "documentKind": "官方指引",
+      "documentVersion": "EUDR官方实施概览，2026年12月核对",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Application dates及2026年附件更新说明；官方页面和理事会信息交叉核对。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "us-esi-eagle-sentencing-2022",
+      "zoneId": "biodiversity",
+      "region": "美国",
+      "countryIds": [
+        "us"
+      ],
+      "title": "ESI Energy：风电鹰类死亡刑事判决",
+      "status": "guidance",
+      "summary": "2022年司法部公告确认企业认罪后被判处罚及赔偿，并需实施鹰类管理计划，显示低碳项目仍可能存在生态合规风险。",
+      "appliesTo": "作为历史执法案例，供风电及其他生态敏感项目识别风险与措施。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "不把低碳项目视为自然无害；罚金、赔偿和未来减缓投入应分列，不当作同一损失额或推定已完成修复。",
+      "issuer": "美国司法部",
+      "issuerHost": "www.justice.gov",
+      "sourceUrl": "https://www.justice.gov/usao-edca/pr/esi-energy-llc-wholly-owned-subsidiary-nextera-energy-resources-llc-sentenced-after",
+      "documentKind": "官方公告",
+      "documentVersion": "2022-04-05历史判决公告",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "2022-04-05公告：three counts、fine、restitution及Eagle Management Plan。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2022-04-05"
+    },
+    {
+      "id": "co-bbva-biodiversity-bond",
+      "zoneId": "biodiversity",
+      "region": "哥伦比亚",
+      "countryIds": [
+        "co"
+      ],
+      "title": "BBVA Colombia：生物多样性债券首期发行",
+      "status": "guidance",
+      "summary": "IFC公告确认2024年7月发行1500万美元首期，规划总额7000万美元，用于符合条件的自然相关项目。",
+      "appliesTo": "用于理解自然融资的项目筛选及报告机制。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "首期实际发行与规划总额不同；融资发生不等于全部资金已投放，更不等于生态改善已验证。",
+      "issuer": "International Finance Corporation",
+      "issuerHost": "www.ifc.org",
+      "sourceUrl": "https://www.ifc.org/en/pressroom/2024/28298",
+      "documentKind": "官方公告",
+      "documentVersion": "2024-07-12融资公告",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "2024-07-12公告：US$15 million first tranche、US$70 million及eligibility/reporting支持。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2024-07-12"
+    },
+    {
+      "id": "iso59004-circular-2024",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "countryIds": [],
+      "title": "ISO 59004：循环经济原则与实施",
+      "status": "guidance",
+      "summary": "提供循环经济术语、原则和实施指导，为组织建立共同管理语言。",
+      "appliesTo": "规划循环经济战略、管理流程及相关产品实践的组织。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "本卡仅核对官方公开介绍，标准全文受许可限制；不是所有产品的法定认证。后续修订草案不替代已发布版本。",
+      "issuer": "ISO",
+      "issuerHost": "www.iso.org",
+      "sourceUrl": "https://www.iso.org/standard/80648.html",
+      "documentKind": "官方指引",
+      "documentVersion": "ISO 59004:2024，公开简介",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "官方目录：ISO59004:2024、Published、2024-05及under-development修订状态。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "emf-circular-design-guide",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "countryIds": [],
+      "title": "循环设计指南：从材料到商业模式",
+      "status": "guidance",
+      "summary": "从理解、定义、制作和发布等环节探索更长寿命、再利用与服务型商业模式。",
+      "appliesTo": "产品设计、创新及商业团队开展循环设计探索。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "非强制工具，不构成产品合规认证、收益承诺或生命周期优越性的证据。",
+      "issuer": "Ellen MacArthur Foundation / IDEO",
+      "issuerHost": "www.ellenmacarthurfoundation.org",
+      "sourceUrl": "https://www.ellenmacarthurfoundation.org/circular-design-guide/overview",
+      "documentKind": "官方指引",
+      "documentVersion": "官方公开材料，2026-12-09核对",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "The Circular Design Guide概览及Explore methods / workshops；EMF与IDEO合作说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "gri306-waste-2020",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "countryIds": [],
+      "title": "GRI 306：废弃物影响与循环措施披露",
+      "status": "guidance",
+      "summary": "将废弃物产生原因、管理措施、避免处置及处置数量分别报告，覆盖企业活动与价值链影响。",
+      "appliesTo": "采用GRI且废弃物为重大议题的组织。",
+      "timing": "适用于2022年1月1日及以后发布的报告或其他材料。",
+      "limitation": "回收量、废物产生量和避免处置量不是同一指标；披露标准不等于所有地区统一法律义务。",
+      "issuer": "Global Reporting Initiative",
+      "issuerHost": "www.globalreporting.org",
+      "sourceUrl": "https://www.globalreporting.org/publications/documents/english/gri-306-waste-2020",
+      "documentKind": "官方指引",
+      "documentVersion": "GRI 306: Waste 2020",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Introduction、306-1至306-5及Appendix模板。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "basel-plastic-waste",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "countryIds": [],
+      "title": "巴塞尔公约：塑料废物跨境转移",
+      "status": "guidance",
+      "summary": "按废物类别、污染程度及处置目的区分塑料废物跨境转移的管制和事先知情同意路径。",
+      "appliesTo": "涉及废塑料跨境运输、交易和回收的企业及相关主管机构。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "并非所有废塑料跨境运输都被同一方式禁止或豁免；还须核对出口、进口及过境地的实施规定。",
+      "issuer": "巴塞尔公约秘书处",
+      "issuerHost": "www.basel.int",
+      "sourceUrl": "https://www.basel.int/implementation/plasticwaste/amendments/overview",
+      "documentKind": "官方指引",
+      "documentVersion": "官方公开材料，2026-12-09核对",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "2019年修订A3210/B3011/Y48及2021-01-01生效说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "cn-circular-economy-law",
+      "zoneId": "circular-economy",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "title": "中国循环经济促进法：减量优先",
+      "status": "current",
+      "summary": "以减量化、再利用和资源化组织循环经济制度，明确减量优先及相关企业责任。",
+      "appliesTo": "中国大陆适用生产、流通和消费相关活动，按具体法律条款判断。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "不是仅增加回收率就完成全部义务；项目、废物、产品及强制标准仍需分别核对。",
+      "issuer": "生态环境部公开法律文本",
+      "issuerHost": "www.mee.gov.cn",
+      "sourceUrl": "https://www.mee.gov.cn/ywgz/fgbz/fl/201811/t20181114_673624.shtml",
+      "documentKind": "法规原文",
+      "documentVersion": "循环经济促进法，2018年修正",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "2018修正文首部、第二条定义和第四条减量优先。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "cn-waste-circular-system-2024",
+      "zoneId": "circular-economy",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "title": "中国废弃物循环利用体系政策",
+      "status": "guidance",
+      "summary": "部署废弃物精细管理、有效回收和高效利用，连接循环产业、再生材料及配套政策。",
+      "appliesTo": "用于理解中国大陆废物循环利用的政策方向及企业参与场景。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "政策部署与单个企业的即时法定义务不同；再生材料认证等研究任务不自动变成已生效统一要求。",
+      "issuer": "国务院办公厅（生态环境部公开）",
+      "issuerHost": "www.mee.gov.cn",
+      "sourceUrl": "https://www.mee.gov.cn/zcwj/gwywj/202402/t20240220_1066422.shtml",
+      "documentKind": "官方指引",
+      "documentVersion": "国办发〔2024〕7号",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "国办发〔2024〕7号，生产生活废弃物、再生材料推广及政策机制段。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "cn-battery-recycling-order73",
+      "zoneId": "circular-economy",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "title": "中国废旧动力电池回收与综合利用",
+      "status": "current",
+      "summary": "规定回收、移交和综合利用责任；不得将废旧动力电池直接或加工后用于电动自行车等禁止领域。",
+      "appliesTo": "在中国大陆开展相关电池回收、综合利用及相关活动的主体，按角色及电池类别判断。",
+      "timing": "2026年4月1日起施行；2025年12月31日公布，旧文件废止见第50条。",
+      "limitation": "不能继续直接套用已废止的旧梯次利用制度；一般回收业务不当然具备综合利用资质或条件。",
+      "issuer": "工业和信息化部等六部门",
+      "issuerHost": "www.miit.gov.cn",
+      "sourceUrl": "https://www.miit.gov.cn/zcfg/jdcjxl/art/2026/art_640a0abfac6549feb6ead9c591b7680d.html",
+      "documentKind": "法规原文",
+      "documentVersion": "六部门令第73号",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "第2、14—22、45—50条；第50条施行及旧文件废止。",
+      "reviewMethod": "assistant_source_check",
+      "effectiveOn": "2026-04-01"
+    },
+    {
+      "id": "cn-battery-cascade-policy-2026",
+      "zoneId": "circular-economy",
+      "region": "中国大陆",
+      "countryIds": [
+        "cn"
+      ],
+      "title": "动力电池“梯次利用”：旧政策调整",
+      "status": "guidance",
+      "summary": "官方公告废止规范条件中梯次利用条款并调整企业名单管理，要求与新的电池回收规章衔接。",
+      "appliesTo": "涉及废旧动力电池梯次利用、再生利用及相关行业管理的企业。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "不得将“循环利用”理解为任意跨用途再利用；本公告的名单调整与其他再生利用企业资格分别判断。",
+      "issuer": "工业和信息化部",
+      "issuerHost": "wap.miit.gov.cn",
+      "sourceUrl": "https://wap.miit.gov.cn/jgsj/jns/zhlyh/art/2026/art_68252019ef6648f886b2c070ef8ced02.html",
+      "documentKind": "官方公告",
+      "documentVersion": "工信部2026年梯次利用政策标准调整公告",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "公告第1项：废止梯次利用相关条款、停止相应企业公告管理；开头明确落实新暂行办法。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "eu-battery-passport-2027",
+      "zoneId": "circular-economy",
+      "region": "欧盟",
+      "countryIds": [
+        "at",
+        "be",
+        "bg",
+        "hr",
+        "cy",
+        "cz",
+        "dk",
+        "ee",
+        "fi",
+        "fr",
+        "de",
+        "gr",
+        "hu",
+        "ie",
+        "it",
+        "lv",
+        "lt",
+        "lu",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "si",
+        "es",
+        "se"
+      ],
+      "title": "欧盟电池护照：产品范围与分期字段",
+      "status": "guidance",
+      "summary": "说明相关电池类别的数字护照及数据准备路径，关联产品身份、流转及后续信息管理。",
+      "appliesTo": "向欧盟投放适用电池的经营者，须按法规类别、容量等条件核对。",
+      "timing": "相关电池护照节点为2027-02-18；具体字段和原始义务各有阶段。",
+      "limitation": "不是所有电池同一范围；2027年护照节点不意味着碳足迹、再生含量和尽调字段同时全面生效。",
+      "issuer": "欧盟委员会",
+      "issuerHost": "single-market-economy.ec.europa.eu",
+      "sourceUrl": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en",
+      "documentKind": "官方指引",
+      "documentVersion": "电池护照官方说明，含2026-11-19数据点更新",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "官方Batteries页面Implementation timelines；FAQ7.1—7.2说明不同字段生效。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "eu-right-to-repair",
+      "zoneId": "circular-economy",
+      "region": "欧盟",
+      "countryIds": [
+        "at",
+        "be",
+        "bg",
+        "hr",
+        "cy",
+        "cz",
+        "dk",
+        "ee",
+        "fi",
+        "fr",
+        "de",
+        "gr",
+        "hu",
+        "ie",
+        "it",
+        "lv",
+        "lt",
+        "lu",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "si",
+        "es",
+        "se"
+      ],
+      "title": "欧盟维修权：指定产品及本地实施",
+      "status": "guidance",
+      "summary": "说明维修权制度如何支持延长产品寿命，维修义务须结合产品类别和成员国实施法律。",
+      "appliesTo": "相关制造商、销售商、维修服务方及消费者，按产品和当地规则判断。",
+      "timing": "成员国应于2026-07-31前转化；具体实施按当地规则与附件产品判断。",
+      "limitation": "指令转化节点不是所有产品统一维修义务；不将所有零件永久供应或免费维修作为普遍要求。",
+      "issuer": "欧盟委员会",
+      "issuerHost": "commission.europa.eu",
+      "sourceUrl": "https://commission.europa.eu/news-and-media/news/right-repair-new-consumer-rights-easy-and-attractive-repairs-2026-07-31_en",
+      "documentKind": "官方指引",
+      "documentVersion": "2024/1799维修权官方实施说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "官方2026-07-31说明；2024/1799第5—6条及附件II限定适用产品。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "eu-unsold-textiles-2026",
+      "zoneId": "circular-economy",
+      "region": "欧盟",
+      "countryIds": [
+        "at",
+        "be",
+        "bg",
+        "hr",
+        "cy",
+        "cz",
+        "dk",
+        "ee",
+        "fi",
+        "fr",
+        "de",
+        "gr",
+        "hu",
+        "ie",
+        "it",
+        "lv",
+        "lt",
+        "lu",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "si",
+        "es",
+        "se"
+      ],
+      "title": "欧盟未售服装鞋类销毁限制",
+      "status": "current",
+      "summary": "自2026年7月起对大型企业适用未售服装、配饰和鞋类销毁限制，鼓励销售、再利用等路径。",
+      "appliesTo": "在制度范围内的相关企业，按规模、产品及例外核对。",
+      "timing": "大型企业2026-07-19起；中型企业2030年起，具体范围及例外另核。",
+      "limitation": "不是所有企业和所有未售产品同时禁毁；中型企业另有2030年安排，例外和记录要求须查原文。",
+      "issuer": "欧盟委员会",
+      "issuerHost": "environment.ec.europa.eu",
+      "sourceUrl": "https://environment.ec.europa.eu/news/ban-destruction-unsold-clothes-and-shoes-enters-application-2026-07-17_en",
+      "documentKind": "官方公告",
+      "documentVersion": "ESPR未售服装鞋类限制实施公告",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "2026-07-17官方公告：19 July、large companies及medium-sized from2030。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "uk-packaging-epr",
+      "zoneId": "circular-economy",
+      "region": "英国",
+      "countryIds": [
+        "gb"
+      ],
+      "title": "英国包装EPR：主体与规模判断",
+      "status": "guidance",
+      "summary": "从品牌、包装、进口及平台等活动识别生产者，再按规模和条件确定报告、费用及后续责任。",
+      "appliesTo": "向英国供应或进口包装及包装商品的相关组织，集团关系及例外分别核对。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "生产者不只指包装制造厂；数据报告、废物管理费用及其他义务不能一概而论。",
+      "issuer": "英国Defra / Environment Agency",
+      "issuerHost": "www.gov.uk",
+      "sourceUrl": "https://www.gov.uk/guidance/check-if-you-must-comply-with-epr-for-packaging--2",
+      "documentKind": "官方指引",
+      "documentVersion": "官方EPR指南，2026-12-08更新",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "2026-12-08更新页：producer activities、obligated producer、large/small及exemptions。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "jp-plastic-circulation",
+      "zoneId": "circular-economy",
+      "region": "日本",
+      "countryIds": [
+        "jp"
+      ],
+      "title": "日本塑料资源循环：全生命周期",
+      "status": "guidance",
+      "summary": "从设计、一次性用品减量到分类收集和再循环组织塑料资源管理，强调3R与可再生资源。",
+      "appliesTo": "产品制造、销售、服务及废物处理相关主体，按具体活动制度核对。",
+      "timing": "相关法律2022年4月1日起实施；本卡为官方概览。",
+      "limitation": "官方英文为暂译说明，不代替日文法律全文；设计认证、回收及减量措施不能混为一个强制认证。",
+      "issuer": "日本环境省",
+      "issuerHost": "www.env.go.jp",
+      "sourceUrl": "https://www.env.go.jp/content/000050290.pdf",
+      "documentKind": "官方指引",
+      "documentVersion": "Plastic Resource Circulation Act官方英文说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "官方说明首页：2021-06-11公布、2022-04-01实施及生命周期措施。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "sg-packaging-reporting",
+      "zoneId": "circular-economy",
+      "region": "新加坡",
+      "countryIds": [
+        "sg"
+      ],
+      "title": "新加坡：包装报告与3R计划",
+      "status": "guidance",
+      "summary": "达到条件的受管制商品供应企业须报告所用或进口指定包装、提交3R计划并保留记录。",
+      "appliesTo": "年营业额超过1000万新元且符合相关供应活动条件的企业，按年度判定规则核对。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "不能仅按当年营业额判断所有报告期；委外回收不自动免除包装报告责任。",
+      "issuer": "新加坡国家环境局",
+      "issuerHost": "www.nea.gov.sg",
+      "sourceUrl": "https://www.nea.gov.sg/our-services/waste-management/mandatory-packaging-reporting",
+      "documentKind": "官方指引",
+      "documentVersion": "NEA强制包装报告现行说明",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "MPR requirements、threshold及年度T/T+1/T+2例示、5年记录要求。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "in-plastic-epr",
+      "zoneId": "circular-economy",
+      "region": "印度",
+      "countryIds": [
+        "in"
+      ],
+      "title": "印度：塑料包装EPR登记与管理",
+      "status": "guidance",
+      "summary": "解释塑料包装生产者、进口商、品牌方等的登记、责任计算及相关证明流程。",
+      "appliesTo": "在印度投放相关塑料包装或开展废塑料处理的适用主体。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "2022制度及后续修订须合并阅读；不得将购买证明等同于所有材料均已实际回收，具体范围按现行规则。",
+      "issuer": "印度中央污染控制委员会",
+      "issuerHost": "eprplastic.cpcb.gov.in",
+      "sourceUrl": "https://eprplastic.cpcb.gov.in/plastic/downloads/FAQs.pdf",
+      "documentKind": "官方指引",
+      "documentVersion": "CPCB EPR官方FAQ及现行修订入口",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "CPCB FAQ关于集中登记、包装类别与重量口径；2024主体范围变化另查。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "ca-federal-plastics-register",
+      "zoneId": "circular-economy",
+      "region": "加拿大",
+      "countryIds": [
+        "ca"
+      ],
+      "title": "加拿大：联邦塑料登记分阶段报告",
+      "status": "guidance",
+      "summary": "按产品、主体和阶段收集塑料投放及流转资料，当前重点核对第一阶段及后续安排。",
+      "appliesTo": "符合公告条件的加拿大居民主体，按包装、电器及一次性塑料等类别判断。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "系统维护不代表法律义务撤销；后续阶段意向或延期不能当作全部要求已全面适用。",
+      "issuer": "加拿大环境与气候变化部",
+      "issuerHost": "www.canada.ca",
+      "sourceUrl": "https://www.canada.ca/en/environment-climate-change/services/managing-reducing-waste/reduce-plastic-waste/federal-plastics-registry.html",
+      "documentKind": "官方指引",
+      "documentVersion": "FPR官方页面，2026年12月核对",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Phase1、2024—2026报告年度、Beyond2027表及2026-10-31起系统维护提示。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "us-ftc-green-guides",
+      "zoneId": "circular-economy",
+      "region": "美国",
+      "countryIds": [
+        "us"
+      ],
+      "title": "美国FTC：再生、可回收等环境声明",
+      "status": "guidance",
+      "summary": "强调环保声明应具体且可证实，对再生含量、可回收及宽泛“绿色”表述分别判断。",
+      "appliesTo": "在美国开展环境营销的相关企业，结合FTC法及适用州规则。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "Green Guides为解释性指南，不是产品认证或全美统一回收标签许可；后续修订提案不得当作已生效条文。",
+      "issuer": "美国联邦贸易委员会",
+      "issuerHost": "www.ftc.gov",
+      "sourceUrl": "https://www.ftc.gov/business-guidance/resources/environmental-claims-summary-green-guides",
+      "documentKind": "官方指引",
+      "documentVersion": "FTC Green Guides公开摘要，现行入口",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "General Environmental Benefit Claims及recycled/recyclable等分类说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "us-epa-waste-hierarchy",
+      "zoneId": "circular-economy",
+      "region": "美国",
+      "countryIds": [
+        "us"
+      ],
+      "title": "美国EPA：源头减量与废物管理层级",
+      "status": "guidance",
+      "summary": "优先源头减量和再利用，其后考虑回收、堆肥等管理路径，帮助比较产品与材料措施。",
+      "appliesTo": "非危险材料及废物相关企业的管理参考。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "管理层级并非任何情况下固定优劣的生命周期结论；危险废物与具体地方处置要求另核。",
+      "issuer": "美国环境保护署",
+      "issuerHost": "www.epa.gov",
+      "sourceUrl": "https://www.epa.gov/smm/sustainable-materials-management-non-hazardous-materials-and-waste-management-hierarchy",
+      "documentKind": "官方指引",
+      "documentVersion": "官方公开材料，2026-12-09核对",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Source Reduction and Reuse及non-hazardous hierarchy范围说明。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "fr-durability-index",
+      "zoneId": "circular-economy",
+      "region": "法国",
+      "countryIds": [
+        "fr"
+      ],
+      "title": "法国：耐久性指数与维修评价",
+      "status": "guidance",
+      "summary": "以维修性及可靠性等指标支持指定产品的耐久性信息展示，提供计算与显示文件。",
+      "appliesTo": "法国市场相关电视及洗衣机等指定产品的制造与销售主体。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "耐久性指数不是所有产品统一要求，也不是产品全生命周期环境评分；产品范围与2025年分期节点分别核对。",
+      "issuer": "法国生态转型主管部门",
+      "issuerHost": "www.ecologie.gouv.fr",
+      "sourceUrl": "https://www.ecologie.gouv.fr/politiques-publiques/indice-durabilite",
+      "documentKind": "官方指引",
+      "documentVersion": "Indice de durabilité官方实施资料",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "官方指数页及计算/展示文件；电视2025-01-01、洗衣机2025-04-08实施线索。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "au-environmental-claims",
+      "zoneId": "circular-economy",
+      "region": "澳大利亚",
+      "countryIds": [
+        "au"
+      ],
+      "title": "澳大利亚：环境及可持续声明依据",
+      "status": "guidance",
+      "summary": "要求环境声明真实、准确、有证据并清楚说明边界，便于产品和包装营销核查。",
+      "appliesTo": "面向澳大利亚消费者作出相关声明的企业。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "第三方评级、回收供应商声明或循环产品标签不能替代自身营销证据；按消费者法及具体表述判断。",
+      "issuer": "澳大利亚竞争与消费者委员会",
+      "issuerHost": "www.accc.gov.au",
+      "sourceUrl": "https://www.accc.gov.au/business/advertising-and-promotions/environmental-and-sustainability-claims",
+      "documentKind": "官方指引",
+      "documentVersion": "官方公开材料，2026-12-09核对",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "Environmental and sustainability claims官方商业指引及相关原则。",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "au-clorox-ocean-plastic",
+      "zoneId": "circular-economy",
+      "region": "澳大利亚",
+      "countryIds": [
+        "au"
+      ],
+      "title": "Clorox：海洋塑料声明被判罚",
+      "status": "guidance",
+      "summary": "官方确认Clorox Australia因特定GLAD产品的误导性海洋塑料声明，被法院判处825万澳元罚款。",
+      "appliesTo": "作为历史产品营销执法案例，理解再生材料来源与声明证据。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "海洋周边收集不等于直接从海洋回收；罚款不是企业全部损失，亦不能泛化到所有再生塑料产品。",
+      "issuer": "澳大利亚竞争与消费者委员会",
+      "issuerHost": "www.accc.gov.au",
+      "sourceUrl": "https://www.accc.gov.au/media-release/clorox-ordered-to-pay-825m-in-penalties-for-misleading-ocean-plastic-claims-about-certain-glad-products",
+      "documentKind": "官方公告",
+      "documentVersion": "2025-04-14法院判罚公告",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "2025-04-14公告：court ordered penalty、2021—2023包装及来源差异。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2025-04-14"
+    },
+    {
+      "id": "ingka-buyback-fy25",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "countryIds": [],
+      "title": "Ingka：家具回购服务运营披露",
+      "status": "guidance",
+      "summary": "FY25披露回购服务收购近686500件二手IKEA产品，说明延长产品使用可形成实际运营流程。",
+      "appliesTo": "用于研究家具回购、二手销售和逆向物流等循环服务实践。",
+      "timing": "按所列文件版本使用，具体活动及当地适用要求另核。",
+      "limitation": "公司公开运营披露，不是当地法规；回购件数不是全部再次售出件数、利润或已避免排放，且不代表任一国家整体数据。",
+      "issuer": "Ingka Group",
+      "issuerHost": "www.ingka.com",
+      "sourceUrl": "https://www.ingka.com/newsroom/ingka-group-scales-buyback-by-39-achieves-60-zero-emission-home-deliveries-and-95-renewable-electricity-sourcing/",
+      "documentKind": "官方指引",
+      "documentVersion": "FY25运营摘要；2026-01-29披露",
+      "reviewedOn": "2026-12-09",
+      "evidenceLocator": "2026-01-29公司公告：Buyback service sourced almost686500，FY24为495000。",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2026-01-29"
     }
   ],
   "trends": [
@@ -3810,6 +4756,72 @@
         "psci-audit-saq",
         "unilever-audit-2025",
         "pri-supply-private-2025"
+      ]
+    },
+    {
+      "id": "nature-location-first",
+      "zoneId": "biodiversity",
+      "title": "从行业概念走向经营地点",
+      "summary": "自然风险高度依赖地点和价值链。行业初筛用于发现重点，项目环评、现场与物种证据用于核实影响。",
+      "evidenceIds": [
+        "tnfd-leap-v2-2026",
+        "encore-nature-screening",
+        "cn-eia-ecology-hj19"
+      ]
+    },
+    {
+      "id": "nature-impact-vs-finance",
+      "zoneId": "biodiversity",
+      "title": "影响、财务风险与目标分别判断",
+      "summary": "TNFD、GRI与自然目标各有用途，不能把完成披露或设定目标当成已改善生态结果。",
+      "evidenceIds": [
+        "tnfd-recommendations-2026",
+        "gri101-biodiversity-2024",
+        "sbtn-nature-targets-2026"
+      ]
+    },
+    {
+      "id": "nature-project-capital",
+      "zoneId": "biodiversity",
+      "title": "自然议题连接项目许可与融资",
+      "summary": "开发项目、资源利用和融资条件使自然管理进入经营决策；需区分框架、当地法律与具体协议。",
+      "evidenceIds": [
+        "uk-england-bng",
+        "cbd-nagoya-abs",
+        "co-bbva-biodiversity-bond"
+      ]
+    },
+    {
+      "id": "circular-lifecycle",
+      "zoneId": "circular-economy",
+      "title": "循环管理从产品设计开始",
+      "summary": "减量、延寿、维修和再利用应与回收并列考虑；单一回收率不能解释全部生命周期影响。",
+      "evidenceIds": [
+        "iso59004-circular-2024",
+        "emf-circular-design-guide",
+        "gri306-waste-2020"
+      ]
+    },
+    {
+      "id": "circular-product-stages",
+      "zoneId": "circular-economy",
+      "title": "产品要求按类别和节点落地",
+      "summary": "生态设计框架、包装、维修、电池护照及尽调存在不同适用阶段，应按实际产品和市场准备证据。",
+      "evidenceIds": [
+        "eu-espr-2024-1781",
+        "eu-battery-passport-2027",
+        "cn-battery-recycling-order73"
+      ]
+    },
+    {
+      "id": "circular-claims-evidence",
+      "zoneId": "circular-economy",
+      "title": "循环宣称需要可追溯证据",
+      "summary": "再生比例、材料来源、实际回收及产品耐久性需要不同证据，不能用回收采购或标签代替全部环境收益证明。",
+      "evidenceIds": [
+        "us-ftc-green-guides",
+        "au-clorox-ocean-plastic",
+        "fr-durability-index"
       ]
     }
   ],
@@ -4515,6 +5527,235 @@
       "summary": "不能因新的企业尽调方案仍在讨论，就忽略已有冲突矿产及童工专项义务。企业应先核对现行主体、门槛与豁免，再跟踪新方案。",
       "evidenceIds": [
         "ch-minerals-child-dd"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-0",
+      "zoneIds": [
+        "biodiversity"
+      ],
+      "region": "中国大陆",
+      "title": "政策、项目环评与披露草案各有作用",
+      "summary": "国家保护行动、建设项目生态评价和拟议披露准则分属不同层次。完成报告不代表取得项目许可，草案也不自动成为现行义务。",
+      "evidenceIds": [
+        "cn-biodiversity-action-2030",
+        "cn-eia-ecology-hj19",
+        "cn-mof-biodiversity-consultation-2026"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-1",
+      "zoneIds": [
+        "biodiversity"
+      ],
+      "region": "欧盟",
+      "title": "恢复目标与商品尽调并行推进",
+      "summary": "成员国自然恢复责任和特定商品零毁林尽调的主体、节点不同，不能将区域面积目标换成每家企业的固定比例。",
+      "evidenceIds": [
+        "eu-nature-restoration-2024-1991",
+        "eu-eudr-implementation"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-2",
+      "zoneIds": [
+        "biodiversity"
+      ],
+      "region": "英国",
+      "title": "先确认英格兰项目范围，再计算净增益",
+      "summary": "本资料涉及英格兰BNG。基线、法定指标、豁免和长期维护同样重要，不能将10%净增益直接换成绿化面积。",
+      "evidenceIds": [
+        "uk-england-bng"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-3",
+      "zoneIds": [
+        "biodiversity"
+      ],
+      "region": "日本",
+      "title": "通过管理指南把自然议题融入业务",
+      "summary": "官方提供企业参与指南及自然向好转型资料；重点是业务识别与实际行动，不能将采用指南当成已达成生态改善。",
+      "evidenceIds": [
+        "jp-business-biodiversity-v3"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-4",
+      "zoneIds": [
+        "biodiversity"
+      ],
+      "region": "澳大利亚",
+      "title": "项目筛查后仍须判断是否转介审批",
+      "summary": "受保护事项和影响重要性决定程序，筛查工具不等于审批结论。主管机构调整期间应核对实际办理入口。",
+      "evidenceIds": [
+        "au-epbc-project-referral"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-5",
+      "zoneIds": [
+        "biodiversity"
+      ],
+      "region": "美国",
+      "title": "按项目连接点判断物种保护程序",
+      "summary": "联邦相关项目协商与鸟类许可等义务不是同一制度；低碳能源项目也可能存在生态影响与许可风险。",
+      "evidenceIds": [
+        "us-esa-section7",
+        "us-esi-eagle-sentencing-2022"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-6",
+      "zoneIds": [
+        "biodiversity"
+      ],
+      "region": "巴西",
+      "title": "采集授权与遗传资源利用登记分开",
+      "summary": "资源来源、利用活动和传统知识决定程序；普通商品交易、采集许可及SisGen登记不应混为一谈。",
+      "evidenceIds": [
+        "br-genetic-resources-sisgen"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-7",
+      "zoneIds": [
+        "biodiversity"
+      ],
+      "region": "哥伦比亚",
+      "title": "自然融资需要项目资格和结果指标",
+      "summary": "生物多样性债券提供融资实践参考，但首期发行、规划规模、实际投放和生态成效需要分别核实。",
+      "evidenceIds": [
+        "co-bbva-biodiversity-bond"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-8",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "region": "中国大陆",
+      "title": "减量优先，具体产品用途另受约束",
+      "summary": "循环利用政策与动力电池规章并行。旧梯次利用文件及跨用途安排须更新，不能用资源化目标替代产品安全和接收方条件。",
+      "evidenceIds": [
+        "cn-circular-economy-law",
+        "cn-battery-recycling-order73",
+        "cn-battery-cascade-policy-2026"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-9",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "region": "英国",
+      "title": "包装责任沿品牌、进口及平台等活动识别",
+      "summary": "生产者不只是制造厂，集团关系、规模、数据及费用义务应分别核对，优先使用现行指南而非已撤回旧入口。",
+      "evidenceIds": [
+        "uk-packaging-epr"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-10",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "region": "日本",
+      "title": "从设计、减量到回收衔接塑料管理",
+      "summary": "塑料循环制度覆盖全生命周期，各环节措施和主体不同，设计认证不能替代末端回收责任。",
+      "evidenceIds": [
+        "jp-plastic-circulation"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-11",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "region": "新加坡",
+      "title": "包装数据与3R计划共同管理",
+      "summary": "应先按营业额、活动及年度判定识别主体，再整理包装数据和减量再用回收计划；委外回收不自动豁免报告。",
+      "evidenceIds": [
+        "sg-packaging-reporting"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-12",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "region": "印度",
+      "title": "登记、责任计算和实际回收证据分开",
+      "summary": "塑料包装EPR按主体及类别落实，并有后续修订。集中登记或购买证明不能直接当作所有材料均已回收的证据。",
+      "evidenceIds": [
+        "in-plastic-epr"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-13",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "region": "加拿大",
+      "title": "按报告阶段和塑料类别准备资料",
+      "summary": "登记分阶段推进，后续意向不等于全部义务同时实施；平台维护也不代表现有责任取消。",
+      "evidenceIds": [
+        "ca-federal-plastics-register"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-14",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "region": "美国",
+      "title": "环境营销与材料管理需要不同证据",
+      "summary": "源头减量和再利用是重要管理路径；对外再生、可回收等声明仍需按具体文字、市场条件与证据判断。",
+      "evidenceIds": [
+        "us-ftc-green-guides",
+        "us-epa-waste-hierarchy"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-15",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "region": "法国",
+      "title": "耐久性展示按产品分类实施",
+      "summary": "指定电器的维修性和可靠性进入信息展示，相关指数不是所有产品通用评分，也不代表全生命周期环境影响已评估。",
+      "evidenceIds": [
+        "fr-durability-index"
+      ],
+      "reviewedOn": "2026-12-09"
+    },
+    {
+      "id": "nature-circular-local-16",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "region": "澳大利亚",
+      "title": "再生材料来源必须与营销含义一致",
+      "summary": "真实使用再生材料也可能因来源描述过度而违法；包装文字、图像、百分比和供应链证明应共同复核。",
+      "evidenceIds": [
+        "au-environmental-claims",
+        "au-clorox-ocean-plastic"
       ],
       "reviewedOn": "2026-12-09"
     }

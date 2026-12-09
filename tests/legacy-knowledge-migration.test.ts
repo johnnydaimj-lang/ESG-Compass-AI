@@ -30,12 +30,12 @@ test("every old link placement has an explicit disposition and migrated evidence
 
 test("global reference guidance does not become local law, jurisdiction coverage or invented progress", () => {
   const nature = resolve("biodiversity").filter((item) => item.region === "全球");
-  assert.equal(nature.length, 2);
+  assert.equal(nature.length, 9);
   assert.equal(knowledgeRegionCount(nature), 0);
   assert.ok(nature.every((item) => item.countryIds.length === 0 && knowledgeStatus(item) === "全球参考框架 / 工具"));
   assert.deepEqual(knowledgeTimeline(nature), []);
   for (const region of ["法国", "中国大陆", "中国香港", "中国澳门", "中国台湾"]) assert.deepEqual(selectKnowledgePolicies(nature, region), []);
-  assert.equal(selectKnowledgePolicies(nature, "全球").length, 2);
+  assert.equal(selectKnowledgePolicies(nature, "全球").length, 9);
   const template = nature[0];
   for (const patch of [{ status: "current" }, { region: "英国" }, { documentKind: "法规原文" }, { countryIds: ["fr"] }]) {
     assert.deepEqual(resolveKnowledgeEvidence({ version: 1, policies: [{ ...template, ...patch }], trends: [] }, "biodiversity", "2026-12-02").policies, []);
@@ -52,7 +52,7 @@ test("current UI exposes migrated cards without the old link dump or false count
     createElement(KnowledgeLibrary, { policies, selected: "全球" }),
   ));
   assert.ok(html.includes("TNFD自然相关披露建议"));
-  assert.ok(html.includes("已核对 2 个国家 / 地区 · 4 项资料"));
+  assert.ok(html.includes("已核对 8 个国家 / 地区 · 21 项资料"));
   assert.ok(!html.includes("早期收集的资料链接"));
   assert.ok(html.includes("第2号——生物多样性") && html.includes("草案 / 拟议"));
   assert.ok(!html.includes("尚未核实的旧资料") && !html.includes("https://example.com/stale"));

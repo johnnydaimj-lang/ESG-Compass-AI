@@ -142,6 +142,135 @@
       "reviewMethod": "assistant_source_check",
       "stage": "2024年起诉材料；非终审结论",
       "sourceDate": "2024-05-30"
+    },
+    {
+      "id": "esi-eagles-ecosystem-risk",
+      "zoneIds": [
+        "biodiversity"
+      ],
+      "kind": "warning",
+      "title": "低碳项目同样需要管理物种风险",
+      "summary": "ESI Energy因风电设施造成鹰类死亡认罪后获刑事判决，并需支付罚金、赔偿及实施鹰类管理计划。",
+      "scope": "生态敏感的风电及其他项目，具体物种、许可和保护制度依所在地判断。",
+      "action": "将鸟类迁徙、选址、监测、运行调整与许可安排纳入项目全周期，持续验证实际效果。",
+      "boundary": "2022年历史判决，不是全部风电项目结论；已判金额与未来计划投入分列，管理计划不等于已验证成效。",
+      "evidenceIds": [
+        "us-esi-eagle-sentencing-2022"
+      ],
+      "countryIds": [
+        "us"
+      ],
+      "stage": "历史判决；非当日新闻",
+      "sourceDate": "2022-04-05",
+      "reviewedOn": "2026-12-09",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "bbva-bond-nature-finance",
+      "zoneIds": [
+        "biodiversity"
+      ],
+      "kind": "practice",
+      "title": "自然项目进入融资：首期与计划总额分开",
+      "summary": "IFC与BBVA Colombia公告确认生物多样性债券发行1500万美元首期，并说明项目资格及报告支持。",
+      "scope": "符合该融资框架的自然相关项目，仅作融资实践参考。",
+      "action": "准备项目资格、资金用途、基线和结果指标，再判断自身是否具备融资条件。",
+      "boundary": "规划总额7000万美元不是首期已发行金额；不推定全部资金已投放、项目均获批或生态成效已实现。",
+      "evidenceIds": [
+        "co-bbva-biodiversity-bond"
+      ],
+      "countryIds": [
+        "co"
+      ],
+      "stage": "已发生融资 / 成效另核",
+      "sourceDate": "2024-07-12",
+      "reviewedOn": "2026-12-09",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "bng-value-not-green-area",
+      "zoneIds": [
+        "biodiversity"
+      ],
+      "kind": "warning",
+      "title": "10%净增益不能简单换算成绿化面积",
+      "summary": "英格兰BNG按法定生物多样性指标衡量，非豁免项目需达到至少10%净增益，并满足长期管理等要求。",
+      "scope": "英格兰纳入制度的项目；不是全英国统一要求。",
+      "action": "早期测量生境基线、核对豁免与不可替代生境，明确避免/减缓方案和长期维护安排。",
+      "boundary": "这是规则应用提醒，不是企业已被处罚案例；增加10%绿地或购买抵消不能自动证明合规。",
+      "evidenceIds": [
+        "uk-england-bng"
+      ],
+      "countryIds": [
+        "gb"
+      ],
+      "stage": "现行项目要求的应用边界",
+      "reviewedOn": "2026-12-09",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "clorox-ocean-plastic-claims",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "kind": "warning",
+      "title": "“海洋塑料”与“海洋周边收集”不能混用",
+      "summary": "Clorox Australia因特定GLAD产品的误导性声明，被法院判处825万澳元罚款；材料来自临海社区并不等于从海洋中回收。",
+      "scope": "再生材料及产品包装环境营销，按所在地消费者法和具体声明核对。",
+      "action": "把来源定义、链条证明、再生比例及包装文案一起复核，确保图片与文字不会扩大含义。",
+      "boundary": "2025年历史判罚；金额为罚款，非企业全部损失，不能泛化为再生塑料产品不环保。",
+      "evidenceIds": [
+        "au-clorox-ocean-plastic"
+      ],
+      "countryIds": [
+        "au"
+      ],
+      "stage": "法院判罚；金额825万澳元",
+      "sourceDate": "2025-04-14",
+      "reviewedOn": "2026-12-09",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "ingka-buyback-service",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "kind": "practice",
+      "title": "回购服务把产品延寿变成运营流程",
+      "summary": "Ingka FY25披露回购近686500件二手IKEA产品，展示回收评估、逆向物流及再销售准备的业务路径。",
+      "scope": "具备二手流通、检查整备和售后能力的家具及耐用品企业。",
+      "action": "核对退回产品质量、收购与整备成本、再次销售和保修安排，分别统计各环节结果。",
+      "boundary": "件数为回购来源量，不是全部再售出数量、利润或减排量；公司披露不能自动转为本企业可实现收益。",
+      "evidenceIds": [
+        "ingka-buyback-fy25"
+      ],
+      "countryIds": [],
+      "stage": "FY25运营披露；收益另核",
+      "sourceDate": "2026-01-29",
+      "reviewedOn": "2026-12-09",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "battery-reuse-prohibited-use",
+      "zoneIds": [
+        "circular-economy"
+      ],
+      "kind": "warning",
+      "title": "循环利用不意味着可以任意跨用途使用",
+      "summary": "中国新规明确禁止将废旧动力电池直接或加工后用于电动自行车等禁止领域，并调整旧梯次利用政策。",
+      "scope": "涉及废旧新能源汽车动力电池回收与综合利用的适用主体。",
+      "action": "核对产品最终去向、回收责任与接收方条件，更新内部旧制度及供应商审核清单。",
+      "boundary": "这是现行规则提醒，不是新增企业处罚；不同电池、角色与用途分开判断，不推断所有再生利用均被禁止。",
+      "evidenceIds": [
+        "cn-battery-recycling-order73",
+        "cn-battery-cascade-policy-2026"
+      ],
+      "countryIds": [
+        "cn"
+      ],
+      "stage": "2026年新规及配套调整",
+      "reviewedOn": "2026-12-09",
+      "reviewMethod": "assistant_source_check"
     }
   ]
 }

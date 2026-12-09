@@ -875,6 +875,325 @@
         }
       ],
       "relationships": []
+    },
+    {
+      "id": "nature-global-policy",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "issuer": "CBD · 遗传资源与自然政策",
+      "role": "国际政策与资源利用",
+      "summary": "先理解国际目标与遗传资源责任，再核对经营地的落地规则。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "政策背景",
+          "description": "国际框架不直接生成每家企业的统一义务。",
+          "policyIds": [
+            "cbd-global-biodiversity-framework"
+          ]
+        },
+        {
+          "title": "遗传资源与惠益分享",
+          "description": "研发、资源提供和传统知识需识别跨境法律连接。",
+          "policyIds": [
+            "cbd-nagoya-abs"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "nature-assessment",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "issuer": "TNFD · ENCORE · IBAT",
+      "role": "识别与评估工具",
+      "summary": "从经营地点和活动出发，区分行业初筛、空间数据与完整自然评估。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "评估与披露衔接",
+          "description": "先确定范围，再进行依赖、影响和风险识别。",
+          "policyIds": [
+            "tnfd-recommendations-2026",
+            "tnfd-leap-v2-2026"
+          ]
+        },
+        {
+          "title": "初筛与地点证据",
+          "description": "数据库帮助发现重点，不代替现场调查或许可。",
+          "policyIds": [
+            "encore-nature-screening",
+            "ibat-biodiversity-data"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "tnfd-leap-v2-2026",
+          "to": "tnfd-recommendations-2026",
+          "note": "LEAP为识别评估自然议题及形成TNFD相关披露提供方法。",
+          "sourceUrl": "https://tnfd.global/publication/additional-guidance-on-assessment-of-nature-related-issues-the-leap-approach/",
+          "issuerHost": "tnfd.global",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "LEAP发布页明确inform disclosure statements aligned with TNFD recommendations。"
+        }
+      ]
+    },
+    {
+      "id": "nature-action-targets",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "issuer": "SBTN · IFC",
+      "role": "目标与项目应对",
+      "summary": "自然目标与融资项目条件用途不同，按自身业务选择。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "目标与跟踪",
+          "description": "目标设定、实际行动与生态结果分别验证。",
+          "policyIds": [
+            "sbtn-nature-targets-2026"
+          ]
+        },
+        {
+          "title": "项目管理",
+          "description": "按生境及项目融资约束安排避免、减缓和恢复。",
+          "policyIds": [
+            "ifc-ps6-biodiversity"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "nature-reporting",
+      "zoneId": "biodiversity",
+      "region": "全球",
+      "issuer": "GRI",
+      "role": "影响披露",
+      "summary": "影响披露帮助解释企业对自然的作用，不替代风险评估和项目许可。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "生物多样性重大议题",
+          "description": "结合GRI重大议题判断披露范围。",
+          "policyIds": [
+            "gri101-biodiversity-2024"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "nature-china-system",
+      "zoneId": "biodiversity",
+      "region": "中国大陆",
+      "issuer": "生态环境部 · 财政部",
+      "role": "政策、项目评价与披露",
+      "summary": "国家行动方向、项目环评和拟议披露准则分别阅读，不能互相替代。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "政策与项目",
+          "description": "从行动计划落实到具体项目的生态评价。",
+          "policyIds": [
+            "cn-biodiversity-action-2030",
+            "cn-eia-ecology-hj19"
+          ]
+        },
+        {
+          "title": "拟议披露",
+          "description": "草案尚不形成现行统一报告义务。",
+          "policyIds": [
+            "cn-mof-biodiversity-consultation-2026"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "nature-eu-system",
+      "zoneId": "biodiversity",
+      "region": "欧盟",
+      "issuer": "欧盟自然恢复 · 零毁林",
+      "role": "共同框架与产品尽调",
+      "summary": "国家恢复目标和企业商品尽调的对象、期限及落实方式不同。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "自然恢复",
+          "description": "成员国面积目标不直接等于单个企业比例。",
+          "policyIds": [
+            "eu-nature-restoration-2024-1991"
+          ]
+        },
+        {
+          "title": "贸易与供应链",
+          "description": "按产品及主体判断零毁林尽调要求。",
+          "policyIds": [
+            "eu-eudr-implementation"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "circular-design",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "issuer": "ISO · Ellen MacArthur Foundation",
+      "role": "原则与循环设计",
+      "summary": "从减量、延寿与再利用考虑产品和商业模式，不只看末端回收。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "共同管理语言",
+          "description": "标准公开简介与付费标准正文的使用范围区分。",
+          "policyIds": [
+            "iso59004-circular-2024"
+          ]
+        },
+        {
+          "title": "设计与商业模式",
+          "description": "从设计流程探索循环路径。",
+          "policyIds": [
+            "emf-circular-design-guide"
+          ]
+        },
+        {
+          "title": "回购运营样本",
+          "description": "公司运营披露提供实务线索，数量不直接等于收益或环境成效。",
+          "policyIds": [
+            "ingka-buyback-fy25"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "circular-reporting",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "issuer": "GRI",
+      "role": "废弃物影响与衡量",
+      "summary": "先明确流入、流出及废物去向，再谈回收和资源利用表现。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "报告与证据",
+          "description": "数量、处理方式及价值链边界保持一致。",
+          "policyIds": [
+            "gri306-waste-2020"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "circular-transboundary",
+      "zoneId": "circular-economy",
+      "region": "全球",
+      "issuer": "巴塞尔公约",
+      "role": "废物跨境转移",
+      "summary": "循环材料的交易不能跳过废物分类及进出口管制。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "塑料废物分类",
+          "description": "按A3210、B3011、Y48及各地实施规则核对。",
+          "policyIds": [
+            "basel-plastic-waste"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "circular-china-system",
+      "zoneId": "circular-economy",
+      "region": "中国大陆",
+      "issuer": "全国人大 · 国务院 · 工信部",
+      "role": "制度基础与电池回收",
+      "summary": "区分基本法、政策部署与具体产品规章；旧梯次利用政策不能直接沿用。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "基础制度",
+          "description": "减量优先与循环体系建设共同阅读。",
+          "policyIds": [
+            "cn-circular-economy-law",
+            "cn-waste-circular-system-2024"
+          ]
+        },
+        {
+          "title": "动力电池",
+          "description": "责任、移交、综合利用及禁止用途分别核对。",
+          "policyIds": [
+            "cn-battery-recycling-order73",
+            "cn-battery-cascade-policy-2026"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "cn-battery-cascade-policy-2026",
+          "to": "cn-battery-recycling-order73",
+          "note": "2026年梯次利用政策调整公告明确落实新的回收综合利用暂行办法。",
+          "sourceUrl": "https://wap.miit.gov.cn/jgsj/jns/zhlyh/art/2026/art_68252019ef6648f886b2c070ef8ced02.html",
+          "issuerHost": "wap.miit.gov.cn",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "公告开头“为落实《新能源汽车废旧动力电池回收和综合利用管理暂行办法》”。"
+        }
+      ]
+    },
+    {
+      "id": "circular-eu-system",
+      "zoneId": "circular-economy",
+      "region": "欧盟",
+      "issuer": "欧盟产品与资源制度",
+      "role": "设计、包装、维修与电池",
+      "summary": "各产品与义务分期适用，框架生效不等于护照、再生含量及尽调同时生效。",
+      "reviewedOn": "2026-12-09",
+      "sections": [
+        {
+          "title": "生态设计与未售品",
+          "description": "框架、解释及服装鞋类具体限制分开。",
+          "policyIds": [
+            "eu-espr-2024-1781",
+            "eu-espr-uba-guidance",
+            "eu-unsold-textiles-2026"
+          ]
+        },
+        {
+          "title": "包装与维修",
+          "description": "产品范围、成员国实施及过渡安排另核。",
+          "policyIds": [
+            "eu-ppwr-2025-40",
+            "eu-ppwr-application-announcement",
+            "eu-right-to-repair"
+          ]
+        },
+        {
+          "title": "电池与资料准备",
+          "description": "护照与矿产尽调节点不同。",
+          "policyIds": [
+            "eu-battery-passport-2027",
+            "eu-battery-dd-delay-2025"
+          ]
+        }
+      ],
+      "relationships": [
+        {
+          "from": "eu-unsold-textiles-2026",
+          "to": "eu-espr-2024-1781",
+          "note": "未售服装鞋类限制实施公告明确依据ESPR。",
+          "sourceUrl": "https://environment.ec.europa.eu/news/ban-destruction-unsold-clothes-and-shoes-enters-application-2026-07-17_en",
+          "issuerHost": "environment.ec.europa.eu",
+          "reviewedOn": "2026-12-09",
+          "evidenceLocator": "公告开头The measure introduced under ESPR。"
+        }
+      ]
     }
   ]
 }
