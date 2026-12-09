@@ -32,6 +32,7 @@ import { decideSelection, recommendReasonFor } from "@/lib/pipeline/score";
 import { generateRecommendReasonsWithLlm, scoreMaterialWithLlm } from "@/lib/pipeline/llm";
 import { structureMaterial } from "@/lib/pipeline/structure";
 import { retainOriginalBody } from "@/lib/pipeline/material-body";
+import { readingCopyBasis } from "@/lib/reading-copy";
 import { cleanSummaryText, stableHash } from "@/lib/pipeline/text";
 import { buildFallbackSources } from "@/lib/pipeline/source-fallback";
 import { understandMaterial } from "@/lib/pipeline/understand";
@@ -395,6 +396,15 @@ async function acquireMaterials(
       // 同一条材料再次被抓取时，保留快照里已翻译的中文标题与摘要。
       material.content.titleZh = existing.content.titleZh || material.content.titleZh;
       material.content.summaryZh = existing.content.summaryZh || material.content.summaryZh;
+      if (material.id === existing.id && material.articleUrl === existing.articleUrl
+        && material.title === existing.title && material.publishedAt === existing.publishedAt) {
+        material.content.sourceRefs = existing.content.sourceRefs;
+        if (existing.content.readingCopyBasis === readingCopyBasis(material.content)) {
+          material.content.leadZh = existing.content.leadZh;
+          material.content.detailSummaryZh = existing.content.detailSummaryZh;
+          material.content.readingCopyBasis = existing.content.readingCopyBasis;
+        }
+      }
     }
     byId.set(material.id, material);
   }
