@@ -1,18 +1,44 @@
 {
-  "generatedAt": "2026-11-08T05:38:39.695Z",
-  "pipelineFinishedAt": "2026-11-08T05:38:04.707Z",
+  "generatedAt": "2026-12-10T03:21:46.703Z",
+  "pipelineFinishedAt": "2026-12-10T02:09:15.488Z",
   "summary": {
-    "total": 78,
-    "enabled": 53,
-    "healthy": 41,
-    "idle": 4,
+    "total": 94,
+    "enabled": 67,
+    "healthy": 55,
+    "idle": 11,
     "degraded": 0,
-    "skipped": 8,
+    "skipped": 1,
     "unrun": 0,
     "stale": 0,
-    "disabled": 25
+    "disabled": 27
   },
   "sources": [
+    {
+      "id": "ch-federal-council-esg",
+      "name": "瑞士联邦委员会官方新闻（ESG合规）",
+      "type": "rss",
+      "enabled": true,
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 1,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
+    },
+    {
+      "id": "eu-trade-sustainable",
+      "name": "欧盟贸易救济（可持续产品）",
+      "type": "rss",
+      "enabled": true,
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 3,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
+    },
     {
       "id": "eu-commission",
       "name": "欧盟委员会",
@@ -20,8 +46,10 @@
       "enabled": true,
       "health": "healthy",
       "reason": "最近一次抓取正常",
-      "count": 5,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "count": 4,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "eu-presscorner"
     },
     {
@@ -32,7 +60,9 @@
       "health": "idle",
       "reason": "已正常抓取，当前无更新",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "rss"
     },
     {
@@ -43,7 +73,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 20,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "browser-render"
     },
     {
@@ -51,10 +83,12 @@
       "name": "新加坡金管局（MAS）可持续金融",
       "type": "webpage",
       "enabled": true,
-      "health": "healthy",
-      "reason": "最近一次抓取正常",
-      "count": 1,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "health": "idle",
+      "reason": "已正常抓取，当前无更新",
+      "count": 0,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -65,7 +99,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 1,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -74,10 +110,12 @@
       "type": "rss",
       "enabled": true,
       "health": "healthy",
-      "reason": "最近一次抓取正常",
-      "count": 12,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
-      "channel": "rss"
+      "reason": "主通道失败：Status code 403；已使用备用通道：Google News RSS（BHR 专项）",
+      "count": 25,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "fallback:rss"
     },
     {
       "id": "bhrrc-gdelt",
@@ -87,7 +125,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -98,7 +138,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 12,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -109,7 +151,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 10,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "rss"
     },
     {
@@ -117,10 +161,12 @@
       "name": "世界资源研究所（WRI）Insights",
       "type": "browser-render",
       "enabled": true,
-      "health": "healthy",
-      "reason": "最近一次抓取正常",
-      "count": 6,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "health": "idle",
+      "reason": "已正常抓取，当前无更新",
+      "count": 0,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "browser-render"
     },
     {
@@ -130,8 +176,10 @@
       "enabled": true,
       "health": "healthy",
       "reason": "最近一次抓取正常",
-      "count": 24,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "count": 29,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "api"
     },
     {
@@ -142,7 +190,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -153,7 +203,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -164,7 +216,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 8,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -175,7 +229,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -184,10 +240,12 @@
       "type": "webpage",
       "enabled": true,
       "health": "healthy",
-      "reason": "最近一次抓取正常",
-      "count": 20,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
-      "channel": "webpage"
+      "reason": "局部复查成功（2026-12-10T03:19:59.551Z）；原管线状态保留单列",
+      "count": 3,
+      "lastFetchAt": "2026-12-10T03:19:59.551Z",
+      "lastPipelineState": "failed",
+      "focusedCheckAt": "2026-12-10T03:19:59.551Z",
+      "channel": "live"
     },
     {
       "id": "wind-esg",
@@ -197,7 +255,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -208,7 +268,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -219,7 +281,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -230,7 +294,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 20,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "browser-render"
     },
     {
@@ -241,7 +307,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 12,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -252,7 +320,9 @@
       "health": "idle",
       "reason": "已正常抓取，当前无更新",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "worldbank"
     },
     {
@@ -263,7 +333,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 7,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "browser-render"
     },
     {
@@ -274,7 +346,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 6,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -284,8 +358,10 @@
       "enabled": true,
       "health": "healthy",
       "reason": "最近一次抓取正常",
-      "count": 50,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "count": 20,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "rss"
     },
     {
@@ -295,8 +371,10 @@
       "enabled": true,
       "health": "healthy",
       "reason": "最近一次抓取正常",
-      "count": 13,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "count": 7,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -304,10 +382,12 @@
       "name": "德勤可持续发展洞察",
       "type": "webpage",
       "enabled": true,
-      "health": "idle",
-      "reason": "已正常抓取，当前无更新",
-      "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 1,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -317,20 +397,24 @@
       "enabled": true,
       "health": "healthy",
       "reason": "最近一次抓取正常",
-      "count": 2,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "count": 4,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
       "id": "pwc-esg",
-      "name": "普华永道（PwC）ESG 洞察",
-      "type": "wechat-search",
+      "name": "普华永道（PwC）ESG 洞察（Google News 检索）",
+      "type": "rss",
       "enabled": true,
-      "health": "skipped",
-      "reason": "缺少环境变量：SOGOU_COOKIE",
-      "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
-      "channel": "live"
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 4,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
     },
     {
       "id": "kpmg-esg",
@@ -340,41 +424,49 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
       "id": "bakermckenzie-esg",
-      "name": "贝克·麦坚时（Baker McKenzie）ESG/监管洞察",
-      "type": "wechat-search",
+      "name": "贝克·麦坚时（Baker McKenzie）ESG/监管洞察（Google News 检索）",
+      "type": "rss",
       "enabled": true,
-      "health": "skipped",
-      "reason": "缺少环境变量：SOGOU_COOKIE",
-      "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
-      "channel": "live"
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 1,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
     },
     {
       "id": "dlapiper-esg",
-      "name": "DLA Piper 洞察",
-      "type": "wechat-search",
+      "name": "DLA Piper 洞察（Google News 检索）",
+      "type": "rss",
       "enabled": true,
-      "health": "skipped",
-      "reason": "缺少环境变量：SOGOU_COOKIE",
-      "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
-      "channel": "live"
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 2,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
     },
     {
       "id": "freshfields-esg",
-      "name": "富而德（Freshfields）洞察",
-      "type": "wechat-search",
+      "name": "富而德（Freshfields）洞察（Google News 检索）",
+      "type": "rss",
       "enabled": true,
-      "health": "skipped",
-      "reason": "缺少环境变量：SOGOU_COOKIE",
+      "health": "idle",
+      "reason": "已正常抓取，当前无更新",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
-      "channel": "live"
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
     },
     {
       "id": "nortonrose-esg",
@@ -384,7 +476,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -392,10 +486,12 @@
       "name": "世达（Skadden）洞察",
       "type": "webpage",
       "enabled": true,
-      "health": "healthy",
-      "reason": "最近一次抓取正常",
-      "count": 3,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "health": "idle",
+      "reason": "已正常抓取，当前无更新",
+      "count": 0,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -406,7 +502,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -417,7 +515,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -428,7 +528,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 7,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -438,8 +540,10 @@
       "enabled": true,
       "health": "healthy",
       "reason": "最近一次抓取正常",
-      "count": 16,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "count": 15,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "browser-render"
     },
     {
@@ -450,7 +554,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 20,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -461,7 +567,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 7,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "rss"
     },
     {
@@ -471,8 +579,10 @@
       "enabled": true,
       "health": "healthy",
       "reason": "最近一次抓取正常",
-      "count": 20,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "count": 1,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -482,8 +592,10 @@
       "enabled": true,
       "health": "healthy",
       "reason": "最近一次抓取正常",
-      "count": 3,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "count": 2,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -493,8 +605,10 @@
       "enabled": true,
       "health": "healthy",
       "reason": "最近一次抓取正常",
-      "count": 50,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "count": 20,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "rss"
     },
     {
@@ -505,7 +619,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -516,7 +632,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 1,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -527,7 +645,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 15,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -538,7 +658,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 20,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -549,7 +671,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 1,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -560,7 +684,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 30,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -570,8 +696,10 @@
       "enabled": true,
       "health": "healthy",
       "reason": "最近一次抓取正常",
-      "count": 13,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "count": 14,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -582,7 +710,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 25,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -593,7 +723,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 25,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -604,8 +736,23 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
+    },
+    {
+      "id": "uk-environment-agency",
+      "name": "英国环境署企业执法与环境事件",
+      "type": "rss",
+      "enabled": true,
+      "health": "idle",
+      "reason": "已正常抓取，当前无更新",
+      "count": 0,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
     },
     {
       "id": "eu-parliament-press",
@@ -615,7 +762,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -626,7 +775,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -637,7 +788,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -648,7 +801,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -659,7 +814,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -670,7 +827,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -681,7 +840,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -692,41 +853,49 @@
       "health": "skipped",
       "reason": "缺少环境变量：MAILBOX_HOST, MAILBOX_USER, MAILBOX_PASSWORD",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
       "id": "sse-news",
-      "name": "上交所公告与规则",
-      "type": "wechat-search",
+      "name": "上交所公告与规则（Google News 检索）",
+      "type": "rss",
       "enabled": true,
-      "health": "skipped",
-      "reason": "缺少环境变量：SOGOU_COOKIE",
-      "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
-      "channel": "live"
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 1,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
     },
     {
       "id": "bse-news",
-      "name": "北交所新闻与公告",
-      "type": "wechat-search",
+      "name": "北交所新闻与公告（Google News 检索）",
+      "type": "rss",
       "enabled": true,
-      "health": "skipped",
-      "reason": "缺少环境变量：SOGOU_COOKIE",
-      "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
-      "channel": "live"
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 2,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
     },
     {
       "id": "nfra-news",
-      "name": "金融监管总局通知公告",
-      "type": "wechat-search",
+      "name": "金融监管总局通知公告（Google News 检索）",
+      "type": "rss",
       "enabled": true,
-      "health": "skipped",
-      "reason": "缺少环境变量：SOGOU_COOKIE",
-      "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
-      "channel": "live"
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 2,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
     },
     {
       "id": "sec-investreports",
@@ -736,7 +905,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 1,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "sec-investreport"
     },
     {
@@ -746,8 +917,10 @@
       "enabled": true,
       "health": "healthy",
       "reason": "最近一次抓取正常",
-      "count": 7,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "count": 2,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "rss"
     },
     {
@@ -758,7 +931,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 12,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -769,7 +944,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 16,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -780,7 +957,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 20,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -791,7 +970,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 8,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "webpage"
     },
     {
@@ -802,7 +983,9 @@
       "health": "healthy",
       "reason": "最近一次抓取正常",
       "count": 12,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "rss"
     },
     {
@@ -813,7 +996,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -824,7 +1009,9 @@
       "health": "idle",
       "reason": "已正常抓取，当前无更新",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
       "channel": "rss"
     },
     {
@@ -835,7 +1022,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -846,7 +1035,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -857,7 +1048,9 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
       "channel": "live"
     },
     {
@@ -868,7 +1061,178 @@
       "health": "disabled",
       "reason": "信源已停用",
       "count": 0,
-      "lastFetchAt": "2026-11-08T05:32:56.122Z",
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
+      "channel": "live"
+    },
+    {
+      "id": "guardian-climate",
+      "name": "卫报气候专题（限定 ESG）",
+      "type": "rss",
+      "enabled": true,
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 7,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
+    },
+    {
+      "id": "dialogue-earth-zh",
+      "name": "对话地球中文（限定 ESG 分析）",
+      "type": "rss",
+      "enabled": true,
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 6,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
+    },
+    {
+      "id": "china-energy-environment",
+      "name": "中国能源报·生态环保（限定 ESG）",
+      "type": "webpage",
+      "enabled": true,
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 4,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "webpage"
+    },
+    {
+      "id": "apec-esg-newsroom",
+      "name": "APEC 官方新闻与分析（限定 ESG）",
+      "type": "webpage",
+      "enabled": true,
+      "health": "idle",
+      "reason": "已正常抓取，当前无更新",
+      "count": 0,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "webpage"
+    },
+    {
+      "id": "reuters-sustainability-candidate",
+      "name": "路透社可持续发展（待接入）",
+      "type": "webpage",
+      "enabled": false,
+      "health": "disabled",
+      "reason": "信源已停用",
+      "count": 0,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
+      "channel": "live"
+    },
+    {
+      "id": "unep-fi-news",
+      "name": "UNEP FI 可持续金融（限定 ESG）",
+      "type": "rss",
+      "enabled": true,
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 4,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
+    },
+    {
+      "id": "nvidia-governance",
+      "name": "NVIDIA 公司治理公告（限定 ESG）",
+      "type": "rss",
+      "enabled": true,
+      "health": "idle",
+      "reason": "已正常抓取，当前无更新",
+      "count": 0,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
+    },
+    {
+      "id": "nbim-consultations",
+      "name": "NBIM 尽责管理与治理咨询（限定 ESG）",
+      "type": "webpage",
+      "enabled": true,
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 4,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "webpage"
+    },
+    {
+      "id": "shanghai-finance-climate",
+      "name": "上海金融官网（气候金融与绿色金融限定）",
+      "type": "webpage",
+      "enabled": true,
+      "health": "idle",
+      "reason": "已正常抓取，当前无更新",
+      "count": 0,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "webpage"
+    },
+    {
+      "id": "miit-safety-policy",
+      "name": "通信管理局转载新华社（生产安全与治理限定）",
+      "type": "browser-render",
+      "enabled": true,
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 1,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "browser-render"
+    },
+    {
+      "id": "eca-esg-audit-candidate",
+      "name": "欧洲审计院绿色金融与环境审计（待验证）",
+      "type": "browser-render",
+      "enabled": false,
+      "health": "disabled",
+      "reason": "信源已停用",
+      "count": 0,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "skipped",
+      "focusedCheckAt": null,
+      "channel": "live"
+    },
+    {
+      "id": "europawire-eca-green-audit",
+      "name": "EuropaWire 审计新闻稿分发（绿色债券限定）",
+      "type": "rss",
+      "enabled": true,
+      "health": "healthy",
+      "reason": "最近一次抓取正常",
+      "count": 1,
+      "lastFetchAt": "2026-12-10T01:55:24.134Z",
+      "lastPipelineState": "ok",
+      "focusedCheckAt": null,
+      "channel": "rss"
+    },
+    {
+      "id": "xrb-nz-climate",
+      "name": "新西兰XRB（气候限定）",
+      "type": "webpage",
+      "enabled": true,
+      "health": "healthy",
+      "reason": "局部复查成功（2026-12-10T03:20:26.828Z）；原管线状态保留单列",
+      "count": 1,
+      "lastFetchAt": "2026-12-10T03:20:26.828Z",
+      "lastPipelineState": "failed",
+      "focusedCheckAt": "2026-12-10T03:20:26.828Z",
       "channel": "live"
     }
   ]

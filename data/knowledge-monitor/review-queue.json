@@ -1,8 +1,216 @@
 {
   "version": 1,
-  "asOf": "2026-12-03",
-  "purpose": "待核对线索；reviewTargets仅为研究入口，不证明法律关联。不自动修改政策、状态、解读或评分。",
+  "asOf": "2026-12-10",
+  "purpose": "官方渠道待核线索优先。来源、议题和材料关联均须复核后方可作为正式依据。",
   "candidates": [
+    {
+      "id": "src-1cogf3z:0e08e891240b425f",
+      "contentId": "src-1cogf3z",
+      "revision": "0e08e891240b425f",
+      "title": "2026年11月ISSB最新动态及播客现已发布",
+      "region": "全球",
+      "sourceName": "IFRS / ISSB 新闻",
+      "sourceUrl": "https://www.ifrs.org/content/ifrs/home/news-and-events/news/2026/11/november-2026-issb-update-and-podcast-now-available.html",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ],
+      "discovery": "official_channel",
+      "reviewTargets": [
+        "global-ifrs-s1-2023",
+        "global-ifrs-s2-2023",
+        "global-sasb-industry-standards"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-178av0t:f3f42556f3afbbe9",
+      "contentId": "src-178av0t",
+      "revision": "f3f42556f3afbbe9",
+      "title": "随着清洁能源取得进展，欧盟排放量继续下降",
+      "region": "欧盟",
+      "sourceName": "欧盟委员会",
+      "sourceUrl": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2343",
+      "publishedAt": "2026-11-09T00:00:00.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "eu-omnibus-adoption-announcement"
+      ],
+      "status": "pending_primary_review",
+      "discovery": "official_channel"
+    },
+    {
+      "id": "src-2m7v79:543f8b28409eb6be",
+      "contentId": "src-2m7v79",
+      "revision": "543f8b28409eb6be",
+      "title": "全球大型企业采用可持续发展报告的比例创纪录达到83%：毕马威调查",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/use-of-double-materiality-in-sustainability-reporting-surges-to-77-among-worlds-largest-companies-kpmg-survey/?utm_source=rss&utm_medium=rss&utm_campaign=use-of-double-materiality-in-sustainability-reporting-surges-to-77-among-worlds-largest-companies-kpmg-survey",
+      "publishedAt": "2026-12-09T15:48:57.000Z",
+      "discoveredOn": "2026-12-10",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ],
+      "reviewTargets": [
+        "global-gri-universal-2021"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1g9ekp6:0688dc57efbd288b",
+      "contentId": "src-1g9ekp6",
+      "revision": "0688dc57efbd288b",
+      "title": "新加坡在修订后的可持续金融分类法中放宽天然气标准，引发监管疑问",
+      "region": "亚洲",
+      "sourceName": "Eco-Business（亚洲 ESG 新闻）",
+      "sourceUrl": "https://www.eco-business.com/news/singapore-eases-gas-criteria-in-revised-sustainable-finance-taxonomy-raising-oversight-questions/",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "discoveredOn": "2026-12-10",
+      "candidateZoneIds": [
+        "green-finance"
+      ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1g9ekp6:28c09b9c814e8d61",
+      "contentId": "src-1g9ekp6",
+      "revision": "28c09b9c814e8d61",
+      "title": "新加坡在修订后的可持续金融分类法中放宽天然气标准，引发监管疑问",
+      "region": "亚洲",
+      "sourceName": "Eco-Business（亚洲 ESG 新闻）",
+      "sourceUrl": "https://www.eco-business.com/news/singapore-eases-gas-criteria-in-revised-sustainable-finance-taxonomy-raising-oversight-questions/",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "discoveredOn": "2026-12-09",
+      "candidateZoneIds": [
+        "green-finance"
+      ],
+      "reviewTargets": [],
+      "status": "superseded",
+      "supersededBy": "src-1g9ekp6:0688dc57efbd288b"
+    },
+    {
+      "id": "src-1eqnv2a:2f640d6a58ce12a3",
+      "contentId": "src-1eqnv2a",
+      "revision": "2f640d6a58ce12a3",
+      "title": "亚太地区最大的公司在规则出台前就在报告气候情况，但很少有公司能为其定价",
+      "region": "亚洲",
+      "sourceName": "Eco-Business（亚洲 ESG 新闻）",
+      "sourceUrl": "https://www.eco-business.com/news/asia-pacifics-biggest-companies-are-reporting-on-climate-ahead-of-the-rules-but-few-can-put-a-price-on-it/",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "discoveredOn": "2026-12-08",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1mka3au:23672c5b4e5413ec",
+      "contentId": "src-1mka3au",
+      "revision": "23672c5b4e5413ec",
+      "title": "GRI呼吁建立基于“GRI+ISSB”模式的全球可持续发展报告体系",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/gri-calls-for-global-sustainability-reporting-system-based-on-griissb-model/?utm_source=rss&utm_medium=rss&utm_campaign=gri-calls-for-global-sustainability-reporting-system-based-on-griissb-model",
+      "publishedAt": "2026-12-07T15:39:41.000Z",
+      "discoveredOn": "2026-12-08",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ],
+      "reviewTargets": [
+        "global-gri-universal-2021",
+        "global-ifrs-s1-2023",
+        "global-ifrs-s2-2023",
+        "global-sasb-industry-standards"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-m7978j:4e26309e07978166",
+      "contentId": "src-m7978j",
+      "revision": "4e26309e07978166",
+      "title": "LGT Capital Partners为私募股权影响力基金募集逾6亿美元",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/lgt-raises-over-600-million-for-private-equity-impact-fund/?utm_source=rss&utm_medium=rss&utm_campaign=lgt-raises-over-600-million-for-private-equity-impact-fund",
+      "publishedAt": "2026-12-07T13:39:08.000Z",
+      "discoveredOn": "2026-12-09",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ],
+      "reviewTargets": [
+        "global-gri-universal-2021",
+        "global-ifrs-s1-2023",
+        "global-ifrs-s2-2023",
+        "global-sasb-industry-standards",
+        "tnfd-recommendations-2026",
+        "global-issa5000-assurance"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-492isv:dbfecc4a8cd2a545",
+      "contentId": "src-492isv",
+      "revision": "dbfecc4a8cd2a545",
+      "title": "2026年11月IFRS S1和IFRS S2过渡实施小组会议摘要现已发布",
+      "region": "全球",
+      "sourceName": "IFRS / ISSB 新闻",
+      "sourceUrl": "https://www.ifrs.org/content/ifrs/home/news-and-events/calendar/2026/november/transition-implementation-group-on-ifrs-s1-and-ifrs-s2.html",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ],
+      "discovery": "official_channel",
+      "reviewTargets": [
+        "global-ifrs-s1-2023",
+        "global-ifrs-s2-2023",
+        "global-sasb-industry-standards"
+      ],
+      "status": "reviewed",
+      "review": {
+        "reviewedOn": "2026-12-10",
+        "method": "assistant_source_check",
+        "sourceUrl": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/tig/meeting-summary.pdf",
+        "locator": "14页会议摘要第1页免责声明及议题目录，第2页LSR问题和版本注释；并核会议页。",
+        "conclusion": "议程和实施讨论摘要，不是ISSB修订或新增普遍义务；作为S2官方实施阅读资料，不创建政策生效节点。"
+      }
+    },
+    {
+      "id": "src-i62nqb:d9c35d6897036b46",
+      "contentId": "src-i62nqb",
+      "revision": "d9c35d6897036b46",
+      "title": "汇丰为墨西哥公司推出10亿美元能源转型融资机制",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies/?utm_source=rss&utm_medium=rss&utm_campaign=hsbc-launches-1-billion-energy-transition-finance-facility-for-mexican-companies",
+      "publishedAt": "2026-12-03T11:53:04.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ]
+    },
+    {
+      "id": "src-1hxwumo:2618a4adb18c4963",
+      "contentId": "src-1hxwumo",
+      "revision": "2618a4adb18c4963",
+      "title": "EFRAG 重新考虑针对非欧盟公司的更宽松 CSRD 可持续发展报告规则",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies/?utm_source=rss&utm_medium=rss&utm_campaign=efrag-reconsiders-lighter-csrd-sustainability-reporting-rules-for-non-eu-companies",
+      "publishedAt": "2026-12-02T13:58:14.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ]
+    },
     {
       "id": "src-13vfu8t:14bde639b1637312",
       "contentId": "src-13vfu8t",
@@ -19,7 +227,59 @@
         "cn-sse-sustainability-rule-14",
         "tw-twse-sustainability-rules-2026"
       ],
-      "status": "pending_primary_review"
+      "status": "superseded",
+      "supersededBy": "src-13vfu8t:52291c31f4ff4e5f"
+    },
+    {
+      "id": "src-13vfu8t:41717343bd9d1bdc",
+      "contentId": "src-13vfu8t",
+      "revision": "41717343bd9d1bdc",
+      "title": "关于征求《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿...",
+      "region": "中国",
+      "sourceName": "财政部政策发布",
+      "sourceUrl": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "cn-mof-basic-standard-2024",
+        "cn-mof-basic-application-guide-2025",
+        "cn-mof-climate-standard-2025",
+        "cn-mof-biodiversity-consultation-2026",
+        "cn-mof-climate-guides-consultation-2026",
+        "cn-mof-assurance-6101-2026",
+        "cn-sse-reporting-guide-2026",
+        "hk-climate-reporting-phases",
+        "cn-sse-sustainability-rule-14",
+        "tw-twse-sustainability-rules-2026"
+      ],
+      "status": "superseded",
+      "supersededBy": "src-13vfu8t:52291c31f4ff4e5f"
+    },
+    {
+      "id": "src-13vfu8t:52291c31f4ff4e5f",
+      "contentId": "src-13vfu8t",
+      "revision": "52291c31f4ff4e5f",
+      "title": "关于征求《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿...",
+      "region": "中国",
+      "sourceName": "财政部政策发布",
+      "sourceUrl": "http://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "discoveredOn": "2026-12-03",
+      "reviewTargets": [
+        "cn-mof-biodiversity-consultation-2026"
+      ],
+      "status": "reviewed",
+      "candidateZoneIds": [
+        "esg-disclosure",
+        "biodiversity"
+      ],
+      "review": {
+        "reviewedOn": "2026-12-10",
+        "method": "assistant_source_check",
+        "sourceUrl": "https://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+        "locator": "财办会〔2026〕39号；2026-11-24成文、页面2026-12-01发布、12月18日意见截止。",
+        "conclusion": "既有生物多样性征求意见资料仍是草案；未发现本页构成正式准则发布，不改当前阶段。"
+      }
     },
     {
       "id": "src-1s2fhhz:36a1e325bfb168ed",
@@ -31,10 +291,13 @@
       "sourceUrl": "https://www.esgtoday.com/switzerland-moves-to-cut-sustainability-reporting-scope-nearly-in-half-to-align-with-eu/?utm_source=rss&utm_medium=rss&utm_campaign=switzerland-moves-to-cut-sustainability-reporting-scope-nearly-in-half-to-align-with-eu",
       "publishedAt": "2026-11-30T12:03:03.000Z",
       "discoveredOn": "2026-12-03",
-      "reviewTargets": [
-        "global-issa5000-assurance"
-      ],
-      "status": "pending_primary_review"
+      "reviewTargets": [],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure",
+        "sustainable-supply-chain",
+        "labor-human-rights"
+      ]
     },
     {
       "id": "src-1j67lam:20d4e5d534038519",
@@ -46,10 +309,39 @@
       "sourceUrl": "https://doi.org/10.65150/ep-jefrr/v2e11/2026-22",
       "publishedAt": "2026-11-27T00:00:00.000Z",
       "discoveredOn": "2026-12-03",
-      "reviewTargets": [
-        "global-issa5000-assurance"
+      "reviewTargets": [],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ]
+    },
+    {
+      "id": "src-3idsqz:678a14c1cddb1abd",
+      "contentId": "src-3idsqz",
+      "revision": "678a14c1cddb1abd",
+      "title": "可持续公司治理新法：国际协调且基于风险",
+      "region": "瑞士",
+      "sourceName": "瑞士联邦委员会官方新闻（ESG合规）",
+      "sourceUrl": "https://www.admin.ch/de/newnsb/Prvb4ekrdHsH",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-disclosure",
+        "sustainable-supply-chain",
+        "labor-human-rights"
       ],
-      "status": "pending_primary_review"
+      "discovery": "official_channel",
+      "reviewTargets": [
+        "ch-nufg-dispatch-2026"
+      ],
+      "status": "reviewed",
+      "review": {
+        "reviewedOn": "2026-12-10",
+        "method": "assistant_source_check",
+        "sourceUrl": "https://www.admin.ch/de/newnsb/Prvb4ekrdHsH",
+        "locator": "2026-11-25公告；Bundesrat verabschiedet Botschaft、风险导向及监管范围段落。",
+        "conclusion": "同一NUFG咨文已在ch-nufg-dispatch-2026及原文代表采纳中登记，不重复新建或升级为生效法律。"
+      }
     },
     {
       "id": "src-kr2sdj:51a55b8d9f750a10",
@@ -61,12 +353,43 @@
       "sourceUrl": "http://kjs.mof.gov.cn/zhengcefabu/202611/t20261105_4004148.htm",
       "publishedAt": "2026-11-25T00:00:00.000Z",
       "discoveredOn": "2026-12-03",
-      "reviewTargets": [
-        "cn-sse-reporting-guide-2026",
-        "hk-climate-reporting-phases",
-        "cn-sse-sustainability-rule-14",
-        "tw-twse-sustainability-rules-2026"
+      "reviewTargets": [],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "src-1v5yimd:ab87a48110657273",
+      "contentId": "src-1v5yimd",
+      "revision": "ab87a48110657273",
+      "title": "欧盟：民间社会组织发布关于私营经济中强迫劳动补救的白皮书 - 商业与人权资源中心",
+      "region": "全球",
+      "sourceName": "Business & Human Rights（全球企业人权/劳工风险案例）",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeUI3cWc3OW1WWVY1bUNBZ1hTU0RBTVMzYTZmOUt6YkFuWWJ5OHdkMG5TRE9Qc0FueHN5ZnMtWWFBRDhZNUoxd290bUk5VW1yaTdWRDZYSWRCNzJ0bjBQbUx5WDJvdEFHVzVrbTBKZXFmejI0Y3Q1Qm02QTFQdjJNUWw3SDZmSkpuTGVuSVB0UDBqR2JVQXN1YVRrNktKWDdoa29od3lMaVg1OTBZT2pjdHd0WWlONDBBUWNxcjVFeTlVbWNFSmdBVUJKRG56QXgz?oc=5",
+      "publishedAt": "2026-11-24T14:41:47.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "labor-human-rights"
       ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-69anuy:28b41cb04abd5844",
+      "contentId": "src-69anuy",
+      "revision": "28b41cb04abd5844",
+      "title": "银行在受冲突影响地区加强人权尽职调查",
+      "region": "全球",
+      "sourceName": "UNEP FI 可持续金融（限定 ESG）",
+      "sourceUrl": "https://www.unepfi.org/industries/banking/heightened-human-rights-diligence-for-banks-in-conflict-affected-areas/",
+      "publishedAt": "2026-11-24T12:45:43.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "labor-human-rights"
+      ],
+      "reviewTargets": [],
       "status": "pending_primary_review"
     },
     {
@@ -79,9 +402,190 @@
       "sourceUrl": "https://www.esgtoday.com/meta-reconsiders-net-zero-goal-as-ai-buildout-drives-45-spike-in-emissions/?utm_source=rss&utm_medium=rss&utm_campaign=meta-reconsiders-net-zero-goal-as-ai-buildout-drives-45-spike-in-emissions",
       "publishedAt": "2026-11-24T12:20:37.000Z",
       "discoveredOn": "2026-12-03",
-      "reviewTargets": [
-        "global-issa5000-assurance"
+      "reviewTargets": [],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ]
+    },
+    {
+      "id": "src-1xee84:59b971828dc121a0",
+      "contentId": "src-1xee84",
+      "revision": "59b971828dc121a0",
+      "title": "Cop31破裂：气候谈判为何分崩离析？- 最新消息",
+      "region": "全球",
+      "sourceName": "卫报气候专题（限定 ESG）",
+      "sourceUrl": "https://www.theguardian.com/news/audio/2026/nov/23/cop31-collapses-why-did-climate-talks-fall-apart-the-latest",
+      "publishedAt": "2026-11-23T17:19:55.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
       ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1s4x7kg:b5f76aa9b30405ca",
+      "contentId": "src-1s4x7kg",
+      "revision": "b5f76aa9b30405ca",
+      "title": "COP31观察 | 最后三天：当大家都不装了……",
+      "region": "全球",
+      "sourceName": "对话地球中文（限定 ESG 分析）",
+      "sourceUrl": "https://dialogue.earth/zh/3/60160751/",
+      "publishedAt": "2026-11-23T16:34:24.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-n5ql0n:64fc77fa565b1843",
+      "contentId": "src-n5ql0n",
+      "revision": "64fc77fa565b1843",
+      "title": "Cop31的失败促使各方呼吁紧急改革联合国气候峰会",
+      "region": "全球",
+      "sourceName": "卫报气候专题（限定 ESG）",
+      "sourceUrl": "https://www.theguardian.com/environment/2026/nov/23/failure-cop31-calls-urgent-reform-un-climate-summits",
+      "publishedAt": "2026-11-23T12:21:23.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1mtlujy:65e66dad3852db03",
+      "contentId": "src-1mtlujy",
+      "revision": "65e66dad3852db03",
+      "title": "COP31取得进展，推进《巴黎协定》的实施，但在多项关键议题上停滞不前",
+      "region": "全球",
+      "sourceName": "联合国气候变化框架公约（UNFCCC）新闻",
+      "sourceUrl": "https://unfccc.int/news/cop31-delivers-progress-that-advances-implementation-of-the-paris-agreement-but-stalls-on-range-of",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1nk98b1:f41aa8c5ce06cfb5",
+      "contentId": "src-1nk98b1",
+      "revision": "f41aa8c5ce06cfb5",
+      "title": "COP31在谈判和行动议程方面取得重要进展，推进实施，但未能就主席主导的决定达成一致",
+      "region": "全球",
+      "sourceName": "联合国气候变化框架公约（UNFCCC）新闻",
+      "sourceUrl": "https://unfccc.int/news/cop31-delivers-important-progress-across-negotiations-and-action-agenda-advancing-implementation-but",
+      "publishedAt": "2026-11-23T00:00:00.000Z",
+      "discoveredOn": "2026-12-09",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
+      "reviewTargets": [
+        "global-cbd-cop15-decision-15-4"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-l2o2nt:f921389654d44c64",
+      "contentId": "src-l2o2nt",
+      "revision": "f921389654d44c64",
+      "title": "Cop31气候谈判破裂，关键协议被拒绝",
+      "region": "全球",
+      "sourceName": "卫报气候专题（限定 ESG）",
+      "sourceUrl": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected",
+      "publishedAt": "2026-11-22T16:14:46.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-difd3q:20b2af7302ea5324",
+      "contentId": "src-difd3q",
+      "revision": "20b2af7302ea5324",
+      "title": "Cop31气候谈判破裂，关键协议遭否决",
+      "region": "全球",
+      "sourceName": "卫报气候专题（限定 ESG）",
+      "sourceUrl": "https://www.theguardian.com/environment/2026/nov/22/cop31-climate-talks-set-to-end-in-deep-division-as-key-deal-rejected",
+      "publishedAt": "2026-11-22T12:54:41.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-c3ca:1ed47d50d290630b",
+      "contentId": "src-c3ca",
+      "revision": "1ed47d50d290630b",
+      "title": "COP31在未达成气候协议的情况下结束，联合国秘书长警告“科学上没有模糊之处”",
+      "region": "全球",
+      "sourceName": "联合国新闻",
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/11/1168855",
+      "publishedAt": "2026-11-22T12:00:00.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1dgewwd:39777e8da464f13d",
+      "contentId": "src-1dgewwd",
+      "revision": "39777e8da464f13d",
+      "title": "Cop31谈判进入加时，围绕协议草案未提及化石燃料的争论激烈",
+      "region": "全球",
+      "sourceName": "卫报气候专题（限定 ESG）",
+      "sourceUrl": "https://www.theguardian.com/environment/2026/nov/20/cop31-talks-overtime-fossil-fuels-vanish-from-draft-deal",
+      "publishedAt": "2026-11-20T20:04:46.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
+      "reviewTargets": [
+        "global-cbd-cop15-decision-15-4"
+      ],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-jt45kv:8e8c66dd9f479a4e",
+      "contentId": "src-jt45kv",
+      "revision": "8e8c66dd9f479a4e",
+      "title": "COP31：各国在安塔利亚僵局中要求更强有力的气候协议",
+      "region": "全球",
+      "sourceName": "联合国新闻",
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/11/1168845",
+      "publishedAt": "2026-11-20T12:00:00.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-f82dap:0b0bc890234489d9",
+      "contentId": "src-f82dap",
+      "revision": "0b0bc890234489d9",
+      "title": "COP31观察|第十天：场外传来别样消息",
+      "region": "全球",
+      "sourceName": "对话地球中文（限定 ESG 分析）",
+      "sourceUrl": "https://dialogue.earth/zh/3/60160746/",
+      "publishedAt": "2026-11-20T11:25:36.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
+      "reviewTargets": [],
       "status": "pending_primary_review"
     },
     {
@@ -94,10 +598,11 @@
       "sourceUrl": "https://www.esgtoday.com/sfdr-2-0-eu-strikes-deal-on-new-sustainable-investment-product-categories/?utm_source=rss&utm_medium=rss&utm_campaign=sfdr-2-0-eu-strikes-deal-on-new-sustainable-investment-product-categories",
       "publishedAt": "2026-11-20T10:13:22.000Z",
       "discoveredOn": "2026-12-03",
-      "reviewTargets": [
-        "global-issa5000-assurance"
-      ],
-      "status": "pending_primary_review"
+      "reviewTargets": [],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ]
     },
     {
       "id": "src-8a1pmx:bd96b98183fafec8",
@@ -109,6 +614,25 @@
       "sourceUrl": "https://www.eco-business.com/news/cop31-draft-retains-adaptation-finance-pledge-but-leaves-vulnerable-countries-without-a-clear-funding-figure/",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "discoveredOn": "2026-12-03",
+      "reviewTargets": [],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ]
+    },
+    {
+      "id": "src-1pcpgn2:f4cd8bf1464650aa",
+      "contentId": "src-1pcpgn2",
+      "revision": "f4cd8bf1464650aa",
+      "title": "COP31：随着化石燃料措辞从协议草案中消失，雄心不见了",
+      "region": "全球",
+      "sourceName": "联合国新闻",
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/11/1168839",
+      "publishedAt": "2026-11-19T12:00:00.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
       "reviewTargets": [],
       "status": "pending_primary_review"
     },
@@ -123,8 +647,33 @@
       "publishedAt": "2026-11-19T10:45:51.000Z",
       "discoveredOn": "2026-12-03",
       "reviewTargets": [
-        "global-issa5000-assurance"
+        "global-ifrs-s1-2023",
+        "global-ifrs-s2-2023",
+        "global-sasb-industry-standards",
+        "tnfd-recommendations-2026",
+        "tnfd-leap-v2-2026",
+        "ifrs-tig-implementation-2026-11"
       ],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure",
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "src-160y6hd:9ea45b51806c2911",
+      "contentId": "src-160y6hd",
+      "revision": "9ea45b51806c2911",
+      "title": "2026年第三季度绿色债券发行量跃升29%：穆迪",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/green-bond-issuance-jumps-29-in-q3-2026-moodys/?utm_source=rss&utm_medium=rss&utm_campaign=green-bond-issuance-jumps-29-in-q3-2026-moodys",
+      "publishedAt": "2026-11-18T15:35:32.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "green-finance"
+      ],
+      "reviewTargets": [],
       "status": "pending_primary_review"
     },
     {
@@ -137,10 +686,79 @@
       "sourceUrl": "https://doi.org/10.1002/bse.71868",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "discoveredOn": "2026-12-03",
-      "reviewTargets": [
-        "global-issa5000-assurance"
+      "reviewTargets": [],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ]
+    },
+    {
+      "id": "src-9siz54:528b878fc0adf3bb",
+      "contentId": "src-9siz54",
+      "revision": "528b878fc0adf3bb",
+      "title": "防止政策俘获：为何游说透明度对英国商业与人权法至关重要",
+      "region": "全球",
+      "sourceName": "Business & Human Rights（全球企业人权/劳工风险案例）",
+      "sourceUrl": "https://www.business-humanrights.org/en/blog/preventing-policy-capture-why-lobbying-transparency-matters-for-uk-business-and-human-rights-law/",
+      "publishedAt": "2026-11-18T00:00:00.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "labor-human-rights"
       ],
+      "reviewTargets": [],
       "status": "pending_primary_review"
+    },
+    {
+      "id": "src-d9hnh2:184cc5b47f8cf427",
+      "contentId": "src-d9hnh2",
+      "revision": "184cc5b47f8cf427",
+      "title": "COP31观察 | 第七天：封面决定草案第一稿快速出炉",
+      "region": "全球",
+      "sourceName": "对话地球中文（限定 ESG 分析）",
+      "sourceUrl": "https://dialogue.earth/zh/3/60160401/",
+      "publishedAt": "2026-11-17T12:45:58.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-12m4rsr:8959fb32a84bddcd",
+      "contentId": "src-12m4rsr",
+      "revision": "8959fb32a84bddcd",
+      "title": "新报告：与企业相关的侵权行为持续存在 - 英国强制性人权与环境尽职调查的理由 - 商业与人权资源中心",
+      "region": "全球",
+      "sourceName": "Business & Human Rights（全球企业人权/劳工风险案例）",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORXUwUzJJdm5rZGJQdzRfc0lWNlZJS3BPOF84ejRDbHJIMU5rZ05FQ0dsOVFBNEpwRm5xM0F0UnRxV3ZFYjdhWjFDSkx1MngwY2xxcmVRdVlFRUpyMG0yN2tGM2pRelNoTjE3YWJvNEw5MGxUa3JUbjlLTDhlRDUtZFM1TFhTMHlpa2o0YVJEb2g4cVRNX0JSNy13S0ZWaWpzd2pmSF9xV0ZBWVZHYnNLOUdrYWpmQ2YyX3NUYUMyZEdVWG1UaG9NSmpMS3M2SUgyd0M4OXl1eXBuUU8wUXlveG9HU2tZRGltakk5RjVGa3dBcjczUjRxaw?oc=5",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "labor-human-rights"
+      ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-18lul33:a89d96a614a45d7e",
+      "contentId": "src-18lul33",
+      "revision": "a89d96a614a45d7e",
+      "title": "对加拿大证券管理局第51-406号咨询文件《上市公司监管现代化》的回应",
+      "region": "全球",
+      "sourceName": "NBIM 尽责管理与治理咨询（限定 ESG）",
+      "sourceUrl": "https://www.nbim.no/en/news-and-insights/consultations/2026/response-to-csa-consultation-paper-51-406-modernizing-the-regulation-of-public-companies/",
+      "publishedAt": "2026-11-13T11:16:14.000Z",
+      "discoveredOn": "2026-12-07",
+      "reviewTargets": [
+        "global-ifrs-s1-2023",
+        "global-ifrs-s2-2023",
+        "global-sasb-industry-standards"
+      ],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ]
     },
     {
       "id": "src-18lul33:dd7cca7e970069b9",
@@ -155,7 +773,8 @@
       "reviewTargets": [
         "global-issa5000-assurance"
       ],
-      "status": "pending_primary_review"
+      "status": "superseded",
+      "supersededBy": "src-18lul33:a89d96a614a45d7e"
     },
     {
       "id": "src-1f0dxvc:bf654be1db6bb6b5",
@@ -167,10 +786,11 @@
       "sourceUrl": "https://www.esgtoday.com/how-can-we-finance-cop31s-electrification-plan/?utm_source=rss&utm_medium=rss&utm_campaign=how-can-we-finance-cop31s-electrification-plan",
       "publishedAt": "2026-11-13T09:47:16.000Z",
       "discoveredOn": "2026-12-03",
-      "reviewTargets": [
-        "global-issa5000-assurance"
-      ],
-      "status": "pending_primary_review"
+      "reviewTargets": [],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ]
     },
     {
       "id": "src-1dpcx1e:76a208c10bcd8684",
@@ -182,13 +802,11 @@
       "sourceUrl": "http://kjs.mof.gov.cn/zhengcefabu/202611/t20261105_4004148.htm",
       "publishedAt": "2026-11-13T00:00:00.000Z",
       "discoveredOn": "2026-12-03",
-      "reviewTargets": [
-        "cn-sse-reporting-guide-2026",
-        "hk-climate-reporting-phases",
-        "cn-sse-sustainability-rule-14",
-        "tw-twse-sustainability-rules-2026"
-      ],
-      "status": "pending_primary_review"
+      "reviewTargets": [],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ]
     },
     {
       "id": "src-iauei6:63edafd474a498d0",
@@ -203,7 +821,70 @@
       "reviewTargets": [
         "global-issa5000-assurance"
       ],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ]
+    },
+    {
+      "id": "src-124upzg:d8f7a636808768b1",
+      "contentId": "src-124upzg",
+      "revision": "d8f7a636808768b1",
+      "title": "英国拟议强制性供应链森林砍伐尽职调查规则",
+      "region": "全球",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/uk-proposes-mandatory-supply-chain-deforestation-due-diligence-rules/?utm_source=rss&utm_medium=rss&utm_campaign=uk-proposes-mandatory-supply-chain-deforestation-due-diligence-rules",
+      "publishedAt": "2026-11-12T12:51:58.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "sustainable-supply-chain"
+      ],
+      "reviewTargets": [],
       "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1f493e:74ffabdf3b8d432b",
+      "contentId": "src-1f493e",
+      "revision": "74ffabdf3b8d432b",
+      "title": "“要么行动要么烤焦的时刻”：古特雷斯在各国领导人齐聚COP31之际敦促达成气候正义公约",
+      "region": "全球",
+      "sourceName": "联合国新闻",
+      "sourceUrl": "https://news.un.org/feed/view/en/story/2026/11/1168783",
+      "publishedAt": "2026-11-11T12:00:00.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-events"
+      ],
+      "reviewTargets": [],
+      "status": "pending_primary_review"
+    },
+    {
+      "id": "src-1c3bzo2:f3ae383bf7db29ac",
+      "contentId": "src-1c3bzo2",
+      "revision": "f3ae383bf7db29ac",
+      "title": "2026年11月IFRS S1和IFRS S2过渡实施小组议程及会议文件现已发布",
+      "region": "全球",
+      "sourceName": "IFRS / ISSB 新闻",
+      "sourceUrl": "https://www.ifrs.org/content/ifrs/home/news-and-events/calendar/2026/november/transition-implementation-group-on-ifrs-s1-and-ifrs-s2.html",
+      "publishedAt": "2026-11-11T00:00:00.000Z",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ],
+      "discovery": "official_channel",
+      "reviewTargets": [
+        "global-ifrs-s1-2023",
+        "global-ifrs-s2-2023",
+        "global-sasb-industry-standards"
+      ],
+      "status": "reviewed",
+      "review": {
+        "reviewedOn": "2026-12-10",
+        "method": "assistant_source_check",
+        "sourceUrl": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/tig/meeting-summary.pdf",
+        "locator": "14页会议摘要第1页免责声明及议题目录，第2页LSR问题和版本注释；并核会议页。",
+        "conclusion": "议程和实施讨论摘要，不是ISSB修订或新增普遍义务；作为S2官方实施阅读资料，不创建政策生效节点。"
+      }
     },
     {
       "id": "src-1rw4b3g:94154f0b26522e02",
@@ -215,26 +896,28 @@
       "sourceUrl": "http://kjs.mof.gov.cn/zhengcefabu/202611/t20261105_4004148.htm",
       "publishedAt": "2026-11-11T00:00:00.000Z",
       "discoveredOn": "2026-12-03",
-      "reviewTargets": [
-        "cn-sse-reporting-guide-2026",
-        "hk-climate-reporting-phases",
-        "cn-sse-sustainability-rule-14",
-        "tw-twse-sustainability-rules-2026"
-      ],
-      "status": "pending_primary_review"
+      "reviewTargets": [],
+      "status": "pending_primary_review",
+      "candidateZoneIds": [
+        "esg-disclosure"
+      ]
     },
     {
-      "id": "src-178av0t:f3f42556f3afbbe9",
-      "contentId": "src-178av0t",
-      "revision": "f3f42556f3afbbe9",
-      "title": "随着清洁能源取得进展，欧盟排放量继续下降",
-      "region": "欧盟",
-      "sourceName": "欧盟委员会",
-      "sourceUrl": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2343",
+      "id": "src-fu90e2:853447483520b6d7",
+      "contentId": "src-fu90e2",
+      "revision": "853447483520b6d7",
+      "title": "英国政府将引入强制性人权尽职调查制度",
+      "region": "全球",
+      "sourceName": "世达（Skadden）洞察",
+      "sourceUrl": "https://www.skadden.com/insights/publications/2026/11/uk-government-to-introduce-mandatory-human-rights-due-diligence-regime",
       "publishedAt": "2026-11-09T00:00:00.000Z",
-      "discoveredOn": "2026-12-03",
+      "discoveredOn": "2026-12-07",
+      "candidateZoneIds": [
+        "labor-human-rights"
+      ],
       "reviewTargets": [
-        "eu-omnibus-adoption-announcement"
+        "global-ilo-osh-resolution-2022",
+        "ilo-fundamental-principles-2022"
       ],
       "status": "pending_primary_review"
     },

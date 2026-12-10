@@ -1,0 +1,29 @@
+{
+  "asOf": "2026-12-10",
+  "addedIds": [
+    "ipcc-ar6-wgi-pathways",
+    "iea-weo-2026-pathways",
+    "bcbs-climate-rma60",
+    "ngfs-short-term-2025",
+    "ifrs-climate-financial-statements-2023",
+    "au-apra-cpg229",
+    "uk-pra-ss525-climate",
+    "sg-mas-enrm-banks-2026",
+    "jp-moe-scenario-guide-2022",
+    "eu-eba-environmental-scenarios-2025",
+    "ngfs-phase-v-notice-2026",
+    "ifrs-tig-implementation-2026-11"
+  ],
+  "sharedIds": [
+    "ca-osfi-b15-climate-disclosure"
+  ],
+  "scope": "Targeted primary-source review and explicit reuse, not complete global legal coverage.",
+  "ipccBoundary": "403/challenge today; reused existing lab source check dated 2026-11-18, not a new full-text review.",
+  "deferred": [
+    "更多非洲、拉美及中东本地规则",
+    "IPCC WGII正文当前403，未以搜索摘要补充",
+    "EBA最终PDF逐条分析及成员国落实",
+    "IEA2026数值路径/许可适配；实验室仍锁定2025",
+    "全球物理数据、厂址损失及对外披露结论"
+  ]
+}

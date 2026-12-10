@@ -26,6 +26,8 @@ export default function KnowledgeSystemLibrary({ systems, policies, learning = [
       ? "先辨资金用途与绩效挂钩，再核对项目分类、转型路径和报告。融资标签须有持续证据支持。"
       : systems[0]?.zoneId === "esg-rating"
       ? "先看评级衡量什么，再比较方法、年份与同行。数据核对和正式异议分别处理，分数不直接换算。"
+      : systems[0]?.zoneId === "climate-risk"
+      ? "先分清物理路径和转型情景，再连接企业经营、应对与财务披露。分析工具不等于当地风险结论。"
       : "先读国际原则与尽调方法，再按经营地区核对要求。倡议、指南与法律分别判断。"}</p>
     <div className="mt-5 border-t border-line">
       {groups.map((group) => <details key={group.id} name="knowledge-institution" id={`system-${group.id}`} className="group scroll-mt-36 border-b border-line px-4 py-1 open:my-3 open:rounded-xl open:border open:border-line-strong open:bg-surface sm:px-5">

@@ -1,5 +1,11 @@
 # ESG Compass API 接入说明
 
+2026-12-10维护契约：知识registeredOn/additionalZoneRegisteredOn表示首次登记/复用，不是原文日期或生效日；公共路由不变。候选可superseded并含supersededBy，reviewed仅为所载范围助手原文复核、非gold。source:check写data/source-checks.json；source:health保留最近管线状态，仅采用较新、7日内、同配置局部回执。来源修复不是全日更重跑，仍须原预筛、双评分与公开门槛。
+
+日报highlights只取已有精选且有推荐理由的条目，允许少于3条或为空；普通收录不因日报排序获得精选身份。
+
+2026-12-10 日报兼容扩展（本地）：/api/v1/public/daily及私有等价接口仍返回{ok,daily}。DailyReport新增可选editionVersion；条目新增可选lead、recommendReason、eventId。sections是包括重点的完整分类清单，调用方如需页面式不重复列表，剔除highlights中ID；新版最多3重点/12件，旧快照读取亦重验当前公开资格和当期期日，不加入新事件。热点eventId指向可打开的事件，id仍为故事ID；不能用故事ID拼事件链接。未改变现有评分、门槛或新闻库，未触发外站/模型请求。日期表示实际资料期日，不保证等于生成日；页面旧期显示最近一期。
+
 2026-12-07内部读取分离：需要写入publication的日更流程用readStoredContents；公共接口继续readPublishedContents并应用已审原文采纳规则，公众归属及时间展示不变。缺失归档只能从本轮备份精确恢复，不用伪造记录或删除回归来绕过发布。
 
 2026-12-07采集更新：快照和同文章RSS刷新保留已有body但不改变发布时间、事实核验状态或分数门槛；新正文非空优先，精确身份变化不跨文复用。定时入口继续完整QA、测试构建、双分支普通推送及线上时间/数量核对。

@@ -1484,6 +1484,142 @@
         }
       ],
       "relationships": []
+    },
+    {
+      "id": "climate-global-pathways",
+      "zoneId": "climate-risk",
+      "region": "全球",
+      "issuer": "国际科学与情景机构",
+      "role": "选择路径、版本与时间尺度",
+      "summary": "先分清物理气候路径、能源转型与宏观金融情景。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "物理与能源路径",
+          "description": "路径提供假设，不直接给出厂址损失。",
+          "policyIds": [
+            "ipcc-ar6-wgi-pathways",
+            "iea-weo-2026-pathways"
+          ]
+        },
+        {
+          "title": "长期与短期金融情景",
+          "description": "核对数据版本与受影响变量，再选择使用。",
+          "policyIds": [
+            "ngfs-scenarios-reference",
+            "ngfs-short-term-2025",
+            "ngfs-phase-v-notice-2026"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "climate-global-management",
+      "zoneId": "climate-risk",
+      "region": "全球",
+      "issuer": "风险管理与披露标准机构",
+      "role": "从风险识别连接管理与报告",
+      "summary": "管理、可持续披露、会计计量各有判断边界。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "识别、传导与应对",
+          "description": "银行方法帮助理解融资方要求，不直接变成实体企业义务。",
+          "policyIds": [
+            "bcbs-climate-rma60"
+          ]
+        },
+        {
+          "title": "可持续与财务披露",
+          "description": "两类信息需要衔接，不可互相替代。",
+          "policyIds": [
+            "global-ifrs-s2-2023",
+            "ifrs-climate-financial-statements-2023",
+            "ifrs-tig-implementation-2026-11"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "climate-cn-disclosure",
+      "zoneId": "climate-risk",
+      "region": "中国大陆",
+      "issuer": "财政部与上海证券交易所",
+      "role": "国家准则、应用草案与交易所要求",
+      "summary": "国家气候准则与上市公司具体报告义务分别判断。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "国家准则与草案",
+          "description": "自愿实施及征求意见保持各自状态。",
+          "policyIds": [
+            "cn-mof-climate-standard-2025",
+            "cn-mof-climate-guides-consultation-2026"
+          ]
+        },
+        {
+          "title": "上市公司要求",
+          "description": "先核对交易所主体及报告时限。",
+          "policyIds": [
+            "cn-sse-sustainability-rule-14"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "climate-sg-management",
+      "zoneId": "climate-risk",
+      "region": "新加坡",
+      "issuer": "MAS与ACRA",
+      "role": "金融管理与企业披露",
+      "summary": "同一地区的不同监管角色不混用。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "银行风险管理",
+          "description": "同时看基础指引与转型规划补充。",
+          "policyIds": [
+            "sg-mas-enrm-banks-2026"
+          ]
+        },
+        {
+          "title": "企业披露分期",
+          "description": "再按公司类别及指标判断报告时间。",
+          "policyIds": [
+            "sg-climate-reporting-timeline"
+          ]
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "climate-au-management",
+      "zoneId": "climate-risk",
+      "region": "澳大利亚",
+      "issuer": "APRA与ASIC",
+      "role": "审慎实践与报告分期",
+      "summary": "指南帮助管理风险，报告义务另核。",
+      "reviewedOn": "2026-12-10",
+      "sections": [
+        {
+          "title": "管理实践",
+          "description": "实践指南本身不新增可执行义务。",
+          "policyIds": [
+            "au-apra-cpg229"
+          ]
+        },
+        {
+          "title": "报告主体",
+          "description": "分批财年与主体门槛分别核对。",
+          "policyIds": [
+            "au-climate-reporting-cohorts"
+          ]
+        }
+      ],
+      "relationships": []
     }
   ]
 }

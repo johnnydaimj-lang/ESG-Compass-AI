@@ -3,6 +3,7 @@ import { resolve } from "node:path";
 import type { ContentItem } from "@/lib/contracts/content";
 import { adoptPrimaryContents, type PrimaryAdoption } from "./primary-adoption";
 import { selectHotspots } from "./hotspots";
+import { sanitizeDailyReport } from "./pipeline/daily";
 import type {
   DailyReport,
   HeatHistory,
@@ -91,13 +92,7 @@ export function readHotspots(): StoryCluster[] {
 export function readDaily(): DailyReport | null {
   const report = readJson<DailyReport | null>(DAILY_FILE, null);
   if (!report) return null;
-  // Historical editions are checked at their own publication time, not today.
-  const valid = new Map(selectHotspots(readStories(), readPublishedContents(), new Date(report.generatedAt)).map((story) => [story.id, story]));
-  return { ...report, stories: report.stories.flatMap((entry) => {
-    const story = valid.get(entry.id);
-    return story ? [{ ...entry, title: story.title, summary: story.digest,
-      sourceName: `${story.participants.length}组发布网站`, publishedAt: story.latestPublishedAt }] : [];
-  }) };
+  return sanitizeDailyReport(report, readPublishedContents(), readStories());
 }
 
 export function readHeatHistory(): HeatHistory | null {

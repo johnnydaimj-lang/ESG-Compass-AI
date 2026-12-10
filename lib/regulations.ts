@@ -20,6 +20,12 @@ function matchesRecentUpdates(zoneId: string, item: ContentItem, keywordMatch: b
   // Activity selections have their own reviewed evidence contract. Never
   // repopulate that panel from broad conference keywords or policy articles.
   if (zoneId === "esg-events") return false;
+  if (zoneId === "climate-risk") {
+    const signal = /气候|温室气体|碳(?:排放|市场|税|价|边境)|极端(?:天气|高温|降雨)|洪水|山火|热浪|干旱|风暴|海平面|\bclimate\b|global warming|greenhouse|carbon.{0,12}(?:pric|tax|emission|market|border)|\b(?:flood|heatwave|wildfire|drought|storm)\b|sea.level/i;
+    if ([item.title, item.titleZh].some(text => typeof text === "string" && signal.test(text))) return true;
+    return /^(?:通知|公告|征求意见(?:通知)?|Notice|Consultation)[：:\s\d年第号.\-]*$/i.test(item.titleZh || item.title)
+      && [item.summary, item.summaryZh].some(text => typeof text === "string" && signal.test(text));
+  }
   if (zoneId === "green-finance" || zoneId === "esg-rating") {
     const signal = zoneId === "green-finance"
       ? /绿色金融|可持续金融|转型(?:金融|融资|债券)|(?:绿色|可持续(?:发展)?|社会责任|气候|碳中和).{0,8}(?:债券|贷款|融资|信贷)|(?:ESG|碳|可持续发展).{0,4}挂钩.{0,6}(?:债券|贷款|融资)|\b(?:green|social|sustainability|sustainable|transition|climate)[- ](?:bond|loan|financ|invest)|\bsustainability[- ]linked[- ](?:bond|loan|financ)|\b(?:EuGB|SLBP|SLLP)\b|(?:金融|融资|投资|绿色).{0,8}分类(?:法|标准|目录)/i

@@ -36,6 +36,7 @@ export interface SourceConfig {
   recencyDays?: number;
   limit?: number;
   timeoutMs?: number;
+  maxFetchAttempts?: number;
   renderWaitMs?: number;
   linkPatterns?: string[];
   followArticleMetadata?: boolean;
@@ -313,7 +314,7 @@ export function extractWebpageMaterials(html: string, source: SourceConfig, allo
     const explicit = row.find("time,[datetime],.date,.time").first();
     const context = row.clone();
     context.find("a").remove();
-    return extractDate(`${explicit.attr("datetime") || ""} ${explicit.text()}`) || extractDate(context.text());
+    return extractDate(`${explicit.attr("datetime") || explicit.attr("title") || ""} ${explicit.text()}`) || extractDate(context.text());
   }
 
   if (selectors?.item) {
@@ -330,7 +331,7 @@ export function extractWebpageMaterials(html: string, source: SourceConfig, allo
       const ownLinks = linksIn($node);
       if (selectors.title === ":scope" && (ownLinks.size !== 1 || !ownLinks.has(absolute))) return;
       const date = (ownLinks.size === 1 && ownLinks.has(absolute)
-        ? extractDate(`${$date.attr("datetime") || ""} ${$date.text()}`) || boundDate($node, absolute)
+        ? extractDate(`${$date.attr("datetime") || $date.attr("title") || ""} ${$date.text()}`) || boundDate($node, absolute)
         : null) || extractDateFromUrl(absolute);
       const summary = compactText($summary.text());
       if (title) candidates.push({ title: cleanListingTitle(title, date), href: absolute, date, summary });
@@ -564,13 +565,23 @@ async function enrichArticleMetadata(items: RawMaterial[], source: SourceConfig,
 }
 
 export async function collectWebpageSource(source: SourceConfig): Promise<RawMaterial[]> {
-  const res = await fetch(source.url, {
+  // Opt-in network-only retry, capped at two attempts. HTTP failures (including
+  // rate limits) are never retried here, nor are article requests multiplied.
+  const attempts = source.maxFetchAttempts === 2 ? 2 : 1;
+  let res: Response | undefined;
+  for (let attempt = 0; attempt < attempts; attempt++) {
+    try { res = await fetch(source.url, {
     headers: {
       "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36",
       Accept: "text/html,application/xhtml+xml",
     },
     signal: AbortSignal.timeout(source.timeoutMs ?? 20_000),
-  });
+    }); break;
+    } catch (error) {
+      if (attempt + 1 >= attempts) throw error;
+    }
+  }
+  if (!res) throw new Error("No listing response");
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const items = extractWebpageMaterials(await res.text(), source, Boolean(source.followArticleMetadata));
   const result = source.followArticleMetadata ? await enrichArticleMetadata(items, source) : items;

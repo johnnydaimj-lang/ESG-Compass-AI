@@ -1,0 +1,40 @@
+{
+  "asOf": "2026-12-10",
+  "method": "assistant_source_check_not_professional_gold",
+  "reviews": [
+    {
+      "id": "src-492isv:dbfecc4a8cd2a545",
+      "reviewedOn": "2026-12-10",
+      "method": "assistant_source_check",
+      "sourceUrl": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/tig/meeting-summary.pdf",
+      "locator": "14页会议摘要第1页免责声明及议题目录，第2页LSR问题和版本注释；并核会议页。",
+      "conclusion": "议程和实施讨论摘要，不是ISSB修订或新增普遍义务；作为S2官方实施阅读资料，不创建政策生效节点。"
+    },
+    {
+      "id": "src-3idsqz:678a14c1cddb1abd",
+      "reviewedOn": "2026-12-10",
+      "method": "assistant_source_check",
+      "sourceUrl": "https://www.admin.ch/de/newnsb/Prvb4ekrdHsH",
+      "locator": "2026-11-25公告；Bundesrat verabschiedet Botschaft、风险导向及监管范围段落。",
+      "conclusion": "同一NUFG咨文已在ch-nufg-dispatch-2026及原文代表采纳中登记，不重复新建或升级为生效法律。"
+    },
+    {
+      "id": "src-1c3bzo2:f3ae383bf7db29ac",
+      "reviewedOn": "2026-12-10",
+      "method": "assistant_source_check",
+      "sourceUrl": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/tig/meeting-summary.pdf",
+      "locator": "14页会议摘要第1页免责声明及议题目录，第2页LSR问题和版本注释；并核会议页。",
+      "conclusion": "议程和实施讨论摘要，不是ISSB修订或新增普遍义务；作为S2官方实施阅读资料，不创建政策生效节点。"
+    },
+    {
+      "id": "src-13vfu8t:52291c31f4ff4e5f",
+      "reviewedOn": "2026-12-10",
+      "method": "assistant_source_check",
+      "sourceUrl": "https://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+      "locator": "财办会〔2026〕39号；2026-11-24成文、页面2026-12-01发布、12月18日意见截止。",
+      "conclusion": "既有生物多样性征求意见资料仍是草案；未发现本页构成正式准则发布，不改当前阶段。"
+    }
+  ],
+  "pending": 44,
+  "superseded": 4
+}

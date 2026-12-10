@@ -46,7 +46,7 @@ test("case sorting keeps relevance, impact and time as separate choices", () => 
 });
 
 test("all-risk browsing includes multi-factor cases without forcing a hazard label", () => {
-  const now = new Date("2026-11-18T00:00:00Z");
+  const now = new Date("2026-12-09T00:00:00Z");
   const all = sortClimateRiskCases(CLIMATE_RISK_CASES, null, "latest", now);
   assert.equal(all.length, CLIMATE_RISK_CASES.length);
   assert.equal(new Set(all.map((item) => item.id)).size, all.length);
@@ -57,4 +57,19 @@ test("all-risk browsing includes multi-factor cases without forcing a hazard lab
   const storms = sortClimateRiskCases(CLIMATE_RISK_CASES, "storm", "latest", now);
   assert.ok(storms.some((item) => item.company === "Pfizer"));
   assert.ok(!sortClimateRiskCases(CLIMATE_RISK_CASES, "rain", "latest", now).some((item) => item.company === "Pfizer"));
+});
+
+test("weekly evidence distinguishes actual yard delays from recovery assumptions and revises an existing disaster", () => {
+  const yard = CLIMATE_RISK_CASES.find((item) => item.id === "stg-compton-yard-flood-2026")!;
+  assert.equal(yard.occurredAt, "2026-12-02");
+  assert.equal(yard.disclosedAt, "2026-12-02");
+  assert.match(yard.status!, /获确认日/);
+  assert.match(yard.impactLabel, /未披露/);
+  assert.ok(!sortClimateRiskCases(CLIMATE_RISK_CASES, null, "latest", new Date("2026-12-01")).some((item) => item.id === yard.id));
+  const mine = CLIMATE_RISK_CASES.filter((item) => item.id === "sibanye-stillwater-flood-2022");
+  assert.equal(mine.length, 1);
+  assert.equal(mine[0].occurredAt, "2022-06-13");
+  assert.equal(mine[0].disclosedAt, "2022-11-03");
+  assert.match(mine[0].impactLabel, /七周/);
+  assert.match(mine[0].status!, /非货币损失/);
 });

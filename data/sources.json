@@ -315,16 +315,21 @@
     {
       "id": "ecovadis-insights",
       "name": "EcoVadis 资讯（候选）",
-      "url": "https://ecovadis.com/insights/",
+      "url": "https://resources.ecovadis.com/news-press",
       "type": "webpage",
       "contentType": "评级",
       "region": "全球",
       "language": "en",
       "enabled": true,
-      "notes": "已核验启用：文章列表可解析（.item 卡片），可持续观测质量",
-      "selectors": [
-        ".item"
-      ]
+      "notes": "2026-12-10修复已启用来源：原insights入口成为导航，改读其直接链接的官方新闻列表；只收可核日期的新闻原文，仍经ESG预筛、双评分与公开门槛，宣传和报告下载页不自动入库。",
+      "limit": 5,
+      "maxArticleFetches": 5,
+      "recencyDays": 90,
+      "maxFetchAttempts": 2,
+      "followArticleMetadata": true,
+      "linkPatterns": ["^https://resources\\.ecovadis\\.com/news-press/[^/?#]+$"],
+      "scope": {"profile": "esg-substantive-v1", "allowedHosts": ["resources.ecovadis.com"]},
+      "selectors": {"item": ".tile.blogpost", "title": "h3", "link": "a.item-link", "date": "abbr.timeago", "summary": "h4 p"}
     },
     {
       "id": "wind-esg",
@@ -1877,6 +1882,7 @@
     },
     {
       "id": "xrb-nz-climate",
+      "maxFetchAttempts": 2,
       "primaryReviewHosts": ["www.xrb.govt.nz"],
       "name": "新西兰XRB（气候限定）",
       "url": "https://www.xrb.govt.nz/news/latest-news-xrb/",

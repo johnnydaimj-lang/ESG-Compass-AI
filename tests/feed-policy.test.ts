@@ -38,6 +38,17 @@ function item(
   };
 }
 
+test("日报按上海午夜分组且不改写原始发布时间", () => {
+  const older = item("older", 60, "A", undefined, "2026-11-27T15:59:59Z");
+  const midnight = item("midnight", 60, "A", undefined, "2026-11-27T16:00:00Z");
+  const offset = item("offset", 60, "B", undefined, "2026-11-28T01:00:00+08:00");
+  const report = buildDailyReport([older, midnight, offset], [], new Date("2026-11-28T12:00:00Z"));
+  assert.equal(report.date, "2026-11-28");
+  const entries = report.sections.flatMap(section => section.items);
+  assert.deepEqual(entries.map(x => x.id).sort(), ["midnight", "offset"]);
+  assert.equal(entries.find(x => x.id === "midnight")!.publishedAt, midnight.publishedAt);
+});
+
 test("低分内容即使多源聚类也不进入公开列表", () => {
   const single = item("low-single", 20, "Source A");
   const multiA = item("low-a", 20, "Source A", "story-multi");
@@ -119,7 +130,7 @@ test("日报只保留达到公开门槛的内容", () => {
   const high = item("high", 80, "Source B");
   const report = buildDailyReport([low, high], [], new Date("2026-10-28T12:00:00.000Z"));
 
-  assert.deepEqual(report.highlights.map((entry) => entry.id), ["high"]);
+  assert.deepEqual(report.highlights, [], "普通收录不因日报配额自动成为重点");
   assert.deepEqual(report.sections.flatMap((section) => section.items).map((entry) => entry.id), ["high"]);
 });
 

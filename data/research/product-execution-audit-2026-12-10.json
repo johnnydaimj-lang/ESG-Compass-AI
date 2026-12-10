@@ -1,0 +1,422 @@
+{
+  "asOf": "2026-12-10",
+  "generatedAt": "2026-12-10T03:28:01.859Z",
+  "head": "db8c807a4cbcd5307a26b4eda1f4134343ddf156",
+  "scope": "Local working-tree implementation and registered evidence audit; not a new global legal scan or independent professional verification. Live release checked separately. Counts include shared references and do not imply full jurisdiction coverage.",
+  "productionProbe": {
+    "checkedAt": "2026-12-10T02:43:26.167Z",
+    "results": [
+      {
+        "path": "/api/v1/public/status",
+        "httpStatus": 200,
+        "ms": 2421,
+        "status": {
+          "version": "esg-v2.0.0",
+          "generatedAt": "2026-12-10T02:09:15.488Z",
+          "latestPublishedAt": "2026-12-09T15:48:57.000Z",
+          "totalPublished": 3177,
+          "totalVisible": 799,
+          "curated": 34,
+          "mode": "llm"
+        }
+      },
+      {
+        "path": "/api/v1/public/daily",
+        "httpStatus": 200,
+        "ms": 2510,
+        "date": "2026-12-09",
+        "highlights": 5,
+        "sections": [
+          [
+            "观点",
+            7
+          ],
+          [
+            "政策",
+            2
+          ]
+        ],
+        "stories": 0
+      },
+      {
+        "path": "/daily",
+        "httpStatus": 200,
+        "ms": 2082
+      },
+      {
+        "path": "/climate-lab",
+        "httpStatus": 200,
+        "ms": 1693
+      },
+      {
+        "path": "/zones/esg-disclosure",
+        "httpStatus": 200,
+        "ms": 2339
+      },
+      {
+        "path": "/zones/esg-rating",
+        "httpStatus": 200,
+        "ms": 2192
+      },
+      {
+        "path": "/zones/sustainable-supply-chain",
+        "httpStatus": 200,
+        "ms": 2378
+      },
+      {
+        "path": "/zones/labor-human-rights",
+        "httpStatus": 200,
+        "ms": 2264
+      },
+      {
+        "path": "/zones/green-finance",
+        "httpStatus": 200,
+        "ms": 2241
+      },
+      {
+        "path": "/zones/climate-risk",
+        "httpStatus": 200,
+        "ms": 2278
+      },
+      {
+        "path": "/zones/biodiversity",
+        "httpStatus": 200,
+        "ms": 2274
+      },
+      {
+        "path": "/zones/circular-economy",
+        "httpStatus": 200,
+        "ms": 2267
+      },
+      {
+        "path": "/zones/esg-events",
+        "httpStatus": 200,
+        "ms": 1769,
+        "wefReportPresent": true,
+        "conferenceTimeline": false
+      }
+    ]
+  },
+  "zones": [
+    {
+      "id": "esg-disclosure",
+      "name": "ESG 信息披露",
+      "references": 49,
+      "freshReferences": 49,
+      "globalReferences": 7,
+      "regionEntries": [
+        "中国",
+        "加拿大",
+        "印度",
+        "印度尼西亚",
+        "墨西哥",
+        "巴西",
+        "新加坡",
+        "新西兰",
+        "日本",
+        "智利",
+        "欧盟",
+        "澳大利亚",
+        "瑞士",
+        "美国",
+        "肯尼亚",
+        "英国",
+        "韩国",
+        "马来西亚"
+      ],
+      "readingGroups": 7,
+      "trends": 3,
+      "learningEntries": 0,
+      "reviewDates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-10"
+      ],
+      "staleEvidenceIds": []
+    },
+    {
+      "id": "esg-rating",
+      "name": "ESG 评级",
+      "references": 23,
+      "freshReferences": 23,
+      "globalReferences": 11,
+      "regionEntries": [
+        "中国",
+        "印度",
+        "新加坡",
+        "日本",
+        "欧盟",
+        "美国",
+        "英国"
+      ],
+      "readingGroups": 6,
+      "trends": 3,
+      "learningEntries": 3,
+      "reviewDates": [
+        "2026-12-02",
+        "2026-12-07",
+        "2026-12-09",
+        "2026-12-10"
+      ],
+      "staleEvidenceIds": []
+    },
+    {
+      "id": "sustainable-supply-chain",
+      "name": "可持续供应链",
+      "references": 60,
+      "freshReferences": 60,
+      "globalReferences": 40,
+      "regionEntries": [
+        "中国",
+        "加拿大",
+        "巴西",
+        "德国",
+        "挪威",
+        "日本",
+        "欧盟",
+        "法国",
+        "澳大利亚",
+        "瑞士",
+        "美国",
+        "英国",
+        "马来西亚"
+      ],
+      "readingGroups": 7,
+      "trends": 3,
+      "learningEntries": 6,
+      "reviewDates": [
+        "2026-12-02",
+        "2026-12-07",
+        "2026-12-09"
+      ],
+      "staleEvidenceIds": []
+    },
+    {
+      "id": "labor-human-rights",
+      "name": "劳工与人权",
+      "references": 42,
+      "freshReferences": 42,
+      "globalReferences": 13,
+      "regionEntries": [
+        "中国",
+        "加拿大",
+        "南非",
+        "印度",
+        "巴西",
+        "德国",
+        "挪威",
+        "新加坡",
+        "日本",
+        "智利",
+        "欧盟",
+        "沙特阿拉伯",
+        "法国",
+        "澳大利亚",
+        "瑞士",
+        "美国",
+        "肯尼亚",
+        "英国",
+        "阿拉伯联合酋长国",
+        "韩国",
+        "马来西亚"
+      ],
+      "readingGroups": 8,
+      "trends": 3,
+      "learningEntries": 2,
+      "reviewDates": [
+        "2026-12-02",
+        "2026-12-07",
+        "2026-12-09"
+      ],
+      "staleEvidenceIds": []
+    },
+    {
+      "id": "green-finance",
+      "name": "绿色金融",
+      "references": 21,
+      "freshReferences": 21,
+      "globalReferences": 8,
+      "regionEntries": [
+        "中国",
+        "南非",
+        "墨西哥",
+        "巴西",
+        "新加坡",
+        "日本",
+        "欧盟",
+        "澳大利亚",
+        "美国",
+        "英国"
+      ],
+      "readingGroups": 5,
+      "trends": 3,
+      "learningEntries": 3,
+      "reviewDates": [
+        "2026-12-02",
+        "2026-12-07",
+        "2026-12-10"
+      ],
+      "staleEvidenceIds": []
+    },
+    {
+      "id": "climate-risk",
+      "name": "气候风险",
+      "references": 24,
+      "freshReferences": 24,
+      "globalReferences": 9,
+      "regionEntries": [
+        "中国",
+        "加拿大",
+        "新加坡",
+        "新西兰",
+        "日本",
+        "欧盟",
+        "澳大利亚",
+        "英国"
+      ],
+      "readingGroups": 5,
+      "trends": 3,
+      "learningEntries": 3,
+      "reviewDates": [
+        "2026-11-18",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-10"
+      ],
+      "staleEvidenceIds": []
+    },
+    {
+      "id": "biodiversity",
+      "name": "生物多样性",
+      "references": 21,
+      "freshReferences": 21,
+      "globalReferences": 9,
+      "regionEntries": [
+        "中国",
+        "哥伦比亚",
+        "巴西",
+        "日本",
+        "欧盟",
+        "澳大利亚",
+        "美国",
+        "英国"
+      ],
+      "readingGroups": 6,
+      "trends": 3,
+      "learningEntries": 3,
+      "reviewDates": [
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-09"
+      ],
+      "staleEvidenceIds": []
+    },
+    {
+      "id": "circular-economy",
+      "name": "产品可持续与循环经济",
+      "references": 27,
+      "freshReferences": 27,
+      "globalReferences": 5,
+      "regionEntries": [
+        "中国",
+        "加拿大",
+        "印度",
+        "新加坡",
+        "日本",
+        "欧盟",
+        "法国",
+        "澳大利亚",
+        "美国",
+        "英国"
+      ],
+      "readingGroups": 5,
+      "trends": 3,
+      "learningEntries": 3,
+      "reviewDates": [
+        "2026-12-02",
+        "2026-12-07",
+        "2026-12-09"
+      ],
+      "staleEvidenceIds": []
+    },
+    {
+      "id": "esg-events",
+      "name": "ESG 活动",
+      "references": 1,
+      "freshReferences": 1,
+      "globalReferences": 1,
+      "regionEntries": [],
+      "readingGroups": 0,
+      "trends": 0,
+      "learningEntries": 0,
+      "reviewDates": [
+        "2026-12-07"
+      ],
+      "staleEvidenceIds": [],
+      "activities": 4,
+      "downloadableReports": 1,
+      "transparentAwards": 0
+    }
+  ],
+  "knowledgeQueue": {
+    "asOf": "2026-12-10",
+    "pending": 44,
+    "historicalEntries": 52
+  },
+  "publication": {
+    "raw": 3177,
+    "eligible": 799,
+    "finishedAt": "2026-12-10T02:09:15.488Z",
+    "failedSources": [
+      {
+        "id": "ecovadis-insights",
+        "error": "fetch failed"
+      },
+      {
+        "id": "xrb-nz-climate",
+        "error": "The operation was aborted due to timeout"
+      }
+    ],
+    "skippedSources": 28
+  },
+  "climate": {
+    "registeredCases": 26,
+    "rollingFiveYearCases": 26,
+    "heatCollection": {
+      "generatedAt": "2026-12-10T03:25:52.260Z",
+      "mode": "network",
+      "state": "partial",
+      "expectedWindows": 6,
+      "availableWindows": 3,
+      "validatedFiles": 87,
+      "upstreamPaused": true,
+      "missingWindows": [
+        "rotterdam|ssp126",
+        "rotterdam|ssp245",
+        "rotterdam|ssp585"
+      ]
+    },
+    "manualImplementationReview": "See docs/PRODUCT_EXECUTION_AUDIT_2026-12-10.md; collection counts do not establish engine integration or disclosure export readiness."
+  },
+  "daily": {
+    "storedDate": "2026-12-09",
+    "storedHighlights": 5,
+    "storedSectionItems": 9,
+    "repeatedHighlights": 5,
+    "storedStories": 10,
+    "revisedDate": "2026-12-09",
+    "revisedHighlights": 1,
+    "revisedBriefs": 8,
+    "revisedStories": 0,
+    "extraModelCalls": 0
+  }
+}

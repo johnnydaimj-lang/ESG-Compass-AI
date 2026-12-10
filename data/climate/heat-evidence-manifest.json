@@ -18,16 +18,28 @@
     "fetchedAt": "2026-11-18T13:40:00.408Z"
   },
   {
-    "file": "rotterdam-historical-2008.csv",
-    "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_day_ACCESS-CM2_historical_r1i1p1f1_gn_2008_v2.0.nc?var=tasmax&latitude=51.92&longitude=4.48&time_start=2008-01-01T00%3A00%3A00Z&time_end=2008-12-31T23%3A59%3A59Z&accept=csv",
-    "sha256": "34522d5b93c8e83245bb83666db37eddd070a9aa4c298f600700c9181f63cb59",
-    "fetchedAt": "2026-11-18T13:40:14.801Z"
+    "file": "rotterdam-historical-1998.csv",
+    "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_day_ACCESS-CM2_historical_r1i1p1f1_gn_1998_v2.0.nc?var=tasmax&latitude=51.92&longitude=4.48&time_start=1998-01-01T00%3A00%3A00Z&time_end=1998-12-31T23%3A59%3A59Z&accept=csv",
+    "sha256": "0be0b7c7c2e2f2d7a6b2b908813be3032d44a89aec2c87bee11096681269c8d0",
+    "fetchedAt": "2026-12-10T03:25:12.132Z"
   },
   {
-    "file": "rotterdam-historical-2009.csv",
-    "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_day_ACCESS-CM2_historical_r1i1p1f1_gn_2009_v2.0.nc?var=tasmax&latitude=51.92&longitude=4.48&time_start=2009-01-01T00%3A00%3A00Z&time_end=2009-12-31T23%3A59%3A59Z&accept=csv",
-    "sha256": "f7144f0e075969e56469a2f9b4eef7b6cedaf1711ad04adc8c2dc6e4afcd3581",
-    "fetchedAt": "2026-11-18T13:40:21.979Z"
+    "file": "rotterdam-historical-1999.csv",
+    "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_day_ACCESS-CM2_historical_r1i1p1f1_gn_1999_v2.0.nc?var=tasmax&latitude=51.92&longitude=4.48&time_start=1999-01-01T00%3A00%3A00Z&time_end=1999-12-31T23%3A59%3A59Z&accept=csv",
+    "sha256": "b175f66af6e720cc7836d41e4825b41d415f9892ad4b6497de43b8f4e53b81d4",
+    "fetchedAt": "2026-12-10T03:25:17.464Z"
+  },
+  {
+    "file": "rotterdam-historical-2000.csv",
+    "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_day_ACCESS-CM2_historical_r1i1p1f1_gn_2000_v2.0.nc?var=tasmax&latitude=51.92&longitude=4.48&time_start=2000-01-01T00%3A00%3A00Z&time_end=2000-12-31T23%3A59%3A59Z&accept=csv",
+    "sha256": "251885ffb1eeef10e773bea2521d3cdf4a29e1670c8e2bad0697e91d2536449f",
+    "fetchedAt": "2026-12-10T03:25:48.572Z"
+  },
+  {
+    "file": "rotterdam-historical-2001.csv",
+    "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/ACCESS-CM2/historical/r1i1p1f1/tasmax/tasmax_day_ACCESS-CM2_historical_r1i1p1f1_gn_2001_v2.0.nc?var=tasmax&latitude=51.92&longitude=4.48&time_start=2001-01-01T00%3A00%3A00Z&time_end=2001-12-31T23%3A59%3A59Z&accept=csv",
+    "sha256": "975c1111cf8221c151254075f78b025ad5747818a2e449046204421c9c5c38e2",
+    "fetchedAt": "2026-12-10T03:25:52.235Z"
   },
   {
     "file": "shanghai-historical-1995.csv",
@@ -454,6 +466,30 @@
     "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_day_ACCESS-CM2_ssp585_r1i1p1f1_gn_2051_v2.0.nc?var=tasmax&latitude=31.23&longitude=121.47&time_start=2051-01-01T00%3A00%3A00Z&time_end=2051-12-31T23%3A59%3A59Z&accept=csv",
     "sha256": "f498f303502c34fd3e336823bc90b1f96498039aa831557c7c40ab1144e3e7eb",
     "fetchedAt": "2026-11-18T13:38:54.269Z"
+  },
+  {
+    "file": "shanghai-ssp585-2052.csv",
+    "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_day_ACCESS-CM2_ssp585_r1i1p1f1_gn_2052_v2.0.nc?var=tasmax&latitude=31.23&longitude=121.47&time_start=2052-01-01T00%3A00%3A00Z&time_end=2052-12-31T23%3A59%3A59Z&accept=csv",
+    "sha256": "6647d127af555988ccfedf2d1a436965ef15c98b16a7ddcfe926a5b688542da9",
+    "fetchedAt": "2026-12-10T03:25:42.135Z"
+  },
+  {
+    "file": "shanghai-ssp585-2053.csv",
+    "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_day_ACCESS-CM2_ssp585_r1i1p1f1_gn_2053_v2.0.nc?var=tasmax&latitude=31.23&longitude=121.47&time_start=2053-01-01T00%3A00%3A00Z&time_end=2053-12-31T23%3A59%3A59Z&accept=csv",
+    "sha256": "4cefe3ba2cb40ff9511a9affecd3cb0ff950bedf520227f58f65be76d28bf748",
+    "fetchedAt": "2026-12-10T03:24:33.123Z"
+  },
+  {
+    "file": "shanghai-ssp585-2054.csv",
+    "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_day_ACCESS-CM2_ssp585_r1i1p1f1_gn_2054_v2.0.nc?var=tasmax&latitude=31.23&longitude=121.47&time_start=2054-01-01T00%3A00%3A00Z&time_end=2054-12-31T23%3A59%3A59Z&accept=csv",
+    "sha256": "0b215dc5fe5ff42df0ccb41d0f80c3da73df29c3d707d138f2c6e3ed5cd388a9",
+    "fetchedAt": "2026-12-10T03:24:27.593Z"
+  },
+  {
+    "file": "shanghai-ssp585-2055.csv",
+    "url": "https://ds.nccs.nasa.gov/thredds/ncss/grid/AMES/NEX/GDDP-CMIP6/ACCESS-CM2/ssp585/r1i1p1f1/tasmax/tasmax_day_ACCESS-CM2_ssp585_r1i1p1f1_gn_2055_v2.0.nc?var=tasmax&latitude=31.23&longitude=121.47&time_start=2055-01-01T00%3A00%3A00Z&time_end=2055-12-31T23%3A59%3A59Z&accept=csv",
+    "sha256": "ddc2cdd4c2e6fd80cf956ad654f5a28c4ebe67f950589ccf0248cb1aba00cada",
+    "fetchedAt": "2026-12-10T03:24:46.764Z"
   },
   {
     "file": "shanghai-ssp585-2056.csv",

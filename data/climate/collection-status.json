@@ -1,13 +1,12 @@
 {
-  "generatedAt": "2026-11-18T13:42:10.830Z",
-  "mode": "cache-only",
+  "generatedAt": "2026-12-10T03:25:52.260Z",
+  "mode": "network",
   "state": "partial",
   "expectedWindows": 6,
-  "availableWindows": 2,
-  "validatedFiles": 81,
-  "upstreamPaused": false,
+  "availableWindows": 3,
+  "validatedFiles": 87,
+  "upstreamPaused": true,
   "missingWindows": [
-    "shanghai|ssp585",
     "rotterdam|ssp126",
     "rotterdam|ssp245",
     "rotterdam|ssp585"

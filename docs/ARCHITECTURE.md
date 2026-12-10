@@ -1,5 +1,9 @@
 # ESG Compass v2 架构说明
 
+2026-12-10整改：KnowledgeTopicBrowser移除第二sticky导航；regulations仅对气候recent-updates增加标题主题门禁，保留一般lookup及首页；knowledge-policy支持registeredOn/additionalZoneRegisteredOn，复用旧核对记录不回填历史覆盖；气候资料用现有UI。knowledge-monitor保留supersededBy与有限复核，目标只匹配具体标识。collect支持显式上限2的listing网络重试及卡片title日期，HTTP错误不重试。source-checks按配置指纹、较新时间和7日门禁补充健康报告，原管线状态单列；不接管新评分或模型。见REMEDIATION_RELEASE_2026-12-10.md。
+
+2026-12-10 日报编排：lib/pipeline/daily.ts增加上海日期/未来时间过滤、同URL和SAME_OCCURRENCE≥0.92并集去重、3重点/12件上限、统一热点门禁；SAME_STORY不吞并阶段。readDaily经sanitizeDailyReport重验全部引用，只保留原期已引用且当前合格的材料，不引入新成员；dailyReadingSections在页面剔除已显示重点，保留API sections完整清单。仅沿用现有导读及精选理由，增加可选editionVersion/lead/recommendReason/eventId，无模型或外站运行时依赖。脚本scripts/evaluation/audit-product-execution.ts从解析器输出真实资料/分组/案例及待核数量，区分本地工作区与线上基线，不作为新法律扫描。技术边界见DAILY_EDITION_PLAN.md与PRODUCT_EXECUTION_AUDIT_2026-12-10.md。本批本地验证，未部署。
+
 2026-12-07 readStoredContents读取原始contents，readPublishedContents在其上派生primary-adoption视图；pipeline/backfill/fix-summaries/trace的写流程只读stored，防止派生正文在再采集时过滤掉原发现ID。回归验证归档与公开视图同时存在且读取不改归档。
 
 2026-12-07正文留存：buildMaterial传递item.body；acquireMaterials调用retainOriginalBody，以ID/URL/title/publishedAt精确一致及新body为空保护原文，避免短RSS覆盖补证正文。新正文优先，身份变化不继承；回归覆盖上述边界。

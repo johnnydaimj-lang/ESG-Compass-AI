@@ -1583,7 +1583,13 @@
       "publishedOn": "2025-03-07",
       "documentVersion": "Guideline B-15 · Climate Risk Management · 7 March 2025",
       "evidenceLocator": "A1 scope、Chapter 2 Principles 4及第25段external assurance、IV implementation。",
-      "issuerHost": "www.osfi-bsif.gc.ca"
+      "issuerHost": "www.osfi-bsif.gc.ca",
+      "additionalZoneIds": [
+        "climate-risk"
+      ],
+      "additionalZoneRegisteredOn": {
+        "climate-risk": "2026-12-10"
+      }
     },
     {
       "zoneId": "esg-disclosure",
@@ -5506,28 +5512,295 @@
       "reviewedOn": "2026-12-10",
       "evidenceLocator": "2022年调仓、Exhibit成分变化及Tesla条目。",
       "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "ipcc-ar6-wgi-pathways",
+      "zoneId": "climate-risk",
+      "region": "全球",
+      "countryIds": [],
+      "title": "IPCC AR6：物理情景与当地风险不是同一个结果",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "SSP路径描述不同排放条件；把路径用于企业分析，还需要当地气候数据、资产暴露与影响机制。",
+      "appliesTo": "比较物理气候路径的企业和研究人员；不是企业统一合规要求。",
+      "timing": "采用AR6/CMIP6路径标识；2.6、4.5、8.5是辐射强迫标识，不是当地升温数值。",
+      "limitation": "不以情景名称直接生成厂址洪水、停工或损失。本条复用实验室既有原文核对，非本日重新取得完整正文。",
+      "issuer": "政府间气候变化专门委员会（IPCC）",
+      "sourceUrl": "https://www.ipcc.ch/report/ar6/wg1/chapter/technical-summary/",
+      "issuerHost": "www.ipcc.ch",
+      "documentVersion": "AR6 WGI Technical Summary / 既有实验室核对记录",
+      "evidenceLocator": "情景说明段落They start in 2015；与lib/climate-lab-model.ts三条路径2026-11-18核对记录同源。",
+      "reviewedOn": "2026-11-18",
+      "reviewMethod": "assistant_source_check",
+      "registeredOn": "2026-12-10"
+    },
+    {
+      "id": "iea-weo-2026-pathways",
+      "zoneId": "climate-risk",
+      "region": "全球",
+      "countryIds": [],
+      "title": "IEA WEO 2026：能源转型与安全的情景对照",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "2026版比较当前政策、既定政策及其他分析路径；能源安全、技术选择与政策约束可能同时改变企业经营条件。",
+      "appliesTo": "分析能源采购、技术替代和产品需求的企业；不作为当地物理灾害模型。",
+      "timing": "本条为WEO 2026公开概览；与实验室锁定WEO 2025的参数版本分开。",
+      "limitation": "情景不是预测。未导入该版定量数据，不能用新增资料声称实验室已升级数值；报告正文与Annex A许可不同。",
+      "issuer": "国际能源署（IEA）",
+      "sourceUrl": "https://www.iea.org/reports/world-energy-outlook-2026/overview-and-key-findings",
+      "issuerHost": "www.iea.org",
+      "documentVersion": "World Energy Outlook 2026 · Overview and key findings",
+      "evidenceLocator": "Ten questions：CPS、STEPS、Additional Response Case及能源基础设施风险；Cite report许可。",
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "bcbs-climate-rma60",
+      "zoneId": "climate-risk",
+      "region": "全球",
+      "countryIds": [],
+      "title": "巴塞尔委员会：气候驱动因素如何进入传统金融风险",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "将物理与转型因素纳入信用、市场、流动性和操作风险；情景分析检验商业模式韧性及数据局限。",
+      "appliesTo": "银行与金融机构的方法参考；实体企业可理解融资方关注的信息，不直接承接银行义务。",
+      "timing": "采用Basel Framework当前RMA60网页；本地落实与具体监管要求另核。",
+      "limitation": "不是对所有企业直接生效的统一法律，也不是按情景自动计算财务损失的公式。",
+      "issuer": "巴塞尔银行监管委员会（BCBS）／国际清算银行",
+      "sourceUrl": "https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/rma/60",
+      "issuerHost": "www.bis.org",
+      "documentVersion": "Basel Framework · RMA60 Climate-related financial risks",
+      "evidenceLocator": "60.41—60.59：信用/市场/流动性/操作风险及原则12情景分析。",
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "ngfs-short-term-2025",
+      "zoneId": "climate-risk",
+      "region": "全球",
+      "countryIds": [],
+      "title": "NGFS短期情景：观察2030年前冲击传导",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "四类短期情景用于分析物理与转型冲击对经济及金融系统的近期影响，补充长期路径视角。",
+      "appliesTo": "金融机构压力测试与宏观风险研究；企业借鉴传导链，不能直接套用宏观损失率。",
+      "timing": "首批于2025-05-07发布，模拟至2030；不与长期Phase V混用。",
+      "limitation": "尾部情景不代表发生概率；仍需本企业边界和数据。Phase V特定损失变量的撤稿提示不自动扩及短期情景。",
+      "issuer": "绿色金融体系网络（NGFS）",
+      "sourceUrl": "https://www.ngfs.net/en/press-release/ngfs-publishes-first-vintage-short-term-climate-scenarios",
+      "issuerHost": "www.ngfs.net",
+      "documentVersion": "First vintage of short-term climate scenarios · May 2025",
+      "evidenceLocator": "发布日、four different scenarios、up until 2030及Disclaimer；Phase V通知另核排除范围。",
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2025-05-07"
+    },
+    {
+      "id": "ifrs-climate-financial-statements-2023",
+      "zoneId": "climate-risk",
+      "region": "全球",
+      "countryIds": [],
+      "title": "IFRS教育材料：从气候事项连接到财务报表",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "当气候事项对报表整体重要时，既有会计准则可能要求反映相关影响；教育材料举例说明估计、减值与金融风险。",
+      "appliesTo": "按IFRS会计准则编报的企业；与IFRS S2可持续披露分别判断。",
+      "timing": "2020年首次发布，2023年重发；按企业报告期核对当前适用准则版本。",
+      "limitation": "教育材料不是新增会计准则，也不是自动计提减值或公允价值折价的依据；具体判断须回到现行准则。",
+      "issuer": "IFRS基金会",
+      "sourceUrl": "https://www.ifrs.org/content/dam/ifrs/supporting-implementation/documents/effects-of-climate-related-matters-on-financial-statements.pdf",
+      "issuerHost": "www.ifrs.org",
+      "documentVersion": "Effects of climate-related matters on financial statements · Republished July 2023",
+      "evidenceLocator": "第1页重要性与教育材料边界；第2—5页估计、持续经营、资产和金融工具的示例。",
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "au-apra-cpg229",
+      "zoneId": "climate-risk",
+      "region": "澳大利亚",
+      "countryIds": [
+        "au"
+      ],
+      "title": "APRA CPG 229：气候风险管理实践",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "围绕治理、风险管理、情景分析与披露介绍审慎实践，支持机构履行已有要求。",
+      "appliesTo": "APRA监管的银行、保险、养老金等机构；不是所有澳大利亚企业的共同强制规则。",
+      "timing": "官方当前指南标注2021-11-26；结合机构适用审慎标准阅读。",
+      "limitation": "实践指南本身不创设可强制执行的新要求；不将银行或保险方法直接视为制造业校准模型。",
+      "issuer": "澳大利亚审慎监管局（APRA）",
+      "sourceUrl": "https://www.apra.gov.au/practice-guides/cpg-229",
+      "issuerHost": "www.apra.gov.au",
+      "documentVersion": "CPG 229 · Current practice guide",
+      "evidenceLocator": "Current及日期；About this guide明确不创设enforceable requirements，适用机构定义和Introduction。",
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2021-11-26"
+    },
+    {
+      "id": "uk-pra-ss525-climate",
+      "zoneId": "climate-risk",
+      "region": "英国",
+      "countryIds": [
+        "gb"
+      ],
+      "title": "英国PRA SS5/25：银行与保险气候风险管理",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "说明气候风险传导、相称实施、治理、情景分析、数据与披露的监管预期。",
+      "appliesTo": "PRA监管的相关银行和保险机构；具体主体及实施安排须阅读声明。",
+      "timing": "当前官方入口标注2025-12-03发布SS5/25，不继续将旧SS3/19当作唯一最新依据。",
+      "limitation": "本条为监管说明入口，不据此认定所有英国企业已承担相同义务；具体期限与机构差异另核全文。",
+      "issuer": "英格兰银行／审慎监管局（PRA）",
+      "sourceUrl": "https://www.bankofengland.co.uk/prudential-regulation/publication/2025/december/enhancing-banks-and-insurers-approaches-to-managing-climate-related-risks-ss",
+      "issuerHost": "www.bankofengland.co.uk",
+      "documentVersion": "SS5/25 · December 2025",
+      "evidenceLocator": "页面Current version与四项内容说明；链接PS25/25。",
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check",
+      "publishedOn": "2025-12-03"
+    },
+    {
+      "id": "sg-mas-enrm-banks-2026",
+      "zoneId": "climate-risk",
+      "region": "新加坡",
+      "countryIds": [
+        "sg"
+      ],
+      "title": "MAS银行环境风险指引及2026转型规划补充",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "环境风险管理涵盖治理、战略、风险管理和披露；2026年补充进一步说明转型规划中的气候物理及转型风险管理。",
+      "appliesTo": "新加坡银行、商人银行及财务公司；保险和资管另有对应指引。",
+      "timing": "官方页2026-03-05修订，分别列出2020基础指引及2026转型规划补充。",
+      "limitation": "网页修订日不等于全部新增要求即时适用；不能把银行指引当作所有企业义务或只披露的要求。",
+      "issuer": "新加坡金融管理局（MAS）",
+      "sourceUrl": "https://www.mas.gov.sg/regulation/guidelines/guidelines-on-environmental-risk-management",
+      "issuerHost": "www.mas.gov.sg",
+      "documentVersion": "ENRM Banks · Dec 2020 + Transition Planning Mar 2026",
+      "evidenceLocator": "Last Revised Date、适用机构和View Documents两份文件；2023咨询与2026回应分别列明。",
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "jp-moe-scenario-guide-2022",
+      "zoneId": "climate-risk",
+      "region": "日本",
+      "countryIds": [
+        "jp"
+      ],
+      "title": "日本环境省：企业情景分析实践指南",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "以企业风险、机遇与战略为主线，提供场景分析案例、参数和业务影响评估示例。",
+      "appliesTo": "开展企业气候风险与机遇分析的管理和报告团队；作为自愿实践参考。",
+      "timing": "官方页面当前列示2022年度版，2023年3月发行，并保留旧版本。",
+      "limitation": "案例和参数用于说明方法，不代表适合所有厂址；沿用TCFD框架不等于当地强制适用范围。",
+      "issuer": "日本环境省",
+      "sourceUrl": "https://www.env.go.jp/policy/tcfd.html",
+      "issuerHost": "www.env.go.jp",
+      "documentVersion": "气候风险与机遇情景分析实践指南 · 2022年度版（2023年3月发行）",
+      "evidenceLocator": "页面“2022年度版”说明：43家案例、参考参数/工具、业务影响评估示例；链接分章节及英文版本。",
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "eu-eba-environmental-scenarios-2025",
+      "zoneId": "climate-risk",
+      "region": "欧盟",
+      "countryIds": [
+        "at",
+        "be",
+        "bg",
+        "hr",
+        "cy",
+        "cz",
+        "dk",
+        "ee",
+        "fi",
+        "fr",
+        "de",
+        "gr",
+        "hu",
+        "ie",
+        "it",
+        "lv",
+        "lt",
+        "lu",
+        "mt",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "si",
+        "es",
+        "se"
+      ],
+      "title": "EBA环境情景分析指南：已发布、2027年开始适用",
+      "status": "adopted_future",
+      "documentKind": "官方公告",
+      "summary": "补充ESG风险管理框架，要求前瞻分析机构财务与商业模式对环境因素的韧性。",
+      "appliesTo": "指南范围内金融机构；各主管机关合规与本地适用另核。",
+      "timing": "官方当前页列Application date 2027-01-01；Compliance deadline 2026-03-16是不同字段，不当作企业适用日。",
+      "limitation": "截至本次核对仍Not yet applicable；仅核正文网页概述和状态，未声称逐条审阅或成员国落实完成。",
+      "issuer": "欧洲银行管理局（EBA）",
+      "sourceUrl": "https://www.eba.europa.eu/activities/single-rulebook/regulatory-activities/sustainable-finance/guidelines-esg-scenario-analysis",
+      "issuerHost": "www.eba.europa.eu",
+      "documentVersion": "Final guidelines on environmental scenario analysis · 2025-11-05",
+      "evidenceLocator": "当前版本状态Not yet applicable、Application date与Compliance deadline；2025-11-05官方发布说明。",
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check",
+      "applicationStartsOn": "2027-01-01",
+      "publishedOn": "2025-11-05"
+    },
+    {
+      "region": "全球",
+      "countryIds": [],
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check",
+      "id": "ngfs-phase-v-notice-2026",
+      "zoneId": "climate-risk",
+      "title": "NGFS Phase V：受影响物理损失变量提示",
+      "summary": "特定物理损失变量因所依赖论文撤稿需停止使用；其他变量、短期情景及此前阶段不能一概作废。",
+      "appliesTo": "开展气候情景分析的企业、金融机构和研究者。",
+      "timing": "官方通知说明受影响范围及后续更新安排，不宣称下一版已经发布。",
+      "limitation": "Phase V的Kotz-Wenz相关物理损失变量受论文撤稿影响，不使用相关Integrated Physical Damages、NiGEM physical/combined及其GDP损失下推结果；不能据此否定全部NGFS数据。情景不代替机构风险管理。",
+      "issuer": "央行与监管机构绿色金融网络（NGFS）",
+      "sourceUrl": "https://www.ngfs.net/en/publications-and-statistics/publications/ngfs-climate-scenarios-central-banks-and-supervisors-phase-v",
+      "documentVersion": "NGFS Phase V Notice to users / updated 2026-09-24",
+      "evidenceLocator": "Notice to users：撤稿、受影响变量、其他变量/短期情景不受影响及未来版本安排。",
+      "issuerHost": "www.ngfs.net",
+      "officialReadings": []
+    },
+    {
+      "id": "ifrs-tig-implementation-2026-11",
+      "zoneId": "climate-risk",
+      "additionalZoneIds": [
+        "esg-disclosure"
+      ],
+      "region": "全球",
+      "countryIds": [],
+      "title": "2026年11月TIG实施讨论摘要（非准则修订）",
+      "status": "guidance",
+      "documentKind": "官方指引",
+      "summary": "会议讨论IFRS S2对GHG Protocol的引用、土地部门与移除标准及理赔排放等实施问题，会议意见不构成准则修订。",
+      "appliesTo": "实施IFRS S1/S2的企业和专业人员；作为讨论阅读材料。",
+      "timing": "会议于2026-11-19举行；摘要未构成新准则的发布或生效。",
+      "limitation": "讨论不代表ISSB个别成员或职员立场，不能据此独立认定某应用被准则允许或禁止。",
+      "issuer": "IFRS基金会／IFRS S1和S2过渡实施小组（TIG）",
+      "issuerHost": "www.ifrs.org",
+      "sourceUrl": "https://www.ifrs.org/content/dam/ifrs/meetings/2026/november/tig/meeting-summary.pdf",
+      "documentVersion": "19 November 2026 TIG meeting summary / 14 pages",
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check",
+      "evidenceLocator": "第1页明确会议讨论与应用评论不是准则可接受/不可接受应用的裁定；议题包括LSR及理赔相关排放。"
     }
   ],
   "trends": [
-    {
-      "id": "climate-reporting-boundary",
-      "zoneId": "climate-risk",
-      "title": "先分清报告义务，再判断企业的气候风险",
-      "summary": "澳大利亚和香港的披露安排均区分报告主体与阶段。是否需要报告与项目实际危险程度是不同问题，不能仅凭企业位置或一项气候指标直接判断。",
-      "evidenceIds": [
-        "au-climate-reporting-cohorts",
-        "hk-climate-reporting-phases"
-      ]
-    },
-    {
-      "id": "climate-standard-evolution",
-      "zoneId": "climate-risk",
-      "title": "同一标准的咨询、发布与适用期需要连续跟踪",
-      "summary": "新西兰NZ CS 1修订已由咨询进入正式发布，法律生效日、常规适用会计期间和提前采用条件分别列示；文件演进不等于所有企业已经按新版本报告。",
-      "evidenceIds": [
-        "nz-cs1-amendment-2026"
-      ]
-    },
     {
       "id": "global-direction-diverges-2026",
       "zoneId": "esg-disclosure",
@@ -5765,6 +6038,39 @@
         "sp-csa-results-2026",
         "sp-csa-company-concerns",
         "msci-issuer-feedback"
+      ]
+    },
+    {
+      "id": "climate-scenario-to-business",
+      "zoneId": "climate-risk",
+      "title": "情景分析转向经营传导与韧性",
+      "summary": "不同情景需要接到具体风险、资产与经营假设，再解释现金流和应对；不能把宏观路径直接当作企业损失。",
+      "evidenceIds": [
+        "bcbs-climate-rma60",
+        "ngfs-short-term-2025",
+        "jp-moe-scenario-guide-2022"
+      ]
+    },
+    {
+      "id": "climate-region-different-scope",
+      "zoneId": "climate-risk",
+      "title": "披露与风险管理分别推进",
+      "summary": "银行监管、上市公司披露和自愿实践的对象与时间不同；应先判断企业角色，再选相称方法。",
+      "evidenceIds": [
+        "sg-mas-enrm-banks-2026",
+        "au-apra-cpg229",
+        "eu-eba-environmental-scenarios-2025"
+      ]
+    },
+    {
+      "id": "climate-model-version-evidence",
+      "zoneId": "climate-risk",
+      "title": "模型版本、数据限制与财务连接更重要",
+      "summary": "情景或数据更新不自动构成企业结论。应保存版本及局限，将会计判断与分析工具分开核对。",
+      "evidenceIds": [
+        "ngfs-scenarios-reference",
+        "iea-weo-2026-pathways",
+        "ifrs-climate-financial-statements-2023"
       ]
     }
   ],
@@ -6963,6 +7269,87 @@
       "summary": "特斯拉案例说明指数纳入依赖当时方法和行业相对结果，剔除不是行政处罚。",
       "evidenceIds": [
         "us-tesla-esg-index-2022"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "climate-au",
+      "zoneIds": [
+        "climate-risk"
+      ],
+      "region": "澳大利亚",
+      "title": "披露与审慎实践分开判断",
+      "summary": "ASIC报告分期与APRA风险管理指南对应不同对象；先判定主体，再准备数据和相称情景。",
+      "evidenceIds": [
+        "au-climate-reporting-cohorts",
+        "au-apra-cpg229"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "climate-eu",
+      "zoneIds": [
+        "climate-risk"
+      ],
+      "region": "欧盟",
+      "title": "环境情景指南仍须留意适用期",
+      "summary": "EBA已发布最终指南，但2027年起适用；不能把主管机关合规回复日当作企业实施日。",
+      "evidenceIds": [
+        "eu-eba-environmental-scenarios-2025"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "climate-jp",
+      "zoneIds": [
+        "climate-risk"
+      ],
+      "region": "日本",
+      "title": "用实践案例理解业务影响",
+      "summary": "环境省指南支持企业识别风险、机遇与战略，案例可学习，参数须按企业数据重新判断。",
+      "evidenceIds": [
+        "jp-moe-scenario-guide-2022"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "climate-sg",
+      "zoneIds": [
+        "climate-risk"
+      ],
+      "region": "新加坡",
+      "title": "风险管理与报告时间表并行",
+      "summary": "MAS银行环境风险与转型规划侧重管理能力，ACRA披露分期另行判断；不能混作所有企业同一要求。",
+      "evidenceIds": [
+        "sg-mas-enrm-banks-2026",
+        "sg-climate-reporting-timeline"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "climate-uk",
+      "zoneIds": [
+        "climate-risk"
+      ],
+      "region": "英国",
+      "title": "银行保险与上市公司分别看",
+      "summary": "PRA气候风险管理和FCA上市披露不同，企业需要按监管身份判断适用。",
+      "evidenceIds": [
+        "uk-pra-ss525-climate",
+        "uk-fca-ps26-19-uk-srs"
+      ],
+      "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "climate-ca",
+      "zoneIds": [
+        "climate-risk"
+      ],
+      "region": "加拿大",
+      "title": "金融机构B-15不同于一般发行人规则",
+      "summary": "OSFI对联邦监管金融机构有气候风险及披露预期，不能将证券监管暂停专项规则理解为B-15取消。",
+      "evidenceIds": [
+        "ca-osfi-b15-climate-disclosure"
       ],
       "reviewedOn": "2026-12-10"
     }

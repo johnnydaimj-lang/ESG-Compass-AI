@@ -27,7 +27,7 @@ export default function KnowledgeTopicBrowser({ regions, zoneId, zoneName, polic
   const heading = selected === "全球" ? `全球${zoneId === "esg-disclosure" ? "ESG信披" : zoneName}观察` : `${selected} · ${zoneId === "esg-disclosure" ? "ESG信披特点" : zoneName + "特点"}`;
 
   return <div>
-    <nav aria-label="议题阅读路径" className="sticky top-[4.25rem] z-20 -mx-2 mb-10 flex gap-1 overflow-x-auto rounded-lg border border-line bg-paper/95 p-1.5 text-sm font-medium shadow-sm backdrop-blur sm:mx-0">
+    <nav aria-label="议题阅读路径" className="mb-10 flex gap-1 overflow-x-auto border-b border-line py-2 text-sm font-medium">
       <a href="#topic-world" className="shrink-0 rounded-md px-3 py-2 text-brand-deep hover:bg-brand-soft focus-visible:outline-2 focus-visible:outline-brand">地图与动态</a>
       <a href="#topic-trends" className="shrink-0 rounded-md px-3 py-2 text-brand-deep hover:bg-brand-soft focus-visible:outline-2 focus-visible:outline-brand">{selected === "全球" ? "全球观察" : "地区特点"}</a>
       <a href="#topic-library" className="shrink-0 rounded-md px-3 py-2 text-brand-deep hover:bg-brand-soft focus-visible:outline-2 focus-visible:outline-brand">资料库</a>

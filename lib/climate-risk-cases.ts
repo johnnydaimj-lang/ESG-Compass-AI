@@ -82,21 +82,21 @@ export const CLIMATE_RISK_CASES: ClimateRiskCase[] = [
       "id": "sibanye-stillwater-flood-2022",
       "company": "Sibanye-Stillwater",
       "title": "矿山本体基本无损，道路与桥梁受灾仍导致停产",
-      "summary": "蒙大拿洪水损坏 Stillwater 矿周边桥梁及主要进场道路，限制人员与生产通行；采矿和冶炼设施本体基本未受影响。案例说明厂界外交通依赖同样影响业务连续性。",
+      "summary": "蒙大拿洪水损坏Stillwater矿周边桥梁及进场道路。公司后续经营公告确认停产七周，7月底起分阶段复产，10月产量节奏正常化；第三季度约3.4万盎司2E产量影响与洪水后爬坡有关，不能将美国业务全部产量下降都归于洪水。",
       "occurredAt": "2022-06-13",
-      "disclosedAt": "2022-06-24",
+      "disclosedAt": "2022-11-03",
       "riskKeys": [
         "rain"
       ],
-      "impactLabel": "当时预计停产4–6周；不是最终实际停工时长",
+      "impactLabel": "实际停产七周；7月底分阶段复产，10月产量节奏正常化",
       "impactLevel": 3,
       "relevanceScore": 97,
-      "evidenceLabel": "企业公告 / SEC",
-      "sourceName": "Sibanye-Stillwater 运营更新",
-      "href": "https://www.sec.gov/Archives/edgar/data/1786909/000120561322000058/sibanye_update.htm",
-      "sourceLocator": "Update on the impact of regional flooding",
-      "status": "2022年6月阶段性估计；最终恢复待后续核验",
-      "verifiedAt": "2026-11-18"
+      "evidenceLabel": "企业经营公告 / JSE",
+      "sourceName": "Sibanye-Stillwater 2022年第三季度经营更新",
+      "href": "https://senspdf.jse.co.za/documents/SENS_20221103_S467906.pdf",
+      "sourceLocator": "2022-11-03公告，PDF第2页US PGM operations：seven weeks、end of July、normalising during October及approximately 34,000 2Eoz段。",
+      "status": "实际停产及恢复后续；替代6月初估但保留同一灾害ID；3.4万盎司为经营产量影响，非货币损失或保险净额",
+      "verifiedAt": "2026-12-09"
     },
     {
       "id": "edf-heat-drought-2022",

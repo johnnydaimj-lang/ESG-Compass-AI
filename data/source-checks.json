@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "checks": [
+    {
+      "sourceId": "ecovadis-insights",
+      "fingerprint": "2e00df0a46f3c69430b28136bcc1598e349acba94cc434720e63730811bb48bf",
+      "checkedAt": "2026-12-10T03:19:59.551Z",
+      "state": "ok",
+      "count": 3,
+      "rawCount": 5,
+      "error": ""
+    },
+    {
+      "sourceId": "xrb-nz-climate",
+      "fingerprint": "5855c7260c18ba5dc394cdb1c0e1b64c14fe8c8f607982ba83070c1f1c884142",
+      "checkedAt": "2026-12-10T03:20:26.828Z",
+      "state": "ok",
+      "count": 1,
+      "rawCount": 1,
+      "error": ""
+    }
+  ]
+}

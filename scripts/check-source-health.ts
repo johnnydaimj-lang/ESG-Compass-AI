@@ -4,6 +4,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { SourceRunStatus } from "@/lib/contracts/pipeline";
 import { readPipelineStatus } from "@/lib/publication-store";
+import { latestFocusedCheck } from "../lib/source-checks";
 
 interface SourceEntry {
   id: string;
@@ -78,9 +79,16 @@ function main() {
   const lastRunMs = status?.finishedAt ? Date.parse(status.finishedAt) : NaN;
   const pipelineStale = Number.isFinite(lastRunMs) && Date.now() - lastRunMs > STALE_DAYS * 24 * 3_600_000;
 
+  const checkPath = resolve(process.cwd(), 'data', 'source-checks.json');
+  const checks: unknown = existsSync(checkPath) ? JSON.parse(readFileSync(checkPath,'utf8')).checks : [];
   const rows = sources.map((source) => {
     const run = runMap.get(source.id);
-    const { health, reason } = classify(source, run, pipelineStale);
+    const check = latestFocusedCheck(checks, source, status?.finishedAt);
+    const result = check && source.enabled !== false
+      ? { health: check.state === 'failed' ? 'degraded' as const : check.count ? 'healthy' as const : 'idle' as const,
+        reason: check.state === 'failed' ? `局部复查失败：${check.error}` : `局部复查成功（${check.checkedAt}）；原管线状态保留单列` }
+      : classify(source, run, pipelineStale);
+    const { health, reason } = result;
     return {
       id: source.id,
       name: source.name,
@@ -88,8 +96,10 @@ function main() {
       enabled: source.enabled !== false,
       health,
       reason,
-      count: run?.count ?? 0,
-      lastFetchAt: run?.lastFetchAt ?? null,
+      count: check?.count ?? run?.count ?? 0,
+      lastFetchAt: check?.checkedAt ?? run?.lastFetchAt ?? null,
+      lastPipelineState: run?.state ?? null,
+      focusedCheckAt: check?.checkedAt ?? null,
       channel: run?.channel ?? "",
     };
   });

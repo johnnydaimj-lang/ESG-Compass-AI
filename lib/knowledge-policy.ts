@@ -6,11 +6,13 @@ import { normalizeRegion, regionDisplayName, validChinaJurisdiction } from "./wo
 export interface KnowledgePolicy {
   id: string; zoneId: string; region: string; countryIds: string[];
   additionalZoneIds?: string[];
+  additionalZoneRegisteredOn?: Record<string, string>;
   title: string; status: "current" | "proposed" | "guidance" | "adopted_future";
   summary: string; appliesTo: string; timing: string; limitation: string;
   issuer: string; issuerHost: string; sourceUrl: string;
   documentKind: "官方指引" | "官方公告" | "咨询文件" | "法规原文";
   documentVersion: string; publishedOn?: string; reviewedOn: string; evidenceLocator: string;
+  registeredOn?: string;
   effectiveOn?: string; applicationStartsOn?: string;
   reviewMethod: "assistant_source_check";
   officialReadings?: KnowledgeOfficialReading[];
@@ -25,6 +27,13 @@ export interface ResolvedKnowledgePolicy extends KnowledgePolicy { fresh: boolea
 const text = (v: unknown): v is string => typeof v === "string" && !!v.trim();
 const object = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v);
 function date(v: unknown): v is string { return typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(v)) && new Date(v).toISOString().slice(0, 10) === v; }
+function registeredForZone(item: Record<string, unknown>, zoneId: string, asOf: string): boolean {
+  if (item.zoneId === zoneId) return true;
+  if (!Array.isArray(item.additionalZoneIds) || !item.additionalZoneIds.includes(zoneId)) return false;
+  const dates = item.additionalZoneRegisteredOn;
+  if (dates === undefined) return true;
+  return object(dates) && (dates[zoneId] === undefined || (date(dates[zoneId]) && dates[zoneId] <= asOf));
+}
 
 // Curated reference snapshots, not article score/cluster-derived legal classifications.
 export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: string) {
@@ -32,7 +41,7 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
   if (!date(asOf) || !object(raw) || raw.version !== 1 || !Array.isArray(raw.policies) || !Array.isArray(raw.trends)) return { policies, trends };
   const ids = new Set<string>();
   for (const item of raw.policies) {
-    if (!object(item) || (item.zoneId !== zoneId && !(Array.isArray(item.additionalZoneIds) && item.additionalZoneIds.includes(zoneId)))
+    if (!object(item) || !registeredForZone(item, zoneId, asOf)
       || (item.additionalZoneIds !== undefined && (!Array.isArray(item.additionalZoneIds) || !item.additionalZoneIds.every(text)))
       || !["id", "region", "title", "summary", "appliesTo", "timing", "limitation", "issuer", "issuerHost", "sourceUrl", "documentVersion", "evidenceLocator"].every((key) => text(item[key]))
       || !["current", "proposed", "guidance", "adopted_future"].includes(String(item.status)) || !["官方指引", "官方公告", "咨询文件", "法规原文"].includes(String(item.documentKind))
@@ -40,6 +49,7 @@ export function resolveKnowledgeEvidence(raw: unknown, zoneId: string, asOf: str
       || (!item.countryIds.length && !(item.region === "全球" && item.status === "guidance" && item.documentKind === "官方指引"))
       || (item.region === "全球" && item.countryIds.length > 0)
       || !date(item.reviewedOn) || item.reviewedOn > asOf || item.reviewMethod !== "assistant_source_check"
+      || (item.registeredOn !== undefined && (!date(item.registeredOn) || item.registeredOn > asOf))
       || (item.publishedOn !== undefined && (!date(item.publishedOn) || item.publishedOn > item.reviewedOn)) || ids.has(item.id as string)) continue;
     if (!validChinaJurisdiction(item.region as string, item.countryIds as string[])) continue;
     if ((item.effectiveOn !== undefined && !date(item.effectiveOn)) || (item.applicationStartsOn !== undefined && !date(item.applicationStartsOn))) continue;

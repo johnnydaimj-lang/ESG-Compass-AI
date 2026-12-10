@@ -148,6 +148,9 @@ export interface DailyReportItem {
   region: string;
   publishedAt: string;
   score?: number;
+  lead?: string;
+  recommendReason?: string;
+  eventId?: string;
 }
 
 export interface DailyReportSection {
@@ -156,6 +159,7 @@ export interface DailyReportSection {
 }
 
 export interface DailyReport {
+  editionVersion?: number;
   date: string;
   generatedAt: string;
   highlights: DailyReportItem[];

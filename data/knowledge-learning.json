@@ -393,6 +393,64 @@
       "countryIds": [],
       "reviewedOn": "2026-12-10",
       "reviewMethod": "assistant_source_check"
+    },
+    {
+      "id": "climate-scenario-not-probability",
+      "kind": "practice",
+      "title": "情景不等于概率或厂址预测",
+      "summary": "宏观情景用于比较不同未来与冲击，不能直接给项目损失概率。",
+      "scope": "企业气候分析的方法应用提醒；不是新增处罚案例。",
+      "action": "先确认业务边界、时间尺度、暴露与数据来源，再说明哪些环节仍缺证据。",
+      "boundary": "不把短期尾部情景说成最可能未来，也不将宏观GDP损失率乘企业资产。",
+      "evidenceIds": [
+        "ngfs-short-term-2025",
+        "ngfs-scenarios-reference"
+      ],
+      "zoneIds": [
+        "climate-risk"
+      ],
+      "countryIds": [],
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check",
+      "stage": "方法应用提醒"
+    },
+    {
+      "id": "climate-fair-value-assumptions",
+      "kind": "practice",
+      "title": "公允价值应反映市场参与者假设",
+      "summary": "气候事项可能影响公允价值及其披露，尤其需解释重要不可观察输入。",
+      "scope": "企业气候分析的方法应用提醒；不是新增处罚案例。",
+      "action": "核对定价视角、现金流与折现假设及敏感性，保留具体输入依据。",
+      "boundary": "IFRS13市场参与者假设不同于管理层使用价值；不将停工成本直接当成公允价值折价。",
+      "evidenceIds": [
+        "ifrs-climate-financial-statements-2023"
+      ],
+      "zoneIds": [
+        "climate-risk"
+      ],
+      "countryIds": [],
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check",
+      "stage": "方法应用提醒"
+    },
+    {
+      "id": "climate-risk-to-management",
+      "kind": "practice",
+      "title": "识别风险后还要连接应对",
+      "summary": "风险管理应将气候因素连接到既有风险类别、经营连续性及可执行措施。",
+      "scope": "企业气候分析的方法应用提醒；不是新增处罚案例。",
+      "action": "列明风险传导、责任人、可选措施和数据缺口；按企业情况评估措施效果。",
+      "boundary": "银行方法可帮助理解融资要求，但不是所有企业的统一义务或行业损失曲线。",
+      "evidenceIds": [
+        "bcbs-climate-rma60"
+      ],
+      "zoneIds": [
+        "climate-risk"
+      ],
+      "countryIds": [],
+      "reviewedOn": "2026-12-10",
+      "reviewMethod": "assistant_source_check",
+      "stage": "方法应用提醒"
     }
   ]
 }

@@ -12,7 +12,9 @@ export interface KnowledgeReviewCandidate {
   sourceName: string; sourceUrl: string; publishedAt: string; discoveredOn: string;
   candidateZoneIds?: string[];
   discovery?: "official_channel";
-  reviewTargets: string[]; status: "pending_primary_review" | "reviewed" | "dismissed";
+  reviewTargets: string[]; status: "pending_primary_review" | "reviewed" | "dismissed" | "superseded";
+  supersededBy?: string;
+  review?: { reviewedOn: string; method: "assistant_source_check"; sourceUrl: string; locator: string; conclusion: string };
 }
 
 const zoneSignals: ReadonlyArray<[string, RegExp]> = [
@@ -41,6 +43,24 @@ function primaryReviewPriority(candidate: KnowledgeReviewCandidate): number {
   return candidate.discovery === "official_channel" && candidate.status === "pending_primary_review" ? 1 : 0;
 }
 
+// A region/topic match is a discovery hint, not a reason to attach every rule
+// in that jurisdiction. Match an explicit document/organisation identifier.
+function targetsFor(item: ContentItem, references: readonly KnowledgePolicy[], zones: string[], input: string): string[] {
+  const article = sourceKey(item.articleUrl || "");
+  const generic = new Set(["ESG", "EU", "UN", "GHG", "PDF", "USD", "EUR", "UK", "US"]);
+  return references.filter(ref => {
+    if (regionDisplayName(ref.region) !== regionDisplayName(item.region)
+      || ![ref.zoneId, ...(ref.additionalZoneIds ?? [])].some(zone => zones.includes(zone))) return false;
+    if (article && sourceKey(ref.sourceUrl) === article) return true;
+    const identity = `${ref.title} ${ref.issuer} ${ref.documentVersion}`;
+    const codes = identity.match(/\b[A-Z][A-Z\d]{2,}(?:\s*[S]?\d+)?\b/g) || [];
+    if (codes.some(code => !generic.has(code) && new RegExp(`\\b${code.replace(/\s+/g, "\\s*")}\\b`, "i").test(input))) return true;
+    const quoted = [...identity.matchAll(/《([^》]{5,80})》/g)].map(match => match[1]);
+    return quoted.some(name => input.includes(name))
+      || (/强迫劳动|forced labo[u]?r/i.test(ref.title) && /强迫劳动|forced labo[u]?r/i.test(input));
+  }).map(ref => ref.id);
+}
+
 // Discovery is a review queue; issuer identity, document status and publication remain separate decisions.
 export function collectKnowledgeReviewCandidates(items: readonly ContentItem[], references: readonly KnowledgePolicy[], previous: readonly KnowledgeReviewCandidate[], asOf: string, sources: readonly SourceConfig[] = []) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(asOf) || Number.isNaN(Date.parse(asOf)) || new Date(asOf).toISOString().slice(0, 10) !== asOf) return [...previous];
@@ -60,15 +80,20 @@ export function collectKnowledgeReviewCandidates(items: readonly ContentItem[], 
     const revision = createHash("sha256").update(JSON.stringify([item.title, item.titleZh, item.summary, item.summaryZh, item.articleUrl, item.sourceUrl, item.body, item.bodyZh])).digest("hex").slice(0, 16);
     const id = `${item.id}:${revision}`;
     const existing = candidates.get(id);
+    for (const [priorId, prior] of candidates) {
+      if (prior.contentId === item.id && priorId !== id && prior.status === "pending_primary_review")
+        candidates.set(priorId, { ...prior, status: "superseded", supersededBy: id });
+    }
     if (existing) {
-      if (direct && !existing.discovery) candidates.set(id, { ...existing, discovery: "official_channel" });
+      if (existing.status === "pending_primary_review") candidates.set(id, { ...existing, candidateZoneIds,
+        reviewTargets: targetsFor(item, references, candidateZoneIds, input), ...(direct ? { discovery: "official_channel" } : {}) });
+      else if (direct && !existing.discovery) candidates.set(id, { ...existing, discovery: "official_channel" });
       continue;
     }
     candidates.set(id, { id, contentId: item.id, revision, title: item.titleZh || item.title, region: item.region,
       sourceName: item.sourceName, sourceUrl: item.articleUrl || item.sourceUrl, publishedAt: item.publishedAt, discoveredOn: asOf,
       candidateZoneIds, ...(direct ? { discovery: "official_channel" } : {}),
-      reviewTargets: references.filter((source) => regionDisplayName(source.region) === regionDisplayName(item.region) &&
-        [source.zoneId, ...(source.additionalZoneIds ?? [])].some((zoneId) => candidateZoneIds.includes(zoneId))).map((source) => source.id),
+      reviewTargets: targetsFor(item, references, candidateZoneIds, input),
       status: "pending_primary_review" });
   }
   return [...candidates.values()].sort((a, b) => primaryReviewPriority(b) - primaryReviewPriority(a)

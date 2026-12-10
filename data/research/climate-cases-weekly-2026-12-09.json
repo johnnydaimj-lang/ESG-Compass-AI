@@ -1,0 +1,87 @@
+{
+  "checkedAt": "2026-12-09",
+  "automationId": "esg-compass-3",
+  "recentDisclosureWindow": {"from": "2026-12-02", "through": "2026-12-09"},
+  "scope": "Targeted weekly official-source search plus historical recovery follow-up; not exhaustive global monitoring.",
+  "publication": "Local reviewed case changes only. No news-feed insertion, score changes, commit, push or deployment.",
+  "verifiedChanges": [
+    {
+      "action": "add",
+      "caseId": "stg-compton-yard-flood-2026",
+      "company": "STG Logistics",
+      "eventDate": "2026-12-02",
+      "datePrecision": "day",
+      "dateBasis": "Date the company confirmed the ongoing yard impact; storm background is dated December 1, not a verified start time for yard flooding.",
+      "disclosedAt": "2026-12-02",
+      "sourceUrl": "https://www.stgusa.com/alerts/notice-severe-weather-impacts-to-la-lb-port-drayage-stg-compton-facility/",
+      "sourceType": "first_party_operational_notice",
+      "readStatus": "official_body_read",
+      "locator": "December 2 notice, final substantive paragraph beginning Additionally; earlier paragraphs explain external roads and drayage.",
+      "assessment": "Actual localized operational impact, not a forecast only.",
+      "financialAmount": null,
+      "currency": null,
+      "insuranceOutcome": "not_disclosed",
+      "recoveryOutcome": "not_verified_for_yard",
+      "attributionBoundary": "Weather-related interruption reported by the operator, without attribution of the storm to anthropogenic climate change. Do not infer entire network shutdown or final loss.",
+      "editorialBandBasis": "Impact level 2: limited, unquantified local disruption; relevance 90: direct operator evidence and transferable external-road/internal-yard dependency. These are existing case-navigation judgments, not news AI scores or publication eligibility.",
+      "followUp": "Check STG alerts for yard recovery, duration, affected volume and any subsequent financial or insurance disclosure."
+    },
+    {
+      "action": "revise_same_disaster",
+      "caseId": "sibanye-stillwater-flood-2022",
+      "eventDate": "2022-06-13",
+      "datePrecision": "day",
+      "oldDisclosure": "2022-06-24",
+      "oldSourceUrl": "https://www.sec.gov/Archives/edgar/data/1786909/000120561322000058/sibanye_update.htm",
+      "oldStatus": "Initial estimated 4–6-week stoppage; final recovery not yet verified in the existing card.",
+      "disclosedAt": "2022-11-03",
+      "sourceUrl": "https://senspdf.jse.co.za/documents/SENS_20221103_S467906.pdf",
+      "sourceType": "issuer_operating_update_on_exchange",
+      "readStatus": "official_pdf_text_read",
+      "locator": "PDF page 2, US PGM operations, stoppage and staged production recovery paragraphs.",
+      "confirmed": "Seven-week stoppage; phased restart from late July; production rates normalized during October 2022.",
+      "productionMetric": {"value": 34000, "unit": "2Eoz", "qualifier": "approximately", "period": "Q3 2022", "basis": "Company-attributed production effect from ramp-up following flooding; not the entire US PGM year-on-year decline."},
+      "financialAmount": null,
+      "currency": null,
+      "insuranceOutcome": "not_established_by_this_update",
+      "attributionBoundary": "Other US operation constraints and revised production plans coexist; do not attribute all production or EBITDA movement to flooding. Keep the original disaster identity and occurrence date.",
+      "followUp": "Financial and insurance outcomes require separate later primary disclosure; do not price ounces into a loss without evidence."
+    }
+  ],
+  "notAdded": [
+    {
+      "company": "Flexport",
+      "sourceUrl": "https://support.portal.flexport.com/hc/en-us/articles/45458190636823-12-1-2026-Potential-Operational-Impact-at-LAX1-due-to-Southern-California-Storm",
+      "disclosedAt": "2026-12-01",
+      "status": "official_notice_read_potential_effect_only",
+      "reason": "Expected staffing/processing and possible delays are not confirmed realized loss; no separate impact case. Same regional storm as STG is not automatically another disaster count."
+    },
+    {
+      "company": "Rio2",
+      "sourceUrl": "https://www.rio2.com/post/rio2-provides-fenix-gold-q3-operations-update",
+      "disclosedAt": "2026-09-28",
+      "status": "pending_primary_body_and_later_recovery_review",
+      "reason": "Official indexed lead for Chile winter storms; before adding, verify actual stoppage dates, subsequent recovery and any attribution claims against the complete primary release."
+    },
+    {
+      "company": "Toyota South Africa",
+      "status": "existing_disaster_no_duplicate",
+      "reason": "Recovery already represented by toyota-prospecton-reopening-2022. Media claim of R236m adaptation spending requires original company evidence; not imported as verified effectiveness or avoided loss."
+    },
+    {
+      "company": "Rio Tinto / Panguna",
+      "sourceUrl": "https://www.riotinto.com/news/trending-topics/panguna-mine",
+      "status": "not_selected_for_operating_impact_case",
+      "reason": "Legacy-mine emergency/community support and planned fund do not independently establish current company operating loss or proven resilience benefit."
+    }
+  ],
+  "validation": {
+    "targetedTests": 15,
+    "passed": 15,
+    "files": ["tests/climate-risk-cases.test.ts", "tests/climate-workpaper.test.ts", "tests/climate-lab-model.test.ts"],
+    "noSourceEnablement": true,
+    "noNewsRescoring": true,
+    "noAutomaticDeployment": true
+  },
+  "remainingGaps": ["Asia and China actual financial and insurance outcomes", "Additional 2025–2026 verified cases", "Adaptation effectiveness with measured outcomes", "Opportunities supported by attributable revenue, orders or contracts"]
+}

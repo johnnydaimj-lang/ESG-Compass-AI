@@ -1,4 +1,5 @@
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync, writeFileSync } from "node:fs";
+import { sourceFingerprint, type FocusedSourceCheck } from "../lib/source-checks";
 import { resolve } from "node:path";
 import { isWithinSourceScope } from "@/lib/pipeline/source-scope";
 
@@ -28,6 +29,13 @@ if (!source) {
   throw new Error(`未找到信源：${sourceId}`);
 }
 const selectedSource: SourceConfig = source;
+function record(state: FocusedSourceCheck['state'], count: number, rawCount: number, error = '') {
+  const path = resolve(process.cwd(), 'data', 'source-checks.json');
+  const previous: FocusedSourceCheck[] = existsSync(path) ? JSON.parse(readFileSync(path,'utf8')).checks || [] : [];
+  const check: FocusedSourceCheck = { sourceId: selectedSource.id, fingerprint: sourceFingerprint(selectedSource),
+    checkedAt: new Date().toISOString(), state, count, rawCount, error };
+  writeFileSync(path, JSON.stringify({version:1,checks:[...previous.filter(item=>item.sourceId!==selectedSource.id),check]},null,2)+'\n');
+}
 
 async function collect(): Promise<Awaited<ReturnType<typeof collectRssSource>>> {
   switch (selectedSource.type.toLowerCase()) {
@@ -53,12 +61,14 @@ async function collect(): Promise<Awaited<ReturnType<typeof collectRssSource>>> 
 collect()
   .then((items) => {
     const scoped = items.filter((item) => isWithinSourceScope(item, selectedSource.scope));
+    record('ok', scoped.length, items.length);
     process.stdout.write(`${selectedSource.id} | 原始 ${items.length} 条，范围内 ${scoped.length} 条\n`);
     for (const item of scoped.slice(0, 10)) {
       process.stdout.write(`- ${item.publishedAt.slice(0, 10)} | ${item.title}\n  ${item.articleUrl}\n`);
     }
   })
   .catch((error) => {
+    record('failed', 0, 0, error instanceof Error ? error.message : String(error));
     process.stderr.write(`检查失败：${error instanceof Error ? error.message : String(error)}\n`);
     process.exitCode = 1;
   })

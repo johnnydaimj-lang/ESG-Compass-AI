@@ -3,6 +3,18 @@ import type { ClimateRiskCase } from "./climate-risk-cases";
 // Historical source checks do not grant news scores or confirm climate attribution.
 export const COMPANY_CLIMATE_CASE_EXPANSION: ClimateRiskCase[] = [
   {
+    id: "stg-compton-yard-flood-2026", company: "STG Logistics", title: "Compton堆场受淹，部分集装箱场内移动延迟",
+    summary: "公司12月2日公告确认，Compton场地南端积水已延误部分集装箱在堆场内的移动。同一公告称此前一天暴雨导致710号公路部分封闭，影响港口拖运；道路开始重开不代表堆场已恢复。",
+    occurredAt: "2026-12-02", disclosedAt: "2026-12-02", datePrecision: "day", riskKeys: ["rain"],
+    impactLabel: "部分场内移动实际延迟；金额、持续时间及最终恢复未披露", impactLevel: 2, relevanceScore: 90,
+    evidenceLabel: "企业运营公告", sourceName: "STG Logistics 客户通知",
+    href: "https://www.stgusa.com/alerts/notice-severe-weather-impacts-to-la-lb-port-drayage-stg-compton-facility/",
+    sourceLocator: "2026-12-02公告：Additionally段确认Compton场地积水与部分箱体移动延迟；前两段为公路及港口拖运背景。", verifiedAt: "2026-12-09",
+    status: "实际局部运营中断；日期为场所受影响获确认日，非积水开始时间；不推定全面停运、最终损失或人为气候归因", kind: "impact",
+    learning: { mechanism: "暴雨同时影响外部道路和堆场内部通行，恢复一个环节并不代表物流链已恢复。", appliesWhen: "依赖港口拖运、公路与露天堆场的物流或制造企业。",
+      checks: ["预案是否分别覆盖道路可达性、场内积水及作业能力？", "恢复确认是否逐环节核实，而非仅依据道路重开？"], caveat: "未披露延迟箱量、持续时间、财务及保险金额；不能据此推算全网停运损失或气候变化归因。" },
+  },
+  {
     id: "posco-pohang-flood-2022", company: "POSCO", title: "浦项钢厂洪灾后分阶段恢复全部轧钢产线",
     summary: "公司披露2022年9月6日台风伴生洪水淹没浦项厂区，至2023年1月19日完成全部17座轧钢厂恢复。部分设施较早复产，不能将135天恢复过程当作所有产线全程停工。",
     occurredAt: "2022-09-06", disclosedAt: "2023-02-01", riskKeys: ["rain", "storm"],
