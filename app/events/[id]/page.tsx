@@ -15,6 +15,9 @@ import { sourceKey } from "@/lib/policy-context";
 import evidenceSnapshot from "@/data/research/company-event-evidence.json";
 import { resolveCompanyEvidence } from "@/lib/company-evidence";
 import CompanyEvidence from "@/components/CompanyEvidence";
+import reportSnapshot from "@/data/research/report-documents.json";
+import { resolveReportDocuments } from "@/lib/report-documents";
+import ReportDocuments from "@/components/ReportDocuments";
 
 function formatPublishedAt(value: string): string {
   if (!/[T\s]/.test(value)) return value;
@@ -45,6 +48,7 @@ export default async function EventDetailPage({ params }: Props) {
   const policyRelations = getPolicyRelationsForEvent(item.id);
   const isInterpretation = policyRelations.some((relation) => relation.isInterpretation);
   const companyEvidence = resolveCompanyEvidence(evidenceSnapshot, item);
+  const reportDocuments = resolveReportDocuments(reportSnapshot, item);
   const usedSources = new Set([getContentLink(item), ...policyRelations.flatMap(({ policy }) =>
     [policy.document.url, ...policy.insights.map((insight) => getContentLink(insight.content))]), companyEvidence?.primary.url]
     .filter((url): url is string => !!url).map(sourceKey));
@@ -91,6 +95,7 @@ export default async function EventDetailPage({ params }: Props) {
         </p>
       </section>
       {companyEvidence && <CompanyEvidence evidence={companyEvidence} />}
+      <ReportDocuments documents={reportDocuments} />
       {progress && <EventProgress matter={progress} currentId={item.id} />}
       {extraSources.length > 0 && (
         <details className="mb-8 rounded-lg border border-line bg-surface px-5 py-4">
