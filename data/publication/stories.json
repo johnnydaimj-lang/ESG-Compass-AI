@@ -3701,407 +3701,6 @@
     ]
   },
   {
-    "id": "story-57zgt2",
-    "rootId": "src-1w6qwoi",
-    "title": "观看视频",
-    "digest": "观看视频。",
-    "latest": "EcoVadis 发布简短视频，介绍其风险管理解决方案 EcoVadis IQ Plus with Vitals。相关材料还提及记分卡样本覆盖环境、劳工与人权、商业道德与可持续采购四大主题，以及其网络影响力报告基于逾47,000份可持续发展评级。",
-    "memberIds": [
-      "src-1w6qwoi",
-      "src-1ut0r65",
-      "src-fv8vh1",
-      "src-sa6zp5",
-      "src-1nii58r"
-    ],
-    "facts": [
-      {
-        "title": "观看视频",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-1w6qwoi",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "观看视频",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-1ut0r65",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "观看视频",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-fv8vh1",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "观看视频",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-sa6zp5",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "观看视频",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-1nii58r",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "ecovadis-insights"
-    ],
-    "firstPublishedAt": "2023-12-31T00:00:00.000Z",
-    "latestPublishedAt": "2023-12-31T00:00:00.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-1w6qwoi",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      },
-      {
-        "memberId": "src-1ut0r65",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-fv8vh1",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-sa6zp5",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-1nii58r",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "EcoVadis 资讯（候选）"
-    ]
-  },
-  {
-    "id": "story-ppbcvl",
-    "rootId": "src-873mvx",
-    "title": "读取项目",
-    "digest": "EcoVadis发布首份《Network Impact Report》，基于超过47,000份可持续性评级，展示其网络中企业在社会与环境方面的进展。报告还介绍与600个项目数据、联合Accenture开展的可持续采购趋势研究及供应链ESG合规的五项关键策略。此外，瑞士跨国制造商Lonza与EcoVadis合作推进负责任采购计划，在遵守当地法规的同时与供应商协作。",
-    "latest": "读取项目。",
-    "memberIds": [
-      "src-873mvx",
-      "src-2we4i6",
-      "src-cphvg0",
-      "src-ruyc1c",
-      "src-1u6k1vs",
-      "src-ia8zt9",
-      "src-l2b0z0",
-      "src-fawtfx",
-      "src-12rdj8b",
-      "src-a4b4jr",
-      "src-sjorbk",
-      "src-13gtln1",
-      "src-t804ie"
-    ],
-    "facts": [
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-873mvx",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-2we4i6",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-cphvg0",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-ruyc1c",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-1u6k1vs",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-ia8zt9",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-l2b0z0",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-fawtfx",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-12rdj8b",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-a4b4jr",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-sjorbk",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-13gtln1",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "读取项目",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-t804ie",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "ecovadis-insights"
-    ],
-    "firstPublishedAt": "2023-12-31T00:00:00.000Z",
-    "latestPublishedAt": "2023-12-31T00:00:00.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-873mvx",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      },
-      {
-        "memberId": "src-2we4i6",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-cphvg0",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-ruyc1c",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-1u6k1vs",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-ia8zt9",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-l2b0z0",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-fawtfx",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-12rdj8b",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-a4b4jr",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-sjorbk",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-13gtln1",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      },
-      {
-        "memberId": "src-t804ie",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "EcoVadis 资讯（候选）"
-    ]
-  },
-  {
-    "id": "story-1wup3cs",
-    "rootId": "src-1e4fpjb",
-    "title": "关注ECOVADIS",
-    "digest": "关注ECOVADIS。",
-    "latest": "关注@ EcoVadis。",
-    "memberIds": [
-      "src-1e4fpjb",
-      "src-1ky7wgt"
-    ],
-    "facts": [
-      {
-        "title": "关注ECOVADIS",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-1e4fpjb",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "关注@ EcoVadis",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "EcoVadis 资讯（候选）",
-        "materialId": "src-1ky7wgt",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "ecovadis-insights"
-    ],
-    "firstPublishedAt": "2023-12-31T00:00:00.000Z",
-    "latestPublishedAt": "2023-12-31T00:00:00.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-1e4fpjb",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      },
-      {
-        "memberId": "src-1ky7wgt",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 0.9999999999999998
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "EcoVadis 资讯（候选）"
-    ]
-  },
-  {
     "id": "story-c4jlrh",
     "rootId": "src-1l3b7fz",
     "title": "2024年1月12日新闻发布会",
@@ -17872,8 +17471,8 @@
     "id": "story-18x6v37",
     "rootId": "src-fg5ibh",
     "title": "联合国全球契约组织推出可持续采购实施框架，帮助企业将承诺转化为行动",
-    "digest": "联合国全球契约组织在联合国大会期间举行的可持续采购高级别论坛上发布《可持续采购实施框架》，旨在帮助企业在采购全流程中落实可持续发展承诺。该框架由全球契约可持续采购联盟联合领先企业和专家机构制定，用于补充而非替代现有法规与标准，侧重提供“如何做”的操作路径。框架覆盖评估成熟度、建立治理与问责、将企业可持续优先事项转化为采购决策、供应商参与及绩效衡量等环节，可适配不同行业、规模和地区。全球契约表示，下一步将通过其全球网络和伙伴关系推动框架的采纳与实施。",
-    "latest": "联合国全球契约组织在联合国大会期间举行的可持续采购高级别论坛上发布《可持续采购实施框架》，旨在帮助企业在采购全流程中落实可持续发展承诺。该框架由全球契约可持续采购联盟联合领先企业和专家机构制定，用于补充而非替代现有法规与标准，侧重提供“如何做”的操作路径。框架覆盖评估成熟度、建立治理与问责、将企业可持续优先事项转化为采购决策、供应商参与及绩效衡量等环节，可适配不同行业、规模和地区。全球契约表示，下一步将通过其全球网络和伙伴关系推动框架的采纳与实施。",
+    "digest": "联合国全球契约组织在联合国大会期间举行的可持续采购高级别论坛上发布《可持续采购实施框架》，由该组织可持续采购联盟联合领先企业和专家机构制定，旨在补充而非替代现有法规与标准，侧重说明企业如何将可持续要求落实到采购全流程。框架帮助企业评估自身成熟度、建立治理与问责机制、把企业可持续优先事项转化为采购决策、加强供应商参与并衡量绩效，适用于不同行业、规模和地区。该组织首席执行官兼执行主任桑达·奥吉安博表示，未来将与各国政府、企业、行业协会等合作推动私营部门采纳该框架。",
+    "latest": "联合国全球契约组织在联合国大会期间举行的可持续采购高级别论坛上发布《可持续采购实施框架》，由该组织可持续采购联盟联合领先企业和专家机构制定，旨在补充而非替代现有法规与标准，侧重说明企业如何将可持续要求落实到采购全流程。框架帮助企业评估自身成熟度、建立治理与问责机制、把企业可持续优先事项转化为采购决策、加强供应商参与并衡量绩效，适用于不同行业、规模和地区。该组织首席执行官兼执行主任桑达·奥吉安博表示，未来将与各国政府、企业、行业协会等合作推动私营部门采纳该框架。",
     "memberIds": [
       "src-fg5ibh"
     ],
@@ -17915,8 +17514,8 @@
     "id": "story-1w3rc5z",
     "rootId": "src-v99grt",
     "title": "联合国全球契约组织、UNEP FI和WWF加强海洋投资协议，以应对金融风险并释放可持续海洋金融",
-    "digest": "联合国全球契约组织、UNEP FI 可持续蓝色经济金融倡议与 WWF 绿色金融监管倡议联合发布修订版《海洋投资协议》，首次纳入面向中央银行、金融监管机构和监督机构的建议。该协议最初于2025年5月推出，修订版基于全球契约可持续海洋原则和UNEP FI可持续蓝色经济金融原则，为金融机构、保险公司、海洋产业、政府、开发性金融机构和金融主管部门提供对接可持续海洋经济的实践框架。修订版强调海洋健康下降构成实质性的经济和金融风险，可能影响金融稳定、主权信用、粮食与能源安全及贸易。",
-    "latest": "联合国全球契约组织、UNEP FI 可持续蓝色经济金融倡议与 WWF 绿色金融监管倡议联合发布修订版《海洋投资协议》，首次纳入面向中央银行、金融监管机构和监督机构的建议。该协议最初于2025年5月推出，修订版基于全球契约可持续海洋原则和UNEP FI可持续蓝色经济金融原则，为金融机构、保险公司、海洋产业、政府、开发性金融机构和金融主管部门提供对接可持续海洋经济的实践框架。修订版强调海洋健康下降构成实质性的经济和金融风险，可能影响金融稳定、主权信用、粮食与能源安全及贸易。",
+    "digest": "联合国全球契约组织、联合国环境规划署金融倡议可持续蓝色经济金融倡议与WWF绿色金融监管倡议联合发布修订版《海洋投资协议》，在强化金融机构指导的同时，首次纳入面向中央银行、金融监管机构和监管者的建议。该协议最初于2025年5月推出，修订版反映海洋相关风险与机遇对金融稳定、经济韧性和长期投资具有重要性的认识，为金融机构、保险公司、海洋产业、政府、发展金融机构和金融主管部门提供实践框架。协议旨在帮助金融主体管理海洋相关风险、识别投资机会，并将资本导向支持健康和有韧性海洋的活动。",
+    "latest": "联合国全球契约组织、联合国环境规划署金融倡议可持续蓝色经济金融倡议与WWF绿色金融监管倡议联合发布修订版《海洋投资协议》，在强化金融机构指导的同时，首次纳入面向中央银行、金融监管机构和监管者的建议。该协议最初于2025年5月推出，修订版反映海洋相关风险与机遇对金融稳定、经济韧性和长期投资具有重要性的认识，为金融机构、保险公司、海洋产业、政府、发展金融机构和金融主管部门提供实践框架。协议旨在帮助金融主体管理海洋相关风险、识别投资机会，并将资本导向支持健康和有韧性海洋的活动。",
     "memberIds": [
       "src-v99grt"
     ],
@@ -20898,8 +20497,8 @@
     "id": "story-183aso6",
     "rootId": "src-19p7knv",
     "title": "欧洲各地的联合国全球契约组织企业在可持续发展目标方面作出了切实贡献，但仍缺乏推进环境目标的运营层面行动",
-    "digest": "欧洲各地的联合国全球契约组织企业在可持续发展目标方面作出了切实贡献",
-    "latest": "欧洲各地的联合国全球契约组织企业在可持续发展目标方面作出了切实贡献",
+    "digest": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其等网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136个数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康相关目标得分最高，为73.6分；气候变化目标平均得分45.8分，仅28.1%的受访企业制定了气候适应计划。报告指出，多数企业已作出政策承诺并实施内部预防措施，但难以将其转化为运营层面行动，中小企业尤其如此；社会议题相关措施中仅半数企业衡量了进展。",
+    "latest": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其等网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136个数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康相关目标得分最高，为73.6分；气候变化目标平均得分45.8分，仅28.1%的受访企业制定了气候适应计划。报告指出，多数企业已作出政策承诺并实施内部预防措施，但难以将其转化为运营层面行动，中小企业尤其如此；社会议题相关措施中仅半数企业衡量了进展。",
     "memberIds": [
       "src-19p7knv"
     ],
@@ -35083,6 +34682,49 @@
     ]
   },
   {
+    "id": "story-183oqli",
+    "rootId": "src-kipnsd",
+    "title": "EcoVadis recognised among the most useful ESG ratings providers by corporates and investors",
+    "digest": "ERM's Rate the Raters ranks EcoVadis first for usefulness among corporates and second among investors, reinforcing the growing importance of practical business value in sustainability ratings. PARIS & NEW YORK – 22 Oct 2026 – EcoVadis, the global standard for resilient, sustainable supply chains, today highlighted its results in ERM Sustainability Institute's Rate the Raters, the long-running survey assessing how corporates and investors rate the ESG ratings providers they use.",
+    "latest": "ERM's Rate the Raters ranks EcoVadis first for usefulness among corporates and second among investors, reinforcing the growing importance of practical business value in sustainability ratings. PARIS & NEW YORK – 22 Oct 2026 – EcoVadis, the global standard for resilient, sustainable supply chains, today highlighted its results in ERM Sustainability Institute's Rate the Raters, the long-running survey assessing how corporates and investors rate the ESG ratings providers they use.",
+    "memberIds": [
+      "src-kipnsd"
+    ],
+    "facts": [
+      {
+        "title": "EcoVadis recognised among the ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "EcoVadis 资讯（候选）",
+        "materialId": "src-kipnsd",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ecovadis-insights"
+    ],
+    "firstPublishedAt": "2026-10-22T00:00:00.000Z",
+    "latestPublishedAt": "2026-10-22T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-kipnsd",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "EcoVadis 资讯（候选）"
+    ]
+  },
+  {
     "id": "story-67wncg",
     "rootId": "src-1ydmtah",
     "title": "证监会就涉嫌操纵主板转移计划对GEM上市公司Taste • Gourmet的高管和同事提起MMT诉讼",
@@ -36092,7 +35734,6 @@
       "src-tlum5h",
       "src-re173b",
       "src-tq1oi",
-      "src-37j28j",
       "src-caowti",
       "src-2uw6ko"
     ],
@@ -36135,16 +35776,6 @@
         "occurredAt": null,
         "sourceAttribution": "IFRS / ISSB 新闻",
         "materialId": "src-tq1oi",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "November 2026 International Ac",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "IFRS / ISSB 新闻",
-        "materialId": "src-37j28j",
         "extractionStatus": "unverified"
       },
       {
@@ -36194,11 +35825,6 @@
         "memberId": "src-tq1oi",
         "relation": "SAME_STORY",
         "confidence": 0.7999999999999998
-      },
-      {
-        "memberId": "src-37j28j",
-        "relation": "SAME_STORY",
-        "confidence": 0.6390096504226938
       },
       {
         "memberId": "src-caowti",
@@ -38706,6 +38332,49 @@
     "signalCount": 0,
     "sourceNames": [
       "世界气象组织（WMO）新闻"
+    ]
+  },
+  {
+    "id": "story-cd5z20",
+    "rootId": "src-9fsc05",
+    "title": "EcoVadis and Vertice partner to make ESG a natural part of the procurement workflow",
+    "digest": "The partnership will move EcoVadis ratings and scores directly into the buying workflow, alongside pricing, benchmarks and negotiation intelligence provided by Vertice. LONDON and PARIS, 27 October 2026: EcoVadis, the global standard for resilient sustainable supply chains, today announced a partnership with Vertice, the AI procurement platform built for the modern enterprise, becoming EcoVadis’ first AI procurement orchestration partner. EcoVadis ESG ratings and scores will be available throughout Vertice procurement workflows, alongside Vertice’s own data on pricing, peer benchmarks, contract terms and risk.",
+    "latest": "The partnership will move EcoVadis ratings and scores directly into the buying workflow, alongside pricing, benchmarks and negotiation intelligence provided by Vertice. LONDON and PARIS, 27 October 2026: EcoVadis, the global standard for resilient sustainable supply chains, today announced a partnership with Vertice, the AI procurement platform built for the modern enterprise, becoming EcoVadis’ first AI procurement orchestration partner. EcoVadis ESG ratings and scores will be available throughout Vertice procurement workflows, alongside Vertice’s own data on pricing, peer benchmarks, contract terms and risk.",
+    "memberIds": [
+      "src-9fsc05"
+    ],
+    "facts": [
+      {
+        "title": "EcoVadis and Vertice partner t",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "EcoVadis 资讯（候选）",
+        "materialId": "src-9fsc05",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ecovadis-insights"
+    ],
+    "firstPublishedAt": "2026-10-27T00:00:00.000Z",
+    "latestPublishedAt": "2026-10-27T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-9fsc05",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "EcoVadis 资讯（候选）"
     ]
   },
   {
@@ -56627,92 +56296,6 @@
     ]
   },
   {
-    "id": "story-ksunij",
-    "rootId": "src-1f74x1w",
-    "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "digest": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "latest": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "memberIds": [
-      "src-1f74x1w"
-    ],
-    "facts": [
-      {
-        "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "国家能源局新闻动态",
-        "materialId": "src-1f74x1w",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "nea-news"
-    ],
-    "firstPublishedAt": "2026-11-05T00:00:00.000Z",
-    "latestPublishedAt": "2026-11-05T00:00:00.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-1f74x1w",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "国家能源局新闻动态"
-    ]
-  },
-  {
-    "id": "story-19x53nx",
-    "rootId": "src-1mh7698",
-    "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "digest": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "latest": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "memberIds": [
-      "src-1mh7698"
-    ],
-    "facts": [
-      {
-        "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "国家能源局新闻动态",
-        "materialId": "src-1mh7698",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "nea-news"
-    ],
-    "firstPublishedAt": "2026-11-05T00:00:00.000Z",
-    "latestPublishedAt": "2026-11-05T00:00:00.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-1mh7698",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "国家能源局新闻动态"
-    ]
-  },
-  {
     "id": "story-1nlumpe",
     "rootId": "src-16gpf58",
     "title": "Kelvin Wong 新演讲：在 PWMA 2026年财富管理行业峰会上的主题演讲",
@@ -66803,8 +66386,8 @@
     "id": "story-12kz9b2",
     "rootId": "src-ttc43l",
     "title": "海南推进城乡建设低碳转型 全面推广绿色建筑",
-    "digest": "海南推进城乡建设低碳转型 全面推广绿色建筑",
-    "latest": "海南推进城乡建设低碳转型 全面推广绿色建筑",
+    "digest": "海南省住房和城乡建设厅勘察设计与科技处处长林明泉在《海南省应对气候变化的政策与行动2026年度报告》白皮书新闻发布会上介绍，海南城镇新建建筑已全面执行绿色建筑基本级标准，新建绿色建筑面积占城镇新建建筑面积比例提高至100%。截至2025年底，一星级及以上绿色建筑面积占比达到30%，2026年计划达到33%。2025年以来，全省新建城镇建筑项目采用装配式建造的占比已超过80%，并全面实施负面清单管理。海南近期正组织开展首批“博鳌评价”城乡建设零碳评价工作，对6个项目开展技术评审。",
+    "latest": "海南省住房和城乡建设厅勘察设计与科技处处长林明泉在《海南省应对气候变化的政策与行动2026年度报告》白皮书新闻发布会上介绍，海南城镇新建建筑已全面执行绿色建筑基本级标准，新建绿色建筑面积占城镇新建建筑面积比例提高至100%。截至2025年底，一星级及以上绿色建筑面积占比达到30%，2026年计划达到33%。2025年以来，全省新建城镇建筑项目采用装配式建造的占比已超过80%，并全面实施负面清单管理。海南近期正组织开展首批“博鳌评价”城乡建设零碳评价工作，对6个项目开展技术评审。",
     "memberIds": [
       "src-ttc43l"
     ],
@@ -72968,7 +72551,7 @@
     "rootId": "src-1qi7lwq",
     "title": "Nelson Design - 商业与人权中心",
     "digest": "纳尔逊设计商业与人权中心",
-    "latest": "Social Media and Content Officer    Business and Human Rights Centre",
+    "latest": "社交媒体与内容官员 - 商业与人权中心",
     "memberIds": [
       "src-1qi7lwq",
       "src-ln6dcq",
@@ -73315,7 +72898,7 @@
         "extractionStatus": "unverified"
       },
       {
-        "title": "Social Media and Content Offic",
+        "title": "社交媒体与内容官员 - 商业与人权中心",
         "subject": "",
         "action": "",
         "object": "",
@@ -75441,7 +75024,7 @@
     "rootId": "src-d4850j",
     "title": "“这会改变我的人生”：沙特阿拉伯可再生能源行业移民工人的救济、赔偿与正义 - 商业与人权资源中心",
     "digest": "商业与人权资源中心发布内容，聚焦沙特阿拉伯可再生能源行业移民工人在救济、赔偿与正义方面的处境，并引用一名工人“这会改变我的人生”的说法。",
-    "latest": "“这会改变我的人生”：沙特阿拉伯可再生能源行业移民工人的补救、赔偿与正义 - 商业与人权中心",
+    "latest": "“It would change my life”: Remedy, reparations and justice for migrant workers in Saudi Arabia’s renewable energy industry    Business and Human Rights Centre",
     "memberIds": [
       "src-d4850j",
       "src-sk8ja9",
@@ -75453,7 +75036,8 @@
       "src-177gt83",
       "src-1b9yj2k",
       "src-1vhpuft",
-      "src-165vq82"
+      "src-165vq82",
+      "src-qnud3"
     ],
     "facts": [
       {
@@ -75565,13 +75149,23 @@
         "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
         "materialId": "src-165vq82",
         "extractionStatus": "unverified"
+      },
+      {
+        "title": "“It would change my life”: Rem",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
+        "materialId": "src-qnud3",
+        "extractionStatus": "unverified"
       }
     ],
     "participants": [
       "bhrrc-latest"
     ],
     "firstPublishedAt": "2026-11-16T08:00:00.000Z",
-    "latestPublishedAt": "2026-12-07T08:00:00.000Z",
+    "latestPublishedAt": "2026-12-08T08:00:00.000Z",
     "heat": 0,
     "relations": [
       {
@@ -75626,6 +75220,11 @@
       },
       {
         "memberId": "src-165vq82",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      },
+      {
+        "memberId": "src-qnud3",
         "relation": "SAME_OCCURRENCE",
         "confidence": 1
       }
@@ -98100,49 +97699,6 @@
     ]
   },
   {
-    "id": "story-5ih0c7",
-    "rootId": "src-11dmcvh",
-    "title": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
-    "digest": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
-    "latest": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
-    "memberIds": [
-      "src-11dmcvh"
-    ],
-    "facts": [
-      {
-        "title": "December 2026 International Ac",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "IFRS / ISSB 新闻",
-        "materialId": "src-11dmcvh",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "ifrs-issb"
-    ],
-    "firstPublishedAt": "2026-11-27T00:00:00.000Z",
-    "latestPublishedAt": "2026-11-27T00:00:00.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-11dmcvh",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "IFRS / ISSB 新闻"
-    ]
-  },
-  {
     "id": "story-1d09i8o",
     "rootId": "src-1fsbtjs",
     "title": "普华永道泰国在2026年AMCHAM企业影响力大奖中因可持续发展获得表彰 - 普华永道",
@@ -105177,8 +104733,8 @@
     "id": "story-10c3y8z",
     "rootId": "src-2pv437",
     "title": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整改",
-    "digest": "四川广汉生态环境局经排查确认，广汉市辖区内的四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。此前12月1日，网络反映广汉市与成都市青白江区交界区域存在异味扰民问题，广汉市政府责成生态环境局成立工作组开展全面排查调查。广汉生态环境局表示，下一步将对该企业深入调查，对违法违规行为坚决严肃查处，并及时向社会公布相关情况。",
-    "latest": "四川广汉生态环境局经排查确认，广汉市辖区内的四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。此前12月1日，网络反映广汉市与成都市青白江区交界区域存在异味扰民问题，广汉市政府责成生态环境局成立工作组开展全面排查调查。广汉生态环境局表示，下一步将对该企业深入调查，对违法违规行为坚决严肃查处，并及时向社会公布相关情况。",
+    "digest": "广汉生态环境局经排查确认，四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。此前12月1日网络反映广汉市与成都市青白江区交界区域异味扰民，广汉市政府责成该局成立工作组开展全面排查调查。广汉生态环境局表示，下一步将对企业深入调查，对违法违规行为坚决严肃查处，并及时向社会公布相关情况。",
+    "latest": "广汉生态环境局经排查确认，四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。此前12月1日网络反映广汉市与成都市青白江区交界区域异味扰民，广汉市政府责成该局成立工作组开展全面排查调查。广汉生态环境局表示，下一步将对企业深入调查，对违法违规行为坚决严肃查处，并及时向社会公布相关情况。",
     "memberIds": [
       "src-2pv437"
     ],
@@ -105214,6 +104770,49 @@
     "signalCount": 0,
     "sourceNames": [
       "中国能源报·生态环保（限定 ESG）"
+    ]
+  },
+  {
+    "id": "story-1rct0gs",
+    "rootId": "src-1oitfl2",
+    "title": "EcoVadis Helps Procurement Put a Financial Value on Supply Chain Sustainability",
+    "digest": "A new framework, developed with support from Accenture, turns supplier data into a C-suite ready business case; pilot shows a potential 874% ROI on supply chain sustainability investments when risk is factored in NEW YORK & PARIS – December 02, 2026 – Nearly 70% of procurement leaders name unclear return on investment (ROI) as one of their top barriers to further investment in sustainable procurement. To help address this challenge, EcoVadis, the global standard for resilient, sustainable supply chains, is offering a Value Framework that enables organizations to quantify the potential financial returns from sustainable procurement.",
+    "latest": "A new framework, developed with support from Accenture, turns supplier data into a C-suite ready business case; pilot shows a potential 874% ROI on supply chain sustainability investments when risk is factored in NEW YORK & PARIS – December 02, 2026 – Nearly 70% of procurement leaders name unclear return on investment (ROI) as one of their top barriers to further investment in sustainable procurement. To help address this challenge, EcoVadis, the global standard for resilient, sustainable supply chains, is offering a Value Framework that enables organizations to quantify the potential financial returns from sustainable procurement.",
+    "memberIds": [
+      "src-1oitfl2"
+    ],
+    "facts": [
+      {
+        "title": "EcoVadis Helps Procurement Put",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "EcoVadis 资讯（候选）",
+        "materialId": "src-1oitfl2",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ecovadis-insights"
+    ],
+    "firstPublishedAt": "2026-12-02T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-02T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1oitfl2",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "EcoVadis 资讯（候选）"
     ]
   },
   {
@@ -109181,8 +108780,8 @@
     "id": "story-g889gb",
     "rootId": "src-1dbtxwr",
     "title": "今年前11个月检察机关办理生态环境检察公益诉讼案件3.9万件",
-    "digest": "最高人民检察院12月4日通报，今年前11个月全国检察机关共办理生态环境检察公益诉讼案件3.9万件，其中行政公益诉讼3.2万件、民事公益诉讼0.7万件。最高检同时发布5件生物多样性保护检察公益诉讼典型案例，涵盖野生动物保护、候鸟迁徙安全、快递行业管理、外来入侵物种整治和野生植物种质资源保护等类型。其中陕西一起案件在追究非法猎捕棕头鸦雀、灰喉鸦雀刑事责任的同时，延伸监督寄递和销售环节，督促处罚非法寄递企业、取缔无证网点。最高检公益诉讼检察厅负责人表示，下一步将聚焦跨区域倾倒固体废物、溶洞天坑环境污染、外来入侵物种防控、餐饮油烟大气污染等问题加大办案力度。",
-    "latest": "最高人民检察院12月4日通报，今年前11个月全国检察机关共办理生态环境检察公益诉讼案件3.9万件，其中行政公益诉讼3.2万件、民事公益诉讼0.7万件。最高检同时发布5件生物多样性保护检察公益诉讼典型案例，涵盖野生动物保护、候鸟迁徙安全、快递行业管理、外来入侵物种整治和野生植物种质资源保护等类型。其中陕西一起案件在追究非法猎捕棕头鸦雀、灰喉鸦雀刑事责任的同时，延伸监督寄递和销售环节，督促处罚非法寄递企业、取缔无证网点。最高检公益诉讼检察厅负责人表示，下一步将聚焦跨区域倾倒固体废物、溶洞天坑环境污染、外来入侵物种防控、餐饮油烟大气污染等问题加大办案力度。",
+    "digest": "中国最高人民检察院披露，今年前11个月全国检察机关共办理生态环境检察公益诉讼案件3.9万件，其中行政公益诉讼3.2万件、民事公益诉讼0.7万件。最高检同时发布5件生物多样性保护检察公益诉讼典型案例，涵盖野生动物保护、候鸟迁徙安全、快递行业管理、外来入侵物种整治和野生植物种质资源保护等类型。其中陕西一起案件在追究非法猎捕棕头鸦雀等行为刑事责任的同时，延伸监督寄递、销售环节，督促处罚非法寄递企业并取缔无证网点。最高检公益诉讼检察厅负责人表示，下一步将聚焦跨区域倾倒固体废物、溶洞天坑环境污染、外来入侵物种防控、餐饮油烟大气污染等问题加大办案力度。",
+    "latest": "中国最高人民检察院披露，今年前11个月全国检察机关共办理生态环境检察公益诉讼案件3.9万件，其中行政公益诉讼3.2万件、民事公益诉讼0.7万件。最高检同时发布5件生物多样性保护检察公益诉讼典型案例，涵盖野生动物保护、候鸟迁徙安全、快递行业管理、外来入侵物种整治和野生植物种质资源保护等类型。其中陕西一起案件在追究非法猎捕棕头鸦雀等行为刑事责任的同时，延伸监督寄递、销售环节，督促处罚非法寄递企业并取缔无证网点。最高检公益诉讼检察厅负责人表示，下一步将聚焦跨区域倾倒固体废物、溶洞天坑环境污染、外来入侵物种防控、餐饮油烟大气污染等问题加大办案力度。",
     "memberIds": [
       "src-1dbtxwr"
     ],
@@ -111643,6 +111242,49 @@
     ]
   },
   {
+    "id": "story-1rlivt3",
+    "rootId": "src-1v040wc",
+    "title": "December 2026 International Sustainability Standards Board agenda and meeting papers now available",
+    "digest": "December 2026 International Sustainability Standards Board agenda and meeting papers now available",
+    "latest": "December 2026 International Sustainability Standards Board agenda and meeting papers now available",
+    "memberIds": [
+      "src-1v040wc"
+    ],
+    "facts": [
+      {
+        "title": "December 2026 International Su",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "IFRS / ISSB 新闻",
+        "materialId": "src-1v040wc",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ifrs-issb"
+    ],
+    "firstPublishedAt": "2026-12-07T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-07T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1v040wc",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "IFRS / ISSB 新闻"
+    ]
+  },
+  {
     "id": "story-1qr4v5o",
     "rootId": "src-4qniub",
     "title": "Kelvin Wong新演讲：在CIMA 2026年度晚宴上的主旨演讲",
@@ -112739,8 +112381,8 @@
     "id": "story-7he6z4",
     "rootId": "src-u85yft",
     "title": "随着首席执行官水授权自2023年以来参与度增长两倍，企业在水资源方面的行动加速",
-    "digest": "联合国全球契约与太平洋研究所的联合倡议“首席执行官水授权”宣布，自2023年联合国水事会议以来，背书企业从242家增至700多家，新增近500家。集体行动已在2023年确定的100个优先缺水流域中的35个展开，并已发布四份指导文件，帮助企业设定目标、衡量进展并推进“正向水影响”。该倡议将在2026年联合国水事会议期间介绍进展，其官方边会定于12月10日在阿布扎比举行。",
-    "latest": "联合国全球契约与太平洋研究所的联合倡议“首席执行官水授权”宣布，自2023年联合国水事会议以来，背书企业从242家增至700多家，新增近500家。集体行动已在2023年确定的100个优先缺水流域中的35个展开，并已发布四份指导文件，帮助企业设定目标、衡量进展并推进“正向水影响”。该倡议将在2026年联合国水事会议期间介绍进展，其官方边会定于12月10日在阿布扎比举行。",
+    "digest": "联合国全球契约与太平洋研究所的联合倡议“首席执行官水授权”宣布，自2023年联合国水大会以来，背书该倡议的企业从242家增至700多家，新增近500家。集体行动已在2023年确定的100个优先缺水流域中的35个展开，同时已发布四份指导文件，帮助企业设定目标、衡量进展并推进“正向水影响”。该倡议将在2026年联合国水大会期间介绍进展，并举办主题为“从承诺到成果”的官方边会。",
+    "latest": "联合国全球契约与太平洋研究所的联合倡议“首席执行官水授权”宣布，自2023年联合国水大会以来，背书该倡议的企业从242家增至700多家，新增近500家。集体行动已在2023年确定的100个优先缺水流域中的35个展开，同时已发布四份指导文件，帮助企业设定目标、衡量进展并推进“正向水影响”。该倡议将在2026年联合国水大会期间介绍进展，并举办主题为“从承诺到成果”的官方边会。",
     "memberIds": [
       "src-u85yft"
     ],
@@ -113194,7 +112836,8 @@
     "latest": "习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代表大会开幕式上强调 坚定文化自信 矢志创新创造 努力实干担当 不断开创文艺事业繁荣发展新局面",
     "memberIds": [
       "src-1lsk0fc",
-      "src-r9t19i"
+      "src-r9t19i",
+      "src-8nenqm"
     ],
     "facts": [
       {
@@ -113216,6 +112859,16 @@
         "sourceAttribution": "福建省工业和信息化厅",
         "materialId": "src-r9t19i",
         "extractionStatus": "unverified"
+      },
+      {
+        "title": "习近平在中国文联第十二次全国代表大会 中国作协第十一次全国代",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-8nenqm",
+        "extractionStatus": "unverified"
       }
     ],
     "participants": [
@@ -113223,7 +112876,7 @@
       "fujian-gxt"
     ],
     "firstPublishedAt": "2026-12-08T00:00:00.000Z",
-    "latestPublishedAt": "2026-12-09T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-10T00:00:00.000Z",
     "heat": 0,
     "relations": [
       {
@@ -113233,6 +112886,11 @@
       },
       {
         "memberId": "src-r9t19i",
+        "relation": "SAME_STORY",
+        "confidence": 0.7258540039758127
+      },
+      {
+        "memberId": "src-8nenqm",
         "relation": "SAME_STORY",
         "confidence": 0.7258540039758127
       }
@@ -114318,15 +113976,15 @@
   {
     "id": "story-8uvf0q",
     "rootId": "src-qcpbnt",
-    "title": "Why fair financing matters for economic mobility",
-    "digest": "Author Antony Bugg-Levine explains how expanding access to fair financing can help Americans turn hard work and opportunity into ownership, security, and mobility.",
-    "latest": "Author Antony Bugg-Levine explains how expanding access to fair financing can help Americans turn hard work and opportunity into ownership, security, and mobility.",
+    "title": "为什么公平融资对经济流动性至关重要",
+    "digest": "作者安东尼·巴格-莱文解释了扩大公平融资渠道如何帮助美国人将辛勤工作和机会转化为所有权、保障和流动性。",
+    "latest": "作者安东尼·巴格-莱文解释了扩大公平融资渠道如何帮助美国人将辛勤工作和机会转化为所有权、保障和流动性。",
     "memberIds": [
       "src-qcpbnt"
     ],
     "facts": [
       {
-        "title": "Why fair financing matters for",
+        "title": "为什么公平融资对经济流动性至关重要",
         "subject": "",
         "action": "",
         "object": "",
@@ -114361,15 +114019,15 @@
   {
     "id": "story-1cvay8y",
     "rootId": "src-c3qh1f",
-    "title": "The next phase of AI infrastructure",
-    "digest": "Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers.",
-    "latest": "Vertiv CEO Giordano Albertazzi on why integration, efficiency, scale, and speed will define the decade ahead for data centers.",
+    "title": "人工智能基础设施的下一阶段",
+    "digest": "Vertiv首席执行官乔尔达诺·阿尔贝塔齐谈为何整合、效率、规模和速度将定义数据中心未来十年。",
+    "latest": "Vertiv首席执行官乔尔达诺·阿尔贝塔齐谈为何整合、效率、规模和速度将定义数据中心未来十年。",
     "memberIds": [
       "src-c3qh1f"
     ],
     "facts": [
       {
-        "title": "The next phase of AI infrastru",
+        "title": "人工智能基础设施的下一阶段",
         "subject": "",
         "action": "",
         "object": "",
@@ -114404,15 +114062,15 @@
   {
     "id": "story-q93jpo",
     "rootId": "src-10kr1il",
-    "title": "M3 CEO Itaru Tanimura: A philosophy of continuous challenge",
-    "digest": "Itaru Tanimura, one of Japan’s leading executives, unpacks his journey to success with M3.",
-    "latest": "Itaru Tanimura, one of Japan’s leading executives, unpacks his journey to success with M3.",
+    "title": "M3首席执行官谷村格：持续挑战的哲学",
+    "digest": "日本领先高管之一谷村格讲述他在M3走向成功的历程。",
+    "latest": "日本领先高管之一谷村格讲述他在M3走向成功的历程。",
     "memberIds": [
       "src-10kr1il"
     ],
     "facts": [
       {
-        "title": "M3 CEO Itaru Tanimura: A philo",
+        "title": "M3首席执行官谷村格：持续挑战的哲学",
         "subject": "",
         "action": "",
         "object": "",
@@ -114749,8 +114407,8 @@
     "id": "story-1v20twf",
     "rootId": "src-1g9ekp6",
     "title": "新加坡在修订后的可持续金融分类法中放宽天然气标准，引发监管疑问",
-    "digest": "新加坡可持续金融协会11月发布《新加坡-亚洲可持续金融分类法》第二版，将2030年前“转型”标签发电项目的排放上限从220gCO2e/kWh提高59%至350gCO2e/kWh。Energy Shift Institute的Christina Ng指出，这几乎等同于新加坡对新燃气机组的现行要求，现代燃气电厂仅凭达标即可获得转型标签。修订还允许燃气电厂以未来具备减排能力而非当前减排获得标签，并删除了氢混烧比例要求和可再生能源替代比较。新加坡金融管理局将相关问题转交协会回应。",
-    "latest": "新加坡可持续金融协会11月发布《新加坡-亚洲可持续金融分类法》第二版，将2030年前“转型”标签发电项目的排放上限从220gCO2e/kWh提高59%至350gCO2e/kWh。Energy Shift Institute的Christina Ng指出，这几乎等同于新加坡对新燃气机组的现行要求，现代燃气电厂仅凭达标即可获得转型标签。修订还允许燃气电厂以未来具备减排能力而非当前减排获得标签，并删除了氢混烧比例要求和可再生能源替代比较。新加坡金融管理局将相关问题转交协会回应。",
+    "digest": "新加坡可持续金融协会（SSFA）发布第二版新加坡-亚洲可持续金融分类法，在能源、水运、钢铁和数据中心领域更新了标准。分析人士指出，修订将过渡标签发电的排放上限在2030年前提高59%至350gCO2e/kWh，与新加坡对新燃气电厂已有的355gCO2e/kWh要求接近，意味着现代燃气电厂仅凭满足现行标准即可获得“过渡”标签。修订还取消了首版中的两项保障措施：氢气掺混最低比例要求和与可再生能源替代方案的比较。SSFA表示修订与包括国际能源署在内的国际标准一致，电力门槛取自欧盟联合研究中心的全球能源与气候展望2024情景。",
+    "latest": "新加坡可持续金融协会（SSFA）发布第二版新加坡-亚洲可持续金融分类法，在能源、水运、钢铁和数据中心领域更新了标准。分析人士指出，修订将过渡标签发电的排放上限在2030年前提高59%至350gCO2e/kWh，与新加坡对新燃气电厂已有的355gCO2e/kWh要求接近，意味着现代燃气电厂仅凭满足现行标准即可获得“过渡”标签。修订还取消了首版中的两项保障措施：氢气掺混最低比例要求和与可再生能源替代方案的比较。SSFA表示修订与包括国际能源署在内的国际标准一致，电力门槛取自欧盟联合研究中心的全球能源与气候展望2024情景。",
     "memberIds": [
       "src-1g9ekp6"
     ],
@@ -114835,8 +114493,8 @@
     "id": "story-pn00wg",
     "rootId": "src-88tyfc",
     "title": "商务部等8部门关于印发《数字贸易重点领域指导目录》的通知",
-    "digest": "商务部等8部门关于印发《数字贸易重点领域指导目录》的通知",
-    "latest": "商务部等8部门关于印发《数字贸易重点领域指导目录》的通知",
+    "digest": "商务部会同中央宣传部、中央网信办、工业和信息化部、文化和旅游部、中国人民银行、国家数据局、国家外汇局联合编制并印发《数字贸易重点领域指导目录》，供各地相关工作参考。通知要求各省、自治区、直辖市及计划单列市、新疆生产建设兵团商务、宣传、网信、工业和信息化、文化和旅游、数据、外汇主管部门结合实际，积极支持数字贸易发展。通知称，编制该目录旨在贯彻落实党中央、国务院关于数字贸易改革创新发展的决策部署，进一步明确数字贸易发展导向。",
+    "latest": "商务部会同中央宣传部、中央网信办、工业和信息化部、文化和旅游部、中国人民银行、国家数据局、国家外汇局联合编制并印发《数字贸易重点领域指导目录》，供各地相关工作参考。通知要求各省、自治区、直辖市及计划单列市、新疆生产建设兵团商务、宣传、网信、工业和信息化、文化和旅游、数据、外汇主管部门结合实际，积极支持数字贸易发展。通知称，编制该目录旨在贯彻落实党中央、国务院关于数字贸易改革创新发展的决策部署，进一步明确数字贸易发展导向。",
     "memberIds": [
       "src-88tyfc"
     ],
@@ -115312,15 +114970,15 @@
   {
     "id": "story-96fs5d",
     "rootId": "src-j5usc3",
-    "title": "Commission proposes comprehensive package to make EU supply chains more resilient and strengthen its trade toolbox",
-    "digest": "Today, the European Commission adopted the DiversifyEU package, a comprehensive approach to strengthening EU economic security by diversifying supply chains, reducing dependencies in strategic sectors, and equipping itself with the necessary response tools.",
-    "latest": "Today, the European Commission adopted the DiversifyEU package, a comprehensive approach to strengthening EU economic security by diversifying supply chains, reducing dependencies in strategic sectors, and equipping itself with the necessary response tools.",
+    "title": "委员会提出全面方案，使欧盟供应链更具韧性并强化其贸易工具箱",
+    "digest": "今天，欧盟委员会通过了“多元化欧盟”一揽子计划，这是一项全面举措，旨在通过多元化供应链、减少战略部门的依赖，并配备必要的应对工具来加强欧盟经济安全。",
+    "latest": "今天，欧盟委员会通过了“多元化欧盟”一揽子计划，这是一项全面举措，旨在通过多元化供应链、减少战略部门的依赖，并配备必要的应对工具来加强欧盟经济安全。",
     "memberIds": [
       "src-j5usc3"
     ],
     "facts": [
       {
-        "title": "Commission proposes comprehens",
+        "title": "委员会提出全面方案，使欧盟供应链更具韧性并强化其贸易工具箱",
         "subject": "",
         "action": "",
         "object": "",
@@ -115356,8 +115014,8 @@
     "id": "story-1q4kq7a",
     "rootId": "src-pyadbu",
     "title": "新西兰高等法院裁定，新西兰“含糊”的减排计划不合法",
-    "digest": "新西兰高等法院法官David Boldt裁定，政府2026至2030年减排计划“不充分”，无法提供实现法定排放预算所需的信心，并指示气候变化部长Simon Watts重新考虑该计划。这是新西兰减排计划首次面临诉讼，由Lawyers for Climate Action NZ和Environmental Law Initiative代表300多名律师于2025年6月提起。裁决作出前一天，官方预测显示现行政策无法实现2050年净零目标。Boldt还认定政府对第一份减排计划的咨询“存在严重缺陷”，但驳回了关于第二份计划咨询不足的诉求。",
-    "latest": "新西兰高等法院法官David Boldt裁定，政府2026至2030年减排计划“不充分”，无法提供实现法定排放预算所需的信心，并指示气候变化部长Simon Watts重新考虑该计划。这是新西兰减排计划首次面临诉讼，由Lawyers for Climate Action NZ和Environmental Law Initiative代表300多名律师于2025年6月提起。裁决作出前一天，官方预测显示现行政策无法实现2050年净零目标。Boldt还认定政府对第一份减排计划的咨询“存在严重缺陷”，但驳回了关于第二份计划咨询不足的诉求。",
+    "digest": "新西兰高等法院裁定，政府2026至2030年的减排计划“不合法”，因其“不足以提供所需信心”确保减排目标实现。法官David Boldt要求气候变化部长Simon Watts重新考虑该计划，并指出“对未来措施的含糊承诺无法克服不合规风险”。这是新西兰减排计划首次面临诉讼，由代表300多名律师的Lawyers for Climate Action NZ和Environmental Law Initiative提起。裁决作出前一天，官方预测显示新西兰现有政策无法实现2050年净零目标。法院还认定政府对第一份减排计划的咨询“存在严重缺陷”，但驳回了关于第二份计划咨询不足的诉求。",
+    "latest": "新西兰高等法院裁定，政府2026至2030年的减排计划“不合法”，因其“不足以提供所需信心”确保减排目标实现。法官David Boldt要求气候变化部长Simon Watts重新考虑该计划，并指出“对未来措施的含糊承诺无法克服不合规风险”。这是新西兰减排计划首次面临诉讼，由代表300多名律师的Lawyers for Climate Action NZ和Environmental Law Initiative提起。裁决作出前一天，官方预测显示新西兰现有政策无法实现2050年净零目标。法院还认定政府对第一份减排计划的咨询“存在严重缺陷”，但驳回了关于第二份计划咨询不足的诉求。",
     "memberIds": [
       "src-pyadbu"
     ],
@@ -115657,8 +115315,8 @@
     "id": "story-10ktrxc",
     "rootId": "src-eglz0l",
     "title": "Ares收购Copenhagen Infrastructure Partners股份，以扩大能源转型投资",
-    "digest": "另类资产管理公司Ares与专注于能源转型的投资管理公司Copenhagen Infrastructure Partners（CIP）宣布",
-    "latest": "另类资产管理公司Ares与专注于能源转型的投资管理公司Copenhagen Infrastructure Partners（CIP）宣布",
+    "digest": "Ares与专注能源转型的投资管理公司Copenhagen Infrastructure Partners（CIP）建立战略合作，共同开发能源基础设施投资方案并联合投资可再生能源和电力基础设施。作为合作的一部分，Ares从风电整机企业Vestas手中收购CIP 2.5%的股权。CIP成立于2012年，管理16只基金，项目遍布30多个国家，迄今募资约450亿欧元。双方合作聚焦为机构、财富和保险投资者开发差异化投资产品、在各自全球平台开展联合投资，以及提供定制资本和融资方案。Vestas在2020年曾收购CIP 25%少数股权，交易后仍将是重要股东，CIP继续由高级合伙人领导和多数持有。",
+    "latest": "Ares与专注能源转型的投资管理公司Copenhagen Infrastructure Partners（CIP）建立战略合作，共同开发能源基础设施投资方案并联合投资可再生能源和电力基础设施。作为合作的一部分，Ares从风电整机企业Vestas手中收购CIP 2.5%的股权。CIP成立于2012年，管理16只基金，项目遍布30多个国家，迄今募资约450亿欧元。双方合作聚焦为机构、财富和保险投资者开发差异化投资产品、在各自全球平台开展联合投资，以及提供定制资本和融资方案。Vestas在2020年曾收购CIP 25%少数股权，交易后仍将是重要股东，CIP继续由高级合伙人领导和多数持有。",
     "memberIds": [
       "src-eglz0l"
     ],
@@ -115785,15 +115443,15 @@
   {
     "id": "story-ebqs6k",
     "rootId": "src-1b23dk0",
-    "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
-    "digest": "When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14. On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would never have been in class.",
-    "latest": "When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14. On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would never have been in class.",
+    "title": "“我在这个孩子身上看到了自己”：马特·达蒙加入联合国推动自下而上为水资源融资",
+    "digest": "当好莱坞明星马特·达蒙在赞比亚农村遇到一名梦想成为护士的女学生时，他回想起了自己14岁时的情景。周三，他在阿布扎比举行的联合国水事会议上表示，如果她偏远家附近没有一口水井，她永远不可能坐在教室里。",
+    "latest": "当好莱坞明星马特·达蒙在赞比亚农村遇到一名梦想成为护士的女学生时，他回想起了自己14岁时的情景。周三，他在阿布扎比举行的联合国水事会议上表示，如果她偏远家附近没有一口水井，她永远不可能坐在教室里。",
     "memberIds": [
       "src-1b23dk0"
     ],
     "facts": [
       {
-        "title": "‘I saw myself in this kid’: Ma",
+        "title": "“我在这个孩子身上看到了自己”：马特·达蒙加入联合国推动自下",
         "subject": "",
         "action": "",
         "object": "",
@@ -115871,15 +115529,15 @@
   {
     "id": "story-svoohx",
     "rootId": "src-1hcbbgl",
-    "title": "Rivan Raises $100 Million to Build Supply Chain for Low-Cost Synthetic Fuels",
-    "digest": "Synthetic fuels hardware manufacturer Rivan Industries announced that it has raised $100 million in a",
-    "latest": "Synthetic fuels hardware manufacturer Rivan Industries announced that it has raised $100 million in a",
+    "title": "Rivan筹集1亿美元，为低成本合成燃料构建供应链",
+    "digest": "合成燃料硬件制造商Rivan Industries宣布，它已筹集1亿美元",
+    "latest": "合成燃料硬件制造商Rivan Industries宣布，它已筹集1亿美元",
     "memberIds": [
       "src-1hcbbgl"
     ],
     "facts": [
       {
-        "title": "Rivan Raises $100 Million to B",
+        "title": "Rivan筹集1亿美元，为低成本合成燃料构建供应链",
         "subject": "",
         "action": "",
         "object": "",
@@ -115914,15 +115572,15 @@
   {
     "id": "story-kd8ltx",
     "rootId": "src-1xs4i6a",
-    "title": "Labor’s latest dire emissions data has been quietly buried. A look at the absurd figures shows why | Greg Jericho",
-    "digest": "If emissions reduce at the languid pace they have in the past year, we can kiss goodbye to net zero by 2050 – in fact, we won’t even get there this century Every three months the government releases the quarterly greenhouse gas emissions data. And every three months it gets mostly ignored. This time around, the figures were so dire the government seems to have tried to ignore both this release and their projections for emissions until 2040.",
-    "latest": "If emissions reduce at the languid pace they have in the past year, we can kiss goodbye to net zero by 2050 – in fact, we won’t even get there this century Every three months the government releases the quarterly greenhouse gas emissions data. And every three months it gets mostly ignored. This time around, the figures were so dire the government seems to have tried to ignore both this release and their projections for emissions until 2040.",
+    "title": "工党最新的糟糕排放数据被悄悄掩埋。看看这些荒谬的数字就能明白原因 | 格雷格·杰里科",
+    "digest": "如果排放量以过去一年的缓慢速度减少，我们可以告别2050年净零目标——事实上，我们甚至在本世纪都无法实现。政府每三个月发布一次季度温室气体排放数据。而每三个月，这些数据大多被忽视。这一次，数字如此糟糕，政府似乎试图同时忽视这份发布及其对2040年前排放的预测。",
+    "latest": "如果排放量以过去一年的缓慢速度减少，我们可以告别2050年净零目标——事实上，我们甚至在本世纪都无法实现。政府每三个月发布一次季度温室气体排放数据。而每三个月，这些数据大多被忽视。这一次，数字如此糟糕，政府似乎试图同时忽视这份发布及其对2040年前排放的预测。",
     "memberIds": [
       "src-1xs4i6a"
     ],
     "facts": [
       {
-        "title": "Labor’s latest dire emissions ",
+        "title": "工党最新的糟糕排放数据被悄悄掩埋。看看这些荒谬的数字就能明白",
         "subject": "",
         "action": "",
         "object": "",
@@ -115957,15 +115615,15 @@
   {
     "id": "story-1hchtjq",
     "rootId": "src-2m7v79",
-    "title": "Global Sustainability Reporting Adoption Hits Record 83% Among Large Companies: KPMG Survey",
-    "digest": "Sustainability reporting rates among large companies globally continued to increase over the past two years",
-    "latest": "Sustainability reporting rates among large companies globally continued to increase over the past two years",
+    "title": "全球大型企业采用可持续发展报告的比例创纪录达到83%：毕马威调查",
+    "digest": "毕马威《2026年可持续发展报告调查》显示，全球大型企业可持续发展报告采用率升至83%，较两年前的79%继续上升，G250企业维持在96%。调查覆盖55个国家和地区的5500家企业，发现G250企业双重重要性评估使用率从50%升至77%，获得独立鉴证的比例升至80%。同时，自愿性GRI标准使用率明显下降，G250企业从77%降至53%，欧洲降幅最大，与CSRD强制报告实施同步。报告首次考察范围三排放，76%的G250报告企业披露相关数据。",
+    "latest": "毕马威《2026年可持续发展报告调查》显示，全球大型企业可持续发展报告采用率升至83%，较两年前的79%继续上升，G250企业维持在96%。调查覆盖55个国家和地区的5500家企业，发现G250企业双重重要性评估使用率从50%升至77%，获得独立鉴证的比例升至80%。同时，自愿性GRI标准使用率明显下降，G250企业从77%降至53%，欧洲降幅最大，与CSRD强制报告实施同步。报告首次考察范围三排放，76%的G250报告企业披露相关数据。",
     "memberIds": [
       "src-2m7v79"
     ],
     "facts": [
       {
-        "title": "Global Sustainability Reportin",
+        "title": "全球大型企业采用可持续发展报告的比例创纪录达到83%：毕马威",
         "subject": "",
         "action": "",
         "object": "",
@@ -115998,17 +115656,103 @@
     ]
   },
   {
+    "id": "story-odv3wq",
+    "rootId": "src-18rizgd",
+    "title": "Business value and disruption from AI",
+    "digest": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI strengthens and move early.",
+    "latest": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI strengthens and move early.",
+    "memberIds": [
+      "src-18rizgd"
+    ],
+    "facts": [
+      {
+        "title": "Business value and disruption ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-18rizgd",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mckinsey-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-09T16:00:00.000Z",
+    "latestPublishedAt": "2026-12-09T16:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-18rizgd",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "麦肯锡可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-1krycw1",
+    "rootId": "src-vhf8xh",
+    "title": "The future of marketing: Unlocking enterprise growth with AI",
+    "digest": "CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the organization, not just adopting the tools.",
+    "latest": "CEOs expect measurable growth from marketing. CMOs can reinvent marketing using agentic AI as a true engine of growth, but success requires redesigning the organization, not just adopting the tools.",
+    "memberIds": [
+      "src-vhf8xh"
+    ],
+    "facts": [
+      {
+        "title": "The future of marketing: Unloc",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-vhf8xh",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mckinsey-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-09T16:00:00.000Z",
+    "latestPublishedAt": "2026-12-09T16:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-vhf8xh",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "麦肯锡可持续发展洞察"
+    ]
+  },
+  {
     "id": "story-1n0zne3",
     "rootId": "src-1dmne7b",
-    "title": "Sustainability Reports Grow Universal for Big Companies Globally - Bloomberg Law News",
-    "digest": "Sustainability Reports Grow Universal for Big Companies Globally    Bloomberg Law News",
-    "latest": "Sustainability Reports Grow Universal for Big Companies Globally    Bloomberg Law News",
+    "title": "可持续发展报告在全球大型企业中日益普及 - 彭博法律新闻",
+    "digest": "可持续发展报告在全球大型企业中日益普及 - 彭博法律新闻",
+    "latest": "可持续发展报告在全球大型企业中日益普及 - 彭博法律新闻",
     "memberIds": [
       "src-1dmne7b"
     ],
     "facts": [
       {
-        "title": "Sustainability Reports Grow Un",
+        "title": "可持续发展报告在全球大型企业中日益普及 - 彭博法律新闻",
         "subject": "",
         "action": "",
         "object": "",
@@ -116097,6 +115841,495 @@
     "signalCount": 0,
     "sourceNames": [
       "国家发改委新闻动态"
+    ]
+  },
+  {
+    "id": "story-li8h0j",
+    "rootId": "src-hzcfz6",
+    "title": "November becomes first month to exceed 2°C above pre-industrial levels: Copernicus",
+    "digest": "November becomes first month to exceed 2°C above pre-industrial levels: Copernicus",
+    "latest": "November becomes first month to exceed 2°C above pre-industrial levels: Copernicus",
+    "memberIds": [
+      "src-hzcfz6"
+    ],
+    "facts": [
+      {
+        "title": "November becomes first month t",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Eco-Business（亚洲 ESG 新闻）",
+        "materialId": "src-hzcfz6",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "eco-business"
+    ],
+    "firstPublishedAt": "2026-12-10T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-10T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-hzcfz6",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "Eco-Business（亚洲 ESG 新闻）"
+    ]
+  },
+  {
+    "id": "story-1sejtvz",
+    "rootId": "src-1vsa3wh",
+    "title": "How AI Is Reshaping the Consumer Purchase Journey",
+    "digest": "How AI Is Reshaping the Consumer Purchase Journey",
+    "latest": "How AI Is Reshaping the Consumer Purchase Journey",
+    "memberIds": [
+      "src-1vsa3wh"
+    ],
+    "facts": [
+      {
+        "title": "How AI Is Reshaping the Consum",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "BCG 可持续发展洞察",
+        "materialId": "src-1vsa3wh",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "bcg-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-10T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-10T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1vsa3wh",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "BCG 可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-4qgq4h",
+    "rootId": "src-76q0lc",
+    "title": "Want More Value from AI? Start by Reducing Costs.",
+    "digest": "Want More Value from AI? Start by Reducing Costs.",
+    "latest": "Want More Value from AI? Start by Reducing Costs.",
+    "memberIds": [
+      "src-76q0lc"
+    ],
+    "facts": [
+      {
+        "title": "Want More Value from AI? Start",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "BCG 可持续发展洞察",
+        "materialId": "src-76q0lc",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "bcg-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-10T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-10T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-76q0lc",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "BCG 可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-cugmma",
+    "rootId": "src-55aqxt",
+    "title": "Stop Describing Your Culture. Start Practicing It.",
+    "digest": "Stop Describing Your Culture. Start Practicing It.",
+    "latest": "Stop Describing Your Culture. Start Practicing It.",
+    "memberIds": [
+      "src-55aqxt"
+    ],
+    "facts": [
+      {
+        "title": "Stop Describing Your Culture. ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "BCG 可持续发展洞察",
+        "materialId": "src-55aqxt",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "bcg-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-10T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-10T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-55aqxt",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "BCG 可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-z30o67",
+    "rootId": "src-nsengh",
+    "title": "“坚定信心、攻坚克难，推动高质量发展行稳致远”——以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好",
+    "digest": "“坚定信心、攻坚克难，推动高质量发展行稳致远”——以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好",
+    "latest": "“坚定信心、攻坚克难，推动高质量发展行稳致远”——以习近平同志为核心的党中央引领“十五五”开局之年中国经济向新向优向好",
+    "memberIds": [
+      "src-nsengh",
+      "src-1mujzit"
+    ],
+    "facts": [
+      {
+        "title": "“坚定信心、攻坚克难，推动高质量发展行稳致远”——以习近平同",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-nsengh",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "“坚定信心、攻坚克难，推动高质量发展行稳致远”——以习近平同",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-1mujzit",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "fujian-gxt"
+    ],
+    "firstPublishedAt": "2026-12-10T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-10T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-nsengh",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      },
+      {
+        "memberId": "src-1mujzit",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "福建省工业和信息化厅"
+    ]
+  },
+  {
+    "id": "story-ihnx9j",
+    "rootId": "src-z5vd3i",
+    "title": "罗源湾畔“新”潮涌",
+    "digest": "罗源湾畔“新”潮涌",
+    "latest": "罗源湾畔“新”潮涌",
+    "memberIds": [
+      "src-z5vd3i"
+    ],
+    "facts": [
+      {
+        "title": "罗源湾畔“新”潮涌",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-z5vd3i",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "fujian-gxt"
+    ],
+    "firstPublishedAt": "2026-12-10T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-10T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-z5vd3i",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "福建省工业和信息化厅"
+    ]
+  },
+  {
+    "id": "story-1dnrob5",
+    "rootId": "src-4otd1g",
+    "title": "闽台光电企业携手布新局",
+    "digest": "闽台光电企业携手布新局",
+    "latest": "闽台光电企业携手布新局",
+    "memberIds": [
+      "src-4otd1g"
+    ],
+    "facts": [
+      {
+        "title": "闽台光电企业携手布新局",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-4otd1g",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "fujian-gxt"
+    ],
+    "firstPublishedAt": "2026-12-10T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-10T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-4otd1g",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "福建省工业和信息化厅"
+    ]
+  },
+  {
+    "id": "story-rfscwc",
+    "rootId": "src-a5mab",
+    "title": "海峡风正劲 向智启新程",
+    "digest": "海峡风正劲 向智启新程",
+    "latest": "海峡风正劲 向智启新程",
+    "memberIds": [
+      "src-a5mab"
+    ],
+    "facts": [
+      {
+        "title": "海峡风正劲 向智启新程",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-a5mab",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "fujian-gxt"
+    ],
+    "firstPublishedAt": "2026-12-10T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-10T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-a5mab",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "福建省工业和信息化厅"
+    ]
+  },
+  {
+    "id": "story-prr1q5",
+    "rootId": "src-1wd3q5l",
+    "title": "工业文化系列活动第二场走进三明",
+    "digest": "工业文化系列活动第二场走进三明",
+    "latest": "工业文化系列活动第二场走进三明",
+    "memberIds": [
+      "src-1wd3q5l"
+    ],
+    "facts": [
+      {
+        "title": "工业文化系列活动第二场走进三明",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-1wd3q5l",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "fujian-gxt"
+    ],
+    "firstPublishedAt": "2026-12-10T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-10T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1wd3q5l",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "福建省工业和信息化厅"
+    ]
+  },
+  {
+    "id": "story-ewmwlk",
+    "rootId": "src-f6uoqm",
+    "title": "第三届网络安全创新论坛开幕",
+    "digest": "第三届网络安全创新论坛开幕",
+    "latest": "第三届网络安全创新论坛开幕",
+    "memberIds": [
+      "src-f6uoqm"
+    ],
+    "facts": [
+      {
+        "title": "第三届网络安全创新论坛开幕",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-f6uoqm",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cac-policy"
+    ],
+    "firstPublishedAt": "2026-12-10T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-10T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-f6uoqm",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中央网信办政策与要闻"
+    ]
+  },
+  {
+    "id": "story-1vvivx",
+    "rootId": "src-nying",
+    "title": "UN land report: Five key takeaways for climate, food, nature and people",
+    "digest": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.… The post UN land report: Five key takeaways for climate, food, nature and people appeared first on Carbon Brief .",
+    "latest": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.… The post UN land report: Five key takeaways for climate, food, nature and people appeared first on Carbon Brief .",
+    "memberIds": [
+      "src-nying"
+    ],
+    "facts": [
+      {
+        "title": "UN land report: Five key takea",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Carbon Brief",
+        "materialId": "src-nying",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "carbon-brief"
+    ],
+    "firstPublishedAt": "2026-12-10T06:00:00.000Z",
+    "latestPublishedAt": "2026-12-10T06:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-nying",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "Carbon Brief"
     ]
   }
 ]
