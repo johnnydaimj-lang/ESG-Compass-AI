@@ -9,17 +9,17 @@ test("empty qualitative drafts retain unknowns and cannot acquire model losses o
   assert.equal(paper.boundary.entity, "待补充");
   assert.equal(paper.rows[2].statement, "待补充");
   assert.equal(paper.rows[2].status, "待确认");
-  assert.ok(paper.gaps.includes("待补充：报告主体"));
+  assert.ok(paper.gaps.includes("待补充：研究对象"));
   assert.equal(paper.mode, "qualitative_only");
   assert.ok(!("annualExpectedLoss" in paper) && !("operations" in paper));
 });
 test("user-supplied measures and sources remain attributed and unverified in every export", () => {
   const paper = buildClimateWorkpaper({ ...EMPTY_WORKPAPER, entity: "测试企业", response: "拟增设备用冷却", responseStatus: "planned", responseEvidence: "内部计划第3页，2026-11-30" }, context);
-  assert.equal(paper.rows[2].status, "企业填报的计划");
+  assert.equal(paper.rows[2].status, "计划中的措施");
   assert.equal(paper.evidence[3].role, "user_supplied_unverified");
   for (const exported of [workpaperMarkdown(paper), workpaperCsv(paper), JSON.stringify(paper)]) {
     assert.ok(exported.includes("enterprise-response") && exported.includes("内部计划第3页"));
-    assert.ok(exported.includes("企业填报的计划"));
+    assert.ok(exported.includes("计划中的措施"));
     assert.ok(!exported.includes("已实现"));
   }
 });

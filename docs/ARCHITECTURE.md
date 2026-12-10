@@ -1,5 +1,7 @@
 # ESG Compass v2 架构说明
 
+2026-12-10个人研究实现：climate-research.ts提供三行证据类别、来源/定位/可选资料日期、精确输入版本绑定的个人自查和可选停工算术；版本包括情景原文来源/版本/核对信息。climate-workpaper.ts输出schemaVersion=2、personal-research-2，状态恒为draft_unreviewed。条件测算仅复用calculateOperations的单次贡献毛利减少与修复支出合计，不接教学默认值、概率损失或CLIMADA结果。ClimateWorkpaper三步与按需展开保持，内存态、离开提醒、三格式导出，无新增接口/账号/自动保存。修改相关输入后自查状态重新派生；研究情景保留旧稿，明确采用当前设置后更新。
+
 2026-12-10整改：KnowledgeTopicBrowser移除第二sticky导航；regulations仅对气候recent-updates增加标题主题门禁，保留一般lookup及首页；knowledge-policy支持registeredOn/additionalZoneRegisteredOn，复用旧核对记录不回填历史覆盖；气候资料用现有UI。knowledge-monitor保留supersededBy与有限复核，目标只匹配具体标识。collect支持显式上限2的listing网络重试及卡片title日期，HTTP错误不重试。source-checks按配置指纹、较新时间和7日门禁补充健康报告，原管线状态单列；不接管新评分或模型。见REMEDIATION_RELEASE_2026-12-10.md。
 
 2026-12-10 日报编排：lib/pipeline/daily.ts增加上海日期/未来时间过滤、同URL和SAME_OCCURRENCE≥0.92并集去重、3重点/12件上限、统一热点门禁；SAME_STORY不吞并阶段。readDaily经sanitizeDailyReport重验全部引用，只保留原期已引用且当前合格的材料，不引入新成员；dailyReadingSections在页面剔除已显示重点，保留API sections完整清单。仅沿用现有导读及精选理由，增加可选editionVersion/lead/recommendReason/eventId，无模型或外站运行时依赖。脚本scripts/evaluation/audit-product-execution.ts从解析器输出真实资料/分组/案例及待核数量，区分本地工作区与线上基线，不作为新法律扫描。技术边界见DAILY_EDITION_PLAN.md与PRODUCT_EXECUTION_AUDIT_2026-12-10.md。本批本地验证，未部署。

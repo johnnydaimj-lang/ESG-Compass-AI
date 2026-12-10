@@ -1,5 +1,7 @@
 # ESG Compass API 接入说明
 
+2026-12-10个人研究契约：气候研究底稿JSON升至schemaVersion=2/templateVersion=personal-research-2，保留旧文本字段，新增可选evidenceDetails、personalChecks、conditional；无新增网络API、不读取用户证据URL。个人自查版本保存确切输入和checkedAt，非独立验证签章，事实来源及定位必需、日期未知可空；更改依据/情景需重查。条件测算启用时三个有限非负十进制数字及理由必填，空值不补零，不适用/非法/缺项不出金额；导出输入、人民币万元、公式、限制及缺口，所有结果仍为研究草稿。JSON导入尚未开放。
+
 2026-12-10维护契约：知识registeredOn/additionalZoneRegisteredOn表示首次登记/复用，不是原文日期或生效日；公共路由不变。候选可superseded并含supersededBy，reviewed仅为所载范围助手原文复核、非gold。source:check写data/source-checks.json；source:health保留最近管线状态，仅采用较新、7日内、同配置局部回执。来源修复不是全日更重跑，仍须原预筛、双评分与公开门槛。
 
 日报highlights只取已有精选且有推荐理由的条目，允许少于3条或为空；普通收录不因日报排序获得精选身份。

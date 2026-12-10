@@ -2,6 +2,9 @@
 
 import { useEffect, useRef, useState } from "react";
 import { buildClimateWorkpaper, EMPTY_WORKPAPER, RESPONSE_STATUS, workpaperCsv, workpaperMarkdown, type WorkpaperContext, type WorkpaperInput } from "@/lib/climate-workpaper";
+import { CLAIM_LABELS, EVIDENCE_KINDS, EMPTY_CONDITIONAL, researchEvidence, markPersonalCheck, type ResearchClaim, type ResearchEvidence } from "@/lib/climate-research";
+
+type TextField = "entity" | "period" | "scope" | "business" | "rationale" | "dependency" | "impact" | "response" | "riskEvidence" | "impactEvidence" | "responseEvidence";
 
 const fieldClass = "mt-1 w-full rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink focus:outline-2 focus:outline-brand";
 const buttonClass = "rounded-md bg-brand px-4 py-2 text-xs font-semibold text-surface focus-visible:outline-2 focus-visible:outline-brand";
@@ -27,7 +30,10 @@ export default function ClimateWorkpaper({ context }: { context: WorkpaperContex
   function edit(key: keyof WorkpaperInput, value: string) {
     setInput((current) => ({ ...current, [key]: value })); setMessage("");
   }
-  function field(key: Exclude<keyof WorkpaperInput, "responseStatus">, label: string, placeholder = "", multiline = false) {
+  function evidenceEdit(claim: ResearchClaim, patch: Partial<ResearchEvidence>) {
+    setInput(current => ({ ...current, evidenceDetails: { ...current.evidenceDetails, [claim]: { ...researchEvidence(current, claim), ...patch } } }));
+  }
+  function field(key: TextField, label: string, placeholder = "", multiline = false) {
     return <label className="block text-xs text-ink-soft">{label}{multiline
       ? <textarea rows={3} maxLength={4000} value={input[key]} placeholder={placeholder} onChange={(event) => edit(key, event.target.value)} className={fieldClass} />
       : <input maxLength={1000} value={input[key]} placeholder={placeholder} onChange={(event) => edit(key, event.target.value)} className={fieldClass} />}</label>;
@@ -37,18 +43,18 @@ export default function ClimateWorkpaper({ context }: { context: WorkpaperContex
     const url = URL.createObjectURL(new Blob([body], { type: format === "json" ? "application/json;charset=utf-8" : format === "csv" ? "text/csv;charset=utf-8" : "text/markdown;charset=utf-8" }));
     const anchor = document.createElement("a"); anchor.href = url; anchor.download = `climate-analysis-draft.${format}`;
     anchor.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
-    setMessage("已生成下载文件。草稿仍待企业补证据与复核；修改后请重新导出。");
+    setMessage("已生成研究草稿。个人自查不代表独立核验；修改后请重新导出。");
   }
   return <section className="border-t border-line p-5 sm:p-6" aria-labelledby="workpaper-title">
-    <h3 id="workpaper-title" className="text-sm font-semibold text-ink">把分析整理为企业底稿</h3>
+    <h3 id="workpaper-title" className="text-sm font-semibold text-ink">把分析整理为研究底稿</h3>
     <p className="mt-2 text-xs leading-relaxed text-ink-soft">从当前风险与情景开始，记录经营依赖、可能影响和应对。支持仅定性分析；教学金额与其他企业案例不会自动带入。</p>
     {!open ? <button type="button" onClick={() => { if (!hasInput) setDraftContext(context); setOpen(true); requestAnimationFrame(() => heading.current?.focus()); }} className={`mt-3 ${buttonClass}`}>开始整理底稿</button> : <div className="mt-4 rounded-lg border border-line p-4">
       <p className="text-xs text-ink-faint">{step + 1} / 3 · {paper.context.family} · {paper.context.scenario} · {draftContext.horizon} · {draftContext.risk}</p>
-      <h4 ref={heading} tabIndex={-1} className="mt-2 text-sm font-semibold text-ink focus:outline-none">{["企业范围与分析目的", "记录风险、影响与应对", "预览并导出草稿"][step]}</h4>
+      <h4 ref={heading} tabIndex={-1} className="mt-2 text-sm font-semibold text-ink focus:outline-none">{["研究范围与分析目的", "记录风险、影响与应对", "预览并导出草稿"][step]}</h4>
       <p className="mt-2 text-xs leading-relaxed text-ink-faint">资料仅在当前页面内存中，刷新或离开可能丢失，请及时导出。底稿保留开始时的风险与情景；上方切换不会自动改写已填写的分析。</p>
       {contextChanged && <div className="mt-3 rounded-md border border-line bg-paper p-3 text-xs leading-relaxed text-ink-soft" role="status"><p>上方风险、情景或项目坐标已改变。本底稿仍使用这里标注的设置；如需采用新设置，请检查原有填写是否适用。</p><button type="button" onClick={() => { setDraftContext(context); setMessage("已采用当前设置，原有填写已保留，请逐项检查风险、影响与措施的适用性。草稿仍未复核。"); }} className="mt-2 font-semibold text-brand-deep underline">采用当前风险与情景</button></div>}
       {step === 0 && <div className="mt-4 space-y-3">
-        <div className="grid gap-3 sm:grid-cols-2">{field("entity", "报告主体", "企业或集团名称")}{field("period", "报告期间", "例如：2026年1月1日至12月31日")}</div>
+        <div className="grid gap-3 sm:grid-cols-2">{field("entity", "研究对象", "企业、项目或自定义对象")}{field("period", "研究期间", "例如：2026年1月1日至12月31日")}</div>
         {field("scope", "分析范围与承担主体", "哪些场址、业务或价值链环节？影响由本企业还是供应商承担？", true)}
         <details><summary className="cursor-pointer text-xs font-semibold text-brand-deep">补充业务背景与情景选择理由</summary><div className="mt-3 space-y-3">
           {field("business", "业务与经营依赖背景", "如取水、户外作业、冷却、电力或物流依赖", true)}
@@ -62,17 +68,35 @@ export default function ClimateWorkpaper({ context }: { context: WorkpaperContex
           {field("response", "企业应对措施", "写明措施、覆盖范围及下一步；计划和已实施分别说明。", true)}
           <label className="block text-xs text-ink-soft">措施状态<select value={input.responseStatus} onChange={(event) => edit("responseStatus", event.target.value)} className={fieldClass}>{Object.entries(RESPONSE_STATUS).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select></label>
         </div></details>
-        <details><summary className="cursor-pointer text-xs font-semibold text-brand-deep">为每项判断补充依据</summary><div className="mt-3 space-y-3">
-          {field("riskEvidence", "风险识别依据", "原始链接或内部文件名、页码/位置、日期及相关内容", true)}
-          {field("impactEvidence", "影响判断依据", "注明来源、分析范围、核对日期和局限", true)}
-          {field("responseEvidence", "措施状态与效果依据", "如计划文件、实施记录、成效测量；不要用计划证明实际效果", true)}
+        <details><summary className="cursor-pointer text-xs font-semibold text-brand-deep">区分事实、假设与推论，补充依据</summary><div className="mt-3 space-y-3">
+          {(Object.keys(CLAIM_LABELS) as ResearchClaim[]).map(claim => { const evidence = researchEvidence(input, claim); return <details key={claim} name="research-evidence" className="border-t border-line pt-3"><summary className="cursor-pointer text-xs font-semibold text-ink">{CLAIM_LABELS[claim]}依据</summary><div className="mt-3 space-y-3">
+            <label className="block text-xs text-ink-soft">判断类别<select className={fieldClass} value={evidence.kind} onChange={event => evidenceEdit(claim, { kind: event.target.value as ResearchEvidence["kind"] })}>{Object.entries(EVIDENCE_KINDS).map(([key, label]) => <option key={key} value={key}>{label}</option>)}</select></label>
+            <label className="block text-xs text-ink-soft">来源链接或文件名<input className={fieldClass} maxLength={2000} value={evidence.source} onChange={event => evidenceEdit(claim, { source: event.target.value })} /></label>
+            <label className="block text-xs text-ink-soft">页码、条款或段落<input className={fieldClass} maxLength={1000} value={evidence.locator} onChange={event => evidenceEdit(claim, { locator: event.target.value })} /></label>
+            <label className="block text-xs text-ink-soft">资料日期（未知可留空）<input type="date" className={fieldClass} value={evidence.documentDate} onChange={event => evidenceEdit(claim, { documentDate: event.target.value })} /></label>
+            {field(({ risk: "riskEvidence", impact: "impactEvidence", response: "responseEvidence" } as const)[claim], "依据摘录或假设理由", "事实请定位原文；假设与推论请解释理由和局限。", true)}
+          </div></details>; })}
+        </div></details>
+        <details><summary className="cursor-pointer text-xs font-semibold text-brand-deep">可选：单次停工条件测算</summary><div className="mt-3 space-y-3 text-xs text-ink-soft">
+          <p>停工天数 × 每日贡献毛利 + 一次性修复支出。金额统一为人民币万元；这是指定条件下的算术，不是气候损失预测。</p>
+          <label className="flex items-center gap-2"><input type="checkbox" checked={input.conditional?.enabled ?? false} onChange={event => setInput(current => ({ ...current, conditional: { ...EMPTY_CONDITIONAL, ...current.conditional, enabled: event.target.checked } }))} />启用条件测算</label>
+          {input.conditional?.enabled && <>
+            {([ ["downtimeDays", "停工天数"], ["dailyMargin", "每日贡献毛利（万元）"], ["repairCost", "一次性修复支出（万元）"], ["basis", "测算依据或假设理由"] ] as const).map(([key, label]) => <label key={key} className="block">{label}<input className={fieldClass} maxLength={key === "basis" ? 4000 : 30} inputMode={key === "basis" ? "text" : "decimal"} value={input.conditional?.[key] ?? ""} onChange={event => setInput(current => ({ ...current, conditional: { ...EMPTY_CONDITIONAL, ...current.conditional, [key]: event.target.value } }))} /></label>)}
+            <p role="status">{paper.calculation.result ? `条件测算合计：${paper.calculation.result.total} 人民币万元` : [...paper.calculation.errors, ...paper.calculation.missing.map(label => `待补：${label}`)].join("；")}</p>
+            <p className="text-ink-faint">{paper.calculation.limits}</p>
+          </>}
         </div></details>
         <p className="text-xs text-ink-faint">可先跳过缺少的资料；导出会保留缺口，所填依据不自动视为已验证。</p>
       </div>}
       {step === 2 && <div className="mt-4 space-y-4">
-        <p className="rounded-md bg-brand-soft p-3 text-xs text-ink-soft" role="status">未复核草稿 · 定性分析 · 尚未形成企业重要性与韧性结论</p>
-        <dl className="grid gap-2 text-xs text-ink-soft sm:grid-cols-2"><div><dt className="text-ink-faint">报告主体</dt><dd className="break-words">{paper.boundary.entity}</dd></div><div><dt className="text-ink-faint">报告期间</dt><dd className="break-words">{paper.boundary.period}</dd></div></dl>
-        {paper.rows.map((row) => <article key={row.id} className="rounded-md bg-paper p-3 text-xs text-ink-soft"><h5 className="font-semibold text-ink">{row.subject}</h5><p className="mt-1 whitespace-pre-wrap break-words">{row.statement}</p><p className="mt-2 text-ink-faint">{row.status} · 依据：{row.evidenceIds.join("、")}</p></article>)}
+        <p className="rounded-md bg-brand-soft p-3 text-xs text-ink-soft" role="status">未复核研究草稿 · 已个人自查 {paper.reviewSummary.checked}/3{paper.reviewSummary.changed > 0 ? ` · ${paper.reviewSummary.changed}项需重新自查` : ""}。个人自查仅表示检查过当前填写。</p>
+        <dl className="grid gap-2 text-xs text-ink-soft sm:grid-cols-2"><div><dt className="text-ink-faint">研究对象</dt><dd className="break-words">{paper.boundary.entity}</dd></div><div><dt className="text-ink-faint">研究期间</dt><dd className="break-words">{paper.boundary.period}</dd></div></dl>
+        {paper.rows.map((row) => <article key={row.id} className="rounded-md bg-paper p-3 text-xs text-ink-soft"><h5 className="font-semibold text-ink">{row.subject}</h5><p className="mt-1 whitespace-pre-wrap break-words">{row.statement}</p><p className="mt-2 text-ink-faint">{row.kind} · {row.review.label} · {row.status}</p>
+          {row.review.checkedAt && <p className="mt-1 text-ink-faint">自查记录：{new Date(row.review.checkedAt).toLocaleString("zh-CN", { timeZone: "Asia/Shanghai" })}</p>}
+          {row.review.issues.length > 0 && <p className="mt-2">{row.review.issues.join("；")}</p>}
+          <button type="button" disabled={row.review.issues.length > 0 || row.review.status === "self_checked"} className="mt-2 font-semibold text-brand-deep disabled:cursor-default disabled:text-ink-faint" onClick={() => { setInput(current => markPersonalCheck(current, draftContext, row.claim)); setMessage("已记录对当前填写的个人自查，不代表独立核验。"); }}>{row.review.status === "self_checked" ? "已记录个人自查" : "我已检查此项填写"}</button>
+        </article>)}
+        {paper.calculation.status !== "not_requested" && <p className="rounded-md border border-line p-3 text-xs text-ink-soft">{paper.calculation.formula}：{paper.calculation.result ? `${paper.calculation.result.total} ${paper.calculation.unit}` : "未生成数值，请返回补充或关闭条件测算。"}<br />{paper.calculation.limits}</p>}
         <details open><summary className="cursor-pointer text-xs font-semibold text-brand-deep">待补资料与分析边界（{paper.gaps.length} 项）</summary><ul className="mt-2 list-disc space-y-1 pl-4 text-xs leading-relaxed text-ink-soft">{paper.gaps.map((gap) => <li key={gap}>{gap}</li>)}</ul></details>
         <details><summary className="cursor-pointer text-xs font-semibold text-brand-deep">查看完整底稿与依据</summary><pre className="mt-2 max-h-96 overflow-y-auto whitespace-pre-wrap break-words text-xs leading-relaxed text-ink-soft">{workpaperMarkdown(paper)}</pre></details>
         <p className="text-xs leading-relaxed text-ink-faint">{paper.limits}</p>

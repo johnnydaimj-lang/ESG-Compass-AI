@@ -1,4 +1,6 @@
 import { SCENARIO_CATALOG, type ScenarioFamily } from "./climate-lab-model";
+import { CLAIM_LABELS, EVIDENCE_KINDS, RESEARCH_VERSION, conditionalCalculation, researchEvidence, personalCheckState,
+  type ResearchClaim, type ResearchEvidence, type PersonalCheck, type ConditionalInput } from "./climate-research";
 
 export interface WorkpaperContext {
   family: ScenarioFamily;
@@ -21,58 +23,76 @@ export interface WorkpaperInput {
   riskEvidence: string;
   impactEvidence: string;
   responseEvidence: string;
+  evidenceDetails?: Partial<Record<ResearchClaim, ResearchEvidence>>;
+  personalChecks?: Partial<Record<ResearchClaim, PersonalCheck>>;
+  conditional?: ConditionalInput;
 }
 export const EMPTY_WORKPAPER: WorkpaperInput = {
   entity: "", period: "", scope: "", business: "", rationale: "", dependency: "", impact: "", response: "",
   responseStatus: "unknown", riskEvidence: "", impactEvidence: "", responseEvidence: "",
 };
-export const RESPONSE_STATUS = { unknown: "待确认", considered: "考虑中的措施", planned: "企业填报的计划", implemented: "企业填报的已实施措施" } as const;
+export const RESPONSE_STATUS = { unknown: "待确认", considered: "考虑中的措施", planned: "计划中的措施", implemented: "已实施（个人记录）" } as const;
 const clean = (value: string) => value.trim();
 const text = (value: string) => clean(value) || "待补充";
 
-// Qualitative draft only. No calculator defaults, third-party cases or model losses are accepted.
-export function buildClimateWorkpaper(input: WorkpaperInput, context: WorkpaperContext) {
+// Personal research only; defaults, third-party cases and hazard-derived losses are never imported.
+export function buildClimateWorkpaper(input: WorkpaperInput, context: WorkpaperContext, now = new Date()) {
   const catalog = SCENARIO_CATALOG[context.family];
   const scenario = catalog.scenarios.find((item) => item.id === context.scenarioId);
   if (!scenario || !Number.isFinite(context.latitude) || Math.abs(context.latitude) > 90 || !Number.isFinite(context.longitude) || Math.abs(context.longitude) > 180) throw new Error("无效的情景或项目坐标");
   if (!(context.family === "ipcc" ? ["2021–2040", "2041–2060", "2081–2100"] : ["2030", "2050"]).includes(context.horizon)) throw new Error("无效的分析期限");
   if (!Object.hasOwn(RESPONSE_STATUS, input.responseStatus)) throw new Error("无效的措施状态");
   const gaps: string[] = [];
-  for (const [key, label] of [["entity", "报告主体"], ["period", "报告期间"], ["scope", "分析范围"], ["business", "业务与经营依赖背景"], ["rationale", "情景与分析期限选择理由"], ["dependency", "风险识别依据与经营依赖"], ["impact", "可能经营与财务影响"], ["response", "应对措施"], ["riskEvidence", "风险识别的企业证据"], ["impactEvidence", "影响判断的企业证据"], ["responseEvidence", "措施状态与效果的企业证据"]] as const) {
+  for (const [key, label] of [["entity", "研究对象"], ["period", "研究期间"], ["scope", "分析范围"], ["business", "业务与经营依赖背景"], ["rationale", "情景与分析期限选择理由"], ["dependency", "风险识别依据与经营依赖"], ["impact", "可能经营与财务影响"], ["response", "应对措施"]] as const) {
     if (!clean(input[key])) gaps.push(`待补充：${label}`);
   }
   if (input.responseStatus === "unknown") gaps.push("措施状态待确认");
-  gaps.push("企业输入及所填证据尚未经独立核验；重要性、可能性、影响程度和韧性结论待企业评估。",
+  gaps.push("个人输入及所填证据尚未经独立核验；重要性、可能性、影响程度和韧性结论仍待评估。",
     "未将当地气候投影或CLIMADA结果接入本底稿；坐标仅标识分析背景，不证明当地风险。",
     "尚未完成对照情景分析；短中长期定义、价值链覆盖及适用披露标准版本待补充。",
-    "本批为定性草稿；教学金额、期望损失、公允价值及其他企业案例均未导入。");
+    "教学金额、期望损失、公允价值及其他企业案例均未导入。");
+  const calculation = conditionalCalculation(input, context);
+  gaps.push(...calculation.errors, ...calculation.missing.map(label => `条件测算待补：${label}`));
+  const claims: ResearchClaim[] = ["risk", "impact", "response"];
+  const reviews = Object.fromEntries(claims.map(claim => [claim, personalCheckState(input, context, claim, now)])) as Record<ResearchClaim, ReturnType<typeof personalCheckState>>;
+  for (const claim of claims) gaps.push(...reviews[claim].issues.map(issue => `${CLAIM_LABELS[claim]}：${issue}`));
+  const evidenceFields = { risk: "riskEvidence", impact: "impactEvidence", response: "responseEvidence" } as const;
   const evidence = [
     { id: "scenario-1", role: "scenario_reference", description: `${catalog.name} / ${catalog.version} / ${scenario.label}`, source: scenario.sourceUrl, locator: scenario.sourceSection, verifiedAt: scenario.verifiedAt },
-    { id: "enterprise-risk", role: "user_supplied_unverified", description: "风险识别依据", source: text(input.riskEvidence) },
-    { id: "enterprise-impact", role: "user_supplied_unverified", description: "影响判断依据", source: text(input.impactEvidence) },
-    { id: "enterprise-response", role: "user_supplied_unverified", description: "措施依据", source: text(input.responseEvidence) },
+    ...claims.map(claim => { const detail = researchEvidence(input, claim); return {
+      id: `enterprise-${claim}`, role: "user_supplied_unverified", description: `${CLAIM_LABELS[claim]}依据`,
+      source: detail.source.trim() || text(input[evidenceFields[claim]]), locator: detail.locator.trim(),
+      documentDate: detail.documentDate || null, kind: EVIDENCE_KINDS[detail.kind],
+      note: text(input[evidenceFields[claim]]), review: reviews[claim] };
+    }),
   ];
   const rows = [
-    { id: "risk-1", subject: context.risk, statement: text(input.dependency), status: "企业填写，待核验", evidenceIds: ["enterprise-risk"], scenarioRef: "scenario-1" },
+    { id: "risk-1", subject: context.risk, statement: text(input.dependency), status: "研究记录，待验证", evidenceIds: ["enterprise-risk"], scenarioRef: "scenario-1" },
     { id: "impact-1", subject: "可能经营与财务影响", statement: text(input.impact), status: "定性判断，待核验", evidenceIds: ["enterprise-impact"], scenarioRef: "scenario-1" },
     { id: "response-1", subject: "应对措施", statement: text(input.response), status: RESPONSE_STATUS[input.responseStatus], evidenceIds: ["enterprise-response"], scenarioRef: "scenario-1" },
-  ];
-  return { schemaVersion: 1, templateVersion: "qualitative-1", status: "draft_unreviewed", mode: "qualitative_only",
+  ].map((row, index) => ({ ...row, claim: claims[index], kind: EVIDENCE_KINDS[researchEvidence(input, claims[index]).kind], review: reviews[claims[index]] }));
+  return { schemaVersion: 2, templateVersion: RESEARCH_VERSION, status: "draft_unreviewed",
+    mode: calculation.result ? "conditional_calculation" : "qualitative_only",
     boundary: { entity: text(input.entity), period: text(input.period), scope: text(input.scope), business: text(input.business) },
     context: { ...context, family: catalog.name, version: catalog.version, scenario: scenario.label, source: scenario.sourceUrl, rationale: text(input.rationale) },
-    input: { ...input }, rows, evidence, gaps,
-    limits: "仅为报告准备底稿，不构成已完成的企业风险评估、会计结论、鉴证或完整披露合规声明。" };
+    input: { ...input }, rows, evidence, calculation,
+    reviewSummary: { checked: claims.filter(claim => reviews[claim].status === "self_checked").length,
+      changed: claims.filter(claim => reviews[claim].status === "changed").length }, gaps,
+    limits: "个人研究草稿；个人自查不代表原文独立核验、会计结论、鉴证或完整披露合规声明。" };
 }
 export type ClimateWorkpaper = ReturnType<typeof buildClimateWorkpaper>;
 
 export function workpaperMarkdown(paper: ClimateWorkpaper) {
-  return ["# 企业气候风险分析底稿", "状态：未复核草稿 · 仅定性分析", "",
-    "## 范围与方法", `报告主体：${paper.boundary.entity}`, `报告期间：${paper.boundary.period}`, `分析范围：${paper.boundary.scope}`, `业务背景（企业填写）：${paper.boundary.business}`, "",
+  return ["# 气候风险研究底稿", `状态：未复核草稿 · ${paper.calculation.result ? "含个人假设的条件测算" : "定性分析"} · 已个人自查${paper.reviewSummary.checked}/3`, "",
+    "## 范围与方法", `研究对象：${paper.boundary.entity}`, `研究期间：${paper.boundary.period}`, `分析范围：${paper.boundary.scope}`, `业务背景（个人记录）：${paper.boundary.business}`, "",
     "## 情景与分析期限", `${paper.context.family} / ${paper.context.version} / ${paper.context.scenario}；分析期限：${paper.context.horizon}。 [scenario-1]`,
-    `项目坐标（企业输入）：${paper.context.latitude}, ${paper.context.longitude}；不代表已验证气候数据覆盖。`,
-    `选择理由（企业填写）：${paper.context.rationale}`, "",
-    ...paper.rows.flatMap((row) => [`## ${row.subject} [${row.id}]`, `状态：${row.status}`, row.statement, `依据：${row.evidenceIds.join(", ")}；情景：${row.scenarioRef}`, ""]),
-    "## 依据清单", ...paper.evidence.map((item) => `- [${item.id}] ${item.description}：${item.source}${"locator" in item ? `；定位：${item.locator}；原文核对：${item.verifiedAt}` : "（企业提供，未核验）"}`), "",
+    `项目坐标（个人输入）：${paper.context.latitude}, ${paper.context.longitude}；不代表已验证气候数据覆盖。`,
+    `选择理由（个人记录）：${paper.context.rationale}`, "",
+    ...paper.rows.flatMap((row) => [`## ${row.subject} [${row.id}]`, `类别：${row.kind}；状态：${row.status}；${row.review.label}${row.review.checkedAt ? `；记录时间：${row.review.checkedAt}` : ""}`, row.statement, `依据：${row.evidenceIds.join(", ")}；情景：${row.scenarioRef}`, ""]),
+    "## 依据清单", ...paper.evidence.map((item) => `- [${item.id}] ${item.description}：${item.source}${"verifiedAt" in item ? `；定位：${item.locator}；原文核对：${item.verifiedAt}` : `；定位：${item.locator || "待补充"}；资料日期：${item.documentDate || "未知"}；${item.kind}；${item.review.label}；理由/摘录：${item.note}（个人提供，未独立核验）`}`), "",
+    ...(paper.calculation.status !== "not_requested" ? ["## 条件测算（非预测）", paper.calculation.formula, `单位：${paper.calculation.unit}；依据/假设：${paper.calculation.basis || "待补充"}`,
+      `原始输入：停工天数=${paper.input.conditional?.downtimeDays || "待补充"}；每日贡献毛利（万元）=${paper.input.conditional?.dailyMargin || "待补充"}；修复支出（万元）=${paper.input.conditional?.repairCost || "待补充"}。`,
+      paper.calculation.result ? `停工${paper.calculation.result.downtimeDays}天 × 每日贡献毛利${paper.calculation.result.dailyMargin} + 修复支出${paper.calculation.result.repairCost} = ${paper.calculation.result.total}（${paper.calculation.unit}）` : "资料不全或不适用，未生成数值。", paper.calculation.limits, ""] : []),
     "## 缺口及后续评估", ...paper.gaps.map((gap) => `- ${gap}`), "", paper.limits, ""].join("\n");
 }
 function csvCell(value: string) {
@@ -81,7 +101,11 @@ function csvCell(value: string) {
   return `"${safe.replace(/"/g, '""')}"`;
 }
 export function workpaperCsv(paper: ClimateWorkpaper) {
-  const rows = [["主体", "报告期间", "范围", "情景与分析期限", "条目ID", "事项", "企业填写内容", "状态", "依据ID", "依据内容", "缺口"],
-    ...paper.rows.map((row) => [paper.boundary.entity, paper.boundary.period, paper.boundary.scope, `${paper.context.family} / ${paper.context.version} / ${paper.context.scenario} / ${paper.context.horizon}`, row.id, row.subject, row.statement, row.status, [row.scenarioRef, ...row.evidenceIds].join(";"), paper.evidence.filter((item) => [row.scenarioRef, ...row.evidenceIds].includes(item.id)).map((item) => `[${item.id}] ${item.source}`).join(";"), paper.gaps.join("；")])];
+  const rows = [["主体", "研究期间", "范围", "情景与分析期限", "条目ID", "事项", "研究记录", "状态", "判断类别", "个人自查", "自查记录时间", "依据ID", "依据内容", "条件测算", "单位", "公式与假设", "停工天数输入", "每日贡献毛利输入（万元）", "修复支出输入（万元）", "缺口"],
+    ...paper.rows.map((row) => [paper.boundary.entity, paper.boundary.period, paper.boundary.scope, `${paper.context.family} / ${paper.context.version} / ${paper.context.scenario} / ${paper.context.horizon}`, row.id, row.subject, row.statement, row.status, row.kind, row.review.label, row.review.checkedAt || "", [row.scenarioRef, ...row.evidenceIds].join(";"), paper.evidence.filter((item) => [row.scenarioRef, ...row.evidenceIds].includes(item.id)).map((item) => `[${item.id}] ${item.source}${"review" in item ? `；${item.locator}；${item.documentDate || "日期未知"}；${item.note}` : ""}`).join(";"),
+      row.claim === "impact" && paper.calculation.status !== "not_requested" ? paper.calculation.result ? String(paper.calculation.result.total) : "未计算" : "",
+      row.claim === "impact" && paper.calculation.status !== "not_requested" ? paper.calculation.unit : "",
+      row.claim === "impact" && paper.calculation.status !== "not_requested" ? `${paper.calculation.formula}；${paper.calculation.basis}；${paper.calculation.limits}` : "",
+      ...(["downtimeDays", "dailyMargin", "repairCost"] as const).map(key => row.claim === "impact" && paper.input.conditional?.enabled ? paper.input.conditional[key] : ""), paper.gaps.join("；")])];
   return "\uFEFF" + rows.map((row) => row.map(csvCell).join(",")).join("\r\n");
 }
