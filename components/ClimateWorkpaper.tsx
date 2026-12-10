@@ -3,6 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 import { buildClimateWorkpaper, EMPTY_WORKPAPER, RESPONSE_STATUS, workpaperCsv, workpaperMarkdown, type WorkpaperContext, type WorkpaperInput } from "@/lib/climate-workpaper";
 import { CLAIM_LABELS, EVIDENCE_KINDS, EMPTY_CONDITIONAL, researchEvidence, markPersonalCheck, type ResearchClaim, type ResearchEvidence } from "@/lib/climate-research";
+import { comparisonDraft, snapshotResearch, type ResearchSnapshot } from "@/lib/climate-comparison";
+import type { ResearchSession } from "@/lib/climate-workpaper-import";
+import ClimateWorkpaperImport from "./ClimateWorkpaperImport";
+import ClimateWorkpaperComparison from "./ClimateWorkpaperComparison";
 
 type TextField = "entity" | "period" | "scope" | "business" | "rationale" | "dependency" | "impact" | "response" | "riskEvidence" | "impactEvidence" | "responseEvidence";
 
@@ -16,10 +20,12 @@ export default function ClimateWorkpaper({ context }: { context: WorkpaperContex
   const [format, setFormat] = useState("md");
   const [message, setMessage] = useState("");
   const [draftContext, setDraftContext] = useState(context);
+  const [reference, setReference] = useState<ResearchSnapshot>();
+  const [undoImport, setUndoImport] = useState<(ResearchSession & { step: number; open: boolean }) | null>(null);
   const heading = useRef<HTMLHeadingElement>(null);
-  const paper = buildClimateWorkpaper(input, draftContext);
+  const paper = buildClimateWorkpaper(input, draftContext, new Date(), reference);
   const contextChanged = JSON.stringify(draftContext) !== JSON.stringify(context);
-  const hasInput = JSON.stringify(input) !== JSON.stringify(EMPTY_WORKPAPER);
+  const hasInput = JSON.stringify(input) !== JSON.stringify(EMPTY_WORKPAPER) || !!reference;
   useEffect(() => {
     if (!hasInput) return;
     const warn = (event: BeforeUnloadEvent) => { event.preventDefault(); event.returnValue = ""; };
@@ -48,11 +54,20 @@ export default function ClimateWorkpaper({ context }: { context: WorkpaperContex
   return <section className="border-t border-line p-5 sm:p-6" aria-labelledby="workpaper-title">
     <h3 id="workpaper-title" className="text-sm font-semibold text-ink">把分析整理为研究底稿</h3>
     <p className="mt-2 text-xs leading-relaxed text-ink-soft">从当前风险与情景开始，记录经营依赖、可能影响和应对。支持仅定性分析；教学金额与其他企业案例不会自动带入。</p>
+    <ClimateWorkpaperImport canUndo={!!undoImport} onLoad={session => {
+      setUndoImport(structuredClone({ input, context: draftContext, reference, step, open }));
+      setInput(session.input); setDraftContext(session.context); setReference(session.reference); setOpen(true); go(0);
+      setMessage("底稿已载入，可继续编辑；两稿的个人自查均已清除，请重新检查。上方模型保持原设置。");
+    }} onUndo={() => {
+      if (!undoImport) return;
+      setInput(undoImport.input); setDraftContext(undoImport.context); setReference(undoImport.reference); setOpen(undoImport.open); go(undoImport.step); setUndoImport(null);
+      setMessage("已恢复载入前的填写。");
+    }} />
     {!open ? <button type="button" onClick={() => { if (!hasInput) setDraftContext(context); setOpen(true); requestAnimationFrame(() => heading.current?.focus()); }} className={`mt-3 ${buttonClass}`}>开始整理底稿</button> : <div className="mt-4 rounded-lg border border-line p-4">
       <p className="text-xs text-ink-faint">{step + 1} / 3 · {paper.context.family} · {paper.context.scenario} · {draftContext.horizon} · {draftContext.risk}</p>
       <h4 ref={heading} tabIndex={-1} className="mt-2 text-sm font-semibold text-ink focus:outline-none">{["研究范围与分析目的", "记录风险、影响与应对", "预览并导出草稿"][step]}</h4>
       <p className="mt-2 text-xs leading-relaxed text-ink-faint">资料仅在当前页面内存中，刷新或离开可能丢失，请及时导出。底稿保留开始时的风险与情景；上方切换不会自动改写已填写的分析。</p>
-      {contextChanged && <div className="mt-3 rounded-md border border-line bg-paper p-3 text-xs leading-relaxed text-ink-soft" role="status"><p>上方风险、情景或项目坐标已改变。本底稿仍使用这里标注的设置；如需采用新设置，请检查原有填写是否适用。</p><button type="button" onClick={() => { setDraftContext(context); setMessage("已采用当前设置，原有填写已保留，请逐项检查风险、影响与措施的适用性。草稿仍未复核。"); }} className="mt-2 font-semibold text-brand-deep underline">采用当前风险与情景</button></div>}
+      {contextChanged && <div className="mt-3 rounded-md border border-line bg-paper p-3 text-xs leading-relaxed text-ink-soft" role="status"><p>底稿与上方模型的风险、情景或坐标设置不同。本底稿使用这里标注的设置；如需采用上方设置，请检查原有填写是否适用。</p><button type="button" onClick={() => { setDraftContext(context); setMessage("已采用当前设置，原有填写已保留，请逐项检查风险、影响与措施的适用性。草稿仍未复核。"); }} className="mt-2 font-semibold text-brand-deep underline">采用当前风险与情景</button></div>}
       {step === 0 && <div className="mt-4 space-y-3">
         <div className="grid gap-3 sm:grid-cols-2">{field("entity", "研究对象", "企业、项目或自定义对象")}{field("period", "研究期间", "例如：2026年1月1日至12月31日")}</div>
         {field("scope", "分析范围与承担主体", "哪些场址、业务或价值链环节？影响由本企业还是供应商承担？", true)}
@@ -97,6 +112,14 @@ export default function ClimateWorkpaper({ context }: { context: WorkpaperContex
           <button type="button" disabled={row.review.issues.length > 0 || row.review.status === "self_checked"} className="mt-2 font-semibold text-brand-deep disabled:cursor-default disabled:text-ink-faint" onClick={() => { setInput(current => markPersonalCheck(current, draftContext, row.claim)); setMessage("已记录对当前填写的个人自查，不代表独立核验。"); }}>{row.review.status === "self_checked" ? "已记录个人自查" : "我已检查此项填写"}</button>
         </article>)}
         {paper.calculation.status !== "not_requested" && <p className="rounded-md border border-line p-3 text-xs text-ink-soft">{paper.calculation.formula}：{paper.calculation.result ? `${paper.calculation.result.total} ${paper.calculation.unit}` : "未生成数值，请返回补充或关闭条件测算。"}<br />{paper.calculation.limits}</p>}
+        <ClimateWorkpaperComparison paper={paper} input={input} context={draftContext} onStart={scenarioId => {
+          setReference(snapshotResearch(input, draftContext)); setInput(comparisonDraft(input)); setDraftContext({ ...draftContext, scenarioId }); go(0);
+          setMessage("已保留参考稿。请为新路径填写判断、情景理由和条件假设；切换路径不会自动生成金额变化。");
+        }} onSwap={() => {
+          if (!reference) return;
+          const prior = snapshotResearch(input, draftContext);
+          setInput(reference.input); setDraftContext(reference.context); setReference(prior); go(1); setMessage("两稿已交换；原当前稿保留为参考稿。");
+        }} onRemove={() => { setReference(undefined); setMessage("已移除参考稿，当前填写已保留。"); }} />
         <details open><summary className="cursor-pointer text-xs font-semibold text-brand-deep">待补资料与分析边界（{paper.gaps.length} 项）</summary><ul className="mt-2 list-disc space-y-1 pl-4 text-xs leading-relaxed text-ink-soft">{paper.gaps.map((gap) => <li key={gap}>{gap}</li>)}</ul></details>
         <details><summary className="cursor-pointer text-xs font-semibold text-brand-deep">查看完整底稿与依据</summary><pre className="mt-2 max-h-96 overflow-y-auto whitespace-pre-wrap break-words text-xs leading-relaxed text-ink-soft">{workpaperMarkdown(paper)}</pre></details>
         <p className="text-xs leading-relaxed text-ink-faint">{paper.limits}</p>

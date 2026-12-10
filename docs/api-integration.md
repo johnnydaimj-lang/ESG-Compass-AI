@@ -1,5 +1,7 @@
 # ESG Compass API 接入说明
 
+2026-12-10底稿续写契约：新增schemaVersion=3/templateVersion=personal-research-3，context.familyKey存真实体系键、generatedAt统一检查时点；comparison.reference持原始input/context/scenario版本，派生金额/差额不用于恢复。兼容历史1/2导出，当前稿版本/来源须与目录一致；参考稿版本失配保留但阻止差额。导入最多1MiB，重建白名单字段，清除两稿全部personalChecks，未适用/非法/空白数值继续作为待改输入，不补零。加载前预览、显式替换、一次撤销，无上传/URL抓取/后台保存；MD/CSV/JSON导出两稿、输入、证据、口径检查及缺口。详见CLIMATE_WORKPAPER_RESUME_COMPARISON.md。
+
 2026-12-10个人研究契约：气候研究底稿JSON升至schemaVersion=2/templateVersion=personal-research-2，保留旧文本字段，新增可选evidenceDetails、personalChecks、conditional；无新增网络API、不读取用户证据URL。个人自查版本保存确切输入和checkedAt，非独立验证签章，事实来源及定位必需、日期未知可空；更改依据/情景需重查。条件测算启用时三个有限非负十进制数字及理由必填，空值不补零，不适用/非法/缺项不出金额；导出输入、人民币万元、公式、限制及缺口，所有结果仍为研究草稿。JSON导入尚未开放。
 
 2026-12-10维护契约：知识registeredOn/additionalZoneRegisteredOn表示首次登记/复用，不是原文日期或生效日；公共路由不变。候选可superseded并含supersededBy，reviewed仅为所载范围助手原文复核、非gold。source:check写data/source-checks.json；source:health保留最近管线状态，仅采用较新、7日内、同配置局部回执。来源修复不是全日更重跑，仍须原预筛、双评分与公开门槛。

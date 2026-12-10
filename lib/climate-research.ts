@@ -1,7 +1,7 @@
 import { calculateOperations, SCENARIO_CATALOG } from "./climate-lab-model";
 import type { WorkpaperContext, WorkpaperInput } from "./climate-workpaper";
 
-export const RESEARCH_VERSION = "personal-research-2";
+export const RESEARCH_VERSION = "personal-research-3";
 export type ResearchClaim = "risk" | "impact" | "response";
 export const CLAIM_LABELS = { risk: "风险识别", impact: "影响判断", response: "应对措施" } as const;
 export const EVIDENCE_KINDS = { reported: "资料中的事实", assumption: "个人假设", analysis: "分析推论" } as const;
