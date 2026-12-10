@@ -4,6 +4,7 @@ import {mkdtempSync,mkdirSync,writeFileSync,rmSync} from "node:fs";
 import {tmpdir} from "node:os";
 import {join} from "node:path";
 import type {ContentItem} from "../lib/contracts/content";
+const shanghaiDay=(value:string)=>new Intl.DateTimeFormat("sv-SE",{timeZone:"Asia/Shanghai"}).format(new Date(value));
 
 test("public store rejects stale hot JSON and rechecks a historical daily at its own date", async()=>{
   const dir=mkdtempSync(join(tmpdir(),"esg-hot-store-")),cwd=process.cwd();
@@ -19,7 +20,7 @@ test("public store rejects stale hot JSON and rechecks a historical daily at its
     writeFileSync(join(pub,"contents.json"),JSON.stringify([a,b]));
     writeFileSync(join(pub,"stories.json"),JSON.stringify([story]));
     writeFileSync(join(pub,"hotspots.json"),JSON.stringify([{...story,id:"fake-hotspot"}]));
-    writeFileSync(join(pub,"daily.json"),JSON.stringify({date:date.slice(0,10),generatedAt:date,highlights:[],sections:[],stories:[{id:"s",title:"old",summary:"old"},{id:"fake-hotspot",title:"fake"}]}));
+    writeFileSync(join(pub,"daily.json"),JSON.stringify({date:shanghaiDay(date),generatedAt:date,highlights:[],sections:[],stories:[{id:"s",title:"old",summary:"old"},{id:"fake-hotspot",title:"fake"}]}));
     process.chdir(dir);const store=await import("../lib/publication-store");process.chdir(cwd);
     assert.deepEqual(store.readHotspots().map(s=>s.id),["s"]);
     assert.equal(store.readDaily()!.stories.length,1);
@@ -28,7 +29,7 @@ test("public store rejects stale hot JSON and rechecks a historical daily at its
     writeFileSync(join(pub,"contents.json"),JSON.stringify(expired));
     assert.deepEqual(store.readHotspots(),[],"stored heat cannot keep expired items public");
     const historicalDate=expired[0].publishedAt;
-    writeFileSync(join(pub,"daily.json"),JSON.stringify({date:historicalDate.slice(0,10),generatedAt:historicalDate,highlights:[],sections:[],stories:[{id:"s",title:"old",summary:"old"}]}));
+    writeFileSync(join(pub,"daily.json"),JSON.stringify({date:shanghaiDay(historicalDate),generatedAt:historicalDate,highlights:[],sections:[],stories:[{id:"s",title:"old",summary:"old"}]}));
     assert.equal(store.readDaily()!.stories.length,1,"historical edition is not filtered by today's window");
   } finally {process.chdir(cwd);rmSync(dir,{recursive:true,force:true});}
 });

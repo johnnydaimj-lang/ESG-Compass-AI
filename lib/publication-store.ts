@@ -89,10 +89,14 @@ export function readHotspots(): StoryCluster[] {
   return selectHotspots(readStories(), readPublishedContents());
 }
 
+let dailyCache: { report: DailyReport; contents: ContentItem[]; stories: StoryCluster[]; result: DailyReport } | undefined;
 export function readDaily(): DailyReport | null {
   const report = readJson<DailyReport | null>(DAILY_FILE, null);
-  if (!report) return null;
-  return sanitizeDailyReport(report, readPublishedContents(), readStories());
+  if (!report) { dailyCache = undefined; return null; }
+  const contents = readPublishedContents(), stories = readStories();
+  if (!dailyCache || dailyCache.report !== report || dailyCache.contents !== contents || dailyCache.stories !== stories)
+    dailyCache = { report, contents, stories, result: sanitizeDailyReport(report, contents, stories) };
+  return structuredClone(dailyCache.result);
 }
 
 export function readHeatHistory(): HeatHistory | null {
@@ -118,6 +122,7 @@ export function readPublicationBundle(): PublicationBundle | null {
 
 export function writePublishedContents(contents: ContentItem[]): void {
   writeJson(CONTENTS_FILE, contents);
+  adoptionInput = undefined;
 }
 
 export function writeStories(stories: StoryCluster[]): void {
@@ -133,7 +138,7 @@ export function writeHeatHistory(history: HeatHistory): void {
 }
 
 export function writePublicationBundle(bundle: PublicationBundle): void {
-  writeJson(CONTENTS_FILE, bundle.contents);
+  writePublishedContents(bundle.contents);
   writeJson(STORIES_FILE, bundle.stories);
   writeJson(HOTSPOTS_FILE, bundle.hotspots);
   writeJson(STATUS_FILE, bundle.status);

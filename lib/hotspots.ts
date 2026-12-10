@@ -65,8 +65,12 @@ export function selectHotspots(stories: readonly StoryCluster[], contents: reado
   const at = now.getTime();
   if (!Number.isFinite(at)) return [];
   const byId = new Map(contents.map((item) => [item.id, item]));
+  // A selected representative is mandatory. Discard impossible stories before
+  // parsing publisher URLs or normalising text; all remaining gates stay below.
+  const selectedIds = new Set(contents.filter(item => item.recommended === true && item.pipeline?.scorePass === true).map(item => item.id));
   const result: StoryCluster[] = [];
   for (const story of stories) {
+    if (!story.memberIds.some(id => selectedIds.has(id))) continue;
     const candidates = reportsFor(story, byId, at);
     // Use the first publication of each site/copy group, including old records.
     // A later search import or duplicate must not revive an expired report.

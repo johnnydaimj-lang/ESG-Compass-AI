@@ -1,5 +1,7 @@
 # ESG Compass v2 架构说明
 
+2026-12-11读取性能：createProgressReader按snapshot/contents身份及UTC复核日保留单代进展和政策关联；createPolicyContextResolver在一次解析内共享资格索引，createPolicyRelationLookup保留首个合格当前事件及原关联去重顺序。readDaily按report/contents/stories单代复用并structuredClone返回，受控内容写回显式失效一手替换。热点仅将“故事含精选代表候选”必需条件前置，逐请求时间衰减/48小时到期仍实时；无CDN TTL、资源配置或公开契约变更。验收/基线/回滚见PERFORMANCE_PHASE1_RELEASE.md。
+
 2026-12-10知识专区展示措辞：KnowledgePolicyCard只调整共用标签与documentKind显示名，原始类型/状态/适用文本/来源核对契约不变；KnowledgeLibrary、Timeline、Activities、LearningCases、TopicBrowser、SystemLibrary、WorldMapSection及专区首页同步使用中性易懂的资料措辞。保留法规专属的现行/拟议/待适用标注及真实适用限制，不按议题名称猜测文件法律效力；保持原折叠、筛选、地图和时间线行为。
 
 2026-12-10底稿续写实现：climate-workpaper-import.ts白名单解析≤1MiB的schema1/2/3，校验输入类型/长度、目录版本/来源、坐标/期限/风险，拒绝原型敏感键与未知版本；忽略外部结果及自查。climate-comparison.ts管理原始参考快照、共同口径检查和固定人民币万元单次条件差额；不调用气候模型，不映射跨机构路径。导出schema3/personal-research-3新增familyKey、generatedAt和comparison.reference，保留原字段，MD/CSV两稿原始依据及版本与JSON一致。两个按需组件承载导入预览/撤销及对照，主流程仍三步、纯内存、无新增后台或网络接口。

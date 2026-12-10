@@ -1,6 +1,6 @@
 import type { ContentItem } from "@/lib/contracts/content";
 import { isFeedEligible } from "@/lib/feed-policy";
-import { resolvePolicyContext, type PolicyContext, type ResolvedPolicyContext } from "@/lib/policy-context";
+import { createPolicyContextResolver, type PolicyContext, type ResolvedPolicyContext } from "@/lib/policy-context";
 
 export interface ProgressEntry {
   id: string;
@@ -42,10 +42,11 @@ export function publicationDate(value: string): string {
 }
 
 // Explicit editorial membership only. Story clusters and sourceRefs never create milestones.
-export function resolveProgress(snapshot: unknown, contents: readonly ContentItem[]): ResolvedProgress[] {
+export function resolveProgress(snapshot: unknown, contents: readonly ContentItem[], asOf?: string): ResolvedProgress[] {
   if (!snapshot || typeof snapshot !== "object" || !("version" in snapshot)
     || snapshot.version !== 1 || !("matters" in snapshot) || !Array.isArray(snapshot.matters)) return [];
   const eligible = new Map(contents.filter(isFeedEligible).map((item) => [item.id, item]));
+  const resolvePolicy = createPolicyContextResolver(contents, asOf);
   const seenMatters = new Set<string>();
   const result: ResolvedProgress[] = [];
   for (const raw of snapshot.matters) {
@@ -74,7 +75,7 @@ export function resolveProgress(snapshot: unknown, contents: readonly ContentIte
     }
     entries.sort((a, b) => b.date.localeCompare(a.date) || b.content.publishedAt.localeCompare(a.content.publishedAt) || a.id.localeCompare(b.id));
     if (!entries.length) continue;
-    const policy = resolvePolicyContext(raw.policy, contents);
+    const policy = resolvePolicy(raw.policy);
     result.push({ id: raw.id, title: raw.title, region: raw.region, zoneIds: raw.zoneIds,
       selfChecks: raw.selfChecks, entries, href: `/events/${encodeURIComponent(entries[0].contentId)}#event-progress`, policy });
   }

@@ -1,0 +1,682 @@
+{
+  "date": "2026-12-11",
+  "baselineCommit": "08403c70c34bfdab0f4c01328ed30cb126dac833",
+  "rollbackTag": "perf-baseline-20261210-08403c7",
+  "scope": "server read path phase 1; no payload, CDN, ingestion or model changes",
+  "snapshotRecords": 3173,
+  "correctness": {
+    "content": "233709326c838f4de1c0ee03480a7055ad9cb134b4c490cd752651c354e3597f",
+    "stories": "306338c320d03b1b6077a2b81c230382caff5fe8ab7f776b87617c6c18f13394",
+    "progress": "0a74d48d6cfa47c7050a969bca06303fee00b9dc5620d1084fa692e27ffc8d48",
+    "daily": "cc2ec6b4955cec5a6a3658ef3ec9455f41cfe3b90deb09d766725b4abbeed58c",
+    "visible": "e1b3e873b2588f252a470ee910afc64c15e8cbee106b4810cfb4e63acae16c8c",
+    "allPolicyRelations": "ff1f003eb3741bfa3b154b46703a6cd8f3c3bafdeb1b12e5dcb1a3b1abdb3adf",
+    "hotspots": "2512cce3fee33a347bbb2519e16d29b883c5daadc74609224cb68215c50f3593",
+    "syntheticHotspots": "5fb999dbc4deab3a7698f4a15033e31ea26d6c25a83ba4f3063af7dd2300bdbf",
+    "filters": "e4d59d32699e5b9d2a8e8fe3f956d5931ef23766c9c59b94ca0268ac33f094de",
+    "equivalent": true,
+    "policyRelationRecordsChecked": 3173,
+    "hotspotTimePoints": 6,
+    "syntheticTimeBoundaryCases": 9
+  },
+  "tests": 333,
+  "browser": {
+    "equivalent": true,
+    "viewports": [
+      390,
+      1440
+    ],
+    "pagesEach": 17
+  },
+  "pages": [
+    {
+      "route": "/",
+      "baselineP50Ms": 105.47799999999916,
+      "candidateP50Ms": 86.43300000000454,
+      "speedup": 1.2203440815428552
+    },
+    {
+      "route": "/events/src-fu90e2",
+      "baselineP50Ms": 74.5,
+      "candidateP50Ms": 7.6445999999996275,
+      "speedup": 9.745441226487145
+    },
+    {
+      "route": "/zones/climate-risk",
+      "baselineP50Ms": 67.74169999999867,
+      "candidateP50Ms": 30.90780000000086,
+      "speedup": 2.191734772452157
+    },
+    {
+      "route": "/daily",
+      "baselineP50Ms": 36.64850000000297,
+      "candidateP50Ms": 5.190099999999802,
+      "speedup": 7.06123196084938
+    }
+  ],
+  "resources": {
+    "sameRequestsPerTrial": 120,
+    "sameConcurrency": [
+      1,
+      4
+    ],
+    "trials": 6,
+    "baselineCpuMedianMs": 11765.625,
+    "candidateCpuMedianMs": 7921.875,
+    "baselinePeakWorkingSetMedian": 497500160,
+    "candidatePeakWorkingSetMedian": 477597696,
+    "limitation": "RSS varies between fresh processes, including same-version A/A controls; no claim of a fixed production RAM reduction. Infrastructure configuration unchanged."
+  },
+  "httpTrials": [
+    {
+      "trial": 0,
+      "variant": "baseline",
+      "requests": 120,
+      "pages": [
+        {
+          "route": "/",
+          "coldMs": 272.14639999999986,
+          "p50Ms": 107.08449999999993,
+          "p95Ms": 112.44509999999991,
+          "bytes": 1346826
+        },
+        {
+          "route": "/events/src-fu90e2",
+          "coldMs": 93.63969999999972,
+          "p50Ms": 74.5,
+          "p95Ms": 83.38070000000016,
+          "bytes": 35511
+        },
+        {
+          "route": "/zones/climate-risk",
+          "coldMs": 97.7464,
+          "p50Ms": 69.14570000000003,
+          "p95Ms": 80.7528999999995,
+          "bytes": 258405
+        },
+        {
+          "route": "/daily",
+          "coldMs": 46.52300000000014,
+          "p50Ms": 35.84659999999985,
+          "p95Ms": 37.54690000000028,
+          "bytes": 25240
+        }
+      ],
+      "loads": [
+        {
+          "concurrency": 1,
+          "rps": 9.890272067476385,
+          "p50Ms": 100.85210000000006,
+          "p95Ms": 108.94160000000011
+        },
+        {
+          "concurrency": 4,
+          "rps": 12.468998465494916,
+          "p50Ms": 319.0105999999996,
+          "p95Ms": 508.2602999999999
+        }
+      ],
+      "cpuMs": 11578.125,
+      "peakWorkingSetBytes": 463548416,
+      "privateBytes": 470859776
+    },
+    {
+      "trial": 1,
+      "variant": "candidate",
+      "requests": 120,
+      "pages": [
+        {
+          "route": "/",
+          "coldMs": 233.52010000000155,
+          "p50Ms": 87.2497999999996,
+          "p95Ms": 93.57079999999951,
+          "bytes": 1346826
+        },
+        {
+          "route": "/events/src-fu90e2",
+          "coldMs": 64.55210000000079,
+          "p50Ms": 7.6502999999993335,
+          "p95Ms": 9.666199999999662,
+          "bytes": 35510
+        },
+        {
+          "route": "/zones/climate-risk",
+          "coldMs": 55.88930000000073,
+          "p50Ms": 32.53189999999995,
+          "p95Ms": 35.34430000000066,
+          "bytes": 258405
+        },
+        {
+          "route": "/daily",
+          "coldMs": 29.26720000000023,
+          "p50Ms": 5.190099999999802,
+          "p95Ms": 9.23739999999998,
+          "bytes": 25239
+        }
+      ],
+      "loads": [
+        {
+          "concurrency": 1,
+          "rps": 11.986773644126401,
+          "p50Ms": 83.07500000000073,
+          "p95Ms": 93.19889999999941
+        },
+        {
+          "concurrency": 4,
+          "rps": 15.207633623773797,
+          "p50Ms": 258.3383000000031,
+          "p95Ms": 391.90360000000146
+        }
+      ],
+      "cpuMs": 8406.25,
+      "peakWorkingSetBytes": 432615424,
+      "privateBytes": 391450624
+    },
+    {
+      "trial": 2,
+      "variant": "candidate",
+      "requests": 120,
+      "pages": [
+        {
+          "route": "/",
+          "coldMs": 226.43369999999777,
+          "p50Ms": 84.36169999999765,
+          "p95Ms": 96.0560000000005,
+          "bytes": 1346826
+        },
+        {
+          "route": "/events/src-fu90e2",
+          "coldMs": 72.39519999999902,
+          "p50Ms": 7.6445999999996275,
+          "p95Ms": 7.9694000000017695,
+          "bytes": 35510
+        },
+        {
+          "route": "/zones/climate-risk",
+          "coldMs": 55.63639999999941,
+          "p50Ms": 30.90780000000086,
+          "p95Ms": 37.88769999999931,
+          "bytes": 258405
+        },
+        {
+          "route": "/daily",
+          "coldMs": 30.84639999999854,
+          "p50Ms": 5.917500000003201,
+          "p95Ms": 6.807199999999284,
+          "bytes": 25239
+        }
+      ],
+      "loads": [
+        {
+          "concurrency": 1,
+          "rps": 12.231160992503687,
+          "p50Ms": 81.12250000000131,
+          "p95Ms": 86.78310000000056
+        },
+        {
+          "concurrency": 4,
+          "rps": 15.834729758563912,
+          "p50Ms": 244.08439999999973,
+          "p95Ms": 386.01810000000114
+        }
+      ],
+      "cpuMs": 7843.75,
+      "peakWorkingSetBytes": 477597696,
+      "privateBytes": 462086144
+    },
+    {
+      "trial": 3,
+      "variant": "baseline",
+      "requests": 120,
+      "pages": [
+        {
+          "route": "/",
+          "coldMs": 261.7921000000024,
+          "p50Ms": 105.47799999999916,
+          "p95Ms": 108.83839999999691,
+          "bytes": 1346826
+        },
+        {
+          "route": "/events/src-fu90e2",
+          "coldMs": 94.01619999999821,
+          "p50Ms": 72.25109999999768,
+          "p95Ms": 80.33250000000044,
+          "bytes": 35511
+        },
+        {
+          "route": "/zones/climate-risk",
+          "coldMs": 86.47060000000056,
+          "p50Ms": 67.74169999999867,
+          "p95Ms": 73.70560000000114,
+          "bytes": 258405
+        },
+        {
+          "route": "/daily",
+          "coldMs": 43.671000000002095,
+          "p50Ms": 36.64850000000297,
+          "p95Ms": 41.551900000005844,
+          "bytes": 25240
+        }
+      ],
+      "loads": [
+        {
+          "concurrency": 1,
+          "rps": 9.960139831648124,
+          "p50Ms": 100.99440000000322,
+          "p95Ms": 106.02829999999813
+        },
+        {
+          "concurrency": 4,
+          "rps": 11.75134693387711,
+          "p50Ms": 345.23389999999927,
+          "p95Ms": 549.4395999999979
+        }
+      ],
+      "cpuMs": 11765.625,
+      "peakWorkingSetBytes": 497500160,
+      "privateBytes": 421945344
+    },
+    {
+      "trial": 4,
+      "variant": "baseline",
+      "requests": 120,
+      "pages": [
+        {
+          "route": "/",
+          "coldMs": 271.7060000000056,
+          "p50Ms": 103.80399999999645,
+          "p95Ms": 109.15069999999832,
+          "bytes": 1346826
+        },
+        {
+          "route": "/events/src-fu90e2",
+          "coldMs": 92.08060000000114,
+          "p50Ms": 74.67740000000049,
+          "p95Ms": 81.81870000000345,
+          "bytes": 35511
+        },
+        {
+          "route": "/zones/climate-risk",
+          "coldMs": 81.94380000000092,
+          "p50Ms": 66.05950000000303,
+          "p95Ms": 77.86250000000291,
+          "bytes": 258405
+        },
+        {
+          "route": "/daily",
+          "coldMs": 48.004500000002736,
+          "p50Ms": 41.246399999996356,
+          "p95Ms": 45.77130000000034,
+          "bytes": 25240
+        }
+      ],
+      "loads": [
+        {
+          "concurrency": 1,
+          "rps": 10.01623412446453,
+          "p50Ms": 100.22389999999723,
+          "p95Ms": 103.14870000000519
+        },
+        {
+          "concurrency": 4,
+          "rps": 12.107731263153461,
+          "p50Ms": 330.9776999999958,
+          "p95Ms": 527.9195999999938
+        }
+      ],
+      "cpuMs": 11812.5,
+      "peakWorkingSetBytes": 516603904,
+      "privateBytes": 444489728
+    },
+    {
+      "trial": 5,
+      "variant": "candidate",
+      "requests": 120,
+      "pages": [
+        {
+          "route": "/",
+          "coldMs": 233.92719999999827,
+          "p50Ms": 86.43300000000454,
+          "p95Ms": 89.96250000000146,
+          "bytes": 1346826
+        },
+        {
+          "route": "/events/src-fu90e2",
+          "coldMs": 64.65890000000218,
+          "p50Ms": 7.526499999999942,
+          "p95Ms": 8.297300000005635,
+          "bytes": 35510
+        },
+        {
+          "route": "/zones/climate-risk",
+          "coldMs": 55.824899999999616,
+          "p50Ms": 30.16939999999886,
+          "p95Ms": 32.17990000000282,
+          "bytes": 258405
+        },
+        {
+          "route": "/daily",
+          "coldMs": 25.82549999999901,
+          "p50Ms": 4.902099999999336,
+          "p95Ms": 6.059699999997974,
+          "bytes": 25239
+        }
+      ],
+      "loads": [
+        {
+          "concurrency": 1,
+          "rps": 12.539577060442562,
+          "p50Ms": 79.70730000000185,
+          "p95Ms": 84.4690999999948
+        },
+        {
+          "concurrency": 4,
+          "rps": 15.62007372772428,
+          "p50Ms": 262.09909999999945,
+          "p95Ms": 429.5092999999979
+        }
+      ],
+      "cpuMs": 7921.875,
+      "peakWorkingSetBytes": 537554944,
+      "privateBytes": 406904832
+    }
+  ],
+  "memoryControls": [
+    {
+      "trial": 0,
+      "variant": "baseline",
+      "requests": 120,
+      "pages": [
+        {
+          "route": "/",
+          "coldMs": 256.35630000000015,
+          "p50Ms": 103.52009999999973,
+          "p95Ms": 109.08210000000008,
+          "bytes": 1346826
+        },
+        {
+          "route": "/events/src-fu90e2",
+          "coldMs": 95.21340000000009,
+          "p50Ms": 77.50120000000015,
+          "p95Ms": 81.07580000000007,
+          "bytes": 35511
+        },
+        {
+          "route": "/zones/climate-risk",
+          "coldMs": 91.96430000000055,
+          "p50Ms": 70.67810000000009,
+          "p95Ms": 72.88889999999992,
+          "bytes": 258405
+        },
+        {
+          "route": "/daily",
+          "coldMs": 49.79039999999986,
+          "p50Ms": 39.19120000000021,
+          "p95Ms": 40.601299999999355,
+          "bytes": 25240
+        }
+      ],
+      "loads": [
+        {
+          "concurrency": 1,
+          "rps": 10.403401314034115,
+          "p50Ms": 96.08770000000004,
+          "p95Ms": 99.59429999999975
+        },
+        {
+          "concurrency": 4,
+          "rps": 11.637577753111767,
+          "p50Ms": 341.9469000000008,
+          "p95Ms": 610.4152000000013
+        }
+      ],
+      "cpuMs": 11390.625,
+      "peakWorkingSetBytes": 505196544,
+      "privateBytes": 456806400,
+      "peakCommitBytes": 513101824
+    },
+    {
+      "trial": 1,
+      "variant": "baseline",
+      "requests": 120,
+      "pages": [
+        {
+          "route": "/",
+          "coldMs": 253.71519999999873,
+          "p50Ms": 100.67629999999917,
+          "p95Ms": 107.10360000000037,
+          "bytes": 1346826
+        },
+        {
+          "route": "/events/src-fu90e2",
+          "coldMs": 89.01280000000042,
+          "p50Ms": 77.06839999999829,
+          "p95Ms": 79.247800000001,
+          "bytes": 35511
+        },
+        {
+          "route": "/zones/climate-risk",
+          "coldMs": 91.0030999999999,
+          "p50Ms": 69.96980000000076,
+          "p95Ms": 75.65149999999994,
+          "bytes": 258405
+        },
+        {
+          "route": "/daily",
+          "coldMs": 46.945599999999104,
+          "p50Ms": 38.589899999999034,
+          "p95Ms": 39.64349999999831,
+          "bytes": 25240
+        }
+      ],
+      "loads": [
+        {
+          "concurrency": 1,
+          "rps": 10.480715369088056,
+          "p50Ms": 95.01160000000164,
+          "p95Ms": 98.78470000000016
+        },
+        {
+          "concurrency": 4,
+          "rps": 11.8657343215364,
+          "p50Ms": 337.7575999999972,
+          "p95Ms": 495.762999999999
+        }
+      ],
+      "cpuMs": 11312.5,
+      "peakWorkingSetBytes": 461881344,
+      "privateBytes": 418013184,
+      "peakCommitBytes": 468115456
+    },
+    {
+      "trial": 2,
+      "variant": "candidate",
+      "requests": 120,
+      "pages": [
+        {
+          "route": "/",
+          "coldMs": 224.40840000000026,
+          "p50Ms": 83.43729999999778,
+          "p95Ms": 87.6997999999985,
+          "bytes": 1346826
+        },
+        {
+          "route": "/events/src-fu90e2",
+          "coldMs": 57.32099999999991,
+          "p50Ms": 7.047699999999168,
+          "p95Ms": 8.009900000000926,
+          "bytes": 35510
+        },
+        {
+          "route": "/zones/climate-risk",
+          "coldMs": 52.903300000001764,
+          "p50Ms": 30.20720000000074,
+          "p95Ms": 31.76350000000093,
+          "bytes": 258405
+        },
+        {
+          "route": "/daily",
+          "coldMs": 29.843800000002375,
+          "p50Ms": 5.968000000000757,
+          "p95Ms": 8.563200000000506,
+          "bytes": 25239
+        }
+      ],
+      "loads": [
+        {
+          "concurrency": 1,
+          "rps": 12.844606750322523,
+          "p50Ms": 78.17869999999675,
+          "p95Ms": 81.33340000000317
+        },
+        {
+          "concurrency": 4,
+          "rps": 14.866468220996182,
+          "p50Ms": 264.73339999999735,
+          "p95Ms": 374.3850999999995
+        }
+      ],
+      "cpuMs": 8031.25,
+      "peakWorkingSetBytes": 482168832,
+      "privateBytes": 411217920,
+      "peakCommitBytes": 488411136
+    },
+    {
+      "trial": 3,
+      "variant": "candidate",
+      "requests": 120,
+      "pages": [
+        {
+          "route": "/",
+          "coldMs": 228.8208999999988,
+          "p50Ms": 84.49699999999575,
+          "p95Ms": 91.74149999999645,
+          "bytes": 1346826
+        },
+        {
+          "route": "/events/src-fu90e2",
+          "coldMs": 59.42540000000008,
+          "p50Ms": 6.435400000002119,
+          "p95Ms": 7.913699999997334,
+          "bytes": 35510
+        },
+        {
+          "route": "/zones/climate-risk",
+          "coldMs": 54.888099999996484,
+          "p50Ms": 29.96530000000348,
+          "p95Ms": 32.46179999999731,
+          "bytes": 258405
+        },
+        {
+          "route": "/daily",
+          "coldMs": 29.620699999999488,
+          "p50Ms": 6.090499999998428,
+          "p95Ms": 8.94419999999809,
+          "bytes": 25239
+        }
+      ],
+      "loads": [
+        {
+          "concurrency": 1,
+          "rps": 12.497735761778795,
+          "p50Ms": 78.72839999999997,
+          "p95Ms": 90.82710000000225
+        },
+        {
+          "concurrency": 4,
+          "rps": 15.244922785657078,
+          "p50Ms": 261.21949999999924,
+          "p95Ms": 335.52769999999873
+        }
+      ],
+      "cpuMs": 8234.375,
+      "peakWorkingSetBytes": 427171840,
+      "privateBytes": 399364096,
+      "peakCommitBytes": 431677440
+    }
+  ],
+  "functionBenchmarks": [
+    {
+      "variant": "baseline",
+      "benchmarks": [
+        {
+          "name": "progress",
+          "n": 30,
+          "p50Ms": 42.02019999999902,
+          "p95Ms": 45.20929999999862,
+          "cpuMs": 1265
+        },
+        {
+          "name": "policy",
+          "n": 30,
+          "p50Ms": 31.481599999999162,
+          "p95Ms": 33.472900000000664,
+          "cpuMs": 938
+        },
+        {
+          "name": "zone",
+          "n": 30,
+          "p50Ms": 42.44550000000163,
+          "p95Ms": 45.67250000000058,
+          "cpuMs": 1250
+        },
+        {
+          "name": "daily",
+          "n": 30,
+          "p50Ms": 35.38779999999679,
+          "p95Ms": 37.68159999999989,
+          "cpuMs": 1125
+        },
+        {
+          "name": "hotspots",
+          "n": 30,
+          "p50Ms": 21.32289999999921,
+          "p95Ms": 23.216300000000047,
+          "cpuMs": 704
+        }
+      ]
+    },
+    {
+      "variant": "candidate",
+      "benchmarks": [
+        {
+          "name": "progress",
+          "n": 30,
+          "p50Ms": 0.23660000000018044,
+          "p95Ms": 0.9158999999999651,
+          "cpuMs": 16
+        },
+        {
+          "name": "policy",
+          "n": 30,
+          "p50Ms": 0.22370000000228174,
+          "p95Ms": 0.3507000000026892,
+          "cpuMs": 0
+        },
+        {
+          "name": "zone",
+          "n": 30,
+          "p50Ms": 0.18040000000110012,
+          "p95Ms": 0.23799999999755528,
+          "cpuMs": 16
+        },
+        {
+          "name": "daily",
+          "n": 30,
+          "p50Ms": 0.25570000000152504,
+          "p95Ms": 0.5617000000020198,
+          "cpuMs": 0
+        },
+        {
+          "name": "hotspots",
+          "n": 30,
+          "p50Ms": 2.0112000000008265,
+          "p95Ms": 3.60030000000188,
+          "cpuMs": 94
+        }
+      ]
+    }
+  ],
+  "rollbackReversePatchChecked": true,
+  "deployment": "not yet published"
+}
