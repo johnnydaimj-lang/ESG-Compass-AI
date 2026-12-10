@@ -18,6 +18,9 @@ import CompanyEvidence from "@/components/CompanyEvidence";
 import reportSnapshot from "@/data/research/report-documents.json";
 import { resolveReportDocuments } from "@/lib/report-documents";
 import ReportDocuments from "@/components/ReportDocuments";
+import activities from "@/data/knowledge-activities.json";
+import activityChecks from "@/data/knowledge-monitor/activity-document-checks.json";
+import { resolveKnowledgeActivities, activityEventLinks } from "@/lib/knowledge-activities";
 
 function formatPublishedAt(value: string): string {
   if (!/[T\s]/.test(value)) return value;
@@ -49,6 +52,8 @@ export default async function EventDetailPage({ params }: Props) {
   const isInterpretation = policyRelations.some((relation) => relation.isInterpretation);
   const companyEvidence = resolveCompanyEvidence(evidenceSnapshot, item);
   const reportDocuments = resolveReportDocuments(reportSnapshot, item);
+  const activityEntries = resolveKnowledgeActivities(activities, activityChecks, new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Shanghai" }).format(new Date()));
+  const activityLinks = activityEventLinks(activityEntries, [item]);
   const usedSources = new Set([getContentLink(item), ...policyRelations.flatMap(({ policy }) =>
     [policy.document.url, ...policy.insights.map((insight) => getContentLink(insight.content))]), companyEvidence?.primary.url]
     .filter((url): url is string => !!url).map(sourceKey));
@@ -96,6 +101,7 @@ export default async function EventDetailPage({ params }: Props) {
       </section>
       {companyEvidence && <CompanyEvidence evidence={companyEvidence} />}
       <ReportDocuments documents={reportDocuments} />
+      {activityEntries.filter(entry => activityLinks[entry.id]?.length).map(entry => <Link key={entry.id} href={`/zones/esg-events#activity-${encodeURIComponent(entry.id)}`} className="mb-8 block text-[13px] text-brand-deep hover:underline">所属活动：{entry.event} · 查看精选成果 →</Link>)}
       {progress && <EventProgress matter={progress} currentId={item.id} />}
       {extraSources.length > 0 && (
         <details className="mb-8 rounded-lg border border-line bg-surface px-5 py-4">

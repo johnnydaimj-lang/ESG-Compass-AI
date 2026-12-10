@@ -6,6 +6,14 @@ import { regionDisplayName } from "./world-regions";
 import { sourceKey } from "./policy-context";
 import type { SourceConfig } from "./pipeline/collect";
 import { isWithinSourceScope } from "./pipeline/source-scope";
+import { isProceduralConferenceNews } from "./conference-policy";
+
+export function hasActivityOutcomeSignal(input: string): boolean {
+  return !isProceduralConferenceNews(input, input)
+    && /会议|大会|峰会|论坛|conference|summit|forum|\bCOP\s?\d+/i.test(input)
+    && /ESG|可持续|气候|土地|水事|水资源|生物多样性|人权|劳工|碳|climate|sustainab|water|biodiversity|human rights/i.test(input)
+    && /发布.{0,30}报告|报告.{0,80}发布|report|通过|决议|协议|争议|分歧|融资|agreement|adopt|decision|findings/i.test(input);
+}
 
 export interface KnowledgeReviewCandidate {
   id: string; contentId: string; revision: string; title: string; region: string;
@@ -76,6 +84,7 @@ export function collectKnowledgeReviewCandidates(items: readonly ContentItem[], 
     if (!direct && !isFeedEligible(item)) continue;
     const input = `${item.title} ${item.titleZh ?? ""} ${item.summary} ${item.summaryZh ?? ""} ${direct ? item.body ?? "" : ""}`;
     const candidateZoneIds = zoneSignals.filter(([, pattern]) => pattern.test(input)).map(([zoneId]) => zoneId);
+    if (!candidateZoneIds.includes("esg-events") && hasActivityOutcomeSignal(input)) candidateZoneIds.push("esg-events");
     if (!candidateZoneIds.length) continue;
     const revision = createHash("sha256").update(JSON.stringify([item.title, item.titleZh, item.summary, item.summaryZh, item.articleUrl, item.sourceUrl, item.body, item.bodyZh])).digest("hex").slice(0, 16);
     const id = `${item.id}:${revision}`;

@@ -6,7 +6,7 @@ import { getZoneById } from "@/lib/zones-store";
 import KnowledgeTopicBrowser from "@/components/KnowledgeTopicBrowser";
 import type { KnowledgeUpdates } from "@/components/KnowledgeRecentUpdates";
 import { getRegulationsForZone, knowledgeReportRegion } from "@/lib/regulations";
-import { getHomeTitle } from "@/lib/esg-data";
+import { getHomeTitle, getAllContents } from "@/lib/esg-data";
 import { getProgressForZone } from "@/lib/event-progress-store";
 import { publicationDate } from "@/lib/event-progress";
 import { recentKnowledgeReports, resolveKnowledgeEvidence } from "@/lib/knowledge-policy";
@@ -18,7 +18,7 @@ import { resolveKnowledgeSystems } from "@/lib/knowledge-systems";
 import learningEvidence from "@/data/knowledge-learning.json";
 import { resolveKnowledgeLearning } from "@/lib/knowledge-learning";
 import KnowledgeActivities from "@/components/KnowledgeActivities";
-import { resolveKnowledgeActivities } from "@/lib/knowledge-activities";
+import { resolveKnowledgeActivities, activityEventLinks } from "@/lib/knowledge-activities";
 import activities from "@/data/knowledge-activities.json";
 import activityChecks from "@/data/knowledge-monitor/activity-document-checks.json";
 
@@ -36,7 +36,7 @@ export default async function ZoneDetailPage({ params }: Props) {
     const asOf = publicationDate(new Date().toISOString());
     const entries = resolveKnowledgeActivities(activities, activityChecks, asOf);
     const background = resolveKnowledgeEvidence(evidence, zone.id, asOf).policies.find(p => p.fresh);
-    return <div className="mx-auto max-w-5xl"><header><Link href="/zones" className="inline-flex min-h-9 items-center gap-1.5 text-sm text-ink-soft"><ArrowLeft size={14} aria-hidden="true" />知识专区</Link><h1 className="mt-3 text-2xl font-semibold text-ink">ESG 活动</h1></header><div className="mt-5"><KnowledgeActivities entries={entries} background={background ? { title: background.title, url: background.sourceUrl } : undefined} /></div></div>;
+    return <div className="mx-auto max-w-5xl"><header><Link href="/zones" className="inline-flex min-h-9 items-center gap-1.5 text-sm text-ink-soft"><ArrowLeft size={14} aria-hidden="true" />知识专区</Link><h1 className="mt-3 text-2xl font-semibold text-ink">ESG 活动</h1></header><div className="mt-5"><KnowledgeActivities entries={entries} eventLinks={activityEventLinks(entries, getAllContents())} background={background ? { title: background.title, url: background.sourceUrl } : undefined} /></div></div>;
   }
   const matters = getProgressForZone(zone.id);
   const asOf = publicationDate(new Date().toISOString());

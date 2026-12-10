@@ -2,14 +2,17 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import raw from '../data/knowledge-activities.json';
-import checks from '../data/knowledge-monitor/activity-document-checks.json';
+import rawSnapshot from '../data/knowledge-activities.json';
+import checkSnapshot from '../data/knowledge-monitor/activity-document-checks.json';
 import { resolveKnowledgeActivities, publicActivityUrl, groupActivityConferences } from '../lib/knowledge-activities';
 import { checkActivityDocument } from '../lib/activity-document-check';
 import KnowledgeActivities from '../components/KnowledgeActivities';
 import { createRegulationLookup } from '../lib/regulations';
 import { getAllContents } from '../lib/esg-data';
 const day='2026-12-10';
+const raw={...rawSnapshot,sources:rawSnapshot.sources.filter(x=>x.reviewedOn<=day),entries:rawSnapshot.entries.filter(x=>x.reviewedOn<=day)};
+// Historical contract fixtures must remain independent of daily network refresh dates.
+const checks={version:1,checks:checkSnapshot.checks.filter(x=>x.url.includes('WEF_Chief_Sustainability')).map(x=>({...x,checkedOn:day}))};
 const clone=()=>structuredClone(raw) as any;
 const resolve=(data:unknown=raw, documents:unknown=checks, at=day)=>resolveKnowledgeActivities(data,documents,at);
 

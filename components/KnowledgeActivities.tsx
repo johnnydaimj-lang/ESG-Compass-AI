@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { ACTIVITY_KINDS, groupActivityConferences, type ActivityKind, type ResolvedActivity } from "@/lib/knowledge-activities";
 
-export default function KnowledgeActivities({ entries, background }: { entries: ResolvedActivity[]; background?: { title: string; url: string } }) {
+export default function KnowledgeActivities({ entries, background, eventLinks = {} }: { entries: ResolvedActivity[]; background?: { title: string; url: string }; eventLinks?: Record<string, { id: string; title: string }[]> }) {
   const [kind, setKind] = useState<ActivityKind | "all">("all");
   const [topic, setTopic] = useState("all");
   const [limit, setLimit] = useState(6);
@@ -39,6 +40,7 @@ export default function KnowledgeActivities({ entries, background }: { entries: 
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-soft">{item.summary}</p>
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink"><span className="font-medium">值得关注：</span>{item.significance}</p>
         {item.report && <a href={item.report.downloadUrl} target="_blank" rel="noreferrer" className="mt-3 inline-flex min-h-11 items-center text-sm font-medium text-brand-deep hover:underline">下载报告全文（PDF · {item.report.language}）↗</a>}
+        {(eventLinks[item.id] || []).map(link => <Link key={link.id} href={`/events/${encodeURIComponent(link.id)}`} className="mt-2 block text-xs text-brand-deep hover:underline">相关快讯：{link.title} →</Link>)}
         <details className="mt-2 text-sm leading-relaxed text-ink-soft">
           <summary className="min-h-11 cursor-pointer py-2 text-xs font-medium text-brand-deep">来源与阅读提示</summary>
           <p className="mt-2 text-xs">{item.event} · 活动日期 {item.eventDate}</p>

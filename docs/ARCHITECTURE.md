@@ -1,5 +1,7 @@
 # ESG Compass v2 架构说明
 
+活动联动链路（2026-12-11）：knowledge-monitor扩展会议报告/实质成果线索识别，仍由collectKnowledgeReviewCandidates保留版本去重、待核状态和公开内容门槛；并非自动证明会议成果。knowledge-activities中的逐条来源核对继续作为公开收录依据。activityEventLinks以已核来源URL精确匹配通过isFeedEligible的内容，事件详情和活动页共用关联逻辑。daily-update在knowledge:updates后运行knowledge:activity-documents，并将唯一获准的activity-document-checks.json与publication一并发布；失败核验也发布以撤下失效报告，新闻仍可发布但全站更新标记不完整。请求期间无外部抓取；报告匿名GET、大小/签名/完整性/哈希及14日时效校验不变，未新增信源或放松门槛。
+
 报告文件关联（2026-12-11）：data/research/report-documents.json 保存逐条核对的事件 ID、原文 URL/标题、报告标题、发布方域名、PDF 直链、发布页、语言、核对日期及定位。resolveReportDocuments 在既有公开门槛后验证精确关联、日期与 HTTPS 同发布方域名，只供事件详情服务端读取；请求期间不抓取、不代理 PDF、不新增依赖或修改公开 API。维护时核对发布页附件及 PDF 版本后方可新增/更新，失效时移除直链或更正为最新核对地址；无依据不得自动生成下载链接。
 
 2026-12-11读取性能：createProgressReader按snapshot/contents身份及UTC复核日保留单代进展和政策关联；createPolicyContextResolver在一次解析内共享资格索引，createPolicyRelationLookup保留首个合格当前事件及原关联去重顺序。readDaily按report/contents/stories单代复用并structuredClone返回，受控内容写回显式失效一手替换。热点仅将“故事含精选代表候选”必需条件前置，逐请求时间衰减/48小时到期仍实时；无CDN TTL、资源配置或公开契约变更。验收/基线/回滚见PERFORMANCE_PHASE1_RELEASE.md。

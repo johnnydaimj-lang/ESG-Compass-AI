@@ -104,6 +104,8 @@ try {
     }
     try { await npm('run', 'knowledge:updates'); }
     catch (error) { knowledgeScanError = error; log(`KNOWLEDGE SCAN FAILED ${error.message}; continue news publication, whole-site run remains incomplete`); }
+    try { await npm('run', 'knowledge:activity-documents'); }
+    catch (error) { knowledgeScanError = error; log(`ACTIVITY DOCUMENT CHECK FAILED ${error.message}; retain fail-closed checks and continue news publication`); }
   }
   try { await run('npm.cmd', ['exec', '--', 'tsx', 'scripts/publication-qa.ts'], { attempts: 1 }); }
   catch (error) {
@@ -115,9 +117,10 @@ try {
   if (!onlineOnly) { await npm('test'); await npm('run', 'build'); }
   if (!verifyOnly) {
     if (git('diff', '--cached', '--name-only')) throw new Error('Staging changed during run');
-    if (git('status', '--porcelain', '--', 'data/publication')) {
-      git('add', '--', 'data/publication');
-      if (git('diff', '--cached', '--name-only').split('\n').some(path => !path.startsWith('data/publication/'))) throw new Error('Unexpected staged path');
+    const activityChecksPath = 'data/knowledge-monitor/activity-document-checks.json';
+    if (git('status', '--porcelain', '--', 'data/publication', activityChecksPath)) {
+      git('add', '--', 'data/publication', activityChecksPath);
+      if (git('diff', '--cached', '--name-only').split('\n').some(path => !path.startsWith('data/publication/') && path !== activityChecksPath)) throw new Error('Unexpected staged path');
       git('diff', '--cached', '--check');
       const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(new Date());
       git('commit', '-m', `content: refresh publication data ${today}`);

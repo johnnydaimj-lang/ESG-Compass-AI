@@ -1,7 +1,8 @@
 {
   "version": 1,
   "documentHosts": [
-    "reports.weforum.org"
+    "reports.weforum.org",
+    "www.unccd.int"
   ],
   "sources": [
     {
@@ -59,9 +60,63 @@
       "url": "https://enb.iisd.org/un-biodiversity-conference-cbd-cop17-summary",
       "locator": "Summary report 19–31 October 2026；会议记录用于核对延时闭幕日期，不把观察报告当正式法律决定。",
       "reviewedOn": "2026-12-10"
+    },
+    {
+      "id": "unccd-glo3-publication",
+      "title": "Global Land Outlook 3rd edition",
+      "issuer": "UNCCD",
+      "url": "https://www.unccd.int/resources/global-land-outlook/global-land-outlook-3rd-edition",
+      "locator": "2026年第三版发布页；Documents → GLO3 full；全文版权页ISBN 978-92-95128-54-5。",
+      "reviewedOn": "2026-12-11"
+    },
+    {
+      "id": "un-water-glo3-launch",
+      "title": "Global Land Outlook 3 新闻发布会 · 2026年联合国水事会议",
+      "issuer": "联合国 Web TV",
+      "url": "https://webtv.un.org/en/asset/k1y/k1y8nduh8j",
+      "locator": "Production Date 10 Dec 2026；活动分类 UN Water Conference / 2026；说明确认GLO3及土地退化、气候、生物多样性、水资源之间的关系。",
+      "reviewedOn": "2026-12-11"
+    },
+    {
+      "id": "carbonbrief-glo3-takeaways",
+      "title": "UN land report: Five key takeaways for climate, food, nature and people",
+      "issuer": "Carbon Brief（媒体解读）",
+      "url": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+      "locator": "2026-12-10报道；对应已收录快讯src-nying。会议关联和版本核对以UNCCD发布页及联合国活动记录为依据。",
+      "reviewedOn": "2026-12-11"
     }
   ],
   "entries": [
+    {
+      "id": "un-water-glo3-2026",
+      "kind": "report",
+      "topic": "土地、水资源与气候韧性",
+      "event": "2026年联合国水事会议",
+      "eventDate": "2026-12-10",
+      "date": "2026-12-10",
+      "dateKind": "published",
+      "title": "《全球土地展望》第三版：将土地治理与水安全、粮食安全一起考虑",
+      "summary": "UNCCD在阿布扎比联合国水事会议期间发布《全球土地展望》第三版，讨论土地退化、干旱与淡水可用性下降的共同影响，并提出土地治理框架，涉及土地权利、激励与补贴、可持续土地管理及融资。",
+      "significance": "企业可据此联动评估厂址与供应链的水资源、土地和粮食原料风险，并检查适应投入与治理措施之间是否衔接。",
+      "boundary": "这是科学评估与行动框架，不是新增企业强制要求；会议发布报告不等于各国已达成新的约束性协议，报告也不能替代项目所在地的具体风险评估。",
+      "reviewedOn": "2026-12-11",
+      "reviewMethod": "assistant_source_check",
+      "sourceIds": [
+        "unccd-glo3-publication",
+        "un-water-glo3-launch",
+        "carbonbrief-glo3-takeaways"
+      ],
+      "report": {
+        "title": "Global Land Outlook, Third Edition: Caring for Land, Securing Our Future",
+        "publishedOn": "2026-12-10",
+        "publicationSourceId": "unccd-glo3-publication",
+        "contextSourceId": "un-water-glo3-launch",
+        "context": "launched",
+        "downloadUrl": "https://www.unccd.int/sites/default/files/2026-12/GLO3%20full_0.pdf",
+        "language": "英文",
+        "fullText": true
+      }
+    },
     {
       "id": "cop31-substance-2026",
       "kind": "discussion",

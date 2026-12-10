@@ -1,4 +1,17 @@
 import { sourceKey } from "./policy-context";
+import type { ContentItem } from "./contracts/content";
+import { isFeedEligible } from "./feed-policy";
+
+// A reviewed source URL, rather than a conference keyword, connects the two views.
+export function activityEventLinks(entries: readonly ResolvedActivity[], contents: readonly ContentItem[]): Record<string, { id: string; title: string }[]> {
+  const byUrl = new Map<string, ContentItem[]>();
+  for (const item of contents) {
+    if (!isFeedEligible(item)) continue;
+    const key = sourceKey(item.articleUrl || item.sourceUrl);
+    if (key) byUrl.set(key, [...(byUrl.get(key) || []), item]);
+  }
+  return Object.fromEntries(entries.map(entry => [entry.id, [...new Map(entry.sources.flatMap(source => byUrl.get(sourceKey(source.url)) || []).map(item => [item.id, { id: item.id, title: item.titleZh || item.title }])).values()]]));
+}
 
 export const ACTIVITY_KINDS = { discussion: "议题与成果", insight: "观点洞见", report: "公开报告", award: "透明奖项" } as const;
 export type ActivityKind = keyof typeof ACTIVITY_KINDS;

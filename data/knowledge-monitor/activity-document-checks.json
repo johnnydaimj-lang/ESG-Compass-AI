@@ -11,6 +11,17 @@
       "bytes": 3366270,
       "pdfSignature": true,
       "sha256": "6739a1af50596580353da145413737c9cdb89e89b1368efe415fefedb33c286b"
+    },
+    {
+      "url": "https://www.unccd.int/sites/default/files/2026-12/GLO3%20full_0.pdf",
+      "checkedOn": "2026-12-11",
+      "anonymous": true,
+      "finalUrl": "https://www.unccd.int/sites/default/files/2026-12/GLO3%20full_0.pdf",
+      "httpStatus": 200,
+      "contentType": "application/pdf",
+      "bytes": 10231442,
+      "pdfSignature": true,
+      "sha256": "40f99e3f2445f045ccacd6a96da9e9fde0908d48fbfcdfebbdfd078e64a59f7c"
     }
   ]
 }
