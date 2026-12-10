@@ -55,7 +55,7 @@ test("attachments require their reviewed parent catalogue and are not standalone
 
 test("institution groups only affect matching regions and filtering never leaves unsupported connections", () => {
   const china = renderToStaticMarkup(createElement(KnowledgeLibrary, { policies, selected: "中国", systems }));
-  assert.ok(china.includes('id="system-cn-sse-system"') && china.includes("官方配套文件"));
+  assert.ok(china.includes('id="system-cn-sse-system"') && china.includes("发布方配套文件"));
   assert.ok(china.includes('name="knowledge-institution"') && china.includes("主板第4号") && china.includes("科创板第13号"));
   const global = renderToStaticMarkup(createElement(KnowledgeLibrary, { policies, selected: "全球", systems }));
   assert.ok(!global.includes('name="knowledge-institution"'));

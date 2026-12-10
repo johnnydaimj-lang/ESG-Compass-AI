@@ -27,7 +27,7 @@ export default function ZonesPage() {
       <section>
         <h1 className="text-3xl font-semibold tracking-tight text-ink">知识专区</h1>
         <p className="mt-3 max-w-2xl text-[14px] leading-relaxed text-ink-soft">
-          面向中国企业出海与跨境经营的合规监管指南：按地区查看监管要求、关键文件、风险来源与执法时间线。
+          按议题和地区，了解重要变化、政策标准、研究方法与实践案例。
         </p>
       </section>
 
@@ -52,7 +52,7 @@ export default function ZonesPage() {
                   <span className="inline-flex items-center gap-1 rounded bg-brand-soft px-2 py-1 text-brand-deep">
                     <BookOpen size={11} />{regionCount ? `已核对 ${regionCount} 地区 · ${verified.length} 项资料` : `已核对 ${verified.length} 项全球参考`}
                   </span>
-                ) : <span>地区要求待核对</span>}</>}
+                ) : <span>地区资料待补充</span>}</>}
               </div>
             </Link>
           );

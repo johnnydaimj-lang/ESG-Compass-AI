@@ -30,7 +30,7 @@ test('RBA warning binds the Chinese primary countermeasure order and is visible 
  assert.equal((html.match(/中国商务部原文/g)||[]).length,2);assert.ok(html.includes('knowledge-customer-industry'));assert.ok(html.includes('汽车 · 交通运输'));assert.ok(html.includes('生物医药 · 医疗健康'));
 });
 test('case list is bounded and details retain actions, sources and limitations; empty lists render nothing',()=>{
- const html=renderToStaticMarkup(createElement(KnowledgeLearningCases,{entries}));assert.equal((html.match(/id="learning-/g)||[]).length,3);assert.ok(html.includes('查看更多案例（3）'));assert.ok(html.includes('管理启发与依据'));assert.ok(html.includes('判断边界'));
+ const html=renderToStaticMarkup(createElement(KnowledgeLearningCases,{entries}));assert.equal((html.match(/id="learning-/g)||[]).length,3);assert.ok(html.includes('查看更多案例（3）'));assert.ok(html.includes('管理启发与来源'));assert.ok(html.includes('判断边界'));
  assert.equal(renderToStaticMarkup(createElement(KnowledgeLearningCases,{entries:[]})),'');
 });
 test('industry navigation covers 15 companies in eight editorial SICS sector groups without claiming complete coverage',()=>{

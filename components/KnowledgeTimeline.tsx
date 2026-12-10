@@ -77,7 +77,7 @@ export default function KnowledgeTimeline({ entries, undated }: {
               <h4 className="mt-1 text-sm font-semibold text-ink">{entry.policy.title}</h4>
               <p className="mt-2 max-w-prose text-sm leading-relaxed text-ink-soft">{entry.change}</p>
               <p className="mt-2 text-xs text-ink-soft">资料当前标注：{knowledgeStatus(entry.policy)}</p>
-              <a href={entry.sourceUrl} target="_blank" rel="noreferrer" className="mt-2 inline-flex min-h-10 items-center text-xs font-semibold text-brand-deep hover:underline focus-visible:outline-2 focus-visible:outline-brand">阅读该节点官方依据 ↗</a>
+              <a href={entry.sourceUrl} target="_blank" rel="noreferrer" className="mt-2 inline-flex min-h-10 items-center text-xs font-semibold text-brand-deep hover:underline focus-visible:outline-2 focus-visible:outline-brand">阅读该节点原文 ↗</a>
             </div>
           </li>)}
         </ol>

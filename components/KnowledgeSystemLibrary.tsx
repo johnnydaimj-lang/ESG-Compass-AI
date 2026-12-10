@@ -40,7 +40,7 @@ export default function KnowledgeSystemLibrary({ systems, policies, learning = [
           {group.id === "supply-customer-examples" && <a href="https://www.ifrs.org/content/dam/ifrs/sasb/general/sics-industry-list-10102025.pdf" target="_blank" rel="noreferrer" className="mt-1 inline-block min-h-10 py-2 text-xs text-brand-deep hover:underline">行业分类依据 · SASB SICS ↗</a>}
           {learning.filter((entry) => entry.kind === "warning" && entry.systemIds?.includes(group.id)).map((entry) => <aside key={entry.id} aria-label="相关合规提醒" className="mt-4 rounded-lg border border-line-strong bg-paper px-4 py-3 text-xs leading-relaxed text-ink-soft">
             <p className="font-semibold text-ink">中国业务 · RBA反制措施</p><p className="mt-1 max-w-prose">{entry.summary}</p>
-            <div className="mt-2 flex flex-wrap gap-x-4"><a href={entry.sources[0].href} target="_blank" rel="noreferrer" className="inline-block min-h-9 py-2 text-brand-deep hover:underline">中国商务部原文 ↗</a><a href="#topic-learning" className="inline-block min-h-9 py-2 text-brand-deep hover:underline">查看适用边界与管理启发</a></div>
+            <div className="mt-2 flex flex-wrap gap-x-4"><a href={entry.sources[0].href} target="_blank" rel="noreferrer" className="inline-block min-h-9 py-2 text-brand-deep hover:underline">中国商务部原文 ↗</a><a href="#topic-learning" className="inline-block min-h-9 py-2 text-brand-deep hover:underline">查看使用提示与管理启发</a></div>
           </aside>)}
           {group.contextSource && <a href={group.contextSource.sourceUrl} target="_blank" rel="noreferrer" className="mt-1 inline-block py-2 text-xs text-brand-deep hover:underline">机构角色依据 ↗</a>}
           {group.relationships.some((link) => byId.has(link.from) && byId.has(link.to)) && <details className="mt-3 text-xs leading-relaxed text-ink-soft">
@@ -56,7 +56,7 @@ export default function KnowledgeSystemLibrary({ systems, policies, learning = [
         </div>
       </details>)}
     </div>
-    {!!remaining.length && <div className="mt-8"><h3 className="text-sm font-semibold text-ink">{systems.some((group) => group.region === "全球") ? "各地区要求与官方说明" : "其他参考资料"}</h3><div className="mt-4 grid gap-x-8 lg:grid-cols-2">{remaining.slice(0, remainingLimit).map((item) => <KnowledgePolicyCard key={item.id} item={item} />)}</div>
+    {!!remaining.length && <div className="mt-8"><h3 className="text-sm font-semibold text-ink">{systems.some((group) => group.region === "全球") ? "各地区资料" : "其他参考资料"}</h3><div className="mt-4 grid gap-x-8 lg:grid-cols-2">{remaining.slice(0, remainingLimit).map((item) => <KnowledgePolicyCard key={item.id} item={item} />)}</div>
       {remaining.length > remainingLimit && <button type="button" onClick={() => setRemainingLimit(remainingLimit + 6)} className="mt-6 min-h-11 rounded-md border border-line px-4 text-sm font-semibold text-brand-deep hover:bg-brand-soft focus-visible:outline-2 focus-visible:outline-brand">查看更多资料（{remaining.length - remainingLimit}）</button>}
     </div>}
   </div>;

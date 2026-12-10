@@ -1,5 +1,7 @@
 # ESG Compass v2 架构说明
 
+2026-12-10知识专区展示措辞：KnowledgePolicyCard只调整共用标签与documentKind显示名，原始类型/状态/适用文本/来源核对契约不变；KnowledgeLibrary、Timeline、Activities、LearningCases、TopicBrowser、SystemLibrary、WorldMapSection及专区首页同步使用中性易懂的资料措辞。保留法规专属的现行/拟议/待适用标注及真实适用限制，不按议题名称猜测文件法律效力；保持原折叠、筛选、地图和时间线行为。
+
 2026-12-10底稿续写实现：climate-workpaper-import.ts白名单解析≤1MiB的schema1/2/3，校验输入类型/长度、目录版本/来源、坐标/期限/风险，拒绝原型敏感键与未知版本；忽略外部结果及自查。climate-comparison.ts管理原始参考快照、共同口径检查和固定人民币万元单次条件差额；不调用气候模型，不映射跨机构路径。导出schema3/personal-research-3新增familyKey、generatedAt和comparison.reference，保留原字段，MD/CSV两稿原始依据及版本与JSON一致。两个按需组件承载导入预览/撤销及对照，主流程仍三步、纯内存、无新增后台或网络接口。
 
 2026-12-10个人研究实现：climate-research.ts提供三行证据类别、来源/定位/可选资料日期、精确输入版本绑定的个人自查和可选停工算术；版本包括情景原文来源/版本/核对信息。climate-workpaper.ts输出schemaVersion=2、personal-research-2，状态恒为draft_unreviewed。条件测算仅复用calculateOperations的单次贡献毛利减少与修复支出合计，不接教学默认值、概率损失或CLIMADA结果。ClimateWorkpaper三步与按需展开保持，内存态、离开提醒、三格式导出，无新增接口/账号/自动保存。修改相关输入后自查状态重新派生；研究情景保留旧稿，明确采用当前设置后更新。

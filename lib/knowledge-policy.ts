@@ -110,7 +110,7 @@ export function knowledgeStatus(policy: ResolvedKnowledgePolicy) {
   if (policy.status === "adopted_future" && !policy.fresh && policy.applicationStartsOn) return "适用节点待复核 · 不自动转为现行要求";
   if (!policy.fresh) return "核对已过期 · 当前状态待复核";
   if (policy.region === "全球") return "全球参考框架 / 工具";
-  return { current: "现行要求 · 核对范围内", proposed: "草案 / 拟议要求", guidance: "指引、框架与官方说明", adopted_future: "已发布 · 待常规适用" }[policy.status];
+  return { current: "现行要求 · 核对范围内", proposed: "草案 / 拟议要求", guidance: "指引、框架与工具", adopted_future: "已发布 · 待常规适用" }[policy.status];
 }
 
 export function knowledgeRegionCount(policies: readonly ResolvedKnowledgePolicy[]) {

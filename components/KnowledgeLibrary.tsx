@@ -43,17 +43,17 @@ export default function KnowledgeLibrary({ policies, selected, systems = [], lea
           <span className="shrink-0">资料状态</span>
           <select aria-label="资料状态" value={filter} onChange={(event) => { setFilter(event.target.value); setLimit(6); }}
             className="min-h-11 min-w-0 rounded-md border border-line bg-surface px-3 py-2 text-sm text-ink focus-visible:outline-2 focus-visible:outline-brand">
-            <option value="all">全部核对资料</option>
+            <option value="all">全部资料</option>
             <option value="current">现行要求</option>
             <option value="proposed">草案 / 拟议要求</option>
             <option value="adopted_future">已发布 / 待常规适用</option>
-            <option value="guidance">指引、框架与官方说明</option>
+            <option value="guidance">指引、框架与工具</option>
           </select>
         </label>
       </div>
     </div>
     {selected !== "全球" && !directPolicies.length && selectedPolicies.length > 0 && <p className="mt-4 text-xs leading-relaxed text-ink-soft">以下为地区共同框架；本地要求尚待核对。</p>}
-    {!shown.length && <p className="py-8 text-sm leading-relaxed text-ink-soft">{selectedPolicies.length ? "当前筛选下暂无已核对资料。" : "该地区当前要求尚待补充与核对；没有资料不代表没有适用要求。"}</p>}
+    {!shown.length && <p className="py-8 text-sm leading-relaxed text-ink-soft">{selectedPolicies.length ? "当前筛选下暂无已核对资料。" : "该地区资料尚待补充，暂不能据此判断当地要求。"}</p>}
     {view === "files" && localSystems.length > 0 && shown.length > 0 ? <KnowledgeSystemLibrary key={`${selected}:${filter}`} systems={localSystems} policies={shown} learning={learning} /> : view === "files" ? <>
       <div className="mt-5 grid gap-x-8 lg:grid-cols-2">
         {shown.slice(0, limit).map((item) => <KnowledgePolicyCard key={item.id} item={item} />)}

@@ -28,9 +28,9 @@ test("reviewed official interpretations attach to the exact parent without addin
   assert.equal(basic.officialReadings?.length, 1);
   assert.equal(knowledgeTimeline([basic]).length, 1);
   const html = renderToStaticMarkup(createElement(KnowledgePolicyCard, { item: basic }));
-  assert.ok(html.includes("配套官方解读") && html.includes(basic.officialReadings![0].sourceUrl));
-  assert.ok(html.indexOf("<details") < html.indexOf("配套官方解读") && html.indexOf("配套官方解读") < html.indexOf("</details>"));
-  assert.ok(!renderToStaticMarkup(createElement(KnowledgePolicyCard, { item: { ...basic, fresh: false } })).includes("配套官方解读"));
+  assert.ok(html.includes("发布方解读") && html.includes(basic.officialReadings![0].sourceUrl));
+  assert.ok(html.indexOf("<details") < html.indexOf("发布方解读") && html.indexOf("发布方解读") < html.indexOf("</details>"));
+  assert.ok(!renderToStaticMarkup(createElement(KnowledgePolicyCard, { item: { ...basic, fresh: false } })).includes("发布方解读"));
   const r = basic.officialReadings![0];
   const invalid = [{ ...r, issuerHost: "example.com" }, { ...r, sourceUrl: "https://example.com/a" }, { ...r, sourceUrl: "http://kjs.mof.gov.cn/a" }, { ...r, sourceUrl: basic.sourceUrl }, { ...r, sourceUrl: "https://kjs.mof.gov.cn/" }, { ...r, evidenceLocator: "" }, { ...r, reviewedOn: "2026-12-04" }, { ...r, reviewedOn: "2026-02-30" }, { ...r, reviewedOn: "2026-09-01" }];
   const result = resolve({ version: 1, policies: [{ ...basic, officialReadings: [...invalid, r, r] }], trends: [] });

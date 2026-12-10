@@ -40,7 +40,7 @@ export default function KnowledgeActivities({ entries, background }: { entries: 
         <p className="mt-3 max-w-3xl text-sm leading-relaxed text-ink"><span className="font-medium">值得关注：</span>{item.significance}</p>
         {item.report && <a href={item.report.downloadUrl} target="_blank" rel="noreferrer" className="mt-3 inline-flex min-h-11 items-center text-sm font-medium text-brand-deep hover:underline">下载报告全文（PDF · {item.report.language}）↗</a>}
         <details className="mt-2 text-sm leading-relaxed text-ink-soft">
-          <summary className="min-h-11 cursor-pointer py-2 text-xs font-medium text-brand-deep">查看依据与适用边界</summary>
+          <summary className="min-h-11 cursor-pointer py-2 text-xs font-medium text-brand-deep">来源与阅读提示</summary>
           <p className="mt-2 text-xs">{item.event} · 活动日期 {item.eventDate}</p>
           {item.discussion && <div className="mt-4 max-w-3xl space-y-3"><p className="font-medium text-ink">{item.discussion.question}</p>{item.discussion.developments.map((x, i) => <p key={i}>{x.statement}<span className="ml-2 text-xs">（{item.sources.find(s => s.id === x.sourceId)?.issuer}）</span></p>)}<p><span className="font-medium text-ink">继续观察：</span>{item.discussion.nextWatch}</p></div>}
           {item.insight && <dl className="mt-4 max-w-3xl space-y-2"><div><dt className="inline font-medium text-ink">观点归属：</dt><dd className="inline">{item.insight.speaker}</dd></div><div><dt className="inline font-medium text-ink">推理：</dt><dd className="inline">{item.insight.reasoning}</dd></div><div><dt className="inline font-medium text-ink">管理启发：</dt><dd className="inline">{item.insight.suggestion}</dd></div></dl>}

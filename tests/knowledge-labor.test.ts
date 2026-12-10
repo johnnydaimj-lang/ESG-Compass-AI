@@ -26,7 +26,7 @@ test('local interpretation evidence is bound to its own jurisdiction, and future
 test('global reading begins with international systems and bounds the remaining regional list',()=>{
  const html=renderToStaticMarkup(createElement(KnowledgeLibrary,{policies,selected:'全球',systems:groups}));
  assert.ok(html.includes('system-labor-global-foundations'));assert.ok(html.includes('system-labor-global-tools'));assert.ok(html.includes('查看更多资料（23）'));
- assert.ok(html.indexOf('国际原则与尽调方法')<html.indexOf('各地区要求与官方说明'));assert.ok(!html.includes('先判断报告要求'));
+ assert.ok(html.indexOf('国际原则与尽调方法')<html.indexOf('各地区资料'));assert.ok(!html.includes('先判断报告要求'));
 });
 test('supply-chain reuses relevant human-rights evidence without importing unrelated local employment laws',()=>{
  const supply=resolveKnowledgeEvidence(evidence,'sustainable-supply-chain',asOf).policies;

@@ -73,7 +73,7 @@ test('document checker restricts redirects to reviewed public publishers and per
 });
 
 test('activity UI foregrounds the issue and editorial reason with one report action and optional evidence',()=>{
- const html=renderToStaticMarkup(createElement(KnowledgeActivities,{entries:resolve()}));assert.ok(html.includes('值得关注'));assert.ok(html.includes('下载报告全文'));assert.ok(html.includes('成果类型'));assert.ok(html.includes('活动议题'));assert.ok(html.includes('查看依据与适用边界'));assert.ok(!html.includes('国家 / 地区'));assert.ok(!html.includes('评分规则公开的奖项已获认证'));assert.equal((html.match(/下载报告全文/g)||[]).length,1);
+ const html=renderToStaticMarkup(createElement(KnowledgeActivities,{entries:resolve()}));assert.ok(html.includes('值得关注'));assert.ok(html.includes('下载报告全文'));assert.ok(html.includes('成果类型'));assert.ok(html.includes('活动议题'));assert.ok(html.includes('来源与阅读提示'));assert.ok(!html.includes('国家 / 地区'));assert.ok(!html.includes('评分规则公开的奖项已获认证'));assert.equal((html.match(/下载报告全文/g)||[]).length,1);
 });
 
 test('conference timeline uses activity dates, keeps one conference together and separates annual editions',()=>{
