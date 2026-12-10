@@ -7,6 +7,7 @@ import { extractUpstreamLinks } from "@/lib/upstream";
 import { sourceKey } from "@/lib/policy-context";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { load } from "cheerio";
+import { isEditorialReferenceUrl } from "@/lib/reference-links";
 
 interface PortalConfig {
   id: string;
@@ -129,10 +130,10 @@ async function main() {
         continue;
       }
       const existing = new Map(
-        (item.sourceRefs || []).map((ref) => [normalizeUrl(ref.sourceUrl), ref])
+        (item.sourceRefs || []).filter(ref => isEditorialReferenceUrl(ref.sourceUrl)).map((ref) => [normalizeUrl(ref.sourceUrl), ref])
       );
       let itemAdded = 0;
-      let itemChanged = false;
+      let itemChanged = existing.size !== (item.sourceRefs || []).length;
       for (const ref of refs) {
         const key = normalizeUrl(ref.sourceUrl);
         const current = existing.get(key);

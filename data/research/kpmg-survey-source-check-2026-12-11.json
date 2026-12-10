@@ -1,0 +1,62 @@
+{
+  "checkedOn": "2026-12-11",
+  "url": "https://kpmg.com/xx/en/media/press-releases/2026/12/sustainability-reporting-reaches-new-global-high-as-companies-take-increasingly-different-paths.html",
+  "bodySha256": "5ce6df4f28eba41029d5540136ff632571878a3be60bd18016e99d55e472571f",
+  "dateEvidence": "Official release: 8 December 2026; time not specified.",
+  "runs": [
+    {
+      "score": 62,
+      "axes": {
+        "significance": 0,
+        "novelty": 0,
+        "credibility": 0,
+        "resonance": 0,
+        "actionability": 0
+      },
+      "method": "llm"
+    },
+    {
+      "score": 72,
+      "axes": {
+        "significance": 0,
+        "novelty": 0,
+        "credibility": 0,
+        "resonance": 0,
+        "actionability": 0
+      },
+      "method": "llm"
+    }
+  ],
+  "decision": {
+    "runs": [
+      {
+        "score": 62,
+        "axes": {
+          "significance": 0,
+          "novelty": 0,
+          "credibility": 0,
+          "resonance": 0,
+          "actionability": 0
+        },
+        "method": "llm"
+      },
+      {
+        "score": 72,
+        "axes": {
+          "significance": 0,
+          "novelty": 0,
+          "credibility": 0,
+          "resonance": 0,
+          "actionability": 0
+        },
+        "method": "llm"
+      }
+    ],
+    "displayScore": 67,
+    "threshold": 75,
+    "understandFloor": 45,
+    "selected": false,
+    "reason": "综合评分 67 分，未达到 75 分门槛"
+  },
+  "summaryBoundary": "N100 public reporting survey; reporting not sustainability performance."
+}

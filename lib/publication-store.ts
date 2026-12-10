@@ -2,6 +2,7 @@ import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "no
 import { resolve } from "node:path";
 import type { ContentItem } from "@/lib/contracts/content";
 import { adoptPrimaryContents, type PrimaryAdoption } from "./primary-adoption";
+import { isEditorialReferenceUrl } from "./reference-links";
 import { selectHotspots } from "./hotspots";
 import { sanitizeDailyReport } from "./pipeline/daily";
 import type {
@@ -67,9 +68,12 @@ export function readStoredContents(): ContentItem[] {
 export function readPublishedContents(): ContentItem[] {
   const items = readStoredContents();
   const rules = readJson<PrimaryAdoption[]>(resolve(process.cwd(), "data", "primary-adoptions.json"), []);
-  const asOf = new Date().toISOString().slice(0, 10);
+  const asOf = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Shanghai" }).format(new Date());
   if (items !== adoptionInput || rules !== adoptionRules || asOf !== adoptionDate) {
-    adoptedContents = adoptPrimaryContents(items, rules, asOf);
+    adoptedContents = adoptPrimaryContents(items, rules, asOf).map(item => {
+      const refs = item.sourceRefs?.filter(ref => isEditorialReferenceUrl(ref.sourceUrl));
+      return refs && refs.length !== item.sourceRefs?.length ? { ...item, sourceRefs: refs } : item;
+    });
     adoptionInput = items;
     adoptionRules = rules;
     adoptionDate = asOf;

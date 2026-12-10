@@ -80,5 +80,104 @@
         "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
       }
     }
+  },
+  {
+    "contentId": "src-2m7v79",
+    "discoveryUrl": "https://www.esgtoday.com/use-of-double-materiality-in-sustainability-reporting-surges-to-77-among-worlds-largest-companies-kpmg-survey/?utm_source=rss&utm_medium=rss&utm_campaign=use-of-double-materiality-in-sustainability-reporting-surges-to-77-among-worlds-largest-companies-kpmg-survey",
+    "reviewedOn": "2026-12-11",
+    "evidenceLocator": "KPMG新闻稿明确标注8 December 2026；key findings、About the report核对调查样本与口径；报告PDF第1/2/34/49页核对版本、摘要、范围三与方法。独立双次评分62/72，综合67，未精选。",
+    "sourceId": "kpmg-survey-2026-reviewed",
+    "primary": {
+      "id": "src-2m7v79",
+      "title": "Sustainability reporting reaches new global high as companies take increasingly different paths",
+      "summary": "KPMG surveyed public reporting by 5,500 companies across 55 countries, territories and jurisdictions; 83 percent report on sustainability.",
+      "contentType": "观点",
+      "region": "全球",
+      "publishedAt": "2026-12-08",
+      "importanceLevel": "中",
+      "sourceName": "毕马威（KPMG）",
+      "sourceUrl": "https://kpmg.com/xx/en/media/press-releases/2026/12/sustainability-reporting-reaches-new-global-high-as-companies-take-increasingly-different-paths.html",
+      "articleUrl": "https://kpmg.com/xx/en/media/press-releases/2026/12/sustainability-reporting-reaches-new-global-high-as-companies-take-increasingly-different-paths.html",
+      "esgTopic": "合规与监管",
+      "firstCollectedAt": "2026-12-10T02:01:30.046Z",
+      "titleZh": "毕马威2026年调查：大型企业可持续发展报告采用率升至83%",
+      "summaryZh": "毕马威12月8日发布2026年可持续发展报告调查，覆盖55个国家和地区的5500家大型企业，报告采用率为83%，高于2024年的79%；全球最大250家企业（G250）为96%。G250中，80%开展独立鉴证，77%使用双重重要性评估，GRI使用率降至53%。在已开展可持续发展报告的G250企业中，76%披露范围三排放。调查基于公开报告，反映披露实践，不等同于企业实际可持续绩效。",
+      "sourceRefs": [],
+      "recommended": false,
+      "recommendReason": "",
+      "pipeline": {
+        "scoreStatus": "scored",
+        "score": 67,
+        "scoreThreshold": 75,
+        "scorePass": false,
+        "sourceTier": "T1_5",
+        "storyId": "story-1hchtjq",
+        "heat": 0,
+        "tags": [
+          "观点",
+          "合规与监管",
+          "全球"
+        ],
+        "pipelineVersion": "primary-adoption-v1",
+        "promptVersion": "selection-score@673b740dda8b"
+      },
+      "leadZh": "毕马威调查显示，大型企业可持续发展报告采用率升至83%，鉴证和双重重要性评估更普遍，不同地区的披露路径进一步分化。",
+      "body": "Key findingsEighty-three percent of 5,500 companies report on sustainability, up from 79 percent in 2024Of the world's 250 largest companies, 240 now report on sustainabilityIndependent assurance rises sharply, with 80 percent of the G250 and 63 percent of N100 companies obtaining assuranceDouble materiality accelerates, rising to 77 percent of G250 companies and 63 percent of N100 companiesUse of voluntary reporting standards falls as companies navigate a changing reporting landscapeRecognition of biodiversity and nature loss as a business risk rises to 67 percent of the G2508 December 2026: Sustainability reporting has reached a new global high, but companies around the world are increasingly taking different approaches to how and what they report, according to new global research from KPMG International.The Survey of Sustainability Reporting 2026, based on analysis of public reporting by 5,500 companies across 55 countries, territories and jurisdictions, finds that 83 percent of companies now report on sustainability, up four percentage points from 2024. Among the world's largest 250 companies by revenue, 240, or 96 percent, report maintaining the consistently high level seen among this group in recent years.However, the global picture masks increasingly different regional approaches. Sustainability reporting is most widespread in Asia Pacific, where 97 percent of companies surveyed report, compared with 86 percent in Europe, 72 percent in the Americas and 66 percent in the Middle East and Africa. Sustainability reporting has become business as usual for most of the world’s largest companies. One of the most interesting stories in 2026 is how approaches continue to evolve across markets. Different regulatory environments, market expectations and business priorities are shaping how companies report, with greater focus on the sustainability issues most relevant to their business. Gauthier Acket Global Head of Sustainability KPMG International The findings point to six key trends shaping the sustainability reporting landscape in 2026: 1. Sustainability reporting reaches a new high, but regions are taking different pathsReporting on sustainability has moved firmly into the mainstream. When KPMG first conducted the research in 1993, just 12 percent of companies in the N100 sample reported on sustainability. That figure now stands at 83 percent. Among the G250, reporting has remained at 96 percent since 2020.Regional differences have become more pronounced. Asia Pacific leads with 97 percent of companies reporting, while adoption in Europe has increased eight percentage points since 2024 to 86 percent. Middle East and Africa also increased four points to 66 percent. Reporting in the Americas remained unchanged at 72 percent and remains below its 2017 peak.Nine countries, territories and jurisdictions now have reporting rates of 100 percent, while a further six record rates of 98 percent or 99 percent. 2. Independent assurance becomes increasingly commonplaceThe proportion of companies obtaining independent assurance over sustainability reporting has risen substantially. Among G250 companies, 80 percent now obtain assurance, up 11 percentage points since 2024, while the proportion among N100 companies has increased nine points to 63 percent.Europe recorded the fastest regional increase, rising 14 percentage points to 73 percent. Asia Pacific reached 61 percent, the Americas 57 percent and Middle East and Africa 40 percent. The most common approach remains limited assurance, and assurance statements most frequently cover selected sustainability indicators rather than the entire report.3. Companies increasingly assess sustainability through an impact and financial lensMateriality assessments have become widespread, with 91 percent of G250 companies and 88 percent of N100 companies now conducting some form of assessment, up 13 and nine percentage points respectively from 2024.Use of double materiality, which considers both a company's impact on society and the environment and how sustainability issues affect its financial performance, has increased particularly rapidly. It is now used by 77 percent of G250 companies, up 27 percentage points, and 63 percent of N100 companies, up 21 percentage points.4. Reporting frameworks shift as mandatory and voluntary approaches evolveThe changing reporting landscape is also reflected in the standards companies use. Adoption of voluntary standards has fallen sharply, with GRI use declining to 53 percent among G250 companies, down 24 percentage points, and to 54 percent among N100 companies, down 18 points.The picture varies considerably by region. GRI use fell 35 percentage points in Europe to 36 percent, while remaining much more widespread in Asia Pacific at 65 percent, the Middle East and Africa at 66 percent, and the Americas at 71 percent.5. Scope 3 reporting brings the value chain into greater focusFor the first time, the survey examines reporting of Scope 3 emissions across company value chains. Among companies that report on sustainability, 76 percent of the G250 and 73 percent of N100 companies publish Scope 3 emissions data. Europe records the highest regional rate at 86 percent, followed by the Americas at 68 percent, Asia Pacific at 66 percent and Middle East and Africa at 48 percent. Companies are more likely to publish information on upstream emissions, such as those generated by suppliers, than downstream emissions, including the distribution, customer use and disposal of products.6. Nature and biodiversity move further onto the business risk agendaRecognition of biodiversity and nature loss as a business risk has continued to increase. Sixty-seven percent of G250 companies now acknowledge it as a business risk, up 11 percentage points since 2024, alongside 60 percent of N100 companies, up 11 points.Mining companies lead on recognition of nature and biodiversity risk at 91 percent, followed by utilities at 75 percent and oil and gas at 73 percent. Adoption of the Taskforce on Nature-related Financial Disclosures recommendations is also emerging, with 13 percent of G250 companies reporting comprehensively in line with TNFD and a further 16 percent reporting partially in line with its recommendations. What stands out this year is the evolution in the information companies are producing. More companies are using materiality assessments, seeking independent assurance and examining sustainability issues through both an impact and a financial lens. At the same time, Scope 3 and nature-related reporting are bringing a wider set of business risks and dependencies into view. For companies, the challenge is increasingly not simply whether to report, but how to focus reporting on information that is credible, relevant and useful to the business and its stakeholders. Dr Jan-Hendrik Gnändiger Global ESG Reporting Lead KPMG International For media queries, please contact: Dannielle McAllister, Global Media Relations Manager, KPMG International T: +44 7704 675 753 E: dannielle.mcallister@kpmg.co.uk About the report The Global Survey of Sustainability Reporting 2026 is based on detailed research by KPMG professionals across 55 countries, territories and jurisdictions. Researchers reviewed annual financial, integrated and sustainability reporting published by the largest 100 companies in each market, a total N100 sample of 5,500 companies. The research also examines the G250, the world's largest 250 companies by revenue based on the 2025 Fortune Global 500 ranking. Findings are based solely on publicly available information. About KPMG International Limited KPMG is a global organization of independent professional services firms providing Audit, Tax and Advisory services. KPMG is the brand under which the member firms of KPMG International Limited (“KPMG International”) operate and provide professional services. “KPMG” is used to refer to individual member firms within the KPMG organization or to one or more member firms collectively. KPMG firms operate in 138 countries and territories with more than 276,000 partners and employees working in member firms around the world. Each KPMG firm is a legally distinct and separate entity and describes itself as such. Each KPMG member firm is responsible for its own obligations and liabilities. KPMG International Limited is a private English company limited by guarantee. KPMG International Limited and its related entities do not provide services to clients. For more detail about our structure, please visit kpmg.com/governance Gauthier Acket Global Head of Sustainability KPMG International mail call"
+    },
+    "archivedDiscovery": {
+      "id": "src-2m7v79",
+      "title": "Global Sustainability Reporting Adoption Hits Record 83% Among Large Companies: KPMG Survey",
+      "summary": "Sustainability reporting rates among large companies globally continued to increase over the past two years",
+      "contentType": "观点",
+      "region": "全球",
+      "publishedAt": "2026-12-09T15:48:57.000Z",
+      "importanceLevel": "中",
+      "sourceName": "ESG Today（全球 ESG 新闻）",
+      "sourceUrl": "https://www.esgtoday.com/",
+      "articleUrl": "https://www.esgtoday.com/use-of-double-materiality-in-sustainability-reporting-surges-to-77-among-worlds-largest-companies-kpmg-survey/?utm_source=rss&utm_medium=rss&utm_campaign=use-of-double-materiality-in-sustainability-reporting-surges-to-77-among-worlds-largest-companies-kpmg-survey",
+      "esgTopic": "合规与监管",
+      "firstCollectedAt": "2026-12-10T02:01:30.046Z",
+      "titleZh": "全球大型企业采用可持续发展报告的比例创纪录达到83%：毕马威调查",
+      "summaryZh": "毕马威《2026年可持续发展报告调查》显示，全球大型企业可持续发展报告采用率升至83%，较两年前的79%继续上升，G250企业维持在96%。调查覆盖55个国家和地区的5500家企业，发现G250企业双重重要性评估使用率从50%升至77%，获得独立鉴证的比例升至80%。同时，自愿性GRI标准使用率明显下降，G250企业从77%降至53%，欧洲降幅最大，与CSRD强制报告实施同步。报告首次考察范围三排放，76%的G250报告企业披露相关数据。",
+      "sourceRefs": [
+        {
+          "sourceName": "kpmg.com",
+          "sourceUrl": "https://kpmg.com/sg/en/insights/esg/survey-of-sustainability-reporting.html",
+          "title": "Click here"
+        },
+        {
+          "sourceName": "calendly.com",
+          "sourceUrl": "https://calendly.com/lonereport/25min?month=2026-12"
+        }
+      ],
+      "recommended": false,
+      "recommendReason": "",
+      "pipeline": {
+        "scoreStatus": "scored",
+        "score": 47,
+        "scoreThreshold": 75,
+        "scorePass": false,
+        "sourceTier": "T1_5",
+        "storyId": "story-1hchtjq",
+        "heat": 0,
+        "tags": [
+          "观点",
+          "合规与监管",
+          "全球"
+        ],
+        "fact": {
+          "title": "全球大型企业采用可持续发展报告的比例创纪录达到83%：毕马威",
+          "subject": "",
+          "action": "",
+          "object": "",
+          "occurredAt": null,
+          "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+          "materialId": "src-2m7v79",
+          "extractionStatus": "unverified"
+        },
+        "pipelineVersion": "esg-v2.0.0",
+        "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+      }
+    }
   }
 ]

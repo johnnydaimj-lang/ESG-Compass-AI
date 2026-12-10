@@ -1,5 +1,7 @@
 # ESG Compass API 接入说明
 
+2026-12-11：公开读模型及API使用已复核primary-adoptions的一手来源、原始官方日期和独立评分；来源记录内部保留媒体发现稿。sourceRefs不再输出Calendly等预约工具链接，但其余引用仍不是一手身份或相关性核验凭据。报告下载入口当前供事件详情使用，无新增API字段。
+
 2026-12-11内部读取契约：进展、解读和日报派生复用仅绑定当前文件快照与原有时间依赖；调用方可修改返回副本但不污染缓存，替换输入或受控写回后立即失效。热点继续按请求时间实时筛选，公开API字段、授权、限流及Cache-Control不变。发布须通过与08403c7同数据/同时点差异验收，失败撤回性能提交；详见PERFORMANCE_PHASE1_RELEASE.md。
 
 2026-12-10底稿续写契约：新增schemaVersion=3/templateVersion=personal-research-3，context.familyKey存真实体系键、generatedAt统一检查时点；comparison.reference持原始input/context/scenario版本，派生金额/差额不用于恢复。兼容历史1/2导出，当前稿版本/来源须与目录一致；参考稿版本失配保留但阻止差额。导入最多1MiB，重建白名单字段，清除两稿全部personalChecks，未适用/非法/空白数值继续作为待改输入，不补零。加载前预览、显式替换、一次撤销，无上传/URL抓取/后台保存；MD/CSV/JSON导出两稿、输入、证据、口径检查及缺口。详见CLIMATE_WORKPAPER_RESUME_COMPARISON.md。

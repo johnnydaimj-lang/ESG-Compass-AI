@@ -1,5 +1,6 @@
 import { load } from "cheerio";
 import type { SourceRef } from "@/lib/contracts/content";
+import { isEditorialReferenceUrl } from "./reference-links";
 
 const SOCIAL_DOMAINS = [
   "twitter.com",
@@ -103,7 +104,7 @@ export function extractUpstreamLinks(
     } catch {
       return;
     }
-    if (!/^https?:/i.test(absolute)) return;
+    if (!isEditorialReferenceUrl(absolute)) return;
     const host = hostOf(absolute);
     if (!host) return;
     if (host === sourceHost || host.endsWith(`.${sourceHost}`)) return;
@@ -116,7 +117,7 @@ export function extractUpstreamLinks(
     const text = $(element).text().trim().replace(/\s+/g, " ");
     // 锚文本经常是 “the PSF’s” 这类代词，信息量不足时不写入 title。
     const meaningfulTitle =
-      text.length >= 8 && !/['’]s$/i.test(text) && !/^(here|link|source|read more)$/i.test(text);
+      text.length >= 8 && !/['’]s$/i.test(text) && !/^(click here|here|link|source|read more)$/i.test(text);
     refs.push({
       sourceName: labelForHost(host),
       sourceUrl: key,

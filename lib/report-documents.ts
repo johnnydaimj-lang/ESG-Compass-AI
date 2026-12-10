@@ -8,6 +8,7 @@ export interface ReportDocument {
   title: string;
   publisher: string;
   issuerHost: string;
+  downloadHost?: string;
   landingUrl: string;
   downloadUrl: string;
   language: string;
@@ -27,8 +28,9 @@ export function resolveReportDocuments(entries: readonly ReportDocument[], item:
       || new Date(entry.checkedOn).toISOString().slice(0, 10) !== entry.checkedOn || entry.checkedOn > asOf) return false;
     try {
       const landing = new URL(entry.landingUrl), file = new URL(entry.downloadUrl);
-      return [landing, file].every((url) => url.protocol === "https:" && url.hostname === entry.issuerHost
-        && !url.username && !url.password && url.pathname !== "/") && /\.pdf$/i.test(file.pathname);
+      return landing.hostname === entry.issuerHost && file.hostname === (entry.downloadHost || entry.issuerHost)
+        && [landing, file].every((url) => url.protocol === "https:"
+          && !url.username && !url.password && !url.port && url.pathname !== "/") && /\.pdf$/i.test(file.pathname);
     } catch { return false; }
   });
 }

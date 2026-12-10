@@ -21,6 +21,7 @@ import ReportDocuments from "@/components/ReportDocuments";
 import activities from "@/data/knowledge-activities.json";
 import activityChecks from "@/data/knowledge-monitor/activity-document-checks.json";
 import { resolveKnowledgeActivities, activityEventLinks } from "@/lib/knowledge-activities";
+import { isEditorialReferenceUrl } from "@/lib/reference-links";
 
 function formatPublishedAt(value: string): string {
   if (!/[T\s]/.test(value)) return value;
@@ -58,6 +59,7 @@ export default async function EventDetailPage({ params }: Props) {
     [policy.document.url, ...policy.insights.map((insight) => getContentLink(insight.content))]), companyEvidence?.primary.url]
     .filter((url): url is string => !!url).map(sourceKey));
   const extraSources = (item.sourceRefs || []).filter((ref) => {
+    if (!isEditorialReferenceUrl(ref.sourceUrl)) return false;
     const key = sourceKey(ref.sourceUrl);
     if (!key || usedSources.has(key)) return false;
     usedSources.add(key);
@@ -105,8 +107,8 @@ export default async function EventDetailPage({ params }: Props) {
       {progress && <EventProgress matter={progress} currentId={item.id} />}
       {extraSources.length > 0 && (
         <details className="mb-8 rounded-lg border border-line bg-surface px-5 py-4">
-          <summary className="cursor-pointer text-[13px] font-semibold text-ink">补充来源 · {extraSources.length}</summary>
-          <p className="mt-2 text-[11px] text-ink-faint">来源文章中的补充链接，不计为新增进展。</p>
+          <summary className="cursor-pointer text-[13px] font-semibold text-ink">来源文章引用的资料 · {extraSources.length}</summary>
+          <p className="mt-2 text-[11px] text-ink-faint">原文引用链接，关联性及文件版本需结合原文判断。</p>
           <div className="mt-3 space-y-2">
             {extraSources.map((ref) => (
               <a key={`${ref.sourceName}-${ref.sourceUrl}`} href={ref.sourceUrl} target="_blank" rel="noreferrer"
