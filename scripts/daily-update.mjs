@@ -118,12 +118,17 @@ try {
   if (!verifyOnly) {
     if (git('diff', '--cached', '--name-only')) throw new Error('Staging changed during run');
     const activityChecksPath = 'data/knowledge-monitor/activity-document-checks.json';
-    if (git('status', '--porcelain', '--', 'data/publication', activityChecksPath)) {
-      git('add', '--', 'data/publication', activityChecksPath);
-      if (git('diff', '--cached', '--name-only').split('\n').some(path => !path.startsWith('data/publication/') && path !== activityChecksPath)) throw new Error('Unexpected staged path');
+    const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(new Date());
+    for (const [path, message] of [
+      ['data/publication', `content: refresh publication data ${today}`],
+      [activityChecksPath, `knowledge: refresh activity document checks ${today}`],
+    ]) {
+      if (!git('status', '--porcelain', '--', path)) continue;
+      if (git('diff', '--cached', '--name-only')) throw new Error('Staging changed before scoped commit');
+      git('add', '--', path);
+      if (git('diff', '--cached', '--name-only').split('\n').some(file => path === 'data/publication' ? !file.startsWith('data/publication/') : file !== path)) throw new Error('Unexpected staged path');
       git('diff', '--cached', '--check');
-      const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Shanghai' }).format(new Date());
-      git('commit', '-m', `content: refresh publication data ${today}`);
+      git('commit', '-m', message);
     }
     // Also finishes a prior partial push without creating another commit.
     await run('git', ['push', 'origin', 'v2']); await run('git', ['push', 'origin', 'v2:main']);
