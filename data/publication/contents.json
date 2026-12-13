@@ -2760,6 +2760,51 @@
     }
   },
   {
+    "id": "src-1ekdmqj",
+    "title": "These organizations are applying AI to climate and nature solutions",
+    "summary": "From cutting fertilizer use to tracking mangroves, 16 Asia-Pacific teams share climate and nature tools at Google DeepMind Demo Day.",
+    "contentType": "行业",
+    "region": "全球",
+    "publishedAt": "2026-12-10T02:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "Google 可持续发展博客（限定 ESG）",
+    "sourceUrl": "https://blog.google/company-news/outreach-and-initiatives/sustainability/rss/",
+    "articleUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+    "esgTopic": "气候风险",
+    "body": "Over the past 12 weeks, 16 startups, nonprofits, and research teams across Asia-Pacific have put frontier AI to work on urgent climate, agriculture, and conservation challenges. Today at Demo Day in Singapore, which is streaming live online, they’re sharing the results.Through our inaugural Google DeepMind Accelerator: AI for the Planet, these teams paired hands-on mentorship from Google DeepMind researchers with our latest models — including AlphaFold, AlphaEarth Foundations, WeatherNext 3, AnthroKrishi, Perch, and Gemini. Today, all of these organizations already have solutions running live in field testing or production. Here’s a closer look at how six of them are putting these tools to work — and the results they’ve seen so far. Living Roots (Thailand, deployed in India and Indonesia): To help smallholder farmers cut back on expensive, imported synthetic fertilizers, Living Roots uses AlphaFold, WeatherNext 3, AnthroKrishi, and Gemini to design biological alternatives. Deployed across more than 1,000 smallholder acres, its products have cut nitrogen use by 30% while boosting rice, corn, and grape yields by 20–30%. Working closely with a Google DeepMind AlphaFold scientist during the accelerator helped them shift from traditional lab biology to AI-assisted discovery to launch a new tree crop in two months instead of eight, four times faster. Edufarmers (Indonesia, active across Indonesia, Thailand, and Vietnam): Pak Dayat, Edufarmers’ free AI agronomist on WhatsApp, LINE, Zalo, and Android, sends more than 30,000 daily advisory messages and reaches over 90,000 smallholder farms. Farmers can send voice notes or crop photos for instant pest diagnosis and get seven-day weather warnings and recommendations using AnthroKrishi & WeatherNext, such as holding fertilizer ahead of heavy rain. The program has also helped stop post-harvest field burning across 40 West Java villages (18,200 farmers), cutting regional air pollution. Kumi Analytics (Singapore): Governments and conservationists often wait weeks for satellite land-cover and forest maps. Using AlphaEarth Foundations and Gemini, Kumi Analytics generates national-scale maps in seconds instead of weeks. During the program, the team created a national land-cover map for Bangladesh and was selected to present at COP31 in Türkiye. Climitra Carbon (India): Invasive shrubs are choking India’s grasslands. Climitra pairs AlphaEarth Foundations, Google Earth Engine, and Gemini to verify root-level removal from space. The team can then turn the cleared weeds into certified biochar that replaces fossil coal at major Indian steelmakers. Since June 2026, the team has scaled monthly biochar output by nearly 50 times, locked away more than 1,250 tons of CO2, partnered with the Gujarat Forest Department, and created over 100 rural jobs across three states. TelePIX (South Korea): Coastal mangrove forests store massive amounts of carbon and protect shorelines, but are hard to track through cloud cover. TelePIX combines Google Earth Engine, AlphaEarth Foundations, and Gemini to run monthly mangrove monitoring from space and turn satellite data into plain-language alerts. This has helped them achieve over 90% shoreline accuracy across five pilot sites. 800 Trust / Hark (New Zealand): Conservationists traditionally wait weeks to hike out and collect memory cards from forest recorders. Using Google’s Perch bioacoustics model, 800 Trust builds solar-powered sensors that listen to forests in real time to detect endangered native birds and invasive predators. The organization already has 50 units deployed with local councils and a 100-unit backlog with New Zealand’s Department of Conservation. The accelerator also sparked a collaboration with fellow New Zealand participant Listening Lab to co-develop acoustic biodiversity monitoring across Aotearoa.Breakthroughs in the lab are only the starting point — real impact happens when local founders, scientists, and conservationists can build on those tools for their communities. Across the region, these 16 teams are proving what’s possible when local expertise meets the right AI tools and mentorship. Tune in to Demo Day today to see all 16 pitches.",
+    "titleZh": "谷歌披露AI气候与自然项目试点成果，涉及农业、碳移除与生态监测",
+    "summaryZh": "谷歌12月10日公布AI for the Planet加速项目进展，称16家亚太地区初创企业、非营利组织及研究团队的方案已进入现场测试或生产使用。案例涉及减少化肥、避免秸秆焚烧、土地覆盖制图、生物炭及红树林和物种监测。谷歌列举了小农田间试点、农村就业及监测设备部署数据；这些是项目参与方披露的结果，不能直接视为独立核证的减排量或普遍适用的效果。",
+    "firstCollectedAt": "2026-12-13T17:21:15.035Z",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 30,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-src-1ekdmqj",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "气候风险",
+        "全球"
+      ],
+      "fact": {
+        "title": "谷歌披露AI气候与自然项目试点成果，涉及农业、碳移除与生态监",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Google 可持续发展博客（限定 ESG）",
+        "materialId": "src-1ekdmqj",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-1awrgv9",
     "title": "支持澳门全面参与和助力“一带一路”建设第八次联席会议在北京召开",
     "summary": "支持澳门全面参与和助力“一带一路”建设第八次联席会议在北京召开",
@@ -14199,6 +14244,52 @@
         "title": "Click here"
       }
     ]
+  },
+  {
+    "id": "src-9rufda",
+    "title": "Every Watt Counts: NVIDIA Advances Energy Efficiency and Reduces Emissions Intensity",
+    "summary": "NVIDIA has met the thresholds set in its two science-based emissions reduction targets ahead of its FY2030 timeline, and is making energy-efficiency advancements across its technology stack.",
+    "contentType": "行业",
+    "region": "全球",
+    "publishedAt": "2026-12-03T16:00:21.000Z",
+    "importanceLevel": "中",
+    "sourceName": "NVIDIA 企业可持续发展博客（限定 ESG）",
+    "sourceUrl": "https://blogs.nvidia.com/blog/category/corporate/corporate-sustainability/feed/",
+    "articleUrl": "https://blogs.nvidia.com/blog/energy-efficiency-reduce-emissions-intensity/",
+    "esgTopic": "温室气体排放",
+    "body": "As demand for computing grows, so does the importance of getting more useful work from the energy it consumes. For NVIDIA, that means improving energy efficiency across the full stack while reducing the environmental footprint of the infrastructure behind it. Thanks to rapid innovation and the ongoing transition to clean energy, NVIDIA has met the thresholds set in its two science-based emissions reduction targets ahead of its FY2030 deadlines. Against a FY2023 baseline, NVIDIA’s targets called for: A 50% reduction in absolute Scope 1 and 2 market-based greenhouse gas emissions by FY2030. A 75% reduction in Scope 3 emissions intensity from use of sold GPU products, measured per petaflop of computing performance by FY2030. To achieve absolute reductions in emissions associated with operations, NVIDIA works with key partners to optimize efficiency, manage facilities efficiently and source clean energy. In FY26, NVIDIA’s Scope 1 and Scope 2 market-based emissions totaled 10,390 metric tons of carbon-dioxide equivalent (CO2e), a nearly 85% reduction from the FY23 base year. Since 2025, NVIDIA has sourced enough clean electricity to match 100% of electricity consumption under operational control. Improving performance and energy efficiency is a principal goal in each step of NVIDIA’s research, development and design processes. That energy-efficiency progress, coupled with customer uptake of renewable energy, has driven rapid reductions in emissions intensity. From FY2023 to FY2026, NVIDIA’s compute emissions intensity dropped from 0.749 to 0.185 metric tons of CO2e per petaflop — exceeding the targeted 75% reduction. Having achieved the targets ahead of schedule, NVIDIA is withdrawing from the Science-Based Targets Initiative while continuing to make energy-efficiency advancements across its technology stack. Efficiency improvements reduce the energy required for a given workload as demand for compute grows along with the total electricity. Many NVIDIA partners pair their AI factories with clean energy projects, and are among the largest purchasers of clean and renewable energy in the world. Reducing emissions associated with electricity decreases the overall lifecycle emissions intensity of AI. Grid-responsive compute can also shift workloads in response to grid conditions, while distributed inference networks such as SPAN XFRA can place suitable compute where underused power capacity already exists NVIDIA’s full-stack innovation has improved inference throughput per megawatt by 1,000,000x across six architecture generations. NVIDIA Vera Rubin NVL72 systems deliver up to 30x higher AI-factory throughput per megawatt than GB300 NVL72 on the AgentX DeepSeek V4-Pro workload at the same serving target of 160 tokens per second per user, according to NVIDIA’s preview results. Infrastructure advances include silicon photonics, 45°C closed-loop liquid cooling and 800 VDC power delivery. NVIDIA DSX MaxLPS helps optimize power use within AI factories, while NVIDIA DSX Flex supports coordination with the power grid. Through ongoing work spanning hardware improvements, software optimization, cooling innovations, and power management and provisioning, NVIDIA continues to drive innovation in energy efficiency and sustainability to help make every watt go further — both in powering computing and in advancing solutions to energy and climate challenges.",
+    "titleZh": "英伟达称提前完成两项减排目标，并宣布退出SBTi",
+    "summaryZh": "英伟达12月3日在官方博客表示，已提前达到两项原定于FY2030完成的科学碳目标，将退出SBTi，同时继续改善能效。公司称，相较FY2023，FY2026范围一及范围二市场法排放下降近85%；已售GPU使用阶段每单位算力排放强度从0.749降至0.185吨二氧化碳当量，超过75%的强度降幅目标。后者是范围三中特定类别的强度指标，不能据此判断范围三绝对排放总量下降；上述达标结论为公司自述。",
+    "leadZh": "英伟达宣布退出SBTi，称已提前达到两项减排目标。需要区分其范围一、二绝对排放与GPU使用阶段的排放强度，不能将强度下降理解为总排放下降。",
+    "firstCollectedAt": "2026-12-13T17:21:15.035Z",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 40,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-src-9rufda",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "温室气体排放",
+        "全球"
+      ],
+      "fact": {
+        "title": "英伟达称提前完成两项减排目标，并宣布退出SBTi",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "NVIDIA 企业可持续发展博客（限定 ESG）",
+        "materialId": "src-9rufda",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
   },
   {
     "id": "src-j2olly",
@@ -45596,6 +45687,51 @@
     }
   },
   {
+    "id": "src-tkcebe",
+    "title": "A smarter way to track and buy clean energy",
+    "summary": "Learn how Google is scaling granular certificates to track clean energy hour by hour and support a cleaner, more reliable power grid.",
+    "contentType": "行业",
+    "region": "全球",
+    "publishedAt": "2026-11-19T17:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "Google 可持续发展博客（限定 ESG）",
+    "sourceUrl": "https://blog.google/company-news/outreach-and-initiatives/sustainability/rss/",
+    "articleUrl": "https://blog.google/company-news/outreach-and-initiatives/sustainability/granular-certificates-clean-energy-2026/",
+    "esgTopic": "温室气体排放",
+    "body": "Granular Certificates (GCs) are next-generation clean energy instruments. They precisely track supply by hour and location, helping companies match their electricity load with local clean energy. Their hourly pricing signals encourage the development of clean generation and energy storage when and where it is needed most.These instruments can incentivize improved grid management, and they can help accelerate the deployment of advanced clean technologies, leading to a cleaner, more stable power system. But like any nascent solution, the foundational building blocks need to be in place first.We first started piloting GCs in 2021 and, in just five years, they’ve transitioned from early concept to real-world certificates, traded on specific hours. We’re continuing to take actions to accelerate both our own procurement and the global GC ecosystem.Here are three key ways the GC ecosystem advanced this year:1. The GC marketplace is growing.Marketplaces are critical because they establish transparent hourly pricing signals and help simplify processes for those new to hourly procurement. LevelTen, in partnership with the Granular Certificate Trading Alliance (GCTA) and the Intercontinental Exchange, launched the Granular Certificate Marketplace in the U.S. Mid-Atlantic grid region PJM in October 2025. Since that first auction, trading volume has increased 437% in just one year, with Google participating in every monthly spot auction.This increased trading volume generates clear pricing signals, with higher premiums occurring during evening hours. By demonstrating when buyers need clean energy most, GCs can incentivize suppliers to operate or build clean energy to meet this demand.2. Global registries help with tracking and verification.Almost every corporate clean energy buyer uses registries, which track and verify their clean energy purchases via instruments like monthly or annual energy attribute certificates (EACs). Registries help also ensure EACs are not double counted, supporting unique clean energy claims. However, until recently, the vast majority of registries didn’t have the technical capabilities to accommodate GCs.To help address those gaps, Google supported the GCTA in establishing the Registry Acceleration Fund. The fund awarded grants to five of the largest organizations that operate registries, which collectively issue or track 4,000 TWh of certificates in over 70+ countries. As of today, one of these organizations has met their technical milestones that would allow them to transfer, verify, and retire GCs. The remaining four organizations are expected to finish in early 2027. This will add critical functionality needed for these instruments to scale, including standardization of the hourly data and traceability to one clear owner.3. GCs are driving real value.Despite the GC market’s nascency, its potential benefits are moving from academic research concepts towards demonstrating real impact. For example, in a recent GCTA white paper, clean energy developers and asset operators shared real-life perspectives on granular matching. These developers explained that pricing signals from GCs can help them maximize existing energy assets in the near-term, while helping them make crucial decisions about project siting and technology diversification in the longer term.In addition, Google, esVolta, Quintrace, and LevelTen helped prove a new revenue stream for battery energy storage system operators. We partnered to pilot the first GCs for storage systems, shifting solar generation to match our targeted demand hours. This could not have happened without hourly tracking and verification via GCs.Hear more firsthand accounts of the benefits of GCs to developers, energy asset owners, and the grid in our new video.In addition to the maturing global ecosystem, we’ve also continued to evolve our use of GCs to help manage Google’s emissions. We’ll always prioritize applying new, long-term clean energy agreements, and the underlying hourly GCs, first.Even with a large clean energy portfolio, the sun doesn’t always shine and the wind doesn’t always blow exactly when we need it to. Marketplace GCs help fill those gaps. At the same time, our purchases help build a stronger market where GCs can be bought and sold quickly, easily, and in large quantities — creating clearer price signals and providing granular options for growing numbers of buyers.We used a smaller amount of marketplace GCs alongside a much larger amount of clean energy agreements to help lower our Scope 2 market-based emissions by 3% from 2024 to 2025, despite a 37% electricity load increase. We will include a limited amount of marketplace GCs in our 24/7 CFE performance in the future.Looking ahead, these tools will become even more important to develop. The recently released net zero standard of the Science Based Targets initiative (SBTi) will require reporting on hourly matching performance for large energy users, and the GHG Protocol (GHGP) is evaluating the introduction of hourly emissions reporting. We will continue to work on developing and advancing GCs — not just for our own efforts, but to ensure others can use these tools to build a better energy system.",
+    "titleZh": "谷歌披露按小时清洁能源证书交易、登记系统与储能试点进展",
+    "summaryZh": "谷歌11月19日介绍按小时和地点追踪清洁电力的Granular Certificates进展。公司称，其持续参与美国PJM区域月度交易；支持的登记系统加速基金已向五家登记机构提供资助，其中一家完成可转移、核验和注销证书的技术里程碑，余下四家预计2027年初完成。谷歌还与储能及交易服务伙伴测试将太阳能电量转移至目标需求时段。相关证书有助于研究逐时匹配，但不能自动等同于企业已实现24小时无碳用电。",
+    "firstCollectedAt": "2026-12-13T17:21:15.035Z",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 58,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-src-tkcebe",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "温室气体排放",
+        "全球"
+      ],
+      "fact": {
+        "title": "谷歌披露按小时清洁能源证书交易、登记系统与储能试点进展",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Google 可持续发展博客（限定 ESG）",
+        "materialId": "src-tkcebe",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-hmki74",
     "title": "COP31: NZAOA calls for three shifts to turn commitments into implementation",
     "summary": "The Net-Zero Asset Owner Alliance (NZAOA) welcomes the draft cover decision published by the COP31 Presidency on 19 November.",
@@ -46303,6 +46439,51 @@
         "title": "Click here"
       }
     ]
+  },
+  {
+    "id": "src-1fe6b06",
+    "title": "Google’s water stewardship commitments for local communities",
+    "summary": "Learn about our new water stewardship commitments, initiatives and recent Water Replenishment Projects Request for Information.",
+    "contentType": "行业",
+    "region": "全球",
+    "publishedAt": "2026-11-19T10:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "Google 可持续发展博客（限定 ESG）",
+    "sourceUrl": "https://blog.google/company-news/outreach-and-initiatives/sustainability/rss/",
+    "articleUrl": "https://blog.google/company-news/outreach-and-initiatives/sustainability/new-water-stewardship-commitments/",
+    "esgTopic": "水资源管理",
+    "body": "Data centers are the nerve centers of the digital world, powering our daily lives with Search, Maps, online banking, healthcare and 911 systems. As we grow our data center footprint to support these services, we recognize that how we build is just as important as what we build.Water is a critical component of data center development and operations. Because data centers generate heat from the servers and chips that power the digital world, they often rely on water to cut back on energy use for cooling. In many places, water cooling can reduce data center energy use by approximately 10% compared to air cooling. The aggregate water consumption of data centers is small — U.S. data centers use less than 1% of the water that Americans use on their lawns annually 1 — but we are focused on protecting local water resources in all aspects of our data center operations.We are committed to responsibly manage vital water resources where we build and operate data centers. Our goal is to minimize our local impacts so that our growth does not come at the expense of the communities we call home. We’re also announcing new water stewardship initiatives and evaluating projects through Google’s water replenishment Request for Information (RFI).New water stewardship commitmentsUnder these five commitments, Google will:Replenish more water than we consume at our sites 2 by 2030. By investing in replenishment projects, we can help improve water security for everyone. In 2025, we replenished more than 7 billion gallons (roughly equivalent to the annual water usage of 70,000 average U.S. households). 3 And, as of 2025, we have 165 water stewardship projects across 97 watersheds. Once these projects are fully implemented, they are expected to replenish more than 19 billion gallons of water annually by 2030, more than double our 2024 consumption (enough water to supply the entire city of Los Angeles for more than 40 days). The majority of these projects not only deliver volumetric benefits, but also help improve broader watershed health challenges such as water quality.Help modernize water and wastewater infrastructure for our neighbors. Water utilities are often underfunded. By working with our utility partners, we are helping update public water infrastructure so that our neighbors have reliable, affordable water sources both today and in the future. In addition to paying for the water we use, to date Google has committed over $500 million to the development of water, wastewater and water reuse infrastructure and to the utility partners that deliver water in the communities where we operate/build data centers. This includes projects ranging from enhancing local water supplies to detecting leaky pipes. We’re committed to continuing to help local utilities update their infrastructure.Protect at-risk watersheds with air-cooled solutions. We use a data-driven framework to assess local watersheds for new data centers before we build, and only consider water cooling if local resources are healthy and resilient. If a water source is at high risk, we choose air cooling or recycled water. We will continue to work in partnership with state agencies and local utilities to follow these principles and ensure our approach reflects community needs.Report our annual water use transparently. Water use shouldn’t be a “black box.” Google was the first major cloud provider to disclose our annual water use for our data center locations, and we’re committed to continuing to do so to ensure transparency for the communities where we invest and build.Pursue alternative and reclaimed solutions to protect water resources. We are working with utility partners to identify freshwater alternatives at our data centers, such as reclaimed wastewater. A prime example is in Douglas County, Georgia, where we partnered with the county’s water and sewer authority to reuse treated wastewater for cooling at our data center campus.Google’s water replenishment RFITo further our replenishment goals, we’re also evaluating more than 700 projects submitted through our recent Water Replenishment Projects RFI. These projects include engineered solutions to improve water efficiency, supply or quality; farm-level practices to reduce agricultural water demand and improve soil health; and nature-based solutions aimed at improving the hydrologic cycle. We’ll have more to share in the coming months as we work with partners to roll out these projects.Water is an essential natural resource that communities work hard to conserve. Through our water stewardship commitments, we will continue to be responsible and transparent in our water use — protecting the long-term health of the watersheds in communities we call home.New water stewardship initiativesLast updated: November 19, 2026Our commitment to water stewardship has grown significantly. This year, we've announced over $100 million in funding to support community water sources, infrastructure, and access in 14 states. Here’s a list of our latest water stewardship initiatives, and we’ll be updating this list on an ongoing basis. Arkansas: Ducks Unlimited to support key park amenities at Ducks Unlimited Park, bringing learning and interactive program opportunities to children and other park visitors across the Mid-South.Arizona: Trout Unlimited and the US Fish and Wildlife Service to remove and replace culverts that will restore natural streamflow and reconnect vital habitats for the Apache Trout.Georgia: Ducks Unlimited to enhance wetlands at the Flint River Wildlife Management Area.Indiana: Fort Wayne City Utilities to optimize water reuse at its water treatment plant, reducing withdrawals from the St. Joseph River.Iowa:The Great Outdoors Foundation and the Iowa Department of Agriculture and Land Stewardship to help local farmers in Western Iowa convert 5,000 acres into perennial hay and pasture systems, reducing fertilizer use and improving water quality.Bur Oak Land Trust to acquire and convert a 165-acre property adjacent to the Corriell Nature Preserve into managed wetlands and prairies to enhance natural infiltration and recharge.Michigan: Huron River Watershed Council to expand its green infrastructure program, using native plantings to treat stormwater and mitigate flooding.Minnesota: Trust for Public Land to restore 84 acres of floodplain forest, establishing a 1-mile corridor along the Zumbro River to improve water quality.Missouri: Bridging the Gap and the Heartland Conservation Alliance to restore 98 acres adjacent to the Blue River as a wetland, improving water quality and providing critical habitat.Nebraska: The Metropolitan Utilities District’s water line leak detection program in Omaha to help reduce water loss and improve system efficiency.Ohio: Department of Agriculture’s H2Ohio Farmland Water Management Program to optimize drainage structures to reduce agricultural runoff and conserve water.Oklahoma: Oklahoma Conservation Commission to remove invasive, water-intensive Eastern Red Cedar trees and restore cropland to native playa wetlands in the panhandle.South Carolina: National Audubon Society to construct nature-based features, specifically berms, that will protect wetlands and their corresponding habitat in the Cape Romain National Wildlife Refuge.Texas: Funding to support community water sources, infrastructure, and access across the state.Virginia:Frog Creek Partners to improve water quality throughout Virginia’s Chesapeake Bay and Roanoke River watersheds by installing stormwater filtration systems.The Virginia Association of Soil and Water Conservation Districts (VASWCD) to reduce the quantity and improve the water quality of stormwater runoff entering natural waterways across public, private, and Tribal lands.Ducks Unlimited to support the enhancement of approximately 60 acres of wetlands at the Virginia Department of Wildlife Resources James River and Dick Cross Wildlife Management Areas, as well as support the U.S. Fish and Wildlife Service’s efforts i",
+    "titleZh": "谷歌公布数据中心水资源管理承诺，涉及水补给、基础设施和信息公开",
+    "summaryZh": "谷歌11月19日公布五项水资源管理承诺，包括2030年前场址补给水量超过消耗量、协助更新社区供排水设施、在高风险流域采用风冷或回用水、公开年度用水及寻找替代水源。公司称，2025年已补给超过70亿加仑水，165个项目分布于97个流域，并累计承诺超过5亿美元支持水务基础设施。项目全面实施后的预计补给量属于未来预期；公司披露不等于所有项目已完工或当地水风险已消除。",
+    "firstCollectedAt": "2026-12-13T17:21:15.035Z",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 43,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-src-1fe6b06",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "水资源管理",
+        "全球"
+      ],
+      "fact": {
+        "title": "谷歌公布数据中心水资源管理承诺，涉及水补给、基础设施和信息公",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Google 可持续发展博客（限定 ESG）",
+        "materialId": "src-1fe6b06",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
   },
   {
     "id": "src-11aksms",
@@ -51609,6 +51790,51 @@
         "occurredAt": null,
         "sourceAttribution": "绿色气候基金（GCF）新闻",
         "materialId": "src-1upvxgl",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-10z5b48",
+    "title": "How investment in rare earth recycling is helping advance circular supply chains—and creating opportunities for local communities",
+    "summary": "Nov 17, 2026 | James Lockyer - Director, Climate Innovation Fund, Microsoft The technologies powering our economy depend on materials that are too valuable to use only once. Rare earth elements are key ingredients for the permanent magnets found in electric vehicles, wind turbines, electronics, and datacenter equipment. Yet recovering these materials when products reach the end of their useful lives remains a challenge. At Microsoft, we see an opportunity to help change that. Through our Climate Innovation Fund, we invest in companies developing solutions that can advance sustainability while addressing the practical needs of businesses and communities.",
+    "contentType": "行业",
+    "region": "全球",
+    "publishedAt": "2026-11-17T23:22:04.000Z",
+    "importanceLevel": "中",
+    "sourceName": "Microsoft 可持续发展博客（限定 ESG）",
+    "sourceUrl": "https://blogs.microsoft.com/on-the-issues/category/sustainability/feed/",
+    "articleUrl": "https://blogs.microsoft.com/on-the-issues/2026/11/17/how-investment-in-rare-earth-recycling-is-helping-advance-circular-supply-chains-and-creating-opportunities-for-local-communities/",
+    "esgTopic": "废弃物管理",
+    "body": "The technologies powering our economy depend on materials that are too valuable to use only once. Rare earth elements are key ingredients for the permanent magnets found in electric vehicles, wind turbines, electronics, and datacenter equipment. Yet recovering these materials when products reach the end of their useful lives remains a challenge. At Microsoft, we see an opportunity to help change that. Through our Climate Innovation Fund, we invest in companies developing solutions that can advance sustainability while addressing the practical needs of businesses and communities. One of those companies is https://www.cyclicmaterials.com/, which is building technology and infrastructure to recover rare earths and other critical materials from end-of-life products. Our new video highlights Cyclic’s work and the opportunity to build more circular supply chains. It also comes at an important moment for the company: the opening of its first commercial-scale rare earth magnet recycling facility in Mesa, Arizona. YouTube Video Click here to load media A milestone in bringing circular innovation to scale Moving from a promising technology to a commercial facility is a significant step for any emerging company. It requires engineering, capital, reliable sources of material, and customers for the recovered products. Cyclic’s new Mesa facility, which opened in September, marks that transition. The facility has the capacity to process up to 25,000 metric tons of magnet-bearing end-of-life products each year, creating a domestic destination for materials that might otherwise leave the country as waste. Using Cyclic’s proprietary MagCycle technology, the facility mechanically separates magnet material from end-of-life products. It also recovers metals including copper, aluminum, and steel for reuse in manufacturing. The recovered magnet material is the starting point for a further processing step. Cyclic’s REEPure technology then recovers rare earth oxides that can re-enter the supply chain for new permanent magnets. Together, these technologies offer a way to keep valuable materials in circulation and diversify the sources available to manufacturers, creating a source of rare earth elements that reduces the world’s reliance on traditional mining. By mining “above ground”, Cyclic Materials is building a circular supply with lower carbon footprint and reducing waste. Investing in the technologies circularity requires Microsoft’s investment in Cyclic through the Climate Innovation Fund reflects our interest in advancing a circular economy, including new approaches to recovering rare earths from end-of-life hard drives. Hard drives illustrate why this work matters. Traditional disposal processes prioritize secure data destruction and the recovery of certain metals, but rare earth magnets can be lost along the way. Cyclic has developed technology specifically designed to separate magnet-containing components for recovery while allowing the rest of the drive to follow established disposal processes. For Microsoft, supporting innovation like this is part of a broader effort to help promising climate technologies move toward commercial scale. Investment alone is not enough. New solutions also need opportunities to demonstrate performance, develop commercial relationships, and become part of established supply chains. Mesa is an encouraging example of that progress. Building opportunity alongside infrastructure The value of this infrastructure extends beyond the materials it recovers. Operating advanced recycling facilities also requires skilled people and creates opportunities for the communities around them. Cyclic’s next planned US campus, in McBee, South Carolina, will bring magnet recovery and rare earth processing together on one site. Operations are expected to begin in 2028, creating more than 90 highly skilled jobs. For a small community, an investment like this can have significance beyond the facility itself. It can create opportunities for local suppliers and businesses, support workforce development, and provide a foundation for further industrial investment. Realizing those benefits takes sustained engagement with local partners as projects develop. Progress worth celebrating—and building on Recycling may not meet every critical-material need. But it can become an increasingly important part of a more resilient supply chain—one that recognizes end-of-life products as a resource, rather than simply a disposal challenge. We congratulate the Cyclic Materials team on the opening of Mesa. It is a milestone worth celebrating: technology moving into commercial deployment, valuable materials finding a path back into use, and new opportunities taking shape for workers and communities. Watch the video above to learn more about Cyclic Materials and its approach to building circular supply chains.",
+    "titleZh": "微软披露稀土回收投资进展：Cyclic商业化设施投运",
+    "summaryZh": "微软11月17日披露气候创新基金投资企业Cyclic Materials的进展：其位于美国亚利桑那州梅萨的首个商业规模稀土磁体回收设施开业，将从报废产品中回收稀土及其他关键材料。公司另计划在南卡罗来纳州建设回收与处理园区，预计2028年运营并创造90多个技术岗位。文章体现关键材料循环供应链的投资路径；项目计划和就业预期尚不是已实现成果，披露来自投资方。",
+    "firstCollectedAt": "2026-12-13T17:21:15.035Z",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 37,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-src-10z5b48",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "废弃物管理",
+        "全球"
+      ],
+      "fact": {
+        "title": "微软披露稀土回收投资进展：Cyclic商业化设施投运",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Microsoft 可持续发展博客（限定 ESG）",
+        "materialId": "src-10z5b48",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",

@@ -1916,6 +1916,169 @@
         "link": "a[href*=\"/news/\"]",
         "date": "p"
       }
+    },
+    {
+      "id": "nvidia-sustainability-blog",
+      "name": "NVIDIA 企业可持续发展博客（限定 ESG）",
+      "url": "https://blogs.nvidia.com/blog/category/corporate/corporate-sustainability/feed/",
+      "type": "rss",
+      "contentType": "行业",
+      "region": "全球",
+      "language": "en",
+      "enabled": true,
+      "limit": 4,
+      "recencyDays": 30,
+      "keywords": [
+        "sustainab",
+        "climate",
+        "carbon",
+        "emission",
+        "renewable",
+        "clean energy",
+        "water",
+        "biodiversity",
+        "recycl",
+        "circular",
+        "human rights",
+        "labour",
+        "labor",
+        "SBTi",
+        "net zero"
+      ],
+      "followArticleMetadata": true,
+      "articleBodySelector": ".entry-content",
+      "maxArticleFetches": 4,
+      "timeoutMs": 20000,
+      "primaryReviewHosts": [
+        "blogs.nvidia.com"
+      ],
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "blogs.nvidia.com"
+        ],
+        "excludeTitlePatterns": [
+          "GeForce NOW",
+          "Farming Simulator",
+          "gaming",
+          "earnings call",
+          "stock split"
+        ],
+        "excludeUrlPatterns": [
+          "/geforce-now",
+          "/gaming/"
+        ]
+      },
+      "notes": "用户2026-12-14授权接入。仅官方可持续分类RSS；先按关键词与30天窗口筛选，再读取正文、验证原始日期和ESG实质，沿用预筛、双评及公开/精选门槛。公司自述不作独立验证；普通AI/GPU产品、游戏、财报及会务信息不收录。"
+    },
+    {
+      "id": "microsoft-sustainability-blog",
+      "name": "Microsoft 可持续发展博客（限定 ESG）",
+      "url": "https://blogs.microsoft.com/on-the-issues/category/sustainability/feed/",
+      "type": "rss",
+      "contentType": "行业",
+      "region": "全球",
+      "language": "en",
+      "enabled": true,
+      "limit": 4,
+      "recencyDays": 30,
+      "keywords": [
+        "sustainab",
+        "climate",
+        "carbon",
+        "emission",
+        "renewable",
+        "clean energy",
+        "water",
+        "biodiversity",
+        "recycl",
+        "circular",
+        "human rights",
+        "labour",
+        "labor",
+        "SBTi",
+        "net zero"
+      ],
+      "followArticleMetadata": true,
+      "articleBodySelector": ".entry-content",
+      "maxArticleFetches": 4,
+      "timeoutMs": 20000,
+      "primaryReviewHosts": [
+        "blogs.microsoft.com"
+      ],
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "blogs.microsoft.com"
+        ],
+        "excludeTitlePatterns": [
+          "GeForce NOW",
+          "Farming Simulator",
+          "gaming",
+          "earnings call",
+          "stock split"
+        ],
+        "excludeUrlPatterns": [
+          "/geforce-now",
+          "/gaming/"
+        ]
+      },
+      "notes": "用户2026-12-14授权接入。仅官方可持续分类RSS；先按关键词与30天窗口筛选，再读取正文、验证原始日期和ESG实质，沿用预筛、双评及公开/精选门槛。公司自述不作独立验证；普通AI/GPU产品、游戏、财报及会务信息不收录。"
+    },
+    {
+      "id": "google-sustainability-blog",
+      "name": "Google 可持续发展博客（限定 ESG）",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/rss/",
+      "type": "rss",
+      "contentType": "行业",
+      "region": "全球",
+      "language": "en",
+      "enabled": true,
+      "limit": 4,
+      "recencyDays": 30,
+      "keywords": [
+        "sustainab",
+        "climate",
+        "carbon",
+        "emission",
+        "renewable",
+        "clean energy",
+        "water",
+        "biodiversity",
+        "recycl",
+        "circular",
+        "human rights",
+        "labour",
+        "labor",
+        "SBTi",
+        "net zero"
+      ],
+      "followArticleMetadata": true,
+      "articleBodySelector": ".article-container__content",
+      "maxArticleFetches": 4,
+      "timeoutMs": 20000,
+      "primaryReviewHosts": [
+        "blog.google"
+      ],
+      "scope": {
+        "profile": "esg-substantive-v1",
+        "allowedHosts": [
+          "blog.google"
+        ],
+        "excludeTitlePatterns": [
+          "GeForce NOW",
+          "Farming Simulator",
+          "gaming",
+          "earnings call",
+          "stock split"
+        ],
+        "excludeUrlPatterns": [
+          "/geforce-now",
+          "/gaming/"
+        ]
+      },
+      "notes": "用户2026-12-14授权接入。仅官方可持续分类RSS；先按关键词与30天窗口筛选，再读取正文、验证原始日期和ESG实质，沿用预筛、双评及公开/精选门槛。公司自述不作独立验证；普通AI/GPU产品、游戏、财报及会务信息不收录。",
+      "articleBodyExcludeSelector": ".uni-article-newsletter"
     }
   ]
 }

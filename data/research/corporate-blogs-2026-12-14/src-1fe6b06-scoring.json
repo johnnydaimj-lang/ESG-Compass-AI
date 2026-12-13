@@ -1,0 +1,68 @@
+{
+  "materialHash": "71d43cc35f985160e2622a67114f371e2cbc955cb3933c1f716f8e236ab22fe7",
+  "sourceId": "google-sustainability-blog",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/new-water-stewardship-commitments/",
+  "publishedAt": "2026-11-19T10:00:00.000Z",
+  "prefilter": {
+    "label": "PASS",
+    "reason": "存在明确 ESG 相关事实"
+  },
+  "scope": true,
+  "runs": [
+    {
+      "score": 42,
+      "axes": {
+        "significance": 0,
+        "novelty": 0,
+        "credibility": 0,
+        "resonance": 0,
+        "actionability": 0
+      },
+      "method": "llm"
+    },
+    {
+      "score": 45,
+      "axes": {
+        "significance": 0,
+        "novelty": 0,
+        "credibility": 0,
+        "resonance": 0,
+        "actionability": 0
+      },
+      "method": "llm"
+    }
+  ],
+  "decision": {
+    "runs": [
+      {
+        "score": 42,
+        "axes": {
+          "significance": 0,
+          "novelty": 0,
+          "credibility": 0,
+          "resonance": 0,
+          "actionability": 0
+        },
+        "method": "llm"
+      },
+      {
+        "score": 45,
+        "axes": {
+          "significance": 0,
+          "novelty": 0,
+          "credibility": 0,
+          "resonance": 0,
+          "actionability": 0
+        },
+        "method": "llm"
+      }
+    ],
+    "displayScore": 43,
+    "threshold": 75,
+    "understandFloor": 45,
+    "selected": false,
+    "reason": "综合评分 43 分，未达到 75 分门槛"
+  },
+  "scoredAt": "2026-12-13T17:24:39.191Z",
+  "promptVersion": "selection-score@673b740dda8b"
+}

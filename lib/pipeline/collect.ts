@@ -42,6 +42,7 @@ export interface SourceConfig {
   followArticleMetadata?: boolean;
   articleDateSelector?: string;
   articleBodySelector?: string;
+  articleBodyExcludeSelector?: string;
   maxArticleFetches?: number;
   useDefaultUserAgent?: boolean;
   preferBodyDate?: boolean;
@@ -504,6 +505,15 @@ export function extractArticleMetadata(
   return { title, summary, publishedAt };
 }
 
+export function extractSourceArticleBody(html: string, source: Pick<SourceConfig, "articleBodySelector" | "articleBodyExcludeSelector">): string {
+  if (!source.articleBodySelector) return "";
+  const $ = load(html);
+  const selected = $(source.articleBodySelector).first().clone();
+  selected.find("script,style,nav,header,footer").remove();
+  if (source.articleBodyExcludeSelector) selected.find(source.articleBodyExcludeSelector).remove();
+  return cleanSummaryText(selected.text()).slice(0, 8000);
+}
+
 async function enrichArticleMetadata(items: RawMaterial[], source: SourceConfig, datedFeed = false): Promise<RawMaterial[]> {
   const max = Math.min(source.maxArticleFetches ?? source.limit ?? 20, items.length);
   const enriched: RawMaterial[] = [];
@@ -527,10 +537,7 @@ async function enrichArticleMetadata(items: RawMaterial[], source: SourceConfig,
       const metadata = extractArticleMetadata(html, Date.now(), Boolean(source.preferBodyDate));
       let body = "";
       if (source.articleBodySelector) {
-        const $ = load(html);
-        const selected = $(source.articleBodySelector).first().clone();
-        selected.find("script,style,nav,header,footer").remove();
-        body = cleanSummaryText(selected.text()).slice(0, 8000);
+        body = extractSourceArticleBody(html, source);
         if (!body || !metadata.title) continue;
       }
       if (!metadata.publishedAt && source.articleDateSelector) {

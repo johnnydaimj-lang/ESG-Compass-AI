@@ -12,6 +12,8 @@ const TOPICS = [
   "climate", "carbon", "emissions", "fossil fuel", "renewable", "clean energy", "energy transition",
   "biodiversity", "deforestation", "pollution", "human rights", "forced labour", "forced labor", "worker safety",
   "green finance", "sustainable finance", "sustainability", "esg", "plastic waste", "water scarcity",
+  "water stewardship", "water replenishment", "water security", "water reuse", "water consumption",
+  "circular economy", "rare earth recycling", "materials recycling",
   "corporate governance", "independent directors", "shareholder rights", "shareholder proposal", "green bonds", "fiduciary duty",
   "nachhaltige unternehmensführung", "nachhaltigkeitsberichterstattung", "berichterstattung über klimabelange",
   "klimaberichterstattung", "konzernverantwortungsinitiative", "konfliktmineralien",

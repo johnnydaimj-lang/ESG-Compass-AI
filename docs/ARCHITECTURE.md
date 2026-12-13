@@ -1,5 +1,7 @@
 # ESG Compass v2 架构说明
 
+企业博客限定采集（2026-12-14）：sources.json新增三个用户授权的分类RSS，keywords+30天+4篇入口预算，followArticleMetadata读取正文并保留RSS/原文日期；scope继续要求允许发布方、明确ESG议题与实质事项。补齐英文水管理及明确循环经济议题词，不修改评分规则。collect新增可选articleBodyExcludeSelector，Google正文移除订阅模块，未配置时行为与原版相同，8000字符预算保留。定向恢复脚本按固定输入/材料哈希复用评分、禁止为入选反复重评，通过原有toPublishedItem和isFeedEligible；结果见CORPORATE_BLOG_RECOVERY_2026-12-14。日常pipeline无需新任务即可采集三个入口，不启用Google全站或未验证Amazon地址。
+
 KPMG一手采纳与引用过滤（2026-12-11）：复用primary-adoptions，独立原文改写与现行selection-score双次评分62/72后公开读模型采纳官方稿，媒体原始快照保持内部存档。采纳核对日及缓存日统一Asia/Shanghai，避免UTC跨日延迟。isEditorialReferenceUrl在上游提取、溯源合并、公开读模型与详情显示过滤预约工具域名；公开过滤不改写归档，普通域名通过过滤不代表相关性已核。报告注册表允许显式reviewed downloadHost支持已核发布方CDN（KPMG assets.kpmg.com），无配置仍要求同域，禁止推断任意CDN。未改采集信源启用状态或评分规则。
 
 活动联动链路（2026-12-11）：knowledge-monitor扩展会议报告/实质成果线索识别，仍由collectKnowledgeReviewCandidates保留版本去重、待核状态和公开内容门槛；并非自动证明会议成果。knowledge-activities中的逐条来源核对继续作为公开收录依据。activityEventLinks以已核来源URL精确匹配通过isFeedEligible的内容，事件详情和活动页共用关联逻辑。daily-update在knowledge:updates后运行knowledge:activity-documents，并将唯一获准的activity-document-checks.json与publication一并发布；失败核验也发布以撤下失效报告，新闻仍可发布但全站更新标记不完整。请求期间无外部抓取；报告匿名GET、大小/签名/完整性/哈希及14日时效校验不变，未新增信源或放松门槛。

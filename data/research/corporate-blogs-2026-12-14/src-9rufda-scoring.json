@@ -1,0 +1,68 @@
+{
+  "materialHash": "3be0958e886de5d06b9bf9eadb272863e4ff7b5d3a0dff75893512458525f450",
+  "sourceId": "nvidia-sustainability-blog",
+  "url": "https://blogs.nvidia.com/blog/energy-efficiency-reduce-emissions-intensity/",
+  "publishedAt": "2026-12-03T16:00:21.000Z",
+  "prefilter": {
+    "label": "PASS",
+    "reason": "存在明确 ESG 相关事实"
+  },
+  "scope": true,
+  "runs": [
+    {
+      "score": 42,
+      "axes": {
+        "significance": 0,
+        "novelty": 0,
+        "credibility": 0,
+        "resonance": 0,
+        "actionability": 0
+      },
+      "method": "llm"
+    },
+    {
+      "score": 38,
+      "axes": {
+        "significance": 0,
+        "novelty": 0,
+        "credibility": 0,
+        "resonance": 0,
+        "actionability": 0
+      },
+      "method": "llm"
+    }
+  ],
+  "decision": {
+    "runs": [
+      {
+        "score": 42,
+        "axes": {
+          "significance": 0,
+          "novelty": 0,
+          "credibility": 0,
+          "resonance": 0,
+          "actionability": 0
+        },
+        "method": "llm"
+      },
+      {
+        "score": 38,
+        "axes": {
+          "significance": 0,
+          "novelty": 0,
+          "credibility": 0,
+          "resonance": 0,
+          "actionability": 0
+        },
+        "method": "llm"
+      }
+    ],
+    "displayScore": 40,
+    "threshold": 75,
+    "understandFloor": 45,
+    "selected": false,
+    "reason": "综合评分 40 分，未达到 75 分门槛"
+  },
+  "scoredAt": "2026-12-13T17:24:36.190Z",
+  "promptVersion": "selection-score@673b740dda8b"
+}

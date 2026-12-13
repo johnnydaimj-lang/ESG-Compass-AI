@@ -3,16 +3,16 @@
   "command": "npm run pipeline",
   "mode": "llm",
   "startedAt": "2026-12-13T16:16:25.339Z",
-  "finishedAt": "2026-12-13T16:38:26.616Z",
-  "rawCount": 3279,
-  "passedPrefilter": 3263,
+  "finishedAt": "2026-12-13T17:24:39.222Z",
+  "rawCount": 3284,
+  "passedPrefilter": 3268,
   "blockedPrefilter": 16,
   "unknownPrefilter": 2207,
-  "scoredCount": 3263,
+  "scoredCount": 3268,
   "selectedCount": 33,
-  "storyCount": 2494,
+  "storyCount": 2499,
   "hotStoryCount": 0,
-  "sourceCount": 94,
+  "sourceCount": 97,
   "incrementalCutoff": "2026-12-10T15:08:08.038Z",
   "incrementalScoredCount": 480,
   "incrementalReusedCount": 2781,
@@ -41,7 +41,8 @@
     "llm 模式：两次独立评分均成功才可入选；缺配置或调用失败保留待评分，不回退启发式高分。待评内容不公开，后续运行重试。",
     "增量评分：新/变更内容 480 条，沿用历史评分 2781 条（回看 72 小时）。",
     "定向核对卫报热浪报道正文、原文发布日期及既有范围约束，正常旧模型双评，未启用信源或修改门槛。",
-    "补采12月13日FollowESG署名CBAM解读，核对11月16日委员会公告，旧模型独立双评；解读不产生新政策节点，未启用信源。"
+    "补采12月13日FollowESG署名CBAM解读，核对11月16日委员会公告，旧模型独立双评；解读不产生新政策节点，未启用信源。",
+    "用户授权接入NVIDIA/Microsoft/Google可持续分类RSS并补采近30天遗漏；公司自述保留归属，旧模型双评，无日期提新、分数覆盖或门槛变动。"
   ],
   "sourceRuns": [
     {
@@ -1264,6 +1265,45 @@
       "error": "",
       "warning": "",
       "channel": "webpage",
+      "fallbackUsed": false
+    },
+    {
+      "id": "nvidia-sustainability-blog",
+      "name": "NVIDIA 企业可持续发展博客（限定 ESG）",
+      "type": "rss",
+      "lastFetchAt": "2026-12-13T17:21:15.035Z",
+      "state": "ok",
+      "count": 1,
+      "rawCount": 1,
+      "error": "",
+      "warning": "分类RSS；原文日期/正文已核对；30天及篇数预算保留",
+      "channel": "rss",
+      "fallbackUsed": false
+    },
+    {
+      "id": "microsoft-sustainability-blog",
+      "name": "Microsoft 可持续发展博客（限定 ESG）",
+      "type": "rss",
+      "lastFetchAt": "2026-12-13T17:21:15.035Z",
+      "state": "ok",
+      "count": 1,
+      "rawCount": 1,
+      "error": "",
+      "warning": "分类RSS；原文日期/正文已核对；30天及篇数预算保留",
+      "channel": "rss",
+      "fallbackUsed": false
+    },
+    {
+      "id": "google-sustainability-blog",
+      "name": "Google 可持续发展博客（限定 ESG）",
+      "type": "rss",
+      "lastFetchAt": "2026-12-13T17:21:15.035Z",
+      "state": "ok",
+      "count": 3,
+      "rawCount": 3,
+      "error": "",
+      "warning": "分类RSS；原文日期/正文已核对；30天及篇数预算保留",
+      "channel": "rss",
       "fallbackUsed": false
     }
   ],

@@ -1,0 +1,68 @@
+{
+  "materialHash": "492e3bd6613d6bf2148d614b7422b9bca065960ea40831b9c773614572723e45",
+  "sourceId": "google-sustainability-blog",
+  "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/granular-certificates-clean-energy-2026/",
+  "publishedAt": "2026-11-19T17:00:00.000Z",
+  "prefilter": {
+    "label": "PASS",
+    "reason": "存在明确 ESG 相关事实"
+  },
+  "scope": true,
+  "runs": [
+    {
+      "score": 58,
+      "axes": {
+        "significance": 0,
+        "novelty": 0,
+        "credibility": 0,
+        "resonance": 0,
+        "actionability": 0
+      },
+      "method": "llm"
+    },
+    {
+      "score": 58,
+      "axes": {
+        "significance": 0,
+        "novelty": 0,
+        "credibility": 0,
+        "resonance": 0,
+        "actionability": 0
+      },
+      "method": "llm"
+    }
+  ],
+  "decision": {
+    "runs": [
+      {
+        "score": 58,
+        "axes": {
+          "significance": 0,
+          "novelty": 0,
+          "credibility": 0,
+          "resonance": 0,
+          "actionability": 0
+        },
+        "method": "llm"
+      },
+      {
+        "score": 58,
+        "axes": {
+          "significance": 0,
+          "novelty": 0,
+          "credibility": 0,
+          "resonance": 0,
+          "actionability": 0
+        },
+        "method": "llm"
+      }
+    ],
+    "displayScore": 58,
+    "threshold": 75,
+    "understandFloor": 45,
+    "selected": false,
+    "reason": "综合评分 58 分，未达到 75 分门槛"
+  },
+  "scoredAt": "2026-12-13T17:24:38.297Z",
+  "promptVersion": "selection-score@673b740dda8b"
+}

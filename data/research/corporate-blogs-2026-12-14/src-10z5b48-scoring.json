@@ -1,0 +1,68 @@
+{
+  "materialHash": "47e3e8fd0c56067da9c85ac5687df0e4b4ae0c2285400576c932686d22e2e0a0",
+  "sourceId": "microsoft-sustainability-blog",
+  "url": "https://blogs.microsoft.com/on-the-issues/2026/11/17/how-investment-in-rare-earth-recycling-is-helping-advance-circular-supply-chains-and-creating-opportunities-for-local-communities/",
+  "publishedAt": "2026-11-17T23:22:04.000Z",
+  "prefilter": {
+    "label": "PASS",
+    "reason": "存在明确 ESG 相关事实"
+  },
+  "scope": true,
+  "runs": [
+    {
+      "score": 32,
+      "axes": {
+        "significance": 0,
+        "novelty": 0,
+        "credibility": 0,
+        "resonance": 0,
+        "actionability": 0
+      },
+      "method": "llm"
+    },
+    {
+      "score": 42,
+      "axes": {
+        "significance": 0,
+        "novelty": 0,
+        "credibility": 0,
+        "resonance": 0,
+        "actionability": 0
+      },
+      "method": "llm"
+    }
+  ],
+  "decision": {
+    "runs": [
+      {
+        "score": 32,
+        "axes": {
+          "significance": 0,
+          "novelty": 0,
+          "credibility": 0,
+          "resonance": 0,
+          "actionability": 0
+        },
+        "method": "llm"
+      },
+      {
+        "score": 42,
+        "axes": {
+          "significance": 0,
+          "novelty": 0,
+          "credibility": 0,
+          "resonance": 0,
+          "actionability": 0
+        },
+        "method": "llm"
+      }
+    ],
+    "displayScore": 37,
+    "threshold": 75,
+    "understandFloor": 45,
+    "selected": false,
+    "reason": "综合评分 37 分，未达到 75 分门槛"
+  },
+  "scoredAt": "2026-12-13T17:24:36.744Z",
+  "promptVersion": "selection-score@673b740dda8b"
+}
