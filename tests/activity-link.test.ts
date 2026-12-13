@@ -8,7 +8,9 @@ import { activityEventLinks, groupActivityConferences, resolveKnowledgeActivitie
 const read = (file: string) => JSON.parse(readFileSync(file, "utf8"));
 const item: ContentItem = read("data/publication/contents.json").find((x: ContentItem) => x.id === "src-nying");
 const raw = read("data/knowledge-activities.json");
-const checks = read("data/knowledge-monitor/activity-document-checks.json");
+const checkSnapshot = read("data/knowledge-monitor/activity-document-checks.json");
+// Pin evidence dates to the scenario, independently of later daily download checks.
+const checks = { ...checkSnapshot, checks: checkSnapshot.checks.map((entry: any) => ({ ...entry, checkedOn: "2026-12-11" })) };
 
 test("report launched at a conference enters daily review without changing publication or review status", () => {
   const first = collectKnowledgeReviewCandidates([item], [], [], "2026-12-11");
