@@ -71,8 +71,16 @@ test('document checker verifies actual bytes and rejects HTML, truncated bodies,
 test('document checker restricts redirects to reviewed public publishers and performs bounded GETs',async()=>{
  let calls=0;const fn=(async(_url:unknown,init?:RequestInit)=>{calls++;assert.equal(init?.redirect,'manual');return new Response(null,{status:302,headers:{location:'https://unreviewed.example/a.pdf'}});})as typeof fetch;
  const bad=await checkActivityDocument('https://publisher.example/a.pdf',['publisher.example'],day,fn);assert.ok(bad.error);assert.equal(calls,1);
- calls=0;const okay=(async()=>{calls++;return calls===1?new Response(null,{status:302,headers:{location:'/new.pdf'}}):response(pdf);})as typeof fetch;
+ let deadline:AbortSignal|undefined;calls=0;const okay=(async(_url:unknown,init?:RequestInit)=>{calls++;if(calls===1)deadline=init?.signal as AbortSignal;else assert.equal(init?.signal,deadline,'redirects must share one transfer deadline');assert.ok(deadline instanceof AbortSignal);return calls===1?new Response(null,{status:302,headers:{location:'/new.pdf'}}):response(pdf);})as typeof fetch;
  const good=await checkActivityDocument('https://publisher.example/a.pdf',['publisher.example'],day,okay);assert.equal(good.finalUrl,'https://publisher.example/new.pdf');assert.equal(good.error,undefined);
+});
+
+test('interrupted downloads retain transfer progress without accepting a partial PDF',async()=>{
+ let pulls=0;
+ const stream=new ReadableStream<Uint8Array>({pull(controller){if(pulls++===0)controller.enqueue(pdf.subarray(0,1024));else controller.error(new Error('transfer interrupted'));}});
+ const result=await checkActivityDocument('https://publisher.example/full.pdf',['publisher.example'],day,(async()=>response(stream))as typeof fetch);
+ assert.equal(result.bytes,1024);assert.equal(result.sha256,null);assert.match(result.error!,/transfer interrupted/);
+ assert.equal(resolve(raw,{version:1,checks:[result]}).some(x=>x.kind==='report'),false);
 });
 
 test('activity UI foregrounds the issue and editorial reason with one report action and optional evidence',()=>{
