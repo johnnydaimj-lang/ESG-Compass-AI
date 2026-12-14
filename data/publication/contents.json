@@ -6657,6 +6657,12 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    },
+    "publicationHold": {
+      "reason": "source_date_conflict",
+      "reviewedOn": "2026-12-14",
+      "evidenceUrl": "https://www.business-humanrights.org/en/blog/from-invisibility-to-protection-ilo-adopts-landmark-protections-for-platform-workers/",
+      "note": "Publisher page explicitly dates this opinion 14 Jul 2026; the Google RSS discovery is dated 9 Dec 2026. Identity/date requires review; do not present it as a new December adoption."
     }
   },
   {
