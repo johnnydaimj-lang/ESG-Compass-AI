@@ -48,9 +48,8 @@ const npm = (...args) => run('npm.cmd', args);
 
 async function verifyOnline() {
   const expected = read('status');
-  const contents = read('contents');
   const visibleMetrics = JSON.parse(execFileSync(process.execPath, ['--import', 'tsx', '-e',
-    'const {isFeedEligible}=require("./lib/feed-policy.ts"); const c=require("./data/publication/contents.json").filter(isFeedEligible); console.log(JSON.stringify({visible:c.length,curated:c.filter(x=>x.recommended).length}));'
+    'const {publicPublicationMetrics}=require("./lib/publication-metrics.ts"); console.log(JSON.stringify(publicPublicationMetrics()));'
   ], { encoding: 'utf8' }));
   const daily = read('daily');
   const base = 'https://esg-compass-ai.vercel.app';
@@ -66,7 +65,7 @@ async function verifyOnline() {
       if (results.slice(0, 2).some(html => /Application error|Internal Server Error/.test(html))) throw new Error('page error');
       const status = JSON.parse(results[2]).status;
       const liveDaily = JSON.parse(results[3]).daily;
-      if (status.generatedAt !== expected.finishedAt || status.totalPublished !== contents.length
+      if (status.generatedAt !== expected.finishedAt || status.totalPublished !== visibleMetrics.total
         || status.totalVisible !== visibleMetrics.visible || status.curated !== visibleMetrics.curated || liveDaily.date !== daily.date
         || liveDaily.generatedAt !== daily.generatedAt) throw new Error('deployment still serves another publication');
       for (const path of knowledgePaths) {

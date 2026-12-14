@@ -10,6 +10,7 @@ import {
 } from "@/lib/esg-data";
 import { isFeedEligible } from "@/lib/feed-policy";
 import { readDaily, readPipelineStatus } from "@/lib/publication-store";
+import { publicPublicationMetrics } from "@/lib/publication-metrics";
 import {
   contentTypeFromSlug,
   queryContents,
@@ -250,15 +251,16 @@ export async function handleStatus(
   const status = readPipelineStatus();
   const contents = publicContents();
   const latest = contents[0]?.publishedAt || null;
+  const metrics = publicPublicationMetrics();
   return apiJson({
     ok: true,
     status: {
       version: status?.pipelineVersion || null,
       generatedAt: status?.finishedAt || null,
       latestPublishedAt: latest,
-      totalPublished: getAllContents().length,
-      totalVisible: contents.length,
-      curated: contents.filter((item) => item.recommended).length,
+      totalPublished: metrics.total,
+      totalVisible: metrics.visible,
+      curated: metrics.curated,
       mode: status?.mode || null,
     },
   }, options);
