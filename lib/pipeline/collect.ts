@@ -8,7 +8,6 @@ import type { ContentItem } from "@/lib/contracts/content";
 import { CONTENT_WINDOW_START } from "./config";
 import { cleanSummaryText, compactText, stableHash } from "./text";
 import type { SourceScope } from "./source-scope";
-import { sourceScopeExcerpt } from "./source-scope";
 import { fetchEuQuery } from "./eu-request";
 
 export interface SourceFallbackConfig extends Partial<Omit<SourceConfig, "fallbacks">> {
@@ -558,7 +557,7 @@ async function enrichArticleMetadata(items: RawMaterial[], source: SourceConfig,
       item.content = {
         ...item.content,
         id: item.id,
-        ...(body ? { body: sourceScopeExcerpt(body) } : {}),
+        ...(body ? { body } : {}),
         title: item.title,
         summary: item.summary,
         publishedAt: item.publishedAt,

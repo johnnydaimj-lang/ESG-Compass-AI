@@ -16,7 +16,7 @@ test("opt-in RSS enrichment retains feed date/title and requires the original bo
     } else {
       articleCalls++;
       if (req.url === "/failed") { res.statusCode = 500; res.end("unavailable"); return; }
-      res.end(`<h1>Truncated headline</h1>${req.url === "/article" ? '<div class="body"><p>Independent directors establish a compliance committee to oversee national security risk.</p></div>' : '<p>No original article body</p>'}`);
+      res.end(`<h1>Truncated headline</h1>${req.url === "/article" ? '<div class="body"><p>Independent directors establish a compliance committee to oversee national security risk.</p><p>' + 'The committee reviews supplier evidence and documents its findings. '.repeat(12) + '</p><p>Final paragraph preserves the limits of the company statement.</p></div>' : '<p>No original article body</p>'}`);
     }
   });
   server.listen(0, "127.0.0.1"); await once(server, "listening");
@@ -30,7 +30,9 @@ test("opt-in RSS enrichment retains feed date/title and requires the original bo
     assert.equal(result[0].publishedAt, new Date(date).toISOString());
     assert.ok(result[0].body?.includes("Independent directors"));
     assert.ok(result[0].content.body?.includes("Independent directors"));
-    assert.ok(result[0].content.body!.length <= 280);
+    assert.equal(result[0].content.body, result[0].body);
+    assert.ok(result[0].content.body!.length > 280 && result[0].content.body!.length <= 8000);
+    assert.ok(result[0].content.body!.includes("Final paragraph preserves"));
     assert.equal(isWithinSourceScope({ ...result[0], body: result[0].content.body }, { profile: "esg-substantive-v1", allowedHosts: ["127.0.0.1"] }), true);
   } finally { server.closeAllConnections(); await new Promise<void>((resolve) => server.close(() => resolve())); }
 });

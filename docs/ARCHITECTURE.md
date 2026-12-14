@@ -580,3 +580,5 @@ groupActivityConferences从已通过准入的ResolvedActivity派生大会组，k
 2026-12-11：每日运行器分别提交publication与活动文档下载检查，允许无变化跳过各自提交；每次暂存严格限定单一范围，不改写已推送历史。
 
 2026-12-14：checkActivityDocument为整份报告创建共享6分钟AbortSignal，全部已审主机跳转及流式读取共用同一截止时间，不在跳转时重置预算；读取过程中更新已收字节供失败诊断。保留20MiB、PDF签名/EOF、SHA256及失败隐藏门禁；每日队列仍复用同日成功或失败。用户授权恢复重试保存原失败及新结果，完整校验成功后才更新下载状态。
+
+2026-12-14：enrichArticleMetadata向RawMaterial.body和content.body写入同一有界原文；scope excerpt只用于范围语境，不写成完整body。合并时retainUnchangedEvaluation核对ID、精确URL、标题、发布时间、发布来源、层级、内容类型、规范空白后的摘要与正文，满足时保留已评分元数据，再按原增量窗口处理；变化输入或不可用评分不能复用。五篇受影响企业博客依据本轮前快照、固定原始材料及原双评审计恢复，保留当前故事归属及原日期。

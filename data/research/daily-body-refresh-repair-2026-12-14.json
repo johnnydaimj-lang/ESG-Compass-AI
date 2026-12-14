@@ -1,0 +1,61 @@
+{
+  "repairedAt": "2026-12-14T01:39:09.657Z",
+  "reason": "Runtime retained full body but content.body was replaced by a scope excerpt and historical evaluation metadata was discarded. Restore exact unchanged audited inputs/evaluations, not manually chosen scores.",
+  "restored": [
+    {
+      "id": "src-9rufda",
+      "priorFullBodyChars": 3394,
+      "corruptedExcerptChars": 188,
+      "accidentalScore": 45,
+      "restoredAuditedScore": 40,
+      "originalBodySha256": "b3ab7280121706439881e2a777fc7d53d08661bd84ff0ce16a973b6301ec7e3f",
+      "sourceInput": "data/research/corporate-blogs-2026-12-14/input.json",
+      "scoringAudit": "src-9rufda-scoring.json",
+      "publishedAtUnchanged": "2026-12-03T16:00:21.000Z"
+    },
+    {
+      "id": "src-10z5b48",
+      "priorFullBodyChars": 4867,
+      "corruptedExcerptChars": 180,
+      "accidentalScore": 48,
+      "restoredAuditedScore": 37,
+      "originalBodySha256": "43806f62c6ef7bdd3ed7ad3c2adcc635782a0ec7e9bd8480d8f88b8c5a4ebfe4",
+      "sourceInput": "data/research/corporate-blogs-2026-12-14/input.json",
+      "scoringAudit": "src-10z5b48-scoring.json",
+      "publishedAtUnchanged": "2026-11-17T23:22:04.000Z"
+    },
+    {
+      "id": "src-1ekdmqj",
+      "priorFullBodyChars": 4194,
+      "corruptedExcerptChars": 130,
+      "accidentalScore": 22,
+      "restoredAuditedScore": 30,
+      "originalBodySha256": "e291b27a861a9889f66429c22b08cd47153e30aa9d08d1f20840ab3020b371ec",
+      "sourceInput": "data/research/corporate-blogs-2026-12-14/input.json",
+      "scoringAudit": "src-1ekdmqj-scoring.json",
+      "publishedAtUnchanged": "2026-12-10T02:00:00.000Z"
+    },
+    {
+      "id": "src-tkcebe",
+      "priorFullBodyChars": 5210,
+      "corruptedExcerptChars": 73,
+      "accidentalScore": 48,
+      "restoredAuditedScore": 58,
+      "originalBodySha256": "2f815a99d70b335cc85e15db0b535e18e5fcf197b723532103bbef447773f27f",
+      "sourceInput": "data/research/corporate-blogs-2026-12-14/input.json",
+      "scoringAudit": "src-tkcebe-scoring.json",
+      "publishedAtUnchanged": "2026-11-19T17:00:00.000Z"
+    },
+    {
+      "id": "src-1fe6b06",
+      "priorFullBodyChars": 8000,
+      "corruptedExcerptChars": 63,
+      "accidentalScore": 43,
+      "restoredAuditedScore": 43,
+      "originalBodySha256": "1546cf5b3fb495fe714501b7058818004e357ff8212d988d4c05ee9ffbe1aac2",
+      "sourceInput": "data/research/corporate-blogs-2026-12-14/input.json",
+      "scoringAudit": "src-1fe6b06-scoring.json",
+      "publishedAtUnchanged": "2026-11-19T10:00:00.000Z"
+    }
+  ]
+}

@@ -294,3 +294,5 @@ readHotspots在读取时按当前日期和公开内容复核，公开bundle和�
 /zones/esg-events读取data/knowledge-activities.json和data/knowledge-monitor/activity-document-checks.json，不从政策关键词聚合；/zones目录卡显示其解析后的精选成果数。现有公开新闻/zones API合同未改，所述新闻关联数量不是活动成果数量。活动知识材料不自动成为新闻、每日动态或评分输入。
 
 日常及月度维护读取prompts/knowledge-activity-selection.md，运行npm.cmd run knowledge:activity-documents核验原文下载，同日复用；检查只针对已审报告URL/发布方，不启用新源、不抓付费或登录内容。失败立即写入快照并隐藏对应报告，维护者独立提交知识检查状态并验证Production，不能让publication自动提交混入其他改动。具体限额、过期策略和缺口见KNOWLEDGE_ACTIVITIES_MAINTENANCE.md。
+
+2026-12-14：跟随RSS元数据取得的body在原文归档与运行评分输入间保持一致，沿用8000字符采集预算；内部范围摘句不能覆盖body。该修复不扩大正文API访问范围或修改列表摘要长度，已有同文章阅读副本仍须按readingCopyBasis校验。
