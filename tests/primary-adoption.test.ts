@@ -6,6 +6,16 @@ import type { ContentItem } from "../lib/contracts/content";
 import { isFeedEligible } from "../lib/feed-policy";
 import { readStoredContents, readPublishedContents } from "../lib/publication-store";
 
+test("an existing reviewed replacement cannot silently bypass a later source hold", () => {
+  const archived = readStoredContents().find(item => item.id === "src-1s2fhhz")!;
+  const held: ContentItem = { ...archived, publicationHold: { reason: "source_date_conflict", reviewedOn: "2026-12-14", evidenceUrl: "https://example.com/original", note: "Additional source review pending" } };
+  const adoptions = JSON.parse(readFileSync("data/primary-adoptions.json", "utf8"));
+  const before = JSON.stringify(held);
+  const [projected] = adoptPrimaryContents([held], adoptions, "2026-12-14");
+  assert.equal(projected, held); assert.equal(isFeedEligible(projected), false);
+  assert.equal(JSON.stringify(held), before);
+});
+
 test("mutation source retains discovery archive while public reads resolve the reviewed primary", () => {
   const archived = readStoredContents().find(item => item.id === "src-1s2fhhz")!;
   const before = JSON.stringify(archived);

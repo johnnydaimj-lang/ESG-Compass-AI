@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-12-14T12:11:45.505Z",
+  "id": "src-wn9blc",
+  "before": {
+    "id": "src-wn9blc",
+    "title": "From invisibility to protection: ILO adopts landmark protections for platform workers - Business and Human Rights Centre",
+    "summary": "From invisibility to protection: ILO adopts landmark protections for platform workers Business and Human Rights Centre.",
+    "contentType": "行业",
+    "region": "全球",
+    "publishedAt": "2026-12-09T08:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "Business & Human Rights（全球企业人权/劳工风险案例）",
+    "sourceUrl": "https://www.business-humanrights.org/en/feeds/latest-news/3/",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbTdIUXhLZGxyeFgta0Y0YjFqMzVxOG1BMnl4am1pM1U2YnJaWXNiTUZ5OV9NVUZZN0pTYjkzZUU3ZG80ajBQQ0lnRmVRMGZlemdpQnJlUS1tUzV2aXdHc19WQ1I3LXJnbFl3djc5ZG80UHhFRkJlVjJPZ1V0bUZvOUNMNXd4Qlp5bVNxcGpFY0RfYWRsaWRCZVpuNFhnT0JONnNnOW13TFZEcDRfelo1R2lYS3dlaGYzTXF0QWlMVk1YN0JmWmRucDRn?oc=5",
+    "esgTopic": "合规与监管",
+    "titleZh": "从隐形到保护：ILO通过针对平台工作者的里程碑式保护措施 - 商业与人权中心",
+    "summaryZh": "从隐形到保护：国际劳工组织通过具有里程碑意义的平台工作者保护措施 Business and Human Rights Centre。",
+    "recommended": true,
+    "recommendReason": "ILO通过针对平台工作者的保护措施，意味着平台用工的劳工与人权风险正进入国际规则视野，企业需关注其供应链和用工合规影响。",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 82,
+      "scoreThreshold": 75,
+      "scorePass": true,
+      "sourceTier": "T2",
+      "storyId": "story-17c4hse",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "从隐形到保护：ILO通过针对平台工作者的里程碑式保护措施 -",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
+        "materialId": "src-wn9blc",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  "hold": {
+    "reason": "source_date_conflict",
+    "reviewedOn": "2026-12-14",
+    "evidenceUrl": "https://www.business-humanrights.org/en/blog/from-invisibility-to-protection-ilo-adopts-landmark-protections-for-platform-workers/",
+    "note": "Publisher page explicitly dates this opinion 14 Jul 2026; the Google RSS discovery is dated 9 Dec 2026. Identity/date requires review; do not present it as a new December adoption."
+  },
+  "locator": "Original publisher page: Opinion; 14 Jul 2026; Marina Novaes; matching title. Body describes adoption last month and ratification still necessary.",
+  "scope": "Publication-date conflict and title-only translated discovery; no assessment of real impact or legal applicability",
+  "scoreUnchanged": true,
+  "dateUnchanged": true,
+  "reviewerOne": null,
+  "reviewerTwo": null
+}

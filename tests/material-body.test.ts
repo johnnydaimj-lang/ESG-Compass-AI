@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import type { RawMaterial } from "../lib/contracts/pipeline";
-import { retainOriginalBody, retainUnchangedEvaluation } from "../lib/pipeline/material-body";
+import { retainOriginalBody, retainPublicationHold, retainUnchangedEvaluation } from "../lib/pipeline/material-body";
 test("same-article RSS refresh retains captured original text without crossing occurrence identity", () => {
   const raw = { id: "a", title: "Original", articleUrl: "https://example.org/a", publishedAt: "2026-12-06", body: "Captured source text", content: {} } as RawMaterial;
   const fresh = { ...raw, body: "", content: {} } as RawMaterial;
@@ -24,5 +24,16 @@ test("unchanged live articles retain evaluation metadata; changed inputs remain 
   for (const change of [{ id: "b" }, { articleUrl: "https://example.org/b" }, { title: "Changed" }, { publishedAt: "2026-12-04" }, { body: "Revised body" }, { summary: "Revised summary" }, { sourceTier: "T2" }, { sourceUrl: "https://other.example/feed" }, { contentType: "政策" }]) {
     const changed = { ...previous, ...change, content: {} } as RawMaterial;
     retainUnchangedEvaluation(changed, previous); assert.equal(changed.content.pipeline, undefined);
+  }
+});
+
+test("source review holds survive same-article refreshes even when text changes", () => {
+  const previous = { id: "held", title: "Article", articleUrl: "https://example.org/article", publishedAt: "2026-12-09", body: "Old body", content: { publicationHold: { reason: "source_date_conflict", reviewedOn: "2026-12-14", evidenceUrl: "https://example.org/article", note: "Publisher date conflicts with discovery date" } } } as RawMaterial;
+  const fresh = { ...previous, body: "New body", content: {} } as RawMaterial;
+  retainPublicationHold(fresh, previous);
+  assert.deepEqual(fresh.content.publicationHold, previous.content.publicationHold);
+  for (const change of [{ id: "other" }, { articleUrl: "https://example.org/other" }, { title: "Other article" }, { publishedAt: "2026-12-10" }]) {
+    const different = { ...fresh, ...change, content: {} } as RawMaterial;
+    retainPublicationHold(different, previous); assert.equal(different.content.publicationHold, undefined);
   }
 });

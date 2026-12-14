@@ -33,6 +33,7 @@ export function buildStorySourceCounts(items: readonly ContentItem[]): Map<strin
 }
 
 export function isFeedEligible(item: ContentItem): boolean {
+  if (item.publicationHold) return false;
   if (item.pipeline?.scoreStatus === "unavailable") return false;
   const score = item.pipeline?.score;
   if (typeof score !== "number" || !Number.isInteger(score) || score < MIN_FEED_SCORE || score > 100) return false;

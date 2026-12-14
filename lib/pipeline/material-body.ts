@@ -9,6 +9,15 @@ export function retainOriginalBody(fresh: RawMaterial, previous?: RawMaterial): 
   fresh.content.body = previous.body;
 }
 
+// New text or a new score cannot silently clear an explicit source review hold.
+export function retainPublicationHold(fresh: RawMaterial, previous?: RawMaterial): void {
+  if (previous?.content.publicationHold && fresh.id === previous.id && fresh.articleUrl
+    && fresh.articleUrl === previous.articleUrl && fresh.title === previous.title
+    && fresh.publishedAt === previous.publishedAt) {
+    fresh.content.publicationHold = { ...previous.content.publicationHold };
+  }
+}
+
 // A live feed has no pipeline metadata. Do not treat an unchanged, previously
 // scored article as new merely because its publisher returned it again.
 export function retainUnchangedEvaluation(fresh: RawMaterial, previous?: RawMaterial): void {

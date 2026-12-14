@@ -38,6 +38,18 @@ function item(
   };
 }
 
+test("source review holds exclude high-scoring items without changing scores or dates", () => {
+  const held = item("held", 82, "Publisher", undefined, "2026-12-14T00:00:00Z");
+  held.recommended = true;
+  assert.equal(isFeedEligible(held), true);
+  held.publicationHold = { reason: "source_date_conflict", reviewedOn: "2026-12-14", evidenceUrl: "https://example.com/original", note: "Publisher and discovery dates differ" };
+  const before = JSON.stringify(held);
+  assert.equal(isFeedEligible(held), false);
+  const report = buildDailyReport([held, item("valid", 60, "Other", undefined, held.publishedAt)], [], new Date("2026-12-14T12:00:00Z"));
+  assert.equal(report.sections.flatMap(section => section.items).some(entry => entry.id === held.id), false);
+  assert.equal(JSON.stringify(held), before); assert.equal(held.pipeline!.score, 82);
+});
+
 test("日报按上海午夜分组且不改写原始发布时间", () => {
   const older = item("older", 60, "A", undefined, "2026-11-27T15:59:59Z");
   const midnight = item("midnight", 60, "A", undefined, "2026-11-27T16:00:00Z");

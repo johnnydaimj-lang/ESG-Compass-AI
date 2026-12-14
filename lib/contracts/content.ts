@@ -109,6 +109,13 @@ export interface ContentItem {
   importanceLevel: ImportanceLevel;
   /** Actual first ingestion, never inferred from publication or a later retry. */
   firstCollectedAt?: string;
+  /** Evidence review hold; presence blocks public release without changing score or archive dates. */
+  publicationHold?: {
+    reason: "source_date_conflict" | "source_identity_unconfirmed";
+    reviewedOn: string;
+    evidenceUrl: string;
+    note: string;
+  };
   summary: string;
   titleZh?: string;
   summaryZh?: string;

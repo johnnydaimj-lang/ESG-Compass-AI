@@ -584,3 +584,5 @@ groupActivityConferences从已通过准入的ResolvedActivity派生大会组，k
 2026-12-14：enrichArticleMetadata向RawMaterial.body和content.body写入同一有界原文；scope excerpt只用于范围语境，不写成完整body。合并时retainUnchangedEvaluation核对ID、精确URL、标题、发布时间、发布来源、层级、内容类型、规范空白后的摘要与正文，满足时保留已评分元数据，再按原增量窗口处理；变化输入或不可用评分不能复用。五篇受影响企业博客依据本轮前快照、固定原始材料及原双评审计恢复，保留当前故事归属及原日期。
 
 2026-12-14：publicPublicationMetrics从getAllContents公开读取视图计算total/visible/curated，handleStatus与daily-update核验子进程共用该函数。该视图包含primary-adoptions及去重；原始mutation归档不变。修复已审KPMG原文可见、其发现归档不可见时818/819差异导致部署已完成却被误判未同步的问题。
+
+2026-12-14：ContentItem.publicationHold保存来源日期/身份冲突的证据定位，isFeedEligible统一阻止该记录进入公共API、快讯、日报及热点。retainPublicationHold在精确ID/URL/标题/发布时间一致的刷新中独立于评分复用保留该状态；adoptPrimaryContents不覆盖仍被待核的发现归档。原始分数、日期、首次收集时间不变。

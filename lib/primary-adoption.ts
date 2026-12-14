@@ -31,7 +31,7 @@ export function adoptPrimaryContents(items: ContentItem[], adoptions: PrimaryAdo
   }
   return items.map((item) => {
     const adoption = accepted.get(item.id);
-    if (!adoption) return item;
+    if (!adoption || item.publicationHold) return item;
     const url = sourceKey(item.articleUrl || item.sourceUrl);
     return url === sourceKey(adoption.discoveryUrl)
       || url === sourceKey(adoption.primary.articleUrl || adoption.primary.sourceUrl)

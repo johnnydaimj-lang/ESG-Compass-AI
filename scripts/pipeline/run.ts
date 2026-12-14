@@ -31,7 +31,7 @@ import { toPublishedItem, type ProcessedMaterial } from "@/lib/pipeline/publicat
 import { decideSelection, recommendReasonFor } from "@/lib/pipeline/score";
 import { generateRecommendReasonsWithLlm, scoreMaterialWithLlm } from "@/lib/pipeline/llm";
 import { structureMaterial } from "@/lib/pipeline/structure";
-import { retainOriginalBody, retainUnchangedEvaluation } from "@/lib/pipeline/material-body";
+import { retainOriginalBody, retainPublicationHold, retainUnchangedEvaluation } from "@/lib/pipeline/material-body";
 import { readingCopyBasis } from "@/lib/reading-copy";
 import { cleanSummaryText, stableHash } from "@/lib/pipeline/text";
 import { buildFallbackSources } from "@/lib/pipeline/source-fallback";
@@ -393,6 +393,7 @@ async function acquireMaterials(
     const existing = byId.get(material.id);
     if (existing) {
       retainOriginalBody(material, existing);
+      retainPublicationHold(material, existing);
       retainUnchangedEvaluation(material, existing);
       // 同一条材料再次被抓取时，保留快照里已翻译的中文标题与摘要。
       material.content.titleZh = existing.content.titleZh || material.content.titleZh;
