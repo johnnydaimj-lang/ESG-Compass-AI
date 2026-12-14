@@ -39,6 +39,7 @@ test("compact feed preserves eligibility, bilingual search, filters, ranking and
     assert.equal(isFeedEligible(toHomeFeedItem({ ...sample, pipeline: { ...sample.pipeline!, score } })), false);
   }
   assert.equal(isFeedEligible(toHomeFeedItem({ ...sample, pipeline: { ...sample.pipeline!, scoreStatus: "unavailable" } })), false);
+  assert.equal(isFeedEligible(toHomeFeedItem({ ...sample, publicationHold: { reason: "source_date_conflict", reviewedOn: "2026-12-14", evidenceUrl: "https://example.com/source", note: "Source review pending" } })), false);
   for (const zone of getAllZones()) {
     assert.deepEqual(toHomeZone(zone), { id: zone.id, name: zone.name, eventIds: zone.eventIds });
   }

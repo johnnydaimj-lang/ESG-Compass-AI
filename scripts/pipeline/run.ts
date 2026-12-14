@@ -385,15 +385,16 @@ async function acquireMaterials(
 
   // 实时结果优先，快照材料补齐尚未实现适配器的信源，避免公开内容在切换时消失。
   const byId = new Map<string, RawMaterial>();
+  const heldByArticleUrl = new Map(snapshot.filter(item => item.articleUrl && item.content.publicationHold).map(item => [item.articleUrl!, item]));
   const snapshotContents = snapshot.map((item) => item.content);
   const observedAt = new Date().toISOString();
   for (const material of snapshot) byId.set(material.id, material);
   for (const material of collected) {
     material.content.firstCollectedAt = firstCollectionTime(material.content, snapshotContents, observedAt);
     const existing = byId.get(material.id);
+    retainPublicationHold(material, existing || heldByArticleUrl.get(material.articleUrl || ""));
     if (existing) {
       retainOriginalBody(material, existing);
-      retainPublicationHold(material, existing);
       retainUnchangedEvaluation(material, existing);
       // 同一条材料再次被抓取时，保留快照里已翻译的中文标题与摘要。
       material.content.titleZh = existing.content.titleZh || material.content.titleZh;

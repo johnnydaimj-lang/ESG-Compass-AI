@@ -11,9 +11,7 @@ export function retainOriginalBody(fresh: RawMaterial, previous?: RawMaterial): 
 
 // New text or a new score cannot silently clear an explicit source review hold.
 export function retainPublicationHold(fresh: RawMaterial, previous?: RawMaterial): void {
-  if (previous?.content.publicationHold && fresh.id === previous.id && fresh.articleUrl
-    && fresh.articleUrl === previous.articleUrl && fresh.title === previous.title
-    && fresh.publishedAt === previous.publishedAt) {
+  if (previous?.content.publicationHold && fresh.articleUrl && fresh.articleUrl === previous.articleUrl) {
     fresh.content.publicationHold = { ...previous.content.publicationHold };
   }
 }

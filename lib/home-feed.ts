@@ -9,7 +9,7 @@ export type HomeZone = Pick<Zone, "id" | "name" | "eventIds">;
 const HOME_FIELDS = [
   "id", "title", "titleZh", "summary", "summaryZh", "contentType", "region",
   "publishedAt", "importanceLevel", "sourceName", "sourceUrl", "articleUrl",
-  "esgTopic", "sourceRefs", "aiDraft", "recommended", "whyMatters",
+  "esgTopic", "sourceRefs", "aiDraft", "publicationHold", "recommended", "whyMatters",
   "recommendReason", "journalName", "citationCount", "academicScore", "academicExcluded",
 ] as const satisfies readonly (keyof ContentItem)[];
 

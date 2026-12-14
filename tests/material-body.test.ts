@@ -32,8 +32,10 @@ test("source review holds survive same-article refreshes even when text changes"
   const fresh = { ...previous, body: "New body", content: {} } as RawMaterial;
   retainPublicationHold(fresh, previous);
   assert.deepEqual(fresh.content.publicationHold, previous.content.publicationHold);
-  for (const change of [{ id: "other" }, { articleUrl: "https://example.org/other" }, { title: "Other article" }, { publishedAt: "2026-12-10" }]) {
-    const different = { ...fresh, ...change, content: {} } as RawMaterial;
-    retainPublicationHold(different, previous); assert.equal(different.content.publicationHold, undefined);
+  for (const change of [{ id: "other" }, { title: "Changed headline" }, { publishedAt: "2026-12-10" }]) {
+    const refreshed = { ...fresh, ...change, content: {} } as RawMaterial;
+    retainPublicationHold(refreshed, previous); assert.deepEqual(refreshed.content.publicationHold, previous.content.publicationHold);
   }
+  const different = { ...fresh, articleUrl: "https://example.org/other", content: {} } as RawMaterial;
+  retainPublicationHold(different, previous); assert.equal(different.content.publicationHold, undefined);
 });
