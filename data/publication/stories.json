@@ -107,6 +107,7 @@
       "src-o6ifaf",
       "src-vlvi7",
       "src-1aikwwm",
+      "src-xuxkwu",
       "src-5pytlg",
       "src-mssl4s",
       "src-qfobey",
@@ -264,7 +265,7 @@
         "extractionStatus": "unverified"
       },
       {
-        "title": "Rio Tinto - Business and Human",
+        "title": "力拓 - 商业与人权中心",
         "subject": "",
         "action": "",
         "object": "",
@@ -301,6 +302,16 @@
         "occurredAt": null,
         "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
         "materialId": "src-1aikwwm",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "Nevsun lawsuit (re Bisha mine,",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
+        "materialId": "src-xuxkwu",
         "extractionStatus": "unverified"
       },
       {
@@ -827,6 +838,11 @@
         "confidence": 0.8333333333333335
       },
       {
+        "memberId": "src-xuxkwu",
+        "relation": "SAME_STORY",
+        "confidence": 0.6154574548966638
+      },
+      {
         "memberId": "src-5pytlg",
         "relation": "SAME_STORY",
         "confidence": 0.8333333333333335
@@ -1102,15 +1118,15 @@
   {
     "id": "story-p2w4n7",
     "rootId": "src-u8f4cx",
-    "title": "Australia: Rio Tinto mining blast destroys ancient Aboriginal sacred site - Business and Human Rights Centre",
-    "digest": "Australia: Rio Tinto mining blast destroys ancient Aboriginal sacred site    Business and Human Rights Centre",
-    "latest": "Australia: Rio Tinto mining blast destroys ancient Aboriginal sacred site    Business and Human Rights Centre",
+    "title": "澳大利亚：力拓矿业爆破摧毁古老的原住民圣地 - 商业与人权中心",
+    "digest": "澳大利亚：力拓矿业爆破摧毁古老的原住民圣地 - 商业与人权中心",
+    "latest": "澳大利亚：力拓矿业爆破摧毁古老的原住民圣地 - 商业与人权中心",
     "memberIds": [
       "src-u8f4cx"
     ],
     "facts": [
       {
-        "title": "Australia: Rio Tinto mining bl",
+        "title": "澳大利亚：力拓矿业爆破摧毁古老的原住民圣地 - 商业与人权中",
         "subject": "",
         "action": "",
         "object": "",
@@ -1576,8 +1592,8 @@
     "id": "story-10saw0",
     "rootId": "src-3lx3oo",
     "title": "日本：报告揭示，移民工人在技能实习制度下面临人权侵犯 - 商业与人权资源中心",
-    "digest": "日本：报告揭示移民工人在技能实习制度下面临人权侵犯 商业与人权资源中心",
-    "latest": "日本：报告揭示移民工人在技能实习制度下面临人权侵犯 商业与人权资源中心",
+    "digest": "一份报告指出，在日本技能实习制度下工作的移民工人面临人权侵犯。该报告由商业与人权资源中心相关报道披露，聚焦这一制度对移民工人权利的影响。",
+    "latest": "一份报告指出，在日本技能实习制度下工作的移民工人面临人权侵犯。该报告由商业与人权资源中心相关报道披露，聚焦这一制度对移民工人权利的影响。",
     "memberIds": [
       "src-3lx3oo"
     ],
@@ -2457,8 +2473,8 @@
     "id": "story-letpi9",
     "rootId": "src-1lzokns",
     "title": "刚果民主共和国：报告揭示为电动汽车制造商供货的钴矿中存在恶劣的工作条件、歧视和低薪 - 商业与人权中心",
-    "digest": "一份报告揭示，为电动汽车制造商供货的刚果民主共和国钴矿存在恶劣工作条件、歧视和低薪问题。",
-    "latest": "一份报告揭示，为电动汽车制造商供货的刚果民主共和国钴矿存在恶劣工作条件、歧视和低薪问题。",
+    "digest": "刚果民主共和国：报告揭示为电动汽车制造商供货的钴矿中存在恶劣的工作条件、歧视和低薪 - 商业与人权中心",
+    "latest": "刚果民主共和国：报告揭示为电动汽车制造商供货的钴矿中存在恶劣的工作条件、歧视和低薪 - 商业与人权中心",
     "memberIds": [
       "src-1lzokns"
     ],
@@ -4240,15 +4256,15 @@
   {
     "id": "story-1aagtvi",
     "rootId": "src-1iz22le",
-    "title": "Vicente de Paula Ferreira - Business and Human Rights Centre",
-    "digest": "Vicente de Paula Ferreira    Business and Human Rights Centre",
-    "latest": "Vicente de Paula Ferreira    Business and Human Rights Centre",
+    "title": "Vicente de Paula Ferreira - 商业与人权中心",
+    "digest": "Vicente de Paula Ferreira - 商业与人权中心",
+    "latest": "Vicente de Paula Ferreira - 商业与人权中心",
     "memberIds": [
       "src-1iz22le"
     ],
     "facts": [
       {
-        "title": "Vicente de Paula Ferreira - Bu",
+        "title": "Vicente de Paula Ferreira - 商业",
         "subject": "",
         "action": "",
         "object": "",
@@ -7399,15 +7415,15 @@
   {
     "id": "story-1tea803",
     "rootId": "src-m7dtrk",
-    "title": "Watch Now: IPE Partner Webinar Replay | Interpreting the Transition: Using Climate Data to Inform Portfolio Construction",
-    "digest": "Watch Now: IPE Partner Webinar Replay | Interpreting the Transition: Using Climate Data to Inform Portfolio Construction",
-    "latest": "Watch Now: IPE Partner Webinar Replay | Interpreting the Transition: Using Climate Data to Inform Portfolio Construction",
+    "title": "立即观看：IPE合作伙伴网络研讨会回放 | 解读转型：利用气候数据为投资组合构建提供依据",
+    "digest": "立即观看：IPE合作伙伴网络研讨会回放 | 解读转型：利用气候数据为投资组合构建提供依据",
+    "latest": "立即观看：IPE合作伙伴网络研讨会回放 | 解读转型：利用气候数据为投资组合构建提供依据",
     "memberIds": [
       "src-m7dtrk"
     ],
     "facts": [
       {
-        "title": "Watch Now: IPE Partner Webinar",
+        "title": "立即观看：IPE合作伙伴网络研讨会回放 | 解读转型：利用气",
         "subject": "",
         "action": "",
         "object": "",
@@ -7743,15 +7759,15 @@
   {
     "id": "story-80h9li",
     "rootId": "src-blgel2",
-    "title": "Watch Now: IPE Partner Webinar Replay | SFDR 2.0: What’s Clear, What Isn’t, and How Asset Managers Are Navigating the Reset",
-    "digest": "Watch Now: IPE Partner Webinar Replay | SFDR 2.0: What’s Clear, What Isn’t, and How Asset Managers Are Navigating the Reset",
-    "latest": "Watch Now: IPE Partner Webinar Replay | SFDR 2.0: What’s Clear, What Isn’t, and How Asset Managers Are Navigating the Reset",
+    "title": "立即观看：IPE合作伙伴网络研讨会回放 | SFDR 2.0：哪些已明确，哪些尚未明确，以及资产管理公司如何应对这一重置",
+    "digest": "立即观看：IPE合作伙伴网络研讨会回放 | SFDR 2.0：哪些已明确，哪些尚未明确",
+    "latest": "立即观看：IPE合作伙伴网络研讨会回放 | SFDR 2.0：哪些已明确，哪些尚未明确",
     "memberIds": [
       "src-blgel2"
     ],
     "facts": [
       {
-        "title": "Watch Now: IPE Partner Webinar",
+        "title": "立即观看：IPE合作伙伴网络研讨会回放 | SFDR 2.0",
         "subject": "",
         "action": "",
         "object": "",
@@ -7872,15 +7888,15 @@
   {
     "id": "story-fi60a4",
     "rootId": "src-1o4gv5u",
-    "title": "Watch Now: Webinar Replay | ESG Resilience in Focus: How Markets Price Risk and What It Means for Portfolios",
-    "digest": "Watch Now: Webinar Replay | ESG Resilience in Focus: How Markets Price Risk and What It Means for Portfolios",
-    "latest": "Watch Now: Webinar Replay | ESG Resilience in Focus: How Markets Price Risk and What It Means for Portfolios",
+    "title": "立即观看：网络研讨会回放 | 聚焦ESG韧性：市场如何为风险定价及其对投资组合的意义",
+    "digest": "立即观看：网络研讨会回放 | 聚焦ESG韧性：市场如何为风险定价及其对投资组合的意义",
+    "latest": "立即观看：网络研讨会回放 | 聚焦ESG韧性：市场如何为风险定价及其对投资组合的意义",
     "memberIds": [
       "src-1o4gv5u"
     ],
     "facts": [
       {
-        "title": "Watch Now: Webinar Replay | ES",
+        "title": "立即观看：网络研讨会回放 | 聚焦ESG韧性：市场如何为风险",
         "subject": "",
         "action": "",
         "object": "",
@@ -7915,15 +7931,15 @@
   {
     "id": "story-1y4p17p",
     "rootId": "src-1lwxj5g",
-    "title": "Watch Now: AssetTV Partner Sustainable Investing Masterclass | Climate Investing in 2026: From Ambition to Real-World Impact",
-    "digest": "Watch Now: AssetTV Partner Sustainable Investing Masterclass | Climate Investing in 2026: From Ambition to Real-World Impact",
-    "latest": "Watch Now: AssetTV Partner Sustainable Investing Masterclass | Climate Investing in 2026: From Ambition to Real-World Impact",
+    "title": "立即观看：AssetTV合作伙伴可持续投资大师课 | 2026年气候投资：从雄心到现实影响",
+    "digest": "立即观看：AssetTV合作伙伴可持续投资大师课 | 2026年气候投资：从雄心到现实影响",
+    "latest": "立即观看：AssetTV合作伙伴可持续投资大师课 | 2026年气候投资：从雄心到现实影响",
     "memberIds": [
       "src-1lwxj5g"
     ],
     "facts": [
       {
-        "title": "Watch Now: AssetTV Partner Sus",
+        "title": "立即观看：AssetTV合作伙伴可持续投资大师课 | 202",
         "subject": "",
         "action": "",
         "object": "",
@@ -15923,8 +15939,8 @@
     "id": "story-qs365y",
     "rootId": "src-1bjuqxm",
     "title": "晨星调查：随着人工智能风险上升，资产所有者增加美国和私人市场的风险敞口",
-    "digest": "晨星第五次年度资产所有者调查显示，全球资产所有者增加了对美国资产和私人市场的配置，同时将生成式人工智能、通胀以及能源与供应链列为主要投资关切。调查由晨星指数与晨星Sustainalytics开展，覆盖北美、欧洲和亚太11个国家的500多家资产所有者，合计管理资产超过20万亿美元。受访者主要来自养老基金、保险一般账户、外包首席投资官和家族办公室，调查内容涵盖投资展望、ESG因素的财务重要性、实施方式以及投资数据、评级和指数的质量。",
-    "latest": "晨星第五次年度资产所有者调查显示，全球资产所有者增加了对美国资产和私人市场的配置，同时将生成式人工智能、通胀以及能源与供应链列为主要投资关切。调查由晨星指数与晨星Sustainalytics开展，覆盖北美、欧洲和亚太11个国家的500多家资产所有者，合计管理资产超过20万亿美元。受访者主要来自养老基金、保险一般账户、外包首席投资官和家族办公室，调查内容涵盖投资展望、ESG因素的财务重要性、实施方式以及投资数据、评级和指数的质量。",
+    "digest": "晨星调查：随着人工智能风险上升",
+    "latest": "晨星调查：随着人工智能风险上升",
     "memberIds": [
       "src-1bjuqxm"
     ],
@@ -17820,8 +17836,8 @@
     "id": "story-18x6v37",
     "rootId": "src-fg5ibh",
     "title": "联合国全球契约组织推出可持续采购实施框架，帮助企业将承诺转化为行动",
-    "digest": "联合国全球契约组织在联合国大会期间的高级别可持续采购论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续承诺转化为采购全流程中的日常决策和供应商关系管理。该框架由联合国全球契约组织可持续采购联盟联合领先企业和专家机构制定，强调补充而非替代现有法规、标准和可持续框架，适用于不同行业、企业规模和地区。框架提供评估成熟度、建立治理与问责、将企业可持续优先事项转化为采购决策、加强供应商参与、衡量绩效和持续改进的结构化路径。联合国全球契约组织首席执行官兼执行主任Sanda Ojiambo表示，目标是使可持续采购成为全球规范，并将与政府、企业、行业协会等合作推动框架的采用和实施。",
-    "latest": "联合国全球契约组织在联合国大会期间的高级别可持续采购论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续承诺转化为采购全流程中的日常决策和供应商关系管理。该框架由联合国全球契约组织可持续采购联盟联合领先企业和专家机构制定，强调补充而非替代现有法规、标准和可持续框架，适用于不同行业、企业规模和地区。框架提供评估成熟度、建立治理与问责、将企业可持续优先事项转化为采购决策、加强供应商参与、衡量绩效和持续改进的结构化路径。联合国全球契约组织首席执行官兼执行主任Sanda Ojiambo表示，目标是使可持续采购成为全球规范，并将与政府、企业、行业协会等合作推动框架的采用和实施。",
+    "digest": "联合国全球契约组织在联合国大会期间举行的可持续采购高级别论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续性承诺转化为采购全流程的日常实践。该框架由联合国全球契约组织可持续采购联盟联合领先企业和专家机构制定，定位为补充而非替代现有法规、标准和可持续性框架，适用于不同行业、规模和地区的企业。框架提供结构化方法，帮助企业评估自身成熟度、建立治理与问责机制、将企业可持续性优先事项转化为采购决策、加强供应商参与并衡量绩效。联合国全球契约组织首席执行官兼执行主任桑达·奥吉安博表示，目标是使可持续采购成为全球规范，并将与政府、企业、行业协会等合作推动框架的采用与实施。",
+    "latest": "联合国全球契约组织在联合国大会期间举行的可持续采购高级别论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续性承诺转化为采购全流程的日常实践。该框架由联合国全球契约组织可持续采购联盟联合领先企业和专家机构制定，定位为补充而非替代现有法规、标准和可持续性框架，适用于不同行业、规模和地区的企业。框架提供结构化方法，帮助企业评估自身成熟度、建立治理与问责机制、将企业可持续性优先事项转化为采购决策、加强供应商参与并衡量绩效。联合国全球契约组织首席执行官兼执行主任桑达·奥吉安博表示，目标是使可持续采购成为全球规范，并将与政府、企业、行业协会等合作推动框架的采用与实施。",
     "memberIds": [
       "src-fg5ibh"
     ],
@@ -17863,8 +17879,8 @@
     "id": "story-1w3rc5z",
     "rootId": "src-v99grt",
     "title": "联合国全球契约组织、UNEP FI和WWF加强海洋投资协议，以应对金融风险并释放可持续海洋金融",
-    "digest": "联合国全球契约组织、联合国环境规划署金融倡议（UNEP FI）可持续蓝色经济金融倡议与WWF绿色金融监管倡议联合发布修订版《海洋投资协议》，首次纳入面向中央银行、金融监管机构和监管者的建议。该协议最初于2025年5月推出，此次修订反映海洋健康下降不仅是环境挑战，也可能构成影响金融稳定、主权信用、粮食和能源安全及贸易的经济与金融风险。协议为金融机构、保险公司、海洋产业、政府、发展金融机构和金融主管部门提供实用框架，帮助其管理海洋相关风险、识别投资机会并将资本导向支持健康和有韧性海洋的活动，以推动可持续发展目标、巴黎协定和全球生物多样性承诺的落实。",
-    "latest": "联合国全球契约组织、联合国环境规划署金融倡议（UNEP FI）可持续蓝色经济金融倡议与WWF绿色金融监管倡议联合发布修订版《海洋投资协议》，首次纳入面向中央银行、金融监管机构和监管者的建议。该协议最初于2025年5月推出，此次修订反映海洋健康下降不仅是环境挑战，也可能构成影响金融稳定、主权信用、粮食和能源安全及贸易的经济与金融风险。协议为金融机构、保险公司、海洋产业、政府、发展金融机构和金融主管部门提供实用框架，帮助其管理海洋相关风险、识别投资机会并将资本导向支持健康和有韧性海洋的活动，以推动可持续发展目标、巴黎协定和全球生物多样性承诺的落实。",
+    "digest": "联合国全球契约组织、UNEP FI可持续蓝色经济金融倡议与WWF绿色金融监管倡议联合发布修订版《海洋投资协议》，在强化金融机构指引的同时，首次纳入面向央行、金融监管机构和监管者的建议。该协议最初于2025年5月推出，修订版基于联合国全球契约可持续海洋原则和UNEP FI可持续蓝色经济金融原则，为金融机构、保险公司、海洋产业、政府、发展金融机构及金融主管部门提供实践框架。协议强调海洋健康下降不仅是环境挑战，也是影响金融稳定、主权信用、粮食与能源安全及贸易的经济金融风险，旨在帮助金融主体管理海洋相关风险、识别投资机会并引导资本流向支持健康海洋的活动。",
+    "latest": "联合国全球契约组织、UNEP FI可持续蓝色经济金融倡议与WWF绿色金融监管倡议联合发布修订版《海洋投资协议》，在强化金融机构指引的同时，首次纳入面向央行、金融监管机构和监管者的建议。该协议最初于2025年5月推出，修订版基于联合国全球契约可持续海洋原则和UNEP FI可持续蓝色经济金融原则，为金融机构、保险公司、海洋产业、政府、发展金融机构及金融主管部门提供实践框架。协议强调海洋健康下降不仅是环境挑战，也是影响金融稳定、主权信用、粮食与能源安全及贸易的经济金融风险，旨在帮助金融主体管理海洋相关风险、识别投资机会并引导资本流向支持健康海洋的活动。",
     "memberIds": [
       "src-v99grt"
     ],
@@ -20846,8 +20862,8 @@
     "id": "story-183aso6",
     "rootId": "src-19p7knv",
     "title": "欧洲各地的联合国全球契约组织企业在可持续发展目标方面作出了切实贡献，但仍缺乏推进环境目标的运营层面行动",
-    "digest": "联合国全球契约组织欧洲多个国家网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136项数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康目标得分最高，为73.6分；气候变化目标平均为45.8分，仅28.1%的受访企业制定了气候适应计划。报告指出，企业在社会议题上的贡献高于环境议题，多数企业已作出政策承诺并实施内部预防措施，但将承诺转化为运营行动仍较困难，中小企业尤其如此；仅半数实施社会议题措施的企业衡量了进展，提供可持续发展培训的企业不足40%。",
-    "latest": "联合国全球契约组织欧洲多个国家网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136项数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康目标得分最高，为73.6分；气候变化目标平均为45.8分，仅28.1%的受访企业制定了气候适应计划。报告指出，企业在社会议题上的贡献高于环境议题，多数企业已作出政策承诺并实施内部预防措施，但将承诺转化为运营行动仍较困难，中小企业尤其如此；仅半数实施社会议题措施的企业衡量了进展，提供可持续发展培训的企业不足40%。",
+    "digest": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136个数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康目标（SDG 3）得分最高，为73.6分；气候变化目标（SDG 13）平均仅45.8分，且只有28.1%的受访企业制定了气候适应计划。报告显示，社会议题相关目标的贡献高于环境议题，工业企业的环境实践嵌入程度相对更深，但多数企业仍难以将政策承诺转化为运营行动，中小企业尤为明显。参与研究的欧洲网络据此向欧洲私营部门提出四项建议。",
+    "latest": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136个数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康目标（SDG 3）得分最高，为73.6分；气候变化目标（SDG 13）平均仅45.8分，且只有28.1%的受访企业制定了气候适应计划。报告显示，社会议题相关目标的贡献高于环境议题，工业企业的环境实践嵌入程度相对更深，但多数企业仍难以将政策承诺转化为运营行动，中小企业尤为明显。参与研究的欧洲网络据此向欧洲私营部门提出四项建议。",
     "memberIds": [
       "src-19p7knv"
     ],
@@ -56658,92 +56674,6 @@
     "signalCount": 0,
     "sourceNames": [
       "中国能源报·生态环保（限定 ESG）"
-    ]
-  },
-  {
-    "id": "story-ksunij",
-    "rootId": "src-1f74x1w",
-    "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "digest": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "latest": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "memberIds": [
-      "src-1f74x1w"
-    ],
-    "facts": [
-      {
-        "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "国家能源局新闻动态",
-        "materialId": "src-1f74x1w",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "nea-news"
-    ],
-    "firstPublishedAt": "2026-11-05T00:00:00.000Z",
-    "latestPublishedAt": "2026-11-05T00:00:00.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-1f74x1w",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "国家能源局新闻动态"
-    ]
-  },
-  {
-    "id": "story-19x53nx",
-    "rootId": "src-1mh7698",
-    "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "digest": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "latest": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "memberIds": [
-      "src-1mh7698"
-    ],
-    "facts": [
-      {
-        "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "国家能源局新闻动态",
-        "materialId": "src-1mh7698",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "nea-news"
-    ],
-    "firstPublishedAt": "2026-11-05T00:00:00.000Z",
-    "latestPublishedAt": "2026-11-05T00:00:00.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-1mh7698",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "国家能源局新闻动态"
     ]
   },
   {
@@ -98439,65 +98369,6 @@
     ]
   },
   {
-    "id": "story-5ih0c7",
-    "rootId": "src-11dmcvh",
-    "title": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
-    "digest": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
-    "latest": "2026年12月国际可持续准则理事会（ISSB）议程及会议文件现已发布",
-    "memberIds": [
-      "src-11dmcvh",
-      "src-1v040wc"
-    ],
-    "facts": [
-      {
-        "title": "December 2026 International Ac",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "IFRS / ISSB 新闻",
-        "materialId": "src-11dmcvh",
-        "extractionStatus": "unverified"
-      },
-      {
-        "title": "2026年12月国际可持续准则理事会（ISSB）议程及会议文",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "IFRS / ISSB 新闻",
-        "materialId": "src-1v040wc",
-        "extractionStatus": "unverified"
-      }
-    ],
-    "participants": [
-      "ifrs-issb"
-    ],
-    "firstPublishedAt": "2026-11-27T00:00:00.000Z",
-    "latestPublishedAt": "2026-12-07T00:00:00.000Z",
-    "heat": 0,
-    "relations": [
-      {
-        "memberId": "src-11dmcvh",
-        "relation": "SAME_OCCURRENCE",
-        "confidence": 1
-      },
-      {
-        "memberId": "src-1v040wc",
-        "relation": "SAME_STORY",
-        "confidence": 0.9166666666666669
-      }
-    ],
-    "heat6hAgo": 0,
-    "trend": "unknown",
-    "trendPct": null,
-    "badges": [],
-    "signalCount": 0,
-    "sourceNames": [
-      "IFRS / ISSB 新闻"
-    ]
-  },
-  {
     "id": "story-1d09i8o",
     "rootId": "src-1fsbtjs",
     "title": "普华永道泰国在2026年AMCHAM企业影响力大奖中因可持续发展获得表彰 - 普华永道",
@@ -103829,15 +103700,15 @@
   {
     "id": "story-1jvs8w3",
     "rootId": "src-jpkvx2",
-    "title": "Green finance pilot zones and corporate ESG greenwashing: DID evidence from China",
-    "digest": "Green finance pilot zones and corporate ESG greenwashing: DID evidence from China",
-    "latest": "Green finance pilot zones and corporate ESG greenwashing: DID evidence from China",
+    "title": "绿色金融改革创新试验区与企业ESG漂绿：来自中国的DID证据",
+    "digest": "绿色金融改革创新试验区与企业ESG漂绿：来自中国的DID证据",
+    "latest": "绿色金融改革创新试验区与企业ESG漂绿：来自中国的DID证据",
     "memberIds": [
       "src-jpkvx2"
     ],
     "facts": [
       {
-        "title": "Green finance pilot zones and ",
+        "title": "绿色金融改革创新试验区与企业ESG漂绿：来自中国的DID证据",
         "subject": "",
         "action": "",
         "object": "",
@@ -105634,8 +105505,8 @@
     "id": "story-10c3y8z",
     "rootId": "src-2pv437",
     "title": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整改",
-    "digest": "广汉市辖区内的四川华侨凤凰纸业有限公司被查实排放气体存在异味，广汉生态环境局已责令其立即停产整改。此前12月1日网络反映广汉市与成都市青白江区交界区域异味扰民，广汉市政府责成生态环境局成立工作组全面排查调查。下一步，该局将对企业深入调查，对违法违规行为严肃查处，并及时向社会公布相关情况。",
-    "latest": "广汉市辖区内的四川华侨凤凰纸业有限公司被查实排放气体存在异味，广汉生态环境局已责令其立即停产整改。此前12月1日网络反映广汉市与成都市青白江区交界区域异味扰民，广汉市政府责成生态环境局成立工作组全面排查调查。下一步，该局将对企业深入调查，对违法违规行为严肃查处，并及时向社会公布相关情况。",
+    "digest": "广汉市生态环境局经排查确认，四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。此前12月1日，网络反映广汉市与成都市青白江区交界区域存在异味扰民问题，广汉市政府责成生态环境局成立工作组开展全面排查调查。下一步，该局将对企业深入调查，对违法违规行为严肃查处，并及时向社会公布相关情况。",
+    "latest": "广汉市生态环境局经排查确认，四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。此前12月1日，网络反映广汉市与成都市青白江区交界区域存在异味扰民问题，广汉市政府责成生态环境局成立工作组开展全面排查调查。下一步，该局将对企业深入调查，对违法违规行为严肃查处，并及时向社会公布相关情况。",
     "memberIds": [
       "src-2pv437"
     ],
@@ -109740,8 +109611,8 @@
     "id": "story-g889gb",
     "rootId": "src-1dbtxwr",
     "title": "今年前11个月检察机关办理生态环境检察公益诉讼案件3.9万件",
-    "digest": "中国最高人民检察院披露，今年前11个月检察机关共办理生态环境检察公益诉讼案件3.9万件，其中行政公益诉讼3.2万件、民事公益诉讼0.7万件。最高检同时发布5件生物多样性保护检察公益诉讼典型案例，涵盖野生动物保护、候鸟迁徙安全、快递行业管理、外来入侵物种整治和野生植物种质资源保护等类型。其中一起案件在追究非法猎捕野生鸟类刑事责任的同时，延伸监督寄递、销售环节，督促处罚非法寄递企业并取缔无证网点。最高检表示，下一步将聚焦跨区域倾倒固体废物、溶洞天坑环境污染、外来入侵物种防控和餐饮油烟大气污染等问题加大办案力度。",
-    "latest": "中国最高人民检察院披露，今年前11个月检察机关共办理生态环境检察公益诉讼案件3.9万件，其中行政公益诉讼3.2万件、民事公益诉讼0.7万件。最高检同时发布5件生物多样性保护检察公益诉讼典型案例，涵盖野生动物保护、候鸟迁徙安全、快递行业管理、外来入侵物种整治和野生植物种质资源保护等类型。其中一起案件在追究非法猎捕野生鸟类刑事责任的同时，延伸监督寄递、销售环节，督促处罚非法寄递企业并取缔无证网点。最高检表示，下一步将聚焦跨区域倾倒固体废物、溶洞天坑环境污染、外来入侵物种防控和餐饮油烟大气污染等问题加大办案力度。",
+    "digest": "中国最高人民检察院披露，今年前11个月检察机关共办理生态环境检察公益诉讼案件3.9万件，其中行政公益诉讼3.2万件、民事公益诉讼0.7万件。最高检同时发布5件生物多样性保护检察公益诉讼典型案例，涉及野生动物保护、候鸟迁徙安全、快递行业管理、外来入侵物种整治和野生植物种质资源保护。其中一起案件在追究非法猎捕鸟类刑事责任的同时，延伸监督寄递和销售环节，督促处罚非法寄递企业并取缔无证网点。最高检表示，下一步将聚焦跨区域倾倒固体废物、溶洞天坑环境污染、外来入侵物种防控和餐饮油烟大气污染等问题加大办案力度。",
+    "latest": "中国最高人民检察院披露，今年前11个月检察机关共办理生态环境检察公益诉讼案件3.9万件，其中行政公益诉讼3.2万件、民事公益诉讼0.7万件。最高检同时发布5件生物多样性保护检察公益诉讼典型案例，涉及野生动物保护、候鸟迁徙安全、快递行业管理、外来入侵物种整治和野生植物种质资源保护。其中一起案件在追究非法猎捕鸟类刑事责任的同时，延伸监督寄递和销售环节，督促处罚非法寄递企业并取缔无证网点。最高检表示，下一步将聚焦跨区域倾倒固体废物、溶洞天坑环境污染、外来入侵物种防控和餐饮油烟大气污染等问题加大办案力度。",
     "memberIds": [
       "src-1dbtxwr"
     ],
@@ -112218,6 +112089,49 @@
     ]
   },
   {
+    "id": "story-1rlivt3",
+    "rootId": "src-1v040wc",
+    "title": "2026年12月国际可持续准则理事会（ISSB）议程及会议文件现已发布",
+    "digest": "2026年12月国际可持续准则理事会（ISSB）议程及会议文件现已发布",
+    "latest": "2026年12月国际可持续准则理事会（ISSB）议程及会议文件现已发布",
+    "memberIds": [
+      "src-1v040wc"
+    ],
+    "facts": [
+      {
+        "title": "2026年12月国际可持续准则理事会（ISSB）议程及会议文",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "IFRS / ISSB 新闻",
+        "materialId": "src-1v040wc",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ifrs-issb"
+    ],
+    "firstPublishedAt": "2026-12-07T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-07T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1v040wc",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "IFRS / ISSB 新闻"
+    ]
+  },
+  {
     "id": "story-1qr4v5o",
     "rootId": "src-4qniub",
     "title": "Kelvin Wong新演讲：在CIMA 2026年度晚宴上的主旨演讲",
@@ -113346,8 +113260,8 @@
     "id": "story-7he6z4",
     "rootId": "src-u85yft",
     "title": "随着首席执行官水授权自2023年以来参与度增长两倍，企业在水资源方面的行动加速",
-    "digest": "联合国全球契约与太平洋研究所联合发起的首席执行官水授权宣布，自2023年联合国水会议以来，背书企业数量已从242家增至700多家，新增近500家。集体行动已在2023年确定的100个优先缺水流域中的35个展开，并发布四份技术指南，帮助企业设定目标、衡量进展并推进“正向水影响”。该倡议将在2026年阿布扎比联合国水会议期间介绍进展，并举办官方边会讨论如何加速企业行动。",
-    "latest": "联合国全球契约与太平洋研究所联合发起的首席执行官水授权宣布，自2023年联合国水会议以来，背书企业数量已从242家增至700多家，新增近500家。集体行动已在2023年确定的100个优先缺水流域中的35个展开，并发布四份技术指南，帮助企业设定目标、衡量进展并推进“正向水影响”。该倡议将在2026年阿布扎比联合国水会议期间介绍进展，并举办官方边会讨论如何加速企业行动。",
+    "digest": "联合国全球契约与太平洋研究所联合发起的首席执行官水授权宣布，自2023年联合国水会议以来，背书企业已从242家增至700多家，新增近500家。集体行动已在2023年确定的100个优先缺水流域中的35个展开，并发布四份技术指南，帮助企业设定目标、衡量进展并推进“正向水影响”。该倡议将在2026年阿布扎比联合国水会议期间介绍进展，并举办官方边会讨论如何加速企业行动。",
+    "latest": "联合国全球契约与太平洋研究所联合发起的首席执行官水授权宣布，自2023年联合国水会议以来，背书企业已从242家增至700多家，新增近500家。集体行动已在2023年确定的100个优先缺水流域中的35个展开，并发布四份技术指南，帮助企业设定目标、衡量进展并推进“正向水影响”。该倡议将在2026年阿布扎比联合国水会议期间介绍进展，并举办官方边会讨论如何加速企业行动。",
     "memberIds": [
       "src-u85yft"
     ],
@@ -113535,7 +113449,7 @@
     "rootId": "src-1vxuoke",
     "title": "推动绩效管理工作经验做法专题 | 财政部湖南监管局：推动地方以预算绩效...",
     "digest": "推动绩效管理工作经验做法专题 | 财政部湖南监管局：推动地方以预算绩效",
-    "latest": "推动绩效管理工作经验做法专题 | 财政部陕西监管局：“三个强化”抓实预...",
+    "latest": "推动绩效管理工作经验做法专题 | 财政部陕西监管局：“三个强化”抓实预",
     "memberIds": [
       "src-1vxuoke",
       "src-lif7m0",
@@ -118265,9 +118179,10 @@
     "rootId": "src-p721aw",
     "title": "哥本哈根基础设施合作伙伴为能源转型信贷基金筹集25亿欧元",
     "digest": "哥本哈根基础设施合作伙伴（CIP）为旗舰信贷策略第二期基金CI Green Credit Fund II筹集25亿欧元，超过20亿欧元目标，较今年早些时候首次关账时的承诺额近乎翻倍。该策略向经合组织辖区内的可再生能源项目、能源转型企业及相关机会提供信贷，主要聚焦高级担保信贷投资，重点覆盖欧洲、北美和亚太部分辖区。GCF II已在五项投资中承诺5.4亿欧元，另有2.1亿欧元交易处于后期执行阶段，合计承诺7.5亿欧元；基金最终关账预计在2027年上半年。",
-    "latest": "哥本哈根基础设施合作伙伴（CIP）为旗舰信贷策略第二期基金CI Green Credit Fund II筹集25亿欧元，超过20亿欧元目标，较今年早些时候首次关账时的承诺额近乎翻倍。该策略向经合组织辖区内的可再生能源项目、能源转型企业及相关机会提供信贷，主要聚焦高级担保信贷投资，重点覆盖欧洲、北美和亚太部分辖区。GCF II已在五项投资中承诺5.4亿欧元，另有2.1亿欧元交易处于后期执行阶段，合计承诺7.5亿欧元；基金最终关账预计在2027年上半年。",
+    "latest": "Renewable energy infrastructure investment manager Alcazar Energy announced today that it has raised €341 million",
     "memberIds": [
-      "src-p721aw"
+      "src-p721aw",
+      "src-1lq5xx2"
     ],
     "facts": [
       {
@@ -118279,19 +118194,34 @@
         "sourceAttribution": "ESG Today（全球 ESG 新闻）",
         "materialId": "src-p721aw",
         "extractionStatus": "unverified"
+      },
+      {
+        "title": "Alcazar Energy Raises $365 Mil",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-1lq5xx2",
+        "extractionStatus": "unverified"
       }
     ],
     "participants": [
       "esgtoday"
     ],
     "firstPublishedAt": "2026-12-10T11:54:04.000Z",
-    "latestPublishedAt": "2026-12-10T11:54:04.000Z",
+    "latestPublishedAt": "2026-12-17T12:00:05.000Z",
     "heat": 0,
     "relations": [
       {
         "memberId": "src-p721aw",
         "relation": "SAME_OCCURRENCE",
         "confidence": 1
+      },
+      {
+        "memberId": "src-1lq5xx2",
+        "relation": "SAME_STORY",
+        "confidence": 0.6668859288553501
       }
     ],
     "heat6hAgo": 0,
@@ -118995,8 +118925,8 @@
     "id": "story-128pdhj",
     "rootId": "src-e1fblh",
     "title": "两部门发布标准，从源头保障饮水安全",
-    "digest": "两部门发布标准",
-    "latest": "两部门发布标准",
+    "digest": "生态环境部与国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》（GB 3838.1—2026），这是我国首个针对饮用水水源功能单独制定的水环境质量标准。生态环境部水生态环境司有关负责人介绍，2025年地级及以上城市集中式饮用水水源地水质达到或优于Ⅲ类的比例为96.5%，较2016年提高6.1个百分点，但现行标准难以适应当前水环境治理的新形势、新要求。新标准坚持“健康优先、科学合理、统筹兼顾、务实可行”原则，统筹“地表”和“地下”，衔接“源头”到“龙头”，为从源头防控水质风险提供科学依据。",
+    "latest": "生态环境部与国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》（GB 3838.1—2026），这是我国首个针对饮用水水源功能单独制定的水环境质量标准。生态环境部水生态环境司有关负责人介绍，2025年地级及以上城市集中式饮用水水源地水质达到或优于Ⅲ类的比例为96.5%，较2016年提高6.1个百分点，但现行标准难以适应当前水环境治理的新形势、新要求。新标准坚持“健康优先、科学合理、统筹兼顾、务实可行”原则，统筹“地表”和“地下”，衔接“源头”到“龙头”，为从源头防控水质风险提供科学依据。",
     "memberIds": [
       "src-e1fblh"
     ],
@@ -119038,8 +118968,8 @@
     "id": "story-x0dxpr",
     "rootId": "src-mdri7o",
     "title": "我国首个饮用水水源地水质国标发布",
-    "digest": "生态环境部与国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》，这是我国首个针对饮用水水源功能单独制定的水环境质量标准，也是对实施24年的《地表水环境质量标准》中集中式饮用水水源地水质项目的首次系统性修订。新标准统筹地表与地下水源，新增高氯酸盐、乙草胺、2-甲基异莰醇等具有显著人体健康或感官效应的项目，删减部分健康风险不明显的项目，并对铁、锰、氟化物等易受高环境背景值影响的项目另设特别限值。",
-    "latest": "生态环境部与国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》，这是我国首个针对饮用水水源功能单独制定的水环境质量标准，也是对实施24年的《地表水环境质量标准》中集中式饮用水水源地水质项目的首次系统性修订。新标准统筹地表与地下水源，新增高氯酸盐、乙草胺、2-甲基异莰醇等具有显著人体健康或感官效应的项目，删减部分健康风险不明显的项目，并对铁、锰、氟化物等易受高环境背景值影响的项目另设特别限值。",
+    "digest": "生态环境部与国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》，这是我国首个针对饮用水水源功能单独制定的水环境质量标准，也是《地表水环境质量标准》实施24年来首次对集中式饮用水水源地水质项目开展系统性修订。新标准新增高氯酸盐、乙草胺、2-甲基异莰醇等具有显著人体健康效应或感官效应的项目，删减部分健康风险不明显的水质项目。部分项目限值根据最新毒理学参数和人体健康风险限值调整，铁、锰、氟化物等易受高环境背景值影响的项目另行设置特别限值。",
+    "latest": "生态环境部与国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》，这是我国首个针对饮用水水源功能单独制定的水环境质量标准，也是《地表水环境质量标准》实施24年来首次对集中式饮用水水源地水质项目开展系统性修订。新标准新增高氯酸盐、乙草胺、2-甲基异莰醇等具有显著人体健康效应或感官效应的项目，删减部分健康风险不明显的水质项目。部分项目限值根据最新毒理学参数和人体健康风险限值调整，铁、锰、氟化物等易受高环境背景值影响的项目另行设置特别限值。",
     "memberIds": [
       "src-mdri7o"
     ],
@@ -120087,6 +120017,49 @@
     "signalCount": 0,
     "sourceNames": [
       "世界气象组织（WMO）新闻"
+    ]
+  },
+  {
+    "id": "story-kqiaz2",
+    "rootId": "src-1jafqww",
+    "title": "Statement by Astrid Schomaker, Executive Secretary of the Convention on Biological Diversity on International Mountain Day 11 December 2026",
+    "digest": "Statement by Astrid Schomaker, Executive Secretary of the Convention on Biological Diversity on International Mountain Day 11 December 2026",
+    "latest": "Statement by Astrid Schomaker, Executive Secretary of the Convention on Biological Diversity on International Mountain Day 11 December 2026",
+    "memberIds": [
+      "src-1jafqww"
+    ],
+    "facts": [
+      {
+        "title": "Statement by Astrid Schomaker,",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "联合国生物多样性公约（CBD）新闻",
+        "materialId": "src-1jafqww",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cbd-news"
+    ],
+    "firstPublishedAt": "2026-12-11T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-11T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1jafqww",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "联合国生物多样性公约（CBD）新闻"
     ]
   },
   {
@@ -121363,8 +121336,8 @@
     "id": "story-mf9lla",
     "rootId": "src-ulzsr4",
     "title": "福建出台24条措施 支持生物医药产业高质量发展",
-    "digest": "福建出台24条措施 支持生物医药产业高质量发展",
-    "latest": "福建出台24条措施 支持生物医药产业高质量发展",
+    "digest": "福建省工信厅等九部门印发《福建省全链条支持生物医药产业高质量发展若干措施》，从7个方面提出24条措施。对在省内转化的创新药，按不同临床试验阶段实际研发投入的30%给予最高3000万元奖励；改良型新药按20%给予最高1500万元奖励。措施还包括对部分第二类医疗器械实行快速审批、压缩检验时限，推动创新药械产品快速挂网，原则上集中受理后15个工作日完成，并将医疗新技术、新药品、新器械纳入商业保险保障范围。",
+    "latest": "福建省工信厅等九部门印发《福建省全链条支持生物医药产业高质量发展若干措施》，从7个方面提出24条措施。对在省内转化的创新药，按不同临床试验阶段实际研发投入的30%给予最高3000万元奖励；改良型新药按20%给予最高1500万元奖励。措施还包括对部分第二类医疗器械实行快速审批、压缩检验时限，推动创新药械产品快速挂网，原则上集中受理后15个工作日完成，并将医疗新技术、新药品、新器械纳入商业保险保障范围。",
     "memberIds": [
       "src-ulzsr4"
     ],
@@ -123026,8 +122999,8 @@
     "id": "story-606nz4",
     "rootId": "src-1krtjk8",
     "title": "联合国全球契约报告发现：企业正在将可持续发展融入其运营，但将进展扩展至整个价值链仍是一项优先事项",
-    "digest": "联合国全球契约发布的2025年进展沟通洞察报告分析了157个国家11529家企业的披露，显示近四分之三受访企业由最高治理机构监督可持续发展报告，且更多企业制定了延伸至自身运营之外的的行为准则。但政策覆盖仍不均衡：环境议题政策覆盖自身运营的比例为58%至73%，延伸至更广泛价值链的仅23%至30%。报告称，进展沟通是30%受访企业唯一的可持续发展报告机制，在中小企业中升至43%。",
-    "latest": "联合国全球契约发布的2025年进展沟通洞察报告分析了157个国家11529家企业的披露，显示近四分之三受访企业由最高治理机构监督可持续发展报告，且更多企业制定了延伸至自身运营之外的的行为准则。但政策覆盖仍不均衡：环境议题政策覆盖自身运营的比例为58%至73%，延伸至更广泛价值链的仅23%至30%。报告称，进展沟通是30%受访企业唯一的可持续发展报告机制，在中小企业中升至43%。",
+    "digest": "联合国全球契约发布的《2025年进展沟通洞察报告》分析了157个国家11529家企业的披露，显示近四分之三的受访企业由最高治理机构监督可持续发展报告，更多企业制定了超出自身运营范围的的行为准则。但政策覆盖仍不均衡：环境议题政策覆盖企业自身运营的比例为58%至73%，延伸至更广泛价值链的仅23%至30%。报告称，进展沟通机制是30%受访企业唯一的可持续发展报告机制，在中小企业中这一比例升至43%。",
+    "latest": "联合国全球契约发布的《2025年进展沟通洞察报告》分析了157个国家11529家企业的披露，显示近四分之三的受访企业由最高治理机构监督可持续发展报告，更多企业制定了超出自身运营范围的的行为准则。但政策覆盖仍不均衡：环境议题政策覆盖企业自身运营的比例为58%至73%，延伸至更广泛价值链的仅23%至30%。报告称，进展沟通机制是30%受访企业唯一的可持续发展报告机制，在中小企业中这一比例升至43%。",
     "memberIds": [
       "src-1krtjk8"
     ],
@@ -123522,8 +123495,8 @@
     "id": "story-1nk49tc",
     "rootId": "src-f71hqx",
     "title": "纽约市议会通过全面监控定价禁令",
-    "digest": "纽约市议会通过全面监控定价禁令",
-    "latest": "纽约市议会通过全面监控定价禁令",
+    "digest": "纽约市议会于2026年11月12日通过Int. 0891-A，禁止在纽约市设有住所或与纽约市消费者交易的实体使用“监控定价”，即利用个人数据通过算法对相同商品或服务向不同顾客收取不同价格。法律禁止企业将消费者购买历史与其他个人数据结合，但保险、证券等行业除外，并允许不依赖个人数据的真实普遍折扣。该法不设私人诉权，由市消费者和工人保护局或市政府执法，每次交易最高可罚1000美元；多数业务来自纽约市实体店且全国门店少于15家的企业首次违规可获30天补救期。法律将于2027年12月12日生效。",
+    "latest": "纽约市议会于2026年11月12日通过Int. 0891-A，禁止在纽约市设有住所或与纽约市消费者交易的实体使用“监控定价”，即利用个人数据通过算法对相同商品或服务向不同顾客收取不同价格。法律禁止企业将消费者购买历史与其他个人数据结合，但保险、证券等行业除外，并允许不依赖个人数据的真实普遍折扣。该法不设私人诉权，由市消费者和工人保护局或市政府执法，每次交易最高可罚1000美元；多数业务来自纽约市实体店且全国门店少于15家的企业首次违规可获30天补救期。法律将于2027年12月12日生效。",
     "memberIds": [
       "src-f71hqx"
     ],
@@ -124071,15 +124044,15 @@
   {
     "id": "story-1jpsq70",
     "rootId": "src-1v09nvy",
-    "title": "SEC’s Exec Pay Proposal Trades Routine for Flexibility",
-    "digest": "SEC’s Exec Pay Proposal Trades Routine for Flexibility",
-    "latest": "SEC’s Exec Pay Proposal Trades Routine for Flexibility",
+    "title": "SEC高管薪酬提案以灵活性取代常规做法",
+    "digest": "SEC高管薪酬提案以灵活性取代常规做法",
+    "latest": "SEC高管薪酬提案以灵活性取代常规做法",
     "memberIds": [
       "src-1v09nvy"
     ],
     "facts": [
       {
-        "title": "SEC’s Exec Pay Proposal Trades",
+        "title": "SEC高管薪酬提案以灵活性取代常规做法",
         "subject": "",
         "action": "",
         "object": "",
@@ -124115,8 +124088,8 @@
     "id": "story-3gujyn",
     "rootId": "src-1uwiyib",
     "title": "证监会因严重不当行为终身禁止潘高锋",
-    "digest": "证监会因严重不当行为终身禁止潘高锋",
-    "latest": "证监会因严重不当行为终身禁止潘高锋",
+    "digest": "香港证监会终身禁止CSC Securities（HK）Limited前负责人员、经理及经纪部门主管潘高锋重投业界，原因是其安排未经授权转移客户股份并获取100万港元个人利益。证监会调查发现，2025年4月至5月，潘高锋促使CSC依据据称由客户签署的文件更改该客户账户的授权签署人和联系方式，随后以负责人员身份批准将570万股上市公司股份从该客户账户转至另一客户账户，而该客户并未发出指示、授权或同意。其中98.4万股经另一客户账户出售，100万港元售股所得其后转入潘高锋银行账户。证监会认定其行为有预谋且不诚实，并考虑其拒绝配合调查等因素作出处罚；该客户已获CSC赔偿。",
+    "latest": "香港证监会终身禁止CSC Securities（HK）Limited前负责人员、经理及经纪部门主管潘高锋重投业界，原因是其安排未经授权转移客户股份并获取100万港元个人利益。证监会调查发现，2025年4月至5月，潘高锋促使CSC依据据称由客户签署的文件更改该客户账户的授权签署人和联系方式，随后以负责人员身份批准将570万股上市公司股份从该客户账户转至另一客户账户，而该客户并未发出指示、授权或同意。其中98.4万股经另一客户账户出售，100万港元售股所得其后转入潘高锋银行账户。证监会认定其行为有预谋且不诚实，并考虑其拒绝配合调查等因素作出处罚；该客户已获CSC赔偿。",
     "memberIds": [
       "src-1uwiyib"
     ],
@@ -124244,8 +124217,8 @@
     "id": "story-169lr01",
     "rootId": "src-b6t96v",
     "title": "Power Sustainable为能源转型基础设施基金筹集逾5亿美元",
-    "digest": "加拿大电力公司（Power Corporation of Canada）旗下专注于可持续发展的另类资产管理子公司Power Sustainable宣布首次交割",
-    "latest": "加拿大电力公司（Power Corporation of Canada）旗下专注于可持续发展的另类资产管理子公司Power Sustainable宣布首次交割",
+    "digest": "Power Sustainable宣布其第二只能源基础设施基金PSEI II完成首次交割，募集承诺资金超过7.3亿加元（约5.05亿美元）。该基金面向北美中型市场，投资可再生能源、储能、分布式能源及相关基础设施，通过项目开发和收购相结合的方式运作。种子组合包括可再生能源开发商和运营商Potentia Renewables，以及约1吉瓦、由长期公用事业合同支持的加拿大风电、太阳能和电池储能后期项目。首次交割获得前一只基金多数现有投资者参与，包括Desjardins和另一家锚定投资者，并引入IGM、安大略大学养老金计划、Fondaction、RBC和Concordia等新投资者。",
+    "latest": "Power Sustainable宣布其第二只能源基础设施基金PSEI II完成首次交割，募集承诺资金超过7.3亿加元（约5.05亿美元）。该基金面向北美中型市场，投资可再生能源、储能、分布式能源及相关基础设施，通过项目开发和收购相结合的方式运作。种子组合包括可再生能源开发商和运营商Potentia Renewables，以及约1吉瓦、由长期公用事业合同支持的加拿大风电、太阳能和电池储能后期项目。首次交割获得前一只基金多数现有投资者参与，包括Desjardins和另一家锚定投资者，并引入IGM、安大略大学养老金计划、Fondaction、RBC和Concordia等新投资者。",
     "memberIds": [
       "src-b6t96v"
     ],
@@ -124544,15 +124517,15 @@
   {
     "id": "story-pneskk",
     "rootId": "src-1tgky0b",
-    "title": "Agents need master data management, and it needs them",
-    "digest": "AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized, accessible, and trustworthy.",
-    "latest": "AI agents are both dependents and orchestrators of master data. They need organized data to operate but can also do the work of keeping it organized, accessible, and trustworthy.",
+    "title": "智能体需要主数据管理，而主数据管理也需要它们",
+    "digest": "AI智能体既是主数据的依赖者，也是主数据的编排者。它们需要有序的数据才能运行，但也能承担保持数据有序、可访问且可信的工作。",
+    "latest": "AI智能体既是主数据的依赖者，也是主数据的编排者。它们需要有序的数据才能运行，但也能承担保持数据有序、可访问且可信的工作。",
     "memberIds": [
       "src-1tgky0b"
     ],
     "facts": [
       {
-        "title": "Agents need master data manage",
+        "title": "智能体需要主数据管理，而主数据管理也需要它们",
         "subject": "",
         "action": "",
         "object": "",
@@ -124587,15 +124560,15 @@
   {
     "id": "story-jw85kp",
     "rootId": "src-6dhp61",
-    "title": "The future of US consumer credit cards: Competing beyond the rewards race",
-    "digest": "As the rewards-based model reaches saturation, issuers need to evolve the ways in which they compete. Three new models could change the game.",
-    "latest": "As the rewards-based model reaches saturation, issuers need to evolve the ways in which they compete. Three new models could change the game.",
+    "title": "美国消费信用卡的未来：在奖励竞赛之外展开竞争",
+    "digest": "随着基于奖励的模式达到饱和，发卡机构需要改变其竞争方式。三种新模式可能改变游戏规则。",
+    "latest": "随着基于奖励的模式达到饱和，发卡机构需要改变其竞争方式。三种新模式可能改变游戏规则。",
     "memberIds": [
       "src-6dhp61"
     ],
     "facts": [
       {
-        "title": "The future of US consumer cred",
+        "title": "美国消费信用卡的未来：在奖励竞赛之外展开竞争",
         "subject": "",
         "action": "",
         "object": "",
@@ -124630,15 +124603,15 @@
   {
     "id": "story-uv14bw",
     "rootId": "src-15hs7xd",
-    "title": "Competing in an escalation era: Six strategies for tech, media, and telecom",
-    "digest": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy built around a unique advantage they can escalate.",
-    "latest": "Tech, media, and telecom companies have helped build today’s AI-driven economy. Yet to compete in this dynamic era, many may have to choose a new strategy built around a unique advantage they can escalate.",
+    "title": "在升级时代竞争：科技、媒体和电信行业的六大战略",
+    "digest": "科技、媒体和电信公司帮助构建了当今由AI驱动的经济。然而，要在这个充满活力的时代竞争，许多公司可能不得不选择一种围绕其能够升级的独特优势而构建的新战略。",
+    "latest": "科技、媒体和电信公司帮助构建了当今由AI驱动的经济。然而，要在这个充满活力的时代竞争，许多公司可能不得不选择一种围绕其能够升级的独特优势而构建的新战略。",
     "memberIds": [
       "src-15hs7xd"
     ],
     "facts": [
       {
-        "title": "Competing in an escalation era",
+        "title": "在升级时代竞争：科技、媒体和电信行业的六大战略",
         "subject": "",
         "action": "",
         "object": "",
@@ -124935,7 +124908,8 @@
     "digest": "习近平出席美国总统特朗普举行的晚宴",
     "latest": "习近平出席美国总统特朗普举行的晚宴",
     "memberIds": [
-      "src-2k9kra"
+      "src-2k9kra",
+      "src-18dcci4"
     ],
     "facts": [
       {
@@ -124947,17 +124921,33 @@
         "sourceAttribution": "中央网信办政策与要闻",
         "materialId": "src-2k9kra",
         "extractionStatus": "unverified"
+      },
+      {
+        "title": "习近平出席美国总统特朗普举行的晚宴",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-18dcci4",
+        "extractionStatus": "unverified"
       }
     ],
     "participants": [
-      "cac-policy"
+      "cac-policy",
+      "fujian-gxt"
     ],
     "firstPublishedAt": "2026-12-16T00:00:00.000Z",
-    "latestPublishedAt": "2026-12-16T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
     "heat": 0,
     "relations": [
       {
         "memberId": "src-2k9kra",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      },
+      {
+        "memberId": "src-18dcci4",
         "relation": "SAME_OCCURRENCE",
         "confidence": 1
       }
@@ -124968,7 +124958,8 @@
     "badges": [],
     "signalCount": 0,
     "sourceNames": [
-      "中央网信办政策与要闻"
+      "中央网信办政策与要闻",
+      "福建省工业和信息化厅"
     ]
   },
   {
@@ -124976,9 +124967,10 @@
     "rootId": "src-uebbp7",
     "title": "习近平同特朗普举行会晤",
     "digest": "习近平同特朗普举行会晤",
-    "latest": "习近平同特朗普举行会晤",
+    "latest": "快讯：习近平同美国总统特朗普举行会晤",
     "memberIds": [
-      "src-uebbp7"
+      "src-uebbp7",
+      "src-22jpny"
     ],
     "facts": [
       {
@@ -124990,19 +124982,35 @@
         "sourceAttribution": "中央网信办政策与要闻",
         "materialId": "src-uebbp7",
         "extractionStatus": "unverified"
+      },
+      {
+        "title": "快讯：习近平同美国总统特朗普举行会晤",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-22jpny",
+        "extractionStatus": "unverified"
       }
     ],
     "participants": [
-      "cac-policy"
+      "cac-policy",
+      "fujian-gxt"
     ],
     "firstPublishedAt": "2026-12-16T00:00:00.000Z",
-    "latestPublishedAt": "2026-12-16T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
     "heat": 0,
     "relations": [
       {
         "memberId": "src-uebbp7",
         "relation": "SAME_OCCURRENCE",
         "confidence": 1
+      },
+      {
+        "memberId": "src-22jpny",
+        "relation": "SAME_STORY",
+        "confidence": 0.7348469228349533
       }
     ],
     "heat6hAgo": 0,
@@ -125011,7 +125019,8 @@
     "badges": [],
     "signalCount": 0,
     "sourceNames": [
-      "中央网信办政策与要闻"
+      "中央网信办政策与要闻",
+      "福建省工业和信息化厅"
     ]
   },
   {
@@ -125111,7 +125120,7 @@
     ],
     "firstPublishedAt": "2026-12-16T00:00:00.000Z",
     "latestPublishedAt": "2026-12-16T00:00:00.000Z",
-    "heat": 1.3,
+    "heat": 0,
     "relations": [
       {
         "memberId": "src-1amikhx",
@@ -125124,9 +125133,9 @@
         "confidence": 0.9999999999999998
       }
     ],
-    "heat6hAgo": 1.5,
-    "trend": "down",
-    "trendPct": -13.3,
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
     "badges": [],
     "signalCount": 0,
     "sourceNames": [
@@ -125137,15 +125146,15 @@
   {
     "id": "story-gn8azv",
     "rootId": "src-1gt5o2e",
-    "title": "Commission approves plans worth over €2.6 billion to help cut energy and transport costs in Croatia and the Netherlands",
-    "digest": "Today, the European Commission adopted the Social Climate Plans of Croatia and the Netherlands. The two plans together will mobilise over €2.6 billion until 2032 from the Social Climate Fund.",
-    "latest": "Today, the European Commission adopted the Social Climate Plans of Croatia and the Netherlands. The two plans together will mobilise over €2.6 billion until 2032 from the Social Climate Fund.",
+    "title": "欧盟委员会批准价值超过26亿欧元的计划，以帮助克罗地亚和荷兰削减能源和交通成本",
+    "digest": "今日，欧盟委员会通过了克罗地亚和荷兰的社会气候计划。这两项计划到2032年将共同从社会气候基金中调动超过26亿欧元。",
+    "latest": "今日，欧盟委员会通过了克罗地亚和荷兰的社会气候计划。这两项计划到2032年将共同从社会气候基金中调动超过26亿欧元。",
     "memberIds": [
       "src-1gt5o2e"
     ],
     "facts": [
       {
-        "title": "Commission approves plans wort",
+        "title": "欧盟委员会批准价值超过26亿欧元的计划，以帮助克罗地亚和荷兰",
         "subject": "",
         "action": "",
         "object": "",
@@ -125180,15 +125189,15 @@
   {
     "id": "story-1v03xvq",
     "rootId": "src-1mgm98a",
-    "title": "Commission adopts first list of non-OECD countries that can receive certain non-hazardous waste from the EU under Waste Shipment Regulation",
-    "digest": "The European Commission has adopted the first list of non-OECD countries authorised to receive certain non-hazardous waste from the EU after May 2027.",
-    "latest": "The European Commission has adopted the first list of non-OECD countries authorised to receive certain non-hazardous waste from the EU after May 2027.",
+    "title": "欧盟委员会通过首份非经合组织国家名单，这些国家可根据《废物运输条例》接收来自欧盟的某些非危险废物",
+    "digest": "欧盟委员会已通过首份获授权在2027年5月之后接收来自欧盟的某些非危险废物的非经合组织国家名单。",
+    "latest": "欧盟委员会已通过首份获授权在2027年5月之后接收来自欧盟的某些非危险废物的非经合组织国家名单。",
     "memberIds": [
       "src-1mgm98a"
     ],
     "facts": [
       {
-        "title": "Commission adopts first list o",
+        "title": "欧盟委员会通过首份非经合组织国家名单，这些国家可根据《废物运",
         "subject": "",
         "action": "",
         "object": "",
@@ -125223,15 +125232,15 @@
   {
     "id": "story-h87ez",
     "rootId": "src-1lccdyg",
-    "title": "Commission decides to refer Portugal to the Court of Justice of the European Union for failing to ensure adequate treatment of waste",
-    "digest": "Today, the European Commission decided to refer Portugal (INFR(2021)2258) to the Court of Justice of the European Union for failing to correctly apply the Landfill Directive (Directive 1999/31/EC on the landfill of waste as amended by Directive (EU) 2018/850) and the Waste Framework Directive (Directive 2008/98/EC on waste as amended by Directive(EU)2018/851).",
-    "latest": "Today, the European Commission decided to refer Portugal (INFR(2021)2258) to the Court of Justice of the European Union for failing to correctly apply the Landfill Directive (Directive 1999/31/EC on the landfill of waste as amended by Directive (EU) 2018/850) and the Waste Framework Directive (Directive 2008/98/EC on waste as amended by Directive(EU)2018/851).",
+    "title": "欧盟委员会决定将葡萄牙提交欧盟法院，因其未能确保废物的妥善处理",
+    "digest": "今日，欧盟委员会决定将葡萄牙（INFR(2021)2258）提交欧盟法院，因其未能正确适用《垃圾填埋指令》（经指令(EU) 2018/850修订的关于废物填埋的第1999/31/EC号指令）和《废物框架指令》（经指令(EU)2018/851修订的关于废物的第2008/98/EC号指令）。",
+    "latest": "今日，欧盟委员会决定将葡萄牙（INFR(2021)2258）提交欧盟法院，因其未能正确适用《垃圾填埋指令》（经指令(EU) 2018/850修订的关于废物填埋的第1999/31/EC号指令）和《废物框架指令》（经指令(EU)2018/851修订的关于废物的第2008/98/EC号指令）。",
     "memberIds": [
       "src-1lccdyg"
     ],
     "facts": [
       {
-        "title": "Commission decides to refer Po",
+        "title": "欧盟委员会决定将葡萄牙提交欧盟法院，因其未能确保废物的妥善处",
         "subject": "",
         "action": "",
         "object": "",
@@ -125266,15 +125275,15 @@
   {
     "id": "story-183rsuo",
     "rootId": "src-oti6v2",
-    "title": "Highlights from the 2026 RAST–IASB Conference",
-    "digest": "Highlights from the 2026 RAST–IASB Conference",
-    "latest": "Highlights from the 2026 RAST–IASB Conference",
+    "title": "2026年RAST–IASB会议亮点",
+    "digest": "2026年RAST–IASB会议亮点",
+    "latest": "2026年RAST–IASB会议亮点",
     "memberIds": [
       "src-oti6v2"
     ],
     "facts": [
       {
-        "title": "Highlights from the 2026 RAST–",
+        "title": "2026年RAST–IASB会议亮点",
         "subject": "",
         "action": "",
         "object": "",
@@ -125309,15 +125318,15 @@
   {
     "id": "story-1x4ratx",
     "rootId": "src-1jtuec9",
-    "title": "What young Bangladeshi climate advocates wanted from COP31",
-    "digest": "What young Bangladeshi climate advocates wanted from COP31",
-    "latest": "What young Bangladeshi climate advocates wanted from COP31",
+    "title": "孟加拉国青年气候倡导者希望从COP31获得什么",
+    "digest": "孟加拉国青年气候倡导者希望从COP31获得什么",
+    "latest": "孟加拉国青年气候倡导者希望从COP31获得什么",
     "memberIds": [
       "src-1jtuec9"
     ],
     "facts": [
       {
-        "title": "What young Bangladeshi climate",
+        "title": "孟加拉国青年气候倡导者希望从COP31获得什么",
         "subject": "",
         "action": "",
         "object": "",
@@ -125482,8 +125491,8 @@
     "id": "story-jv0hc6",
     "rootId": "src-i1damn",
     "title": "机器老了，厂子“年轻”了",
-    "digest": "机器老了，厂子“年轻”了",
-    "latest": "机器老了，厂子“年轻”了",
+    "digest": "机器老了",
+    "latest": "机器老了",
     "memberIds": [
       "src-i1damn"
     ],
@@ -125611,8 +125620,8 @@
     "id": "story-15yeol",
     "rootId": "src-tv2afn",
     "title": "福建省工业和信息化厅关于开展2026年国家级制造业单项冠军企业遴选认定和复核评价工作的通知",
-    "digest": "福建省工业和信息化厅关于开展2026年国家级制造业单项冠军企业遴选认定和复核评价工作的通知",
-    "latest": "福建省工业和信息化厅关于开展2026年国家级制造业单项冠军企业遴选认定和复核评价工作的通知",
+    "digest": "福建省工业和信息化厅启动2026年国家级制造业单项冠军企业遴选认定和复核评价，符合认定标准的企业可自愿申请，近3年平均主营业务收入未达4亿元但属于有效期内的专精特新“小巨人”企业也可申请。2022年认定的第七批及通过复核的第一批、第四批企业，以及2024年认定的第八批及通过复核的第二批、第五批企业须参加复核，未提交申请将依据管理办法撤销认定。企业须于2027年1月29日前通过工业和信息化部平台完成线上填报，各设区市工信部门须按总推荐企业数的20%开展实地抽查，并于2027年2月28日前报送材料。",
+    "latest": "福建省工业和信息化厅启动2026年国家级制造业单项冠军企业遴选认定和复核评价，符合认定标准的企业可自愿申请，近3年平均主营业务收入未达4亿元但属于有效期内的专精特新“小巨人”企业也可申请。2022年认定的第七批及通过复核的第一批、第四批企业，以及2024年认定的第八批及通过复核的第二批、第五批企业须参加复核，未提交申请将依据管理办法撤销认定。企业须于2027年1月29日前通过工业和信息化部平台完成线上填报，各设区市工信部门须按总推荐企业数的20%开展实地抽查，并于2027年2月28日前报送材料。",
     "memberIds": [
       "src-tv2afn"
     ],
@@ -125657,7 +125666,8 @@
     "digest": "习近平对高校思想政治工作作出重要指示",
     "latest": "习近平对高校思想政治工作作出重要指示",
     "memberIds": [
-      "src-mscgpy"
+      "src-mscgpy",
+      "src-oy3i54"
     ],
     "facts": [
       {
@@ -125669,17 +125679,33 @@
         "sourceAttribution": "中央网信办政策与要闻",
         "materialId": "src-mscgpy",
         "extractionStatus": "unverified"
+      },
+      {
+        "title": "习近平对高校思想政治工作作出重要指示",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-oy3i54",
+        "extractionStatus": "unverified"
       }
     ],
     "participants": [
-      "cac-policy"
+      "cac-policy",
+      "fujian-gxt"
     ],
     "firstPublishedAt": "2026-12-16T00:00:00.000Z",
-    "latestPublishedAt": "2026-12-16T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
     "heat": 0,
     "relations": [
       {
         "memberId": "src-mscgpy",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      },
+      {
+        "memberId": "src-oy3i54",
         "relation": "SAME_OCCURRENCE",
         "confidence": 1
       }
@@ -125690,7 +125716,8 @@
     "badges": [],
     "signalCount": 0,
     "sourceNames": [
-      "中央网信办政策与要闻"
+      "中央网信办政策与要闻",
+      "福建省工业和信息化厅"
     ]
   },
   {
@@ -125868,15 +125895,15 @@
   {
     "id": "story-kkkavp",
     "rootId": "src-1o0anvr",
-    "title": "WMO/Google flood forecasting pilot shows AI potential and limitation",
-    "digest": "WMO/Google flood forecasting pilot shows AI potential and limitation",
-    "latest": "WMO/Google flood forecasting pilot shows AI potential and limitation",
+    "title": "世界气象组织/谷歌洪水预报试点显示人工智能的潜力与局限",
+    "digest": "世界气象组织/谷歌洪水预报试点显示人工智能的潜力与局限",
+    "latest": "世界气象组织/谷歌洪水预报试点显示人工智能的潜力与局限",
     "memberIds": [
       "src-1o0anvr"
     ],
     "facts": [
       {
-        "title": "WMO/Google flood forecasting p",
+        "title": "世界气象组织/谷歌洪水预报试点显示人工智能的潜力与局限",
         "subject": "",
         "action": "",
         "object": "",
@@ -125911,15 +125938,15 @@
   {
     "id": "story-jev0l5",
     "rootId": "src-w2aatp",
-    "title": "Malawi Launches Its National Early Warnings for All Roadmap",
-    "digest": "Malawi Launches Its National Early Warnings for All Roadmap",
-    "latest": "Malawi Launches Its National Early Warnings for All Roadmap",
+    "title": "马拉维启动其国家“全民早期预警”路线图",
+    "digest": "马拉维启动其国家“全民早期预警”路线图",
+    "latest": "马拉维启动其国家“全民早期预警”路线图",
     "memberIds": [
       "src-w2aatp"
     ],
     "facts": [
       {
-        "title": "Malawi Launches Its National E",
+        "title": "马拉维启动其国家“全民早期预警”路线图",
         "subject": "",
         "action": "",
         "object": "",
@@ -125954,15 +125981,15 @@
   {
     "id": "story-1m448o0",
     "rootId": "src-l77vd",
-    "title": "Canada’s top 10 weather stories of 2026",
-    "digest": "Canada’s top 10 weather stories of 2026",
-    "latest": "Canada’s top 10 weather stories of 2026",
+    "title": "加拿大2026年十大天气故事",
+    "digest": "加拿大2026年十大天气故事",
+    "latest": "加拿大2026年十大天气故事",
     "memberIds": [
       "src-l77vd"
     ],
     "facts": [
       {
-        "title": "Canada’s top 10 weather storie",
+        "title": "加拿大2026年十大天气故事",
         "subject": "",
         "action": "",
         "object": "",
@@ -126083,15 +126110,15 @@
   {
     "id": "story-140hfjd",
     "rootId": "src-1acu6f9",
-    "title": "EU Commission Launches Circular Economy Act",
-    "digest": "The European Commission announced the release of its long-awaited Circular Economy Act (CEA)",
-    "latest": "The European Commission announced the release of its long-awaited Circular Economy Act (CEA)",
+    "title": "欧盟委员会推出《循环经济法案》",
+    "digest": "欧盟委员会发布《循环经济法案》一揽子提案，旨在提升资源循环利用、增强竞争力并减少关键战略材料进口依赖。提案包括统一简化循环产品规则、强化再生原材料市场，并以新的废弃电气电子设备法规取代现行指令，以促进电子废弃物回收和关键原材料回收。委员会预计，新提案每年可增加4200万吨回收量、为企业每年减少38亿欧元合规成本，并在2050年前每年减少4100万吨二氧化碳当量排放。提案还涉及生产者责任延伸制度的数字化与费用生态调节、建筑拆除前审计、填埋税和按量付费原则，以及到2030年制定塑料、轮胎橡胶、电池黑粉和化学回收塑料的废弃物终结标准。",
+    "latest": "欧盟委员会发布《循环经济法案》一揽子提案，旨在提升资源循环利用、增强竞争力并减少关键战略材料进口依赖。提案包括统一简化循环产品规则、强化再生原材料市场，并以新的废弃电气电子设备法规取代现行指令，以促进电子废弃物回收和关键原材料回收。委员会预计，新提案每年可增加4200万吨回收量、为企业每年减少38亿欧元合规成本，并在2050年前每年减少4100万吨二氧化碳当量排放。提案还涉及生产者责任延伸制度的数字化与费用生态调节、建筑拆除前审计、填埋税和按量付费原则，以及到2030年制定塑料、轮胎橡胶、电池黑粉和化学回收塑料的废弃物终结标准。",
     "memberIds": [
       "src-1acu6f9"
     ],
     "facts": [
       {
-        "title": "EU Commission Launches Circula",
+        "title": "欧盟委员会推出《循环经济法案》",
         "subject": "",
         "action": "",
         "object": "",
@@ -126126,15 +126153,15 @@
   {
     "id": "story-i8w071",
     "rootId": "src-drcrnv",
-    "title": "Integrum ESG Acquires Sustainable Investing Research Provider Ethical Screening",
-    "digest": "ESG investing data-focused software provider Integrum ESG announced today the acquisition of sustainability-focused investing research",
-    "latest": "ESG investing data-focused software provider Integrum ESG announced today the acquisition of sustainability-focused investing research",
+    "title": "Integrum ESG收购可持续投资研究提供商Ethical Screening",
+    "digest": "专注于ESG投资数据的软件提供商Integrum ESG今日宣布收购专注于可持续投资的研究",
+    "latest": "专注于ESG投资数据的软件提供商Integrum ESG今日宣布收购专注于可持续投资的研究",
     "memberIds": [
       "src-drcrnv"
     ],
     "facts": [
       {
-        "title": "Integrum ESG Acquires Sustaina",
+        "title": "Integrum ESG收购可持续投资研究提供商Ethica",
         "subject": "",
         "action": "",
         "object": "",
@@ -126169,15 +126196,15 @@
   {
     "id": "story-er2dn",
     "rootId": "src-86vqo7",
-    "title": "SLR Acquires Environmental and Sustainability Engineering Company GICON",
-    "digest": "UK-based sustainability-focused consulting firm SLR announced today the acquisition of environmental and sustainability engineering company",
-    "latest": "UK-based sustainability-focused consulting firm SLR announced today the acquisition of environmental and sustainability engineering company",
+    "title": "SLR收购环境与可持续发展工程公司GICON",
+    "digest": "总部位于英国的可持续发展咨询公司SLR今日宣布收购环境与可持续发展工程公司",
+    "latest": "总部位于英国的可持续发展咨询公司SLR今日宣布收购环境与可持续发展工程公司",
     "memberIds": [
       "src-86vqo7"
     ],
     "facts": [
       {
-        "title": "SLR Acquires Environmental and",
+        "title": "SLR收购环境与可持续发展工程公司GICON",
         "subject": "",
         "action": "",
         "object": "",
@@ -126212,15 +126239,15 @@
   {
     "id": "story-1f9zd0n",
     "rootId": "src-1c7vo9b",
-    "title": "Bureau Veritas Acquires European Renewables Advisory Platform Everoze Group",
-    "digest": "France-based testing, inspection and certification services provider Bureau Veritas announced the acquisition of European renewables",
-    "latest": "France-based testing, inspection and certification services provider Bureau Veritas announced the acquisition of European renewables",
+    "title": "必维集团收购欧洲可再生能源咨询平台Everoze Group",
+    "digest": "必维集团收购欧洲可再生能源咨询平台Everoze Group，以扩展可再生能源价值链的技术能力和尽职调查服务。Everoze成立于2015年，旗下包括提供技术咨询与尽职调查的Everoze、提供工程与项目支持的Skyray，以及专注风能分析、数据和资产绩效监测的BrightWind，业务覆盖陆上及海上风电、太阳能和储能。该平台在欧洲和澳大利亚约有160名员工，客户包括机构投资者、贷款方及开发商、资产所有者和运营商，2026财年收入约2400万欧元。必维集团称，交易符合其2024年启动的“LEAP | 28”增长战略。",
+    "latest": "必维集团收购欧洲可再生能源咨询平台Everoze Group，以扩展可再生能源价值链的技术能力和尽职调查服务。Everoze成立于2015年，旗下包括提供技术咨询与尽职调查的Everoze、提供工程与项目支持的Skyray，以及专注风能分析、数据和资产绩效监测的BrightWind，业务覆盖陆上及海上风电、太阳能和储能。该平台在欧洲和澳大利亚约有160名员工，客户包括机构投资者、贷款方及开发商、资产所有者和运营商，2026财年收入约2400万欧元。必维集团称，交易符合其2024年启动的“LEAP | 28”增长战略。",
     "memberIds": [
       "src-1c7vo9b"
     ],
     "facts": [
       {
-        "title": "Bureau Veritas Acquires Europe",
+        "title": "必维集团收购欧洲可再生能源咨询平台Everoze Group",
         "subject": "",
         "action": "",
         "object": "",
@@ -126255,15 +126282,15 @@
   {
     "id": "story-1tb376c",
     "rootId": "src-15fx6jh",
-    "title": "BCG, Bain Sign Reforestation-based Carbon Removal Deals with Mombak",
-    "digest": "Brazil-based carbon project developer Mombak announced that it has signed a series of new carbon",
-    "latest": "Brazil-based carbon project developer Mombak announced that it has signed a series of new carbon",
+    "title": "BCG、贝恩与Mombak签署基于重新造林的碳移除协议",
+    "digest": "巴西碳项目开发商Mombak与贝恩、波士顿咨询及气候科技公司Commons签署为期三至四年的重新造林碳移除承购协议，并向Climeworks Solutions及通过CEEZER、Patch等中介的第三方出售现货碳信用。Mombak以亚马逊原生树种恢复退化牧场，并提供增强岩石风化项目，迄今已签发超过13万份碳信用。贝恩和Commons的承购协议是在今年早些时候的现货交易之后达成。Mombak此前已与微软、谷歌等企业签署碳移除协议。",
+    "latest": "巴西碳项目开发商Mombak与贝恩、波士顿咨询及气候科技公司Commons签署为期三至四年的重新造林碳移除承购协议，并向Climeworks Solutions及通过CEEZER、Patch等中介的第三方出售现货碳信用。Mombak以亚马逊原生树种恢复退化牧场，并提供增强岩石风化项目，迄今已签发超过13万份碳信用。贝恩和Commons的承购协议是在今年早些时候的现货交易之后达成。Mombak此前已与微软、谷歌等企业签署碳移除协议。",
     "memberIds": [
       "src-15fx6jh"
     ],
     "facts": [
       {
-        "title": "BCG, Bain Sign Reforestation-b",
+        "title": "BCG、贝恩与Mombak签署基于重新造林的碳移除协议",
         "subject": "",
         "action": "",
         "object": "",
@@ -126298,15 +126325,15 @@
   {
     "id": "story-1rp1ulq",
     "rootId": "src-x6q1s5",
-    "title": "Assurance Is Coming: Is Your ESG Data Audit-Ready?",
-    "digest": "Guest post by: Josiani Silveira, CEO of SoftExpert On November 12, the European Commission opened",
-    "latest": "Guest post by: Josiani Silveira, CEO of SoftExpert On November 12, the European Commission opened",
+    "title": "鉴证即将到来：您的ESG数据是否已做好审计准备？",
+    "digest": "客座文章作者：SoftExpert首席执行官Josiani Silveira 11月12日",
+    "latest": "客座文章作者：SoftExpert首席执行官Josiani Silveira 11月12日",
     "memberIds": [
       "src-x6q1s5"
     ],
     "facts": [
       {
-        "title": "Assurance Is Coming: Is Your E",
+        "title": "鉴证即将到来：您的ESG数据是否已做好审计准备？",
         "subject": "",
         "action": "",
         "object": "",
@@ -126341,15 +126368,15 @@
   {
     "id": "story-suta5i",
     "rootId": "src-19rd6xo",
-    "title": "Fervo Scores $4.8 Billion Loan Commitment from U.S. DOE to Scale Geothermal Energy Project",
-    "digest": "Texas-based geothermal energy project developer Fervo Energy announced that it has secured a conditional commitment",
-    "latest": "Texas-based geothermal energy project developer Fervo Energy announced that it has secured a conditional commitment",
+    "title": "Fervo获得美国能源部48亿美元贷款承诺，以扩大地热能项目规模",
+    "digest": "Fervo Energy获得美国能源部最高48亿美元有条件贷款承诺，用于犹他州Cape Station增强型地热项目，其中43亿美元用于合格项目成本，最高5亿美元用于建设期资本化利息。资金将支持在建的400兆瓦项目及后续600兆瓦扩建，目标总装机达1吉瓦。Cape Station预计2026年首次向电网供电，2027年初达到约100兆瓦。Fervo此前与谷歌签署396兆瓦购电协议，并含约600兆瓦扩容选择权。该承诺仍需满足尽职调查、最终文件等常规条件。",
+    "latest": "Fervo Energy获得美国能源部最高48亿美元有条件贷款承诺，用于犹他州Cape Station增强型地热项目，其中43亿美元用于合格项目成本，最高5亿美元用于建设期资本化利息。资金将支持在建的400兆瓦项目及后续600兆瓦扩建，目标总装机达1吉瓦。Cape Station预计2026年首次向电网供电，2027年初达到约100兆瓦。Fervo此前与谷歌签署396兆瓦购电协议，并含约600兆瓦扩容选择权。该承诺仍需满足尽职调查、最终文件等常规条件。",
     "memberIds": [
       "src-19rd6xo"
     ],
     "facts": [
       {
-        "title": "Fervo Scores $4.8 Billion Loan",
+        "title": "Fervo获得美国能源部48亿美元贷款承诺，以扩大地热能项目",
         "subject": "",
         "action": "",
         "object": "",
@@ -126379,6 +126406,264 @@
     "signalCount": 0,
     "sourceNames": [
       "ESG Today（全球 ESG 新闻）"
+    ]
+  },
+  {
+    "id": "story-wgbtkj",
+    "rootId": "src-yai56",
+    "title": "Pricing to win in corporate and commercial banking",
+    "digest": "When pricing is done well, it can deepen relationships, improve profitability, and help support a bank’s growth strategy.",
+    "latest": "When pricing is done well, it can deepen relationships, improve profitability, and help support a bank’s growth strategy.",
+    "memberIds": [
+      "src-yai56"
+    ],
+    "facts": [
+      {
+        "title": "Pricing to win in corporate an",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-yai56",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mckinsey-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-16T16:00:00.000Z",
+    "latestPublishedAt": "2026-12-16T16:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-yai56",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "麦肯锡可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-3h021l",
+    "rootId": "src-1pfqdys",
+    "title": "Beyond the balance sheet: Technology is reshaping commercial deposits",
+    "digest": "As technology transforms corporate liquidity, banks will need to move beyond deposit-centric strategies and compete for a deeper role in client workflows.",
+    "latest": "As technology transforms corporate liquidity, banks will need to move beyond deposit-centric strategies and compete for a deeper role in client workflows.",
+    "memberIds": [
+      "src-1pfqdys"
+    ],
+    "facts": [
+      {
+        "title": "Beyond the balance sheet: Tech",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-1pfqdys",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mckinsey-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-16T16:00:00.000Z",
+    "latestPublishedAt": "2026-12-16T16:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1pfqdys",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "麦肯锡可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-y16h28",
+    "rootId": "src-1inqzoa",
+    "title": "How agentic modernization can break the tech-debt spiral to enable AI at scale",
+    "digest": "AI won’t automatically make legacy modernization easy. But it can help companies understand their technology estates to simplify scope before they modernize and then accelerate delivery.",
+    "latest": "AI won’t automatically make legacy modernization easy. But it can help companies understand their technology estates to simplify scope before they modernize and then accelerate delivery.",
+    "memberIds": [
+      "src-1inqzoa"
+    ],
+    "facts": [
+      {
+        "title": "How agentic modernization can ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-1inqzoa",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mckinsey-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-16T16:00:00.000Z",
+    "latestPublishedAt": "2026-12-16T16:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1inqzoa",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "麦肯锡可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-xtftap",
+    "rootId": "src-pbphwk",
+    "title": "Out-invent, don’t out-execute: Noubar Afeyan on turning ideas into companies",
+    "digest": "The founder and CEO of Flagship Pioneering and cofounder and chairman of Moderna explains how future-back thinking and tackling uncertainty have led to the formation of 130-plus new companies.",
+    "latest": "The founder and CEO of Flagship Pioneering and cofounder and chairman of Moderna explains how future-back thinking and tackling uncertainty have led to the formation of 130-plus new companies.",
+    "memberIds": [
+      "src-pbphwk"
+    ],
+    "facts": [
+      {
+        "title": "Out-invent, don’t out-execute:",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-pbphwk",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mckinsey-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-16T16:00:00.000Z",
+    "latestPublishedAt": "2026-12-16T16:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-pbphwk",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "麦肯锡可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-1sqj799",
+    "rootId": "src-k6rg1y",
+    "title": "Beyond backup: The new economics of battery storage at AI data centers",
+    "digest": "The race to build AI data centers is becoming a race for electricity. Here’s how battery storage is helping operators get on line faster, stay ahead, and improve their economics.",
+    "latest": "The race to build AI data centers is becoming a race for electricity. Here’s how battery storage is helping operators get on line faster, stay ahead, and improve their economics.",
+    "memberIds": [
+      "src-k6rg1y"
+    ],
+    "facts": [
+      {
+        "title": "Beyond backup: The new economi",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-k6rg1y",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mckinsey-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-16T16:00:00.000Z",
+    "latestPublishedAt": "2026-12-16T16:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-k6rg1y",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "麦肯锡可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-14q3oso",
+    "rootId": "src-1aw364w",
+    "title": "From muscle to momentum: The velocity premium in synergy realization",
+    "digest": "Ambition sets the ceiling on synergy value, but speed determines how much of it is reached. Our latest research shows what the fastest acquirers do differently, and where AI can help.",
+    "latest": "Ambition sets the ceiling on synergy value, but speed determines how much of it is reached. Our latest research shows what the fastest acquirers do differently, and where AI can help.",
+    "memberIds": [
+      "src-1aw364w"
+    ],
+    "facts": [
+      {
+        "title": "From muscle to momentum: The v",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-1aw364w",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mckinsey-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-16T16:00:00.000Z",
+    "latestPublishedAt": "2026-12-16T16:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1aw364w",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "麦肯锡可持续发展洞察"
     ]
   },
   {
@@ -126427,15 +126712,15 @@
   {
     "id": "story-1dq5bpf",
     "rootId": "src-1gswaiu",
-    "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
-    "digest": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including… The post Climate change will drive ‘catastrophic’ mass coral bleaching over next six months appeared first on Carbon Brief .",
-    "latest": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including… The post Climate change will drive ‘catastrophic’ mass coral bleaching over next six months appeared first on Carbon Brief .",
+    "title": "气候变化将在未来六个月内引发“灾难性”大规模珊瑚白化",
+    "digest": "气候风险实验室与巴塞罗那超级计算中心发布珊瑚礁白化预测报告，预计2026年12月至2027年5月，印度洋、大堡礁及印尼、马来西亚、菲律宾周边珊瑚三角区77%的珊瑚礁面临严重白化风险，部分区域白化比例或超过50%。归因分析显示，在预计白化的珊瑚礁中，89%的严重白化风险主要由人为气候变化驱动；到2027年2月，大堡礁面临白化风险的珊瑚礁数量将是不存在气候变化情形下的九倍。报告称，当前厄尔尼诺可能加剧白化，但并非主因。该研究尚未发表于科学期刊，将海表温度转化为白化预测的方法也尚未经过同行评审。",
+    "latest": "气候风险实验室与巴塞罗那超级计算中心发布珊瑚礁白化预测报告，预计2026年12月至2027年5月，印度洋、大堡礁及印尼、马来西亚、菲律宾周边珊瑚三角区77%的珊瑚礁面临严重白化风险，部分区域白化比例或超过50%。归因分析显示，在预计白化的珊瑚礁中，89%的严重白化风险主要由人为气候变化驱动；到2027年2月，大堡礁面临白化风险的珊瑚礁数量将是不存在气候变化情形下的九倍。报告称，当前厄尔尼诺可能加剧白化，但并非主因。该研究尚未发表于科学期刊，将海表温度转化为白化预测的方法也尚未经过同行评审。",
     "memberIds": [
       "src-1gswaiu"
     ],
     "facts": [
       {
-        "title": "Climate change will drive ‘cat",
+        "title": "气候变化将在未来六个月内引发“灾难性”大规模珊瑚白化",
         "subject": "",
         "action": "",
         "object": "",
@@ -126470,15 +126755,16 @@
   {
     "id": "story-zn1bfz",
     "rootId": "src-jaw5qj",
-    "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-    "digest": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts.",
+    "title": "大堡礁在第五次全球热应激事件中面临严重珊瑚白化",
+    "digest": "开普敦大学气候风险实验室的新预测称，全球珊瑚礁正面临第五次全球热应激事件，大堡礁全段未来数月都可能出现严重白化。预测显示，到2月大堡礁所有礁区面临至少30%珊瑚白化的风险，到5月珊瑚三角区过半礁区和西印度洋全部礁区也可能如此。澳大利亚气象局预计3月大堡礁沿岸累积热应激约为16个度加热周，而热敏感珊瑚在8个度加热周时可能死亡。该实验室认为气候变化是主要风险驱动因素，厄尔尼诺则叠加了额外热量；大堡礁海洋公园管理局表示今夏显著热应激风险升高，但气旋和季风降雨仍可能降低风险。",
     "latest": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts.",
     "memberIds": [
-      "src-jaw5qj"
+      "src-jaw5qj",
+      "src-19l6jjk"
     ],
     "facts": [
       {
-        "title": "Great Barrier Reef faces sever",
+        "title": "大堡礁在第五次全球热应激事件中面临严重珊瑚白化",
         "subject": "",
         "action": "",
         "object": "",
@@ -126486,19 +126772,34 @@
         "sourceAttribution": "卫报气候专题（限定 ESG）",
         "materialId": "src-jaw5qj",
         "extractionStatus": "unverified"
+      },
+      {
+        "title": "Great Barrier Reef faces sever",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "卫报气候专题（限定 ESG）",
+        "materialId": "src-19l6jjk",
+        "extractionStatus": "unverified"
       }
     ],
     "participants": [
       "guardian-climate"
     ],
     "firstPublishedAt": "2026-12-16T23:09:10.000Z",
-    "latestPublishedAt": "2026-12-16T23:09:10.000Z",
+    "latestPublishedAt": "2026-12-17T06:45:48.000Z",
     "heat": 0,
     "relations": [
       {
         "memberId": "src-jaw5qj",
         "relation": "SAME_OCCURRENCE",
         "confidence": 1
+      },
+      {
+        "memberId": "src-19l6jjk",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 0.9999999999999999
       }
     ],
     "heat6hAgo": 0,
@@ -126513,15 +126814,15 @@
   {
     "id": "story-1tqhwwx",
     "rootId": "src-ur1dm7",
-    "title": "Investigation links deforestation in Indonesian Borneo to American RV industry",
-    "digest": "Investigation links deforestation in Indonesian Borneo to American RV industry",
-    "latest": "Investigation links deforestation in Indonesian Borneo to American RV industry",
+    "title": "调查将印度尼西亚婆罗洲的森林砍伐与美国房车行业联系起来",
+    "digest": "Earthsight与Auriga Nusantara于11月30日发布的调查称，三家向北美房车行业供货的印尼胶合板厂与婆罗洲六家清理天然林的公司存在木材关联，其中一家被指在应受保护区域非法伐木。调查通过卫星图像、船只轨迹、伐木卡车和贸易记录追踪发现，2025年这三家工厂占印尼对美柳安胶合板出口的38%，超过5万吨，并关联Forest River、Winnebago和Thor Industries三家美国房车制造商。报告还指出，印尼SVLK合法性认证未必能阻止合法清理天然林所得木材进入市场，六处特许地中有五处与极度濒危的婆罗洲猩猩栖息地重叠。",
+    "latest": "Earthsight与Auriga Nusantara于11月30日发布的调查称，三家向北美房车行业供货的印尼胶合板厂与婆罗洲六家清理天然林的公司存在木材关联，其中一家被指在应受保护区域非法伐木。调查通过卫星图像、船只轨迹、伐木卡车和贸易记录追踪发现，2025年这三家工厂占印尼对美柳安胶合板出口的38%，超过5万吨，并关联Forest River、Winnebago和Thor Industries三家美国房车制造商。报告还指出，印尼SVLK合法性认证未必能阻止合法清理天然林所得木材进入市场，六处特许地中有五处与极度濒危的婆罗洲猩猩栖息地重叠。",
     "memberIds": [
       "src-ur1dm7"
     ],
     "facts": [
       {
-        "title": "Investigation links deforestat",
+        "title": "调查将印度尼西亚婆罗洲的森林砍伐与美国房车行业联系起来",
         "subject": "",
         "action": "",
         "object": "",
@@ -126556,15 +126857,15 @@
   {
     "id": "story-tsdv50",
     "rootId": "src-1yeumft",
-    "title": "Leading in the Age of Messaging",
-    "digest": "Leading in the Age of Messaging",
-    "latest": "Leading in the Age of Messaging",
+    "title": "在信息传递时代引领前行",
+    "digest": "在信息传递时代引领前行",
+    "latest": "在信息传递时代引领前行",
     "memberIds": [
       "src-1yeumft"
     ],
     "facts": [
       {
-        "title": "Leading in the Age of Messagin",
+        "title": "在信息传递时代引领前行",
         "subject": "",
         "action": "",
         "object": "",
@@ -126597,17 +126898,748 @@
     ]
   },
   {
+    "id": "story-echu07",
+    "rootId": "src-cujk5r",
+    "title": "December 2026 SRG recordings and meeting slides available",
+    "digest": "December 2026 SRG recordings and meeting slides available",
+    "latest": "December 2026 SRG recordings and meeting slides available",
+    "memberIds": [
+      "src-cujk5r"
+    ],
+    "facts": [
+      {
+        "title": "December 2026 SRG recordings a",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "IFRS / ISSB 新闻",
+        "materialId": "src-cujk5r",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ifrs-issb"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-cujk5r",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "IFRS / ISSB 新闻"
+    ]
+  },
+  {
+    "id": "story-thgmtr",
+    "rootId": "src-13j8882",
+    "title": "Nikola Johnny Mirkovic | Unsplash 17 Dec 2026 COP31 Climate Summit drove forward the electric era and delivery of climate pledges. But much more is needed Opinion",
+    "digest": "Nikola Johnny Mirkovic | Unsplash 17 Dec 2026 COP31 Climate Summit drove forward the electric era and delivery of climate pledges. But much more is needed Opinion",
+    "latest": "Nikola Johnny Mirkovic | Unsplash 17 Dec 2026 COP31 Climate Summit drove forward the electric era and delivery of climate pledges. But much more is needed Opinion",
+    "memberIds": [
+      "src-13j8882"
+    ],
+    "facts": [
+      {
+        "title": "Nikola Johnny Mirkovic | Unspl",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "联合国气候变化框架公约（UNFCCC）新闻",
+        "materialId": "src-13j8882",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "unfccc-news"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-13j8882",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "联合国气候变化框架公约（UNFCCC）新闻"
+    ]
+  },
+  {
+    "id": "story-1ftfia1",
+    "rootId": "src-16oahwp",
+    "title": "EIOPA Publishes Peer Review of Reinsurance Supervision: A Push for European Supervisory Convergence",
+    "digest": "EIOPA Publishes Peer Review of Reinsurance Supervision: A Push for European Supervisory Convergence",
+    "latest": "EIOPA Publishes Peer Review of Reinsurance Supervision: A Push for European Supervisory Convergence",
+    "memberIds": [
+      "src-16oahwp"
+    ],
+    "facts": [
+      {
+        "title": "EIOPA Publishes Peer Review of",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "世达（Skadden）洞察",
+        "materialId": "src-16oahwp",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "skadden-esg"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-16oahwp",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "世达（Skadden）洞察"
+    ]
+  },
+  {
+    "id": "story-pnc6oz",
+    "rootId": "src-1hfpqz4",
+    "title": "Skadden’s Third Annual Texas Energy Conference: Energy Policy, the Texas Grid, Capital Markets and Redomiciling to Texas",
+    "digest": "Skadden’s Third Annual Texas Energy Conference: Energy Policy, the Texas Grid, Capital Markets and Redomiciling to Texas",
+    "latest": "Skadden’s Third Annual Texas Energy Conference: Energy Policy, the Texas Grid, Capital Markets and Redomiciling to Texas",
+    "memberIds": [
+      "src-1hfpqz4"
+    ],
+    "facts": [
+      {
+        "title": "Skadden’s Third Annual Texas E",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "世达（Skadden）洞察",
+        "materialId": "src-1hfpqz4",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "skadden-esg"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1hfpqz4",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "世达（Skadden）洞察"
+    ]
+  },
+  {
+    "id": "story-1g0bwvd",
+    "rootId": "src-1cj3h1f",
+    "title": "关于印发《政府会计准则制度解释第8号》的通知",
+    "digest": "关于印发《政府会计准则制度解释第8号》的通知",
+    "latest": "关于印发《政府会计准则制度解释第8号》的通知",
+    "memberIds": [
+      "src-1cj3h1f"
+    ],
+    "facts": [
+      {
+        "title": "关于印发《政府会计准则制度解释第8号》的通知",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-1cj3h1f",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mof-policy"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1cj3h1f",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "财政部政策发布"
+    ]
+  },
+  {
+    "id": "story-21dk5q",
+    "rootId": "src-rx3g63",
+    "title": "财政部宁波监管局：四方面精准发力 推动过紧日子要求贯穿部门预算监管全...",
+    "digest": "财政部宁波监管局：四方面精准发力 推动过紧日子要求贯穿部门预算监管全...",
+    "latest": "财政部宁波监管局：四方面精准发力 推动过紧日子要求贯穿部门预算监管全...",
+    "memberIds": [
+      "src-rx3g63"
+    ],
+    "facts": [
+      {
+        "title": "财政部宁波监管局：四方面精准发力 推动过紧日子要求贯穿部门预",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-rx3g63",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mof-policy"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-rx3g63",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "财政部政策发布"
+    ]
+  },
+  {
+    "id": "story-1gy17s7",
+    "rootId": "src-8f54k",
+    "title": "财政部山西监管局：“四环相扣”抓实转移支付重点绩效评价工作",
+    "digest": "财政部山西监管局：“四环相扣”抓实转移支付重点绩效评价工作",
+    "latest": "财政部山西监管局：“四环相扣”抓实转移支付重点绩效评价工作",
+    "memberIds": [
+      "src-8f54k"
+    ],
+    "facts": [
+      {
+        "title": "财政部山西监管局：“四环相扣”抓实转移支付重点绩效评价工作",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-8f54k",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mof-policy"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-8f54k",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "财政部政策发布"
+    ]
+  },
+  {
+    "id": "story-9fxtd0",
+    "rootId": "src-1ouovif",
+    "title": "财政部广东监管局：以“三维发力”为抓手 全面提升转移支付资金统筹使用...",
+    "digest": "财政部广东监管局：以“三维发力”为抓手 全面提升转移支付资金统筹使用...",
+    "latest": "财政部广东监管局：以“三维发力”为抓手 全面提升转移支付资金统筹使用...",
+    "memberIds": [
+      "src-1ouovif"
+    ],
+    "facts": [
+      {
+        "title": "财政部广东监管局：以“三维发力”为抓手 全面提升转移支付资金",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-1ouovif",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mof-policy"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1ouovif",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "财政部政策发布"
+    ]
+  },
+  {
+    "id": "story-iprt7z",
+    "rootId": "src-13shv1b",
+    "title": "财政部北京监管局：多措并举 协同发力 推动财政金融协同促内需政策落地见效",
+    "digest": "财政部北京监管局：多措并举 协同发力 推动财政金融协同促内需政策落地见效",
+    "latest": "财政部北京监管局：多措并举 协同发力 推动财政金融协同促内需政策落地见效",
+    "memberIds": [
+      "src-13shv1b"
+    ],
+    "facts": [
+      {
+        "title": "财政部北京监管局：多措并举 协同发力 推动财政金融协同促内需",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-13shv1b",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mof-policy"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-13shv1b",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "财政部政策发布"
+    ]
+  },
+  {
+    "id": "story-kirwyr",
+    "rootId": "src-qympns",
+    "title": "财政部安徽监管局：“破基数、算需求、定盘子”深化单位零基预算改革",
+    "digest": "财政部安徽监管局：“破基数、算需求、定盘子”深化单位零基预算改革",
+    "latest": "财政部安徽监管局：“破基数、算需求、定盘子”深化单位零基预算改革",
+    "memberIds": [
+      "src-qympns"
+    ],
+    "facts": [
+      {
+        "title": "财政部安徽监管局：“破基数、算需求、定盘子”深化单位零基预算",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-qympns",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mof-policy"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-qympns",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "财政部政策发布"
+    ]
+  },
+  {
+    "id": "story-1ef627l",
+    "rootId": "src-4qwxtn",
+    "title": "财政部山东监管局：“三个坚持”深化不良资产专项监管 扎实筑牢金融安全...",
+    "digest": "财政部山东监管局：“三个坚持”深化不良资产专项监管 扎实筑牢金融安全...",
+    "latest": "财政部山东监管局：“三个坚持”深化不良资产专项监管 扎实筑牢金融安全...",
+    "memberIds": [
+      "src-4qwxtn"
+    ],
+    "facts": [
+      {
+        "title": "财政部山东监管局：“三个坚持”深化不良资产专项监管 扎实筑牢",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-4qwxtn",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mof-policy"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-4qwxtn",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "财政部政策发布"
+    ]
+  },
+  {
+    "id": "story-13vstq2",
+    "rootId": "src-ax06gi",
+    "title": "国家发展改革委召开支持民营企业参与场景建设对接会",
+    "digest": "国家发展改革委召开支持民营企业参与场景建设对接会",
+    "latest": "国家发展改革委召开支持民营企业参与场景建设对接会",
+    "memberIds": [
+      "src-ax06gi"
+    ],
+    "facts": [
+      {
+        "title": "国家发展改革委召开支持民营企业参与场景建设对接会",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家发改委新闻动态",
+        "materialId": "src-ax06gi",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ndrc-news"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-ax06gi",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "国家发改委新闻动态"
+    ]
+  },
+  {
+    "id": "story-1qm5z88",
+    "rootId": "src-fmedfa",
+    "title": "关于核发核电零碳电力证书的通知",
+    "digest": "关于核发核电零碳电力证书的通知",
+    "latest": "关于核发核电零碳电力证书的通知",
+    "memberIds": [
+      "src-fmedfa"
+    ],
+    "facts": [
+      {
+        "title": "关于核发核电零碳电力证书的通知",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家发改委新闻动态",
+        "materialId": "src-fmedfa",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "ndrc-news"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-fmedfa",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "国家发改委新闻动态"
+    ]
+  },
+  {
+    "id": "story-1wn4jn4",
+    "rootId": "src-1fv6xuo",
+    "title": "全国首批纺织服装创意设计领航集聚区公布 我省一集聚区入选",
+    "digest": "全国首批纺织服装创意设计领航集聚区公布 我省一集聚区入选",
+    "latest": "全国首批纺织服装创意设计领航集聚区公布 我省一集聚区入选",
+    "memberIds": [
+      "src-1fv6xuo"
+    ],
+    "facts": [
+      {
+        "title": "全国首批纺织服装创意设计领航集聚区公布 我省一集聚区入选",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-1fv6xuo",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "fujian-gxt"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1fv6xuo",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "福建省工业和信息化厅"
+    ]
+  },
+  {
+    "id": "story-186n1bc",
+    "rootId": "src-3flznh",
+    "title": "中央网信办举行第三届法律顾问颁证仪式暨法律顾问座谈会",
+    "digest": "中央网信办举行第三届法律顾问颁证仪式暨法律顾问座谈会",
+    "latest": "中央网信办举行第三届法律顾问颁证仪式暨法律顾问座谈会",
+    "memberIds": [
+      "src-3flznh"
+    ],
+    "facts": [
+      {
+        "title": "中央网信办举行第三届法律顾问颁证仪式暨法律顾问座谈会",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-3flznh",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cac-policy"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-3flznh",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中央网信办政策与要闻"
+    ]
+  },
+  {
+    "id": "story-g50925",
+    "rootId": "src-13tf84l",
+    "title": "视频丨算力网建设迎4万亿元投资新机遇 国产算力产业加速发展",
+    "digest": "视频丨算力网建设迎4万亿元投资新机遇 国产算力产业加速发展",
+    "latest": "视频丨算力网建设迎4万亿元投资新机遇 国产算力产业加速发展",
+    "memberIds": [
+      "src-13tf84l"
+    ],
+    "facts": [
+      {
+        "title": "视频丨算力网建设迎4万亿元投资新机遇 国产算力产业加速发展",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-13tf84l",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cac-policy"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-13tf84l",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中央网信办政策与要闻"
+    ]
+  },
+  {
+    "id": "story-odllhb",
+    "rootId": "src-a4dvxm",
+    "title": "年终报道丨“十五五”开局之年，看中国经济向新向优向好答卷",
+    "digest": "年终报道丨“十五五”开局之年，看中国经济向新向优向好答卷",
+    "latest": "年终报道丨“十五五”开局之年，看中国经济向新向优向好答卷",
+    "memberIds": [
+      "src-a4dvxm"
+    ],
+    "facts": [
+      {
+        "title": "年终报道丨“十五五”开局之年，看中国经济向新向优向好答卷",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-a4dvxm",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cac-policy"
+    ],
+    "firstPublishedAt": "2026-12-17T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-a4dvxm",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中央网信办政策与要闻"
+    ]
+  },
+  {
     "id": "story-19oiffh",
     "rootId": "src-1spjeyn",
-    "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
-    "digest": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”. In the past 11 and a half months there have been an unprecedented number of days above 30C, with the heat particularly focused in the south. Continue reading...",
-    "latest": "Average mean temperature expected to be about 10.25C, beating record set last year This year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK climate history”. In the past 11 and a half months there have been an unprecedented number of days above 30C, with the heat particularly focused in the south. Continue reading...",
+    "title": "英国气象局称，2026年可能是英国有记录以来最热的一年",
+    "digest": "英国气象局预测，2026年英国平均气温将达到或超过10.25摄氏度，超过去年创下的10.10摄氏度纪录，成为1884年有记录以来最热的一年。过去11个半月内，超过30摄氏度的天数创下新高，高温尤其集中在南部；英格兰预计平均气温为11.38摄氏度，威尔士也将刷新纪录。气象局将主要原因归于人类活动导致的气候危机，并称今年厄尔尼诺对英国的影响迄今可忽略。欧盟哥白尼气候变化服务局估计，2026年有超过70%的概率与2024年一样热或更热。",
+    "latest": "英国气象局预测，2026年英国平均气温将达到或超过10.25摄氏度，超过去年创下的10.10摄氏度纪录，成为1884年有记录以来最热的一年。过去11个半月内，超过30摄氏度的天数创下新高，高温尤其集中在南部；英格兰预计平均气温为11.38摄氏度，威尔士也将刷新纪录。气象局将主要原因归于人类活动导致的气候危机，并称今年厄尔尼诺对英国的影响迄今可忽略。欧盟哥白尼气候变化服务局估计，2026年有超过70%的概率与2024年一样热或更热。",
     "memberIds": [
       "src-1spjeyn"
     ],
     "facts": [
       {
-        "title": "2026 likely to have been UK’s ",
+        "title": "英国气象局称，2026年可能是英国有记录以来最热的一年",
         "subject": "",
         "action": "",
         "object": "",
@@ -126642,15 +127674,15 @@
   {
     "id": "story-1bq35zk",
     "rootId": "src-wsj6dl",
-    "title": "HKEX Welcomes First Leveraged and Inverse Products Tracking HKEX Tech 100 Index",
-    "digest": "HKEX Welcomes First Leveraged and Inverse Products Tracking HKEX Tech 100 Index",
-    "latest": "HKEX Welcomes First Leveraged and Inverse Products Tracking HKEX Tech 100 Index",
+    "title": "香港交易所欢迎首只追踪香港交易所科技100指数的杠杆及反向产品",
+    "digest": "香港交易所欢迎首只追踪香港交易所科技100指数的杠杆及反向产品",
+    "latest": "香港交易所欢迎首只追踪香港交易所科技100指数的杠杆及反向产品",
     "memberIds": [
       "src-wsj6dl"
     ],
     "facts": [
       {
-        "title": "HKEX Welcomes First Leveraged ",
+        "title": "香港交易所欢迎首只追踪香港交易所科技100指数的杠杆及反向产",
         "subject": "",
         "action": "",
         "object": "",
@@ -126685,15 +127717,15 @@
   {
     "id": "story-12l5m24",
     "rootId": "src-1rcxen4",
-    "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-    "digest": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, hoping to build on a landmark climate litigation precedent. Continue reading...",
-    "latest": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, hoping to build on a landmark climate litigation precedent. Continue reading...",
+    "title": "面临洪水风险的秘鲁人针对德国能源公司提起最新气候诉讼",
+    "digest": "四名居住在秘鲁安第斯城市瓦拉斯的居民本周向德国埃森地区法院起诉能源公司RWE，要求其按历史温室气体排放比例出资支持防洪工程，例如降低帕尔卡科查湖水位或加固拦水坝。四人中三人为女性，均位于法院指定专家报告认定的洪水风险区内。该案延续秘鲁向导Saúl Luciano Lliuya自2015年对RWE提起的类似诉讼；法院2025年认定其住宅洪水风险不足以触发索赔，但承认主要排放者可能依德国民法承担气候损害责任。RWE表示其设施一直依法运营，并称德国联邦法院今年已驳回企业就合法排放二氧化碳承担气候责任的主张。",
+    "latest": "四名居住在秘鲁安第斯城市瓦拉斯的居民本周向德国埃森地区法院起诉能源公司RWE，要求其按历史温室气体排放比例出资支持防洪工程，例如降低帕尔卡科查湖水位或加固拦水坝。四人中三人为女性，均位于法院指定专家报告认定的洪水风险区内。该案延续秘鲁向导Saúl Luciano Lliuya自2015年对RWE提起的类似诉讼；法院2025年认定其住宅洪水风险不足以触发索赔，但承认主要排放者可能依德国民法承担气候损害责任。RWE表示其设施一直依法运营，并称德国联邦法院今年已驳回企业就合法排放二氧化碳承担气候责任的主张。",
     "memberIds": [
       "src-1rcxen4"
     ],
     "facts": [
       {
-        "title": "Peruvians living with flood ri",
+        "title": "面临洪水风险的秘鲁人针对德国能源公司提起最新气候诉讼",
         "subject": "",
         "action": "",
         "object": "",
@@ -126723,6 +127755,710 @@
     "signalCount": 0,
     "sourceNames": [
       "卫报气候专题（限定 ESG）"
+    ]
+  },
+  {
+    "id": "story-1k4as8k",
+    "rootId": "src-441yo8",
+    "title": "Australia to Invest A$1 Billion in Clean Fuel Sector to Decarbonize Hard-to-Electrify Industries",
+    "digest": "The Australian Renewable Energy Agency (ARENA) announced the launch of its new Cleaner Fuel Program",
+    "latest": "The Australian Renewable Energy Agency (ARENA) announced the launch of its new Cleaner Fuel Program",
+    "memberIds": [
+      "src-441yo8"
+    ],
+    "facts": [
+      {
+        "title": "Australia to Invest A$1 Billio",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-441yo8",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "esgtoday"
+    ],
+    "firstPublishedAt": "2026-12-17T10:14:15.000Z",
+    "latestPublishedAt": "2026-12-17T10:14:15.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-441yo8",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "ESG Today（全球 ESG 新闻）"
+    ]
+  },
+  {
+    "id": "story-5wbuex",
+    "rootId": "src-1l366b5",
+    "title": "SFC shares latest data on Hong Kong’s 2026 markets",
+    "digest": "",
+    "latest": "",
+    "memberIds": [
+      "src-1l366b5"
+    ],
+    "facts": [
+      {
+        "title": "SFC shares latest data on Hong",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "香港证监会（SFC）新闻稿",
+        "materialId": "src-1l366b5",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "sfc-hk"
+    ],
+    "firstPublishedAt": "2026-12-17T10:42:33.000Z",
+    "latestPublishedAt": "2026-12-17T10:42:33.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1l366b5",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "香港证监会（SFC）新闻稿"
+    ]
+  },
+  {
+    "id": "story-1c7na2v",
+    "rootId": "src-1rllyij",
+    "title": "How Tariffs Inflate the Carbon Emissions that Companies Report",
+    "digest": "Guest post by: Rachel Delacour, Founder and CEO of Sweep On November 25",
+    "latest": "Guest post by: Rachel Delacour, Founder and CEO of Sweep On November 25",
+    "memberIds": [
+      "src-1rllyij"
+    ],
+    "facts": [
+      {
+        "title": "How Tariffs Inflate the Carbon",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-1rllyij",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "esgtoday"
+    ],
+    "firstPublishedAt": "2026-12-17T10:54:16.000Z",
+    "latestPublishedAt": "2026-12-17T10:54:16.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1rllyij",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "ESG Today（全球 ESG 新闻）"
+    ]
+  },
+  {
+    "id": "story-y9juxn",
+    "rootId": "src-cietts",
+    "title": "PwC: Healthcare M&A in 2027 to Focus on Portfolio Strategy, Financial Sustainability - HCI Innovation Group",
+    "digest": "PwC: Healthcare M&A in 2027 to Focus on Portfolio Strategy, Financial Sustainability    HCI Innovation Group",
+    "latest": "PwC: Healthcare M&A in 2027 to Focus on Portfolio Strategy, Financial Sustainability    HCI Innovation Group",
+    "memberIds": [
+      "src-cietts"
+    ],
+    "facts": [
+      {
+        "title": "PwC: Healthcare M&A in 2027 to",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "普华永道（PwC）ESG 洞察（Google News 检索）",
+        "materialId": "src-cietts",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "pwc-esg"
+    ],
+    "firstPublishedAt": "2026-12-17T12:03:31.000Z",
+    "latestPublishedAt": "2026-12-17T12:03:31.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-cietts",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "普华永道（PwC）ESG 洞察（Google News 检索）"
+    ]
+  },
+  {
+    "id": "story-53p9cq",
+    "rootId": "src-wuw5ps",
+    "title": "Octopus Expands U.S. Clean Energy Footprint with Acquisition of California, Illinois Solar Farms",
+    "digest": "UK-based renewable energy company Octopus Energy Generation announced the acquisition of two solar farms in",
+    "latest": "UK-based renewable energy company Octopus Energy Generation announced the acquisition of two solar farms in",
+    "memberIds": [
+      "src-wuw5ps"
+    ],
+    "facts": [
+      {
+        "title": "Octopus Expands U.S. Clean Ene",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-wuw5ps",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "esgtoday"
+    ],
+    "firstPublishedAt": "2026-12-17T13:23:38.000Z",
+    "latestPublishedAt": "2026-12-17T13:23:38.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-wuw5ps",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "ESG Today（全球 ESG 新闻）"
+    ]
+  },
+  {
+    "id": "story-1rcytmd",
+    "rootId": "src-1aizmga",
+    "title": "Modvion Raises €11 Million to Build Taller Wind Turbine Towers out of Wood",
+    "digest": "Wooden wind turbine tower technology developer Modvion announced that it has raised €11 million (USD$11.8",
+    "latest": "Wooden wind turbine tower technology developer Modvion announced that it has raised €11 million (USD$11.8",
+    "memberIds": [
+      "src-1aizmga"
+    ],
+    "facts": [
+      {
+        "title": "Modvion Raises €11 Million to ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-1aizmga",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "esgtoday"
+    ],
+    "firstPublishedAt": "2026-12-17T14:26:16.000Z",
+    "latestPublishedAt": "2026-12-17T14:26:16.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1aizmga",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "ESG Today（全球 ESG 新闻）"
+    ]
+  },
+  {
+    "id": "story-12pa7nh",
+    "rootId": "src-cp36cr",
+    "title": "ESMA Finds Widespread Gaps in Corporate Net Zero and Climate Transition Disclosures",
+    "digest": "More than half of companies disclosing net zero targets under the European Sustainability Reporting Standards",
+    "latest": "More than half of companies disclosing net zero targets under the European Sustainability Reporting Standards",
+    "memberIds": [
+      "src-cp36cr"
+    ],
+    "facts": [
+      {
+        "title": "ESMA Finds Widespread Gaps in ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-cp36cr",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "esgtoday"
+    ],
+    "firstPublishedAt": "2026-12-17T15:39:56.000Z",
+    "latestPublishedAt": "2026-12-17T15:39:56.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-cp36cr",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "ESG Today（全球 ESG 新闻）"
+    ]
+  },
+  {
+    "id": "story-1fegaqg",
+    "rootId": "src-1b2h04s",
+    "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+    "digest": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new competitors.",
+    "latest": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new competitors.",
+    "memberIds": [
+      "src-1b2h04s"
+    ],
+    "facts": [
+      {
+        "title": "China’s Rising Fashion Stars: ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-1b2h04s",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mckinsey-sustainability"
+    ],
+    "firstPublishedAt": "2026-12-17T16:00:00.000Z",
+    "latestPublishedAt": "2026-12-17T16:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1b2h04s",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "麦肯锡可持续发展洞察"
+    ]
+  },
+  {
+    "id": "story-18p6lu5",
+    "rootId": "src-1b1vjn0",
+    "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+    "digest": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”… The post Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature appeared first on Carbon Brief .",
+    "latest": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”… The post Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature appeared first on Carbon Brief .",
+    "memberIds": [
+      "src-1b1vjn0"
+    ],
+    "facts": [
+      {
+        "title": "Q&A: What Andy Burnham’s UK ‘1",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Carbon Brief",
+        "materialId": "src-1b1vjn0",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "carbon-brief"
+    ],
+    "firstPublishedAt": "2026-12-17T17:56:27.000Z",
+    "latestPublishedAt": "2026-12-17T17:56:27.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1b1vjn0",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "Carbon Brief"
+    ]
+  },
+  {
+    "id": "story-11iio3d",
+    "rootId": "src-15ofsfe",
+    "title": "Traditional shrimp ponds become smart wetlands to curb Hong Kong flooding",
+    "digest": "Traditional shrimp ponds become smart wetlands to curb Hong Kong flooding",
+    "latest": "Traditional shrimp ponds become smart wetlands to curb Hong Kong flooding",
+    "memberIds": [
+      "src-15ofsfe"
+    ],
+    "facts": [
+      {
+        "title": "Traditional shrimp ponds becom",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Eco-Business（亚洲 ESG 新闻）",
+        "materialId": "src-15ofsfe",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "eco-business"
+    ],
+    "firstPublishedAt": "2026-12-18T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-18T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-15ofsfe",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "Eco-Business（亚洲 ESG 新闻）"
+    ]
+  },
+  {
+    "id": "story-1gb7uz6",
+    "rootId": "src-17s9lrf",
+    "title": "生态环境部召开部常务会议2026-12-18",
+    "digest": "生态环境部召开部常务会议2026-12-18",
+    "latest": "生态环境部召开部务会议2026-12-18",
+    "memberIds": [
+      "src-17s9lrf",
+      "src-pjfbrl"
+    ],
+    "facts": [
+      {
+        "title": "生态环境部召开部常务会议2026-12-18",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中国生态环境部新闻",
+        "materialId": "src-17s9lrf",
+        "extractionStatus": "unverified"
+      },
+      {
+        "title": "生态环境部召开部务会议2026-12-18",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中国生态环境部新闻",
+        "materialId": "src-pjfbrl",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mee-china"
+    ],
+    "firstPublishedAt": "2026-12-18T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-18T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-17s9lrf",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      },
+      {
+        "memberId": "src-pjfbrl",
+        "relation": "SAME_STORY",
+        "confidence": 0.8894991799933215
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中国生态环境部新闻"
+    ]
+  },
+  {
+    "id": "story-e2pxx8",
+    "rootId": "src-1agv4s0",
+    "title": "2027年甘草及甘草制品出口配额公开招标投标企业名单",
+    "digest": "2027年甘草及甘草制品出口配额公开招标投标企业名单",
+    "latest": "2027年甘草及甘草制品出口配额公开招标投标企业名单",
+    "memberIds": [
+      "src-1agv4s0"
+    ],
+    "facts": [
+      {
+        "title": "2027年甘草及甘草制品出口配额公开招标投标企业名单",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中国商务部政策发布",
+        "materialId": "src-1agv4s0",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "mofcom-china"
+    ],
+    "firstPublishedAt": "2026-12-18T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-18T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1agv4s0",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中国商务部政策发布"
+    ]
+  },
+  {
+    "id": "story-1h0yjwt",
+    "rootId": "src-14djik4",
+    "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
+    "digest": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
+    "latest": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
+    "memberIds": [
+      "src-14djik4"
+    ],
+    "facts": [
+      {
+        "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-14djik4",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cac-policy"
+    ],
+    "firstPublishedAt": "2026-12-18T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-18T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-14djik4",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中央网信办政策与要闻"
+    ]
+  },
+  {
+    "id": "story-1al45fv",
+    "rootId": "src-1808knm",
+    "title": "庄荣文：着力推进全面从严治党任务部署在网信领域取得扎实成效",
+    "digest": "庄荣文：着力推进全面从严治党任务部署在网信领域取得扎实成效",
+    "latest": "庄荣文：着力推进全面从严治党任务部署在网信领域取得扎实成效",
+    "memberIds": [
+      "src-1808knm"
+    ],
+    "facts": [
+      {
+        "title": "庄荣文：着力推进全面从严治党任务部署在网信领域取得扎实成效",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-1808knm",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "cac-policy"
+    ],
+    "firstPublishedAt": "2026-12-18T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-18T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-1808knm",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "中央网信办政策与要闻"
+    ]
+  },
+  {
+    "id": "story-1nu2jyp",
+    "rootId": "src-3ilhbm",
+    "title": "AIIB Expands 2027 Bond Funding Program, Reflecting Growing Financing Activities",
+    "digest": "The Asian Infrastructure Investment Bank (AIIB) plans to expand its funding program to about USD15 billion in 2027, compared with USD11 billion in 2026. The increase reflects the Bank’s growing financing activities as it responds to client demand under its Economic Resilience Facility and continues to scale up its operations in support of sustainable infrastructure development across Asia and beyond.",
+    "latest": "The Asian Infrastructure Investment Bank (AIIB) plans to expand its funding program to about USD15 billion in 2027, compared with USD11 billion in 2026. The increase reflects the Bank’s growing financing activities as it responds to client demand under its Economic Resilience Facility and continues to scale up its operations in support of sustainable infrastructure development across Asia and beyond.",
+    "memberIds": [
+      "src-3ilhbm"
+    ],
+    "facts": [
+      {
+        "title": "AIIB Expands 2027 Bond Funding",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "亚洲基础设施投资银行（AIIB）新闻",
+        "materialId": "src-3ilhbm",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "aiib-news"
+    ],
+    "firstPublishedAt": "2026-12-18T00:00:00.000Z",
+    "latestPublishedAt": "2026-12-18T00:00:00.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-3ilhbm",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "亚洲基础设施投资银行（AIIB）新闻"
+    ]
+  },
+  {
+    "id": "story-1ljvgp",
+    "rootId": "src-wrfsu9",
+    "title": "New speech by Elisa Ng: Keynote address at Hong Kong REITS Association Seminar",
+    "digest": "",
+    "latest": "",
+    "memberIds": [
+      "src-wrfsu9"
+    ],
+    "facts": [
+      {
+        "title": "New speech by Elisa Ng: Keynot",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "香港证监会（SFC）新闻稿",
+        "materialId": "src-wrfsu9",
+        "extractionStatus": "unverified"
+      }
+    ],
+    "participants": [
+      "sfc-hk"
+    ],
+    "firstPublishedAt": "2026-12-18T03:54:23.000Z",
+    "latestPublishedAt": "2026-12-18T03:54:23.000Z",
+    "heat": 0,
+    "relations": [
+      {
+        "memberId": "src-wrfsu9",
+        "relation": "SAME_OCCURRENCE",
+        "confidence": 1
+      }
+    ],
+    "heat6hAgo": 0,
+    "trend": "unknown",
+    "trendPct": null,
+    "badges": [],
+    "signalCount": 0,
+    "sourceNames": [
+      "香港证监会（SFC）新闻稿"
     ]
   }
 ]

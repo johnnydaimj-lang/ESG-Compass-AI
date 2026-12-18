@@ -1,5 +1,841 @@
 [
   {
+    "id": "src-wrfsu9",
+    "title": "New speech by Elisa Ng: Keynote address at Hong Kong REITS Association Seminar",
+    "summary": "",
+    "contentType": "政策",
+    "region": "香港",
+    "publishedAt": "2026-12-18T03:54:23.000Z",
+    "importanceLevel": "中",
+    "sourceName": "香港证监会（SFC）新闻稿",
+    "sourceUrl": "https://www.sfc.hk/en/RSS-Feeds/Press-releases",
+    "articleUrl": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR215",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "Elisa Ng的新演讲：在香港REITS协会研讨会上的主题演讲",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 2,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-1ljvgp",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "香港"
+      ],
+      "fact": {
+        "title": "New speech by Elisa Ng: Keynot",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "香港证监会（SFC）新闻稿",
+        "materialId": "src-wrfsu9",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-15ofsfe",
+    "title": "Traditional shrimp ponds become smart wetlands to curb Hong Kong flooding",
+    "summary": "Traditional shrimp ponds become smart wetlands to curb Hong Kong flooding",
+    "contentType": "观点",
+    "region": "亚洲",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "Eco-Business（亚洲 ESG 新闻）",
+    "sourceUrl": "https://www.eco-business.com/news/",
+    "articleUrl": "https://www.eco-business.com/news/traditional-shrimp-ponds-become-smart-wetlands-to-curb-hong-kong-flooding/",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "传统虾塘变身智慧湿地，以遏制香港洪涝",
+    "summaryZh": "传统虾塘变身智慧湿地，以遏制香港洪涝",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 18,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-11iio3d",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "亚洲"
+      ],
+      "fact": {
+        "title": "Traditional shrimp ponds becom",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Eco-Business（亚洲 ESG 新闻）",
+        "materialId": "src-15ofsfe",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-17s9lrf",
+    "title": "生态环境部召开部常务会议2026-12-18",
+    "summary": "生态环境部召开部常务会议2026-12-18",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "中国生态环境部新闻",
+    "sourceUrl": "https://www.mee.gov.cn/ywdt/hjywnews/",
+    "articleUrl": "https://www.mee.gov.cn/ywdt/hjywnews/202612/t20261218_1190124.shtml",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "生态环境部召开部常务会议2026-12-18",
+    "summaryZh": "生态环境部召开部常务会议2026-12-18",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 8,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1gb7uz6",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "生态环境部召开部常务会议2026-12-18",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中国生态环境部新闻",
+        "materialId": "src-17s9lrf",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-pjfbrl",
+    "title": "生态环境部召开部务会议2026-12-18",
+    "summary": "生态环境部召开部务会议2026-12-18",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "中国生态环境部新闻",
+    "sourceUrl": "https://www.mee.gov.cn/ywdt/hjywnews/",
+    "articleUrl": "https://www.mee.gov.cn/ywdt/hjywnews/202612/t20261218_1190122.shtml",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "生态环境部召开部务会议2026-12-18",
+    "summaryZh": "生态环境部召开部务会议2026-12-18",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 10,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1gb7uz6",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "生态环境部召开部务会议2026-12-18",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中国生态环境部新闻",
+        "materialId": "src-pjfbrl",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1agv4s0",
+    "title": "2027年甘草及甘草制品出口配额公开招标投标企业名单",
+    "summary": "2027年甘草及甘草制品出口配额公开招标投标企业名单",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "中国商务部政策发布",
+    "sourceUrl": "https://www.mofcom.gov.cn/zwgk/zcfb/",
+    "articleUrl": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_e855157f721145638d2b052fc8e62f70.html",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "2027年甘草及甘草制品出口配额公开招标投标企业名单",
+    "summaryZh": "2027年甘草及甘草制品出口配额公开招标投标企业名单",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 12,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-e2pxx8",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "2027年甘草及甘草制品出口配额公开招标投标企业名单",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中国商务部政策发布",
+        "materialId": "src-1agv4s0",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-14djik4",
+    "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
+    "summary": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "中央网信办政策与要闻",
+    "sourceUrl": "https://www.cac.gov.cn/",
+    "articleUrl": "https://www.cac.gov.cn/2026-12/18/c_1799346892001906.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
+    "summaryZh": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指示",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 10,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1h0yjwt",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "中央农村工作会议在京召开 习近平对做好“三农”工作作出重要指",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-14djik4",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1808knm",
+    "title": "庄荣文：着力推进全面从严治党任务部署在网信领域取得扎实成效",
+    "summary": "庄荣文：着力推进全面从严治党任务部署在网信领域取得扎实成效",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "中央网信办政策与要闻",
+    "sourceUrl": "https://www.cac.gov.cn/",
+    "articleUrl": "https://www.cac.gov.cn/2026-12/18/c_1799346875140361.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "庄荣文：着力推进全面从严治党任务部署在网信领域取得扎实成效",
+    "summaryZh": "庄荣文：着力推进全面从严治党任务部署在网信领域取得扎实成效",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 5,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1al45fv",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "庄荣文：着力推进全面从严治党任务部署在网信领域取得扎实成效",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-1808knm",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-3ilhbm",
+    "title": "AIIB Expands 2027 Bond Funding Program, Reflecting Growing Financing Activities",
+    "summary": "The Asian Infrastructure Investment Bank (AIIB) plans to expand its funding program to about USD15 billion in 2027, compared with USD11 billion in 2026. The increase reflects the Bank’s growing financing activities as it responds to client demand under its Economic Resilience Facility and continues to scale up its operations in support of sustainable infrastructure development across Asia and beyond.",
+    "contentType": "行业",
+    "region": "全球",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "亚洲基础设施投资银行（AIIB）新闻",
+    "sourceUrl": "https://www.aiib.org/en/news-events/media-center/news/2026.html",
+    "articleUrl": "https://www.aiib.org/en/news-events/news/2026/aiib-expands-2027-bond-funding-program-reflecting-growing-financing-activities.html",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "亚投行扩大2027年债券融资计划，反映融资活动日益增长",
+    "summaryZh": "亚洲基础设施投资银行（亚投行）计划将其融资计划在2027年扩大至约150亿美元，而2026年为110亿美元。这一增长反映了该行在应对其经济韧性机制下客户需求时融资活动的日益增长，以及其持续扩大业务规模以支持亚洲及其他地区可持续基础设施发展。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 55,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1nu2jyp",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "AIIB Expands 2027 Bond Funding",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "亚洲基础设施投资银行（AIIB）新闻",
+        "materialId": "src-3ilhbm",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1b1vjn0",
+    "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+    "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”… The post Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature appeared first on Carbon Brief .",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-17T17:56:27.000Z",
+    "importanceLevel": "中",
+    "sourceName": "Carbon Brief",
+    "sourceUrl": "https://www.carbonbrief.org/feed/",
+    "articleUrl": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "问答：Andy Burnham的英国“十年计划”对气候、能源和自然意味着什么",
+    "summaryZh": "英国首相Andy Burnham的新十年计划表示，该国将“不会回避应对”“国家安全”…… 文章《问答：Andy Burnham的英国“十年计划”对气候、能源和自然意味着什么》首先发表于Carbon Brief。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 20,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-18p6lu5",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Q&A: What Andy Burnham’s UK ‘1",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Carbon Brief",
+        "materialId": "src-1b1vjn0",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1b2h04s",
+    "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+    "summary": "For decades, international fashion companies have viewed China primarily as a major consumer market and a critical link in their global supply chains. Increasingly, however, they need to look at China through another lens: as a source of formidable new competitors.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-17T16:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "麦肯锡可持续发展洞察",
+    "sourceUrl": "https://www.mckinsey.com/rss",
+    "articleUrl": "https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "中国崛起的时尚新星：从国内冠军到全球挑战者",
+    "summaryZh": "几十年来，国际时尚公司主要将中国视为一个重要的消费市场和其全球供应链中的关键一环。然而，它们越来越需要从另一个视角看待中国：作为强大新竞争对手的来源。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 8,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-1fegaqg",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "China’s Rising Fashion Stars: ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-1b2h04s",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-cp36cr",
+    "title": "ESMA Finds Widespread Gaps in Corporate Net Zero and Climate Transition Disclosures",
+    "summary": "More than half of companies disclosing net zero targets under the European Sustainability Reporting Standards",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-17T15:39:56.000Z",
+    "importanceLevel": "中",
+    "sourceName": "ESG Today（全球 ESG 新闻）",
+    "sourceUrl": "https://www.esgtoday.com/",
+    "articleUrl": "https://www.esgtoday.com/esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures/?utm_source=rss&utm_medium=rss&utm_campaign=esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "ESMA发现企业净零和气候转型披露存在普遍差距",
+    "summaryZh": "欧洲证券和市场管理局（ESMA）对86家发行人2026年发布的可持续发展声明进行审查，发现超过半数披露净零目标的公司未完全符合ESRS对净零目标的定义，其中33%存在“重大偏差”，包括范围排除、缺少范围三减排目标，或依赖超过5%至10%允许阈值的移除量或碳信用。87%的公司披露至少一项科学碳目标，但仅24%为全部科学碳目标提供了充分解释；81%的公司报告已采用转型计划，但仅19%对计划各数据点提供了充分披露。ESMA表示，欧洲监管机构在审查2026财年可持续发展声明时将特别关注这些薄弱领域，并建议企业按ESRS定义使用净零术语、完整描述目标并补充转型计划的依赖关系和关键假设。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 67,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-12pa7nh",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "ESMA Finds Widespread Gaps in ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-cp36cr",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1aizmga",
+    "title": "Modvion Raises €11 Million to Build Taller Wind Turbine Towers out of Wood",
+    "summary": "Wooden wind turbine tower technology developer Modvion announced that it has raised €11 million (USD$11.8",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-17T14:26:16.000Z",
+    "importanceLevel": "中",
+    "sourceName": "ESG Today（全球 ESG 新闻）",
+    "sourceUrl": "https://www.esgtoday.com/",
+    "articleUrl": "https://www.esgtoday.com/modvion-raises-e11-million-to-build-taller-wind-turbine-towers-out-of-wood/?utm_source=rss&utm_medium=rss&utm_campaign=modvion-raises-e11-million-to-build-taller-wind-turbine-towers-out-of-wood",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "Modvion融资1100万欧元，以建造更高的木质风力涡轮机塔架",
+    "summaryZh": "瑞典木质风力涡轮机塔架开发商Modvion完成1100万欧元融资，资金将用于提升制造能力，并为计划中的Trollhättan工厂提供配套资金；该工厂获欧盟创新基金最高3910万欧元资助。Modvion采用层压单板木材制造模块化塔架，以替代传统钢和混凝土结构，并称其设计可降低风机制造排放、支持更高塔架。公司正与ENERCON和Vattenfall合作推进试点项目，计划在2028年安装一座支撑7兆瓦风机、轮毂高度175米的木质塔架。本轮由Move Energy和Climentum领投，Industrifonden担任瑞典领投方，Almi Invest GreenTech和Momentum等参与。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 36,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-1rcytmd",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Modvion Raises €11 Million to ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-1aizmga",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-wuw5ps",
+    "title": "Octopus Expands U.S. Clean Energy Footprint with Acquisition of California, Illinois Solar Farms",
+    "summary": "UK-based renewable energy company Octopus Energy Generation announced the acquisition of two solar farms in",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-17T13:23:38.000Z",
+    "importanceLevel": "中",
+    "sourceName": "ESG Today（全球 ESG 新闻）",
+    "sourceUrl": "https://www.esgtoday.com/",
+    "articleUrl": "https://www.esgtoday.com/octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms/?utm_source=rss&utm_medium=rss&utm_campaign=octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "Octopus通过收购加利福尼亚州和伊利诺伊州太阳能农场扩大美国清洁能源版图",
+    "summaryZh": "Octopus Energy Generation收购加利福尼亚州和伊利诺伊州两座太阳能农场，新增250兆瓦可再生能源装机容量，预计每年可为超过4万户美国家庭供电。其中加州项目装机67兆瓦并配套200兆瓦时电池储能，是Octopus在美国的首笔电池储能投资；伊利诺伊州项目装机183兆瓦且已开始发电，是该公司在该州的首笔可再生能源投资。交易通过Octopus管理的Sky基金完成，属于其到2030年在美国清洁能源领域投资20亿美元计划的一部分。此次收购距该公司以收购俄亥俄州和宾夕法尼亚州100兆瓦太阳能农场进入美国市场已有两年。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 40,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-53p9cq",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Octopus Expands U.S. Clean Ene",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-wuw5ps",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-cietts",
+    "title": "PwC: Healthcare M&A in 2027 to Focus on Portfolio Strategy, Financial Sustainability - HCI Innovation Group",
+    "summary": "PwC: Healthcare M&A in 2027 to Focus on Portfolio Strategy, Financial Sustainability HCI Innovation Group",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-17T12:03:31.000Z",
+    "importanceLevel": "中",
+    "sourceName": "普华永道（PwC）ESG 洞察（Google News 检索）",
+    "sourceUrl": "https://news.google.com/rss/search?q=%22PwC%22+%28ESG+OR+sustainability+OR+%22climate+risk%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONHlabnNQd1Y4X2laUlRDUHk2NDh1WXZhc1RFNGt1RzJ5b2JPSElaUEJlLU5PdUwxdE4wd3dENVUtc2h1MGRrSmlHOWVlaVliWHptY0dsbXJLaEdHNzVMRXpEZ2hremJSSVV6UnRIV2dyY01nSGJfcUl3RkFpM0xRU3ByWnhaR3FmRU5fRkM1OHlkaTQtdTJqTXh0WVlkY3BjbjFXWVVidlo4SHNvYTEwT29vTlRfQTNOOHRteTdzdjBVQzFxNXhxZkpCVFZaeVpXekI5X0dHM2gtd3had19CaTlfX1oyZDJ3RlNvUXRNSG5jM2V6aVQxWXBCSEVfcDA4YVE?oc=5",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "普华永道：2027年医疗保健并购将聚焦投资组合战略与财务可持续性 - HCI创新集团",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 12,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-y9juxn",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "PwC: Healthcare M&A in 2027 to",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "普华永道（PwC）ESG 洞察（Google News 检索）",
+        "materialId": "src-cietts",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1lq5xx2",
+    "title": "Alcazar Energy Raises $365 Million for New Renewable Energy Infrastructure Fund",
+    "summary": "Renewable energy infrastructure investment manager Alcazar Energy announced today that it has raised €341 million",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-17T12:00:05.000Z",
+    "importanceLevel": "中",
+    "sourceName": "ESG Today（全球 ESG 新闻）",
+    "sourceUrl": "https://www.esgtoday.com/",
+    "articleUrl": "https://www.esgtoday.com/alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund/?utm_source=rss&utm_medium=rss&utm_campaign=alcazar-energy-raises-365-million-for-new-renewable-energy-infrastructure-fund",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "Alcazar Energy为新可再生能源基础设施基金筹集3.65亿美元",
+    "summaryZh": "可再生能源基础设施投资管理公司Alcazar Energy在其第三只基金Alcazar Energy Partners III的首次关账中筹集3.41亿欧元（3.65亿美元），并获得现有投资者8200万欧元的附加有条件承诺，使基金募资额达到8.5亿欧元目标的一半。该基金将聚焦东欧、土耳其、北非和中亚的公用事业规模风电和太阳能项目的开发、建设和运营。投资者包括欧洲复兴开发银行、欧洲投资银行、国际金融公司、阿拉伯能源基金、德国复兴信贷集团子公司DEG和奥地利开发银行，现有投资者占当前承诺的90%以上。Alcazar表示，其前一只基金AEP-II于2024年以4.9亿美元完成关账。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 35,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-1o51cvl",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Alcazar Energy Raises $365 Mil",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-1lq5xx2",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1rllyij",
+    "title": "How Tariffs Inflate the Carbon Emissions that Companies Report",
+    "summary": "Guest post by: Rachel Delacour, Founder and CEO of Sweep On November 25",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-17T10:54:16.000Z",
+    "importanceLevel": "中",
+    "sourceName": "ESG Today（全球 ESG 新闻）",
+    "sourceUrl": "https://www.esgtoday.com/",
+    "articleUrl": "https://www.esgtoday.com/how-tariffs-inflate-the-carbon-emissions-that-companies-report/?utm_source=rss&utm_medium=rss&utm_campaign=how-tariffs-inflate-the-carbon-emissions-that-companies-report",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "关税如何抬高企业报告的碳排放量",
+    "summaryZh": "客座文章作者：Sweep 创始人兼首席执行官 Rachel Delacour，11月25日",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 18,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-1c7na2v",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "How Tariffs Inflate the Carbon",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-1rllyij",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1l366b5",
+    "title": "SFC shares latest data on Hong Kong’s 2026 markets",
+    "summary": "",
+    "contentType": "政策",
+    "region": "香港",
+    "publishedAt": "2026-12-17T10:42:33.000Z",
+    "importanceLevel": "中",
+    "sourceName": "香港证监会（SFC）新闻稿",
+    "sourceUrl": "https://www.sfc.hk/en/RSS-Feeds/Press-releases",
+    "articleUrl": "https://apps.sfc.hk/edistributionWeb/gateway/EN/news-and-announcements/news/doc?refNo=26PR214",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "SFC 分享香港2026年市场的最新数据",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 0,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-5wbuex",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "香港"
+      ],
+      "fact": {
+        "title": "SFC shares latest data on Hong",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "香港证监会（SFC）新闻稿",
+        "materialId": "src-1l366b5",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-441yo8",
+    "title": "Australia to Invest A$1 Billion in Clean Fuel Sector to Decarbonize Hard-to-Electrify Industries",
+    "summary": "The Australian Renewable Energy Agency (ARENA) announced the launch of its new Cleaner Fuel Program",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-17T10:14:15.000Z",
+    "importanceLevel": "中",
+    "sourceName": "ESG Today（全球 ESG 新闻）",
+    "sourceUrl": "https://www.esgtoday.com/",
+    "articleUrl": "https://www.esgtoday.com/australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries/?utm_source=rss&utm_medium=rss&utm_campaign=australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "澳大利亚将向清洁燃料领域投资10亿澳元，以推动难以电气化的行业脱碳",
+    "summaryZh": "澳大利亚可再生能源署（ARENA）启动清洁燃料计划，承诺投入10.5亿澳元（约6.74亿美元），支持生产低碳液体燃料的项目，重点为可持续航空燃料和可再生柴油。该计划旨在发展本土清洁燃料产业，减少澳大利亚对进口液体燃料的依赖，并让难以电气化的行业无需等待车队或基础设施改造即可开始减排。资金将按项目符合条件的低碳液体燃料产量发放，支持期限最长10年，以推动项目达到最终投资决定并进入商业生产。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 54,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-1k4as8k",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Australia to Invest A$1 Billio",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "ESG Today（全球 ESG 新闻）",
+        "materialId": "src-441yo8",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-19l6jjk",
+    "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+    "summary": "Corals around the world also at risk, new report says, with bleaching of 30% of corals across Australia’s world heritage site forecast Get our breaking news email , free app or daily news podcast The entire length of Australia’s Great Barrier Reef is at risk of suffering severe coral bleaching in the coming months as reefs around the world face a fifth global heat stress event driven by the climate crisis, according to new forecasts.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-17T06:45:48.000Z",
+    "importanceLevel": "中",
+    "sourceName": "卫报气候专题（限定 ESG）",
+    "sourceUrl": "https://www.theguardian.com/environment/climate-crisis/rss",
+    "articleUrl": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-17T06:05:33.183Z",
+    "titleZh": "大堡礁在第五次全球热应激事件中面临严重珊瑚白化",
+    "summaryZh": "开普敦大学气候风险实验室的最新预测显示，未来数月大堡礁全线面临严重珊瑚白化风险，预计到2月所有礁区至少有30%的珊瑚可能白化。报告将风险主要归因于人为气候危机，并称厄尔尼诺带来额外热量；预测还显示，到5月珊瑚三角区过半礁区和西印度洋全部礁区将面临同样风险。澳大利亚气象局预计3月大堡礁沿岸累积热应激约为16个度加热周，而热敏感珊瑚在8个度加热周时可能死亡。联邦环境部长默里·瓦特宣布一项2460万澳元的水质改善拨款计划，称其有助于珊瑚礁的韧性和恢复。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 53,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-zn1bfz",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Great Barrier Reef faces sever",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "卫报气候专题（限定 ESG）",
+        "materialId": "src-19l6jjk",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-1rcxen4",
     "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
     "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy company RWE. Three women and one man are filing a claim this week at a court in Essen, home of RWE’s headquarters in Germany, hoping to build on a landmark climate litigation precedent.",
@@ -13,12 +849,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
     "titleZh": "面临洪水风险的秘鲁人针对德国能源公司提起最新气候诉讼",
-    "summaryZh": "四名居住在秘鲁安第斯城市瓦拉斯的居民本周向德国埃森地区法院起诉能源公司RWE，要求其按历史温室气体排放比例出资支持防洪工程，例如降低帕尔卡科查湖水位或加固拦水坝。四人中三人为女性，均位于法院指定专家报告认定的洪水风险区内。该案延续秘鲁向导Saúl Luciano Lliuya自2015年对RWE提起的类似诉讼；法院2025年认定其住宅洪水风险不足以触发索赔，但承认主要排放者可能依德国民法承担气候损害责任。RWE表示其设施一直依法运营，并称德国联邦法院今年已驳回企业就合法排放二氧化碳承担气候责任的主张。",
+    "summaryZh": "四名居住在秘鲁安第斯城市瓦拉斯的居民本周在德国埃森法院对德国能源公司RWE提起诉讼，要求法院判令RWE按其历史温室气体排放比例出资支持防洪设施。原告位于帕尔卡科查冰川湖下游，该湖因气候变暖而水位升高，他们希望资金用于降低湖面水位或加固拦水坝等项目。此案建立在秘鲁向导萨乌尔·卢西亚诺·柳亚自2015年对RWE提起的类似诉讼之上；法院2025年认定柳亚住宅的洪水风险不足以触发法律请求，但承认主要排放者可能依据德国民法被追责。RWE表示，其工厂一直依法运营，并称德国联邦法院今年已原则上驳回企业就合法排放承担气候责任的设想。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 63,
+      "score": 60,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -30,7 +866,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Peruvians living with flood ri",
+        "title": "面临洪水风险的秘鲁人针对德国能源公司提起最新气候诉讼",
         "subject": "",
         "action": "",
         "object": "",
@@ -56,13 +892,9 @@
     "articleUrl": "https://www.hkex.com.hk/News/News-Release/2026/261217news?sc_lang=en",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "香港交易所欢迎首只追踪香港交易所科技100指数的杠杆及反向产品",
-    "summaryZh": "香港交易所欢迎首只追踪香港交易所科技100指数的杠杆及反向产品",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -74,7 +906,7 @@
         "香港"
       ],
       "fact": {
-        "title": "HKEX Welcomes First Leveraged ",
+        "title": "香港交易所欢迎首只追踪香港交易所科技100指数的杠杆及反向产",
         "subject": "",
         "action": "",
         "object": "",
@@ -85,7 +917,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "香港交易所欢迎首只追踪香港交易所科技100指数的杠杆及反向产品",
+    "summaryZh": "香港交易所欢迎首只追踪香港交易所科技100指数的杠杆及反向产品"
   },
   {
     "id": "src-1spjeyn",
@@ -101,12 +937,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
     "titleZh": "英国气象局称，2026年可能是英国有记录以来最热的一年",
-    "summaryZh": "英国气象局预测，2026年英国平均气温将达到或超过10.25摄氏度，超过去年创下的10.10摄氏度纪录，成为1884年有记录以来最热的一年。过去11个半月内，超过30摄氏度的天数创下新高，高温尤其集中在南部；英格兰预计平均气温为11.38摄氏度，威尔士也将刷新纪录。气象局将主要原因归于人类活动导致的气候危机，并称今年厄尔尼诺对英国的影响迄今可忽略。欧盟哥白尼气候变化服务局估计，2026年有超过70%的概率与2024年一样热或更热。",
+    "summaryZh": "英国气象局预测，2026年英国平均气温将达到或超过10.25摄氏度，超过去年创下的10.10摄氏度纪录，成为1884年有记录以来最热的一年。气象局称，今年创纪录高温的主要原因是人类活动导致的气候危机，厄尔尼诺的影响迄今可以忽略；2月至9月多数月份气温比1991至2020年平均值高出1摄氏度以上。英格兰预计平均气温为11.38摄氏度，威尔士也将创纪录，苏格兰和北爱尔兰可能进入各自最热年份前十。欧盟哥白尼气候变化服务局称，2026年有超过70%的概率与2024年一样热或更热。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 35,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -118,7 +954,7 @@
         "全球"
       ],
       "fact": {
-        "title": "2026 likely to have been UK’s ",
+        "title": "英国气象局称，2026年可能是英国有记录以来最热的一年",
         "subject": "",
         "action": "",
         "object": "",
@@ -150,7 +986,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 36,
+      "score": 30,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -162,7 +998,7 @@
         "亚洲"
       ],
       "fact": {
-        "title": "Investigation links deforestat",
+        "title": "调查将印度尼西亚婆罗洲的森林砍伐与美国房车行业联系起来",
         "subject": "",
         "action": "",
         "object": "",
@@ -188,13 +1024,9 @@
     "articleUrl": "https://www.bcg.com/publications/2026/rich-messaging-customer-engagement",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "在信息传递时代引领前行",
-    "summaryZh": "在信息传递时代引领前行",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 2,
+      "score": 0,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -206,13 +1038,897 @@
         "全球"
       ],
       "fact": {
-        "title": "Leading in the Age of Messagin",
+        "title": "在信息传递时代引领前行",
         "subject": "",
         "action": "",
         "object": "",
         "occurredAt": null,
         "sourceAttribution": "BCG 可持续发展洞察",
         "materialId": "src-1yeumft",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "在信息传递时代引领前行",
+    "summaryZh": "在信息传递时代引领前行"
+  },
+  {
+    "id": "src-cujk5r",
+    "title": "December 2026 SRG recordings and meeting slides available",
+    "summary": "December 2026 SRG recordings and meeting slides available",
+    "contentType": "政策",
+    "region": "全球",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "IFRS / ISSB 新闻",
+    "sourceUrl": "https://www.ifrs.org/news-and-events/news/",
+    "articleUrl": "https://www.ifrs.org/content/ifrs/home/news-and-events/calendar/2026/december/ifrs-sustainability-reference-group.html",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "2026年12月 SRG 录音和会议幻灯片已发布",
+    "summaryZh": "2026年12月 SRG 录音和会议幻灯片已发布",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 6,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-echu07",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "December 2026 SRG recordings a",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "IFRS / ISSB 新闻",
+        "materialId": "src-cujk5r",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-13j8882",
+    "title": "Nikola Johnny Mirkovic | Unsplash 17 Dec 2026 COP31 Climate Summit drove forward the electric era and delivery of climate pledges. But much more is needed Opinion",
+    "summary": "Nikola Johnny Mirkovic | Unsplash 17 Dec 2026 COP31 Climate Summit drove forward the electric era and delivery of climate pledges.",
+    "contentType": "政策",
+    "region": "全球",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "联合国气候变化框架公约（UNFCCC）新闻",
+    "sourceUrl": "https://unfccc.int/news",
+    "articleUrl": "https://unfccc.int/news/cop31-climate-summit-drove-forward-the-electric-era-and-delivery-of-climate-pledges-but-much-more-is",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "Nikola Johnny Mirkovic | Unsplash 2026年12月17日 COP31气候峰会推动了电动时代和气候承诺的落实。但仍需要更多努力 观点",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 10,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-thgmtr",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Nikola Johnny Mirkovic | Unspl",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "联合国气候变化框架公约（UNFCCC）新闻",
+        "materialId": "src-13j8882",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-16oahwp",
+    "title": "EIOPA Publishes Peer Review of Reinsurance Supervision: A Push for European Supervisory Convergence",
+    "summary": "EIOPA Publishes Peer Review of Reinsurance Supervision: A Push for European Supervisory Convergence",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "世达（Skadden）洞察",
+    "sourceUrl": "https://www.skadden.com/insights",
+    "articleUrl": "https://www.skadden.com/insights/publications/2026/12/eiopa-publishes-peer-review-of-reinsurance-supervision",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "EIOPA 发布再保险监管同行评审：推动欧洲监管趋同",
+    "summaryZh": "EIOPA于2026年12月10日发布同行评审，评估27个欧洲国家主管机构依据Solvency II监管保险公司使用再保险作为风险缓释工具的情况。评审认为各国已将相关要求转化为国内立法和监管实践，但部分机构依赖判断和经验、缺乏书面且可审计的指引，因此建议8个机构制定或强化书面内部指引。评审还指出，监管机构在合同签署前提前介入可促使合同保障更严格，并关注再保险链条可见性有限及非传统再保险结构可能带来的资本减免与风险转移不匹配问题。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 43,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1ftfia1",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "EIOPA Publishes Peer Review of",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "世达（Skadden）洞察",
+        "materialId": "src-16oahwp",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1hfpqz4",
+    "title": "Skadden’s Third Annual Texas Energy Conference: Energy Policy, the Texas Grid, Capital Markets and Redomiciling to Texas",
+    "summary": "Skadden’s Third Annual Texas Energy Conference: Energy Policy, the Texas Grid, Capital Markets and Redomiciling to Texas",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "世达（Skadden）洞察",
+    "sourceUrl": "https://www.skadden.com/insights",
+    "articleUrl": "https://www.skadden.com/insights/publications/2026/12/skaddens-third-annual-texas-energy-conference",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "世达律师事务所第三届年度得克萨斯能源会议：能源政策、得克萨斯电网、资本市场及迁址得克萨斯",
+    "summaryZh": "世达律师事务所第三届年度得克萨斯能源会议：能源政策、得克萨斯电网、资本市场及迁址得克萨斯",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 4,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-pnc6oz",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Skadden’s Third Annual Texas E",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "世达（Skadden）洞察",
+        "materialId": "src-1hfpqz4",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1cj3h1f",
+    "title": "关于印发《政府会计准则制度解释第8号》的通知",
+    "summary": "关于印发《政府会计准则制度解释第8号》的通知",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "财政部政策发布",
+    "sourceUrl": "https://www.mof.gov.cn/zhengwuxinxi/",
+    "articleUrl": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261215_4006613.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "关于印发《政府会计准则制度解释第8号》的通知",
+    "summaryZh": "关于印发《政府会计准则制度解释第8号》的通知",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 15,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1g0bwvd",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "关于印发《政府会计准则制度解释第8号》的通知",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-1cj3h1f",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-rx3g63",
+    "title": "财政部宁波监管局：四方面精准发力 推动过紧日子要求贯穿部门预算监管全...",
+    "summary": "财政部宁波监管局：四方面精准发力 推动过紧日子要求贯穿部门预算监管全",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "财政部政策发布",
+    "sourceUrl": "https://www.mof.gov.cn/zhengwuxinxi/",
+    "articleUrl": "http://nb.mof.gov.cn/caizhengjiancha/202612/t20261209_4006206.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "财政部宁波监管局：四方面精准发力 推动过紧日子要求贯穿部门预算监管全...",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 8,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-21dk5q",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "财政部宁波监管局：四方面精准发力 推动过紧日子要求贯穿部门预",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-rx3g63",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-8f54k",
+    "title": "财政部山西监管局：“四环相扣”抓实转移支付重点绩效评价工作",
+    "summary": "财政部山西监管局：“四环相扣”抓实转移支付重点绩效评价工作",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "财政部政策发布",
+    "sourceUrl": "https://www.mof.gov.cn/zhengwuxinxi/",
+    "articleUrl": "http://sn.mof.gov.cn/gzdt/caizhengjiancha/202612/t20261209_4006189.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "财政部山西监管局：“四环相扣”抓实转移支付重点绩效评价工作",
+    "summaryZh": "财政部山西监管局：“四环相扣”抓实转移支付重点绩效评价工作",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 18,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1gy17s7",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "财政部山西监管局：“四环相扣”抓实转移支付重点绩效评价工作",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-8f54k",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1ouovif",
+    "title": "财政部广东监管局：以“三维发力”为抓手 全面提升转移支付资金统筹使用...",
+    "summary": "财政部广东监管局：以“三维发力”为抓手 全面提升转移支付资金统筹使用",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "财政部政策发布",
+    "sourceUrl": "https://www.mof.gov.cn/zhengwuxinxi/",
+    "articleUrl": "http://gd.mof.gov.cn/caizhengjiancha/202611/t20261130_4005624.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "财政部广东监管局：以“三维发力”为抓手 全面提升转移支付资金统筹使用...",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 6,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-9fxtd0",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "财政部广东监管局：以“三维发力”为抓手 全面提升转移支付资金",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-1ouovif",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-13shv1b",
+    "title": "财政部北京监管局：多措并举 协同发力 推动财政金融协同促内需政策落地见效",
+    "summary": "财政部北京监管局：多措并举 协同发力 推动财政金融协同促内需政策落地见效",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "财政部政策发布",
+    "sourceUrl": "https://www.mof.gov.cn/zhengwuxinxi/",
+    "articleUrl": "http://bj.mof.gov.cn/caizhengjiancha/202612/t20261203_4005847.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "财政部北京监管局：多措并举 协同发力 推动财政金融协同促内需政策落地见效",
+    "summaryZh": "财政部北京监管局：多措并举 协同发力 推动财政金融协同促内需政策落地见效",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 10,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-iprt7z",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "财政部北京监管局：多措并举 协同发力 推动财政金融协同促内需",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-13shv1b",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-qympns",
+    "title": "财政部安徽监管局：“破基数、算需求、定盘子”深化单位零基预算改革",
+    "summary": "财政部安徽监管局：“破基数、算需求、定盘子”深化单位零基预算改革",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "财政部政策发布",
+    "sourceUrl": "https://www.mof.gov.cn/zhengwuxinxi/",
+    "articleUrl": "http://ah.mof.gov.cn/caizhengjiancha/202612/t20261204_4005956.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "财政部安徽监管局：“破基数、算需求、定盘子”深化单位零基预算改革",
+    "summaryZh": "财政部安徽监管局：“破基数、算需求、定盘子”深化单位零基预算改革",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 15,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-kirwyr",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "财政部安徽监管局：“破基数、算需求、定盘子”深化单位零基预算",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-qympns",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-4qwxtn",
+    "title": "财政部山东监管局：“三个坚持”深化不良资产专项监管 扎实筑牢金融安全...",
+    "summary": "财政部山东监管局：“三个坚持”深化不良资产专项监管 扎实筑牢金融安全",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "财政部政策发布",
+    "sourceUrl": "https://www.mof.gov.cn/zhengwuxinxi/",
+    "articleUrl": "http://sd.mof.gov.cn/gzdt/caizhengjiancha/202612/t20261204_4005913.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "财政部山东监管局：“三个坚持”深化不良资产专项监管 扎实筑牢金融安全...",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 12,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1ef627l",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "财政部山东监管局：“三个坚持”深化不良资产专项监管 扎实筑牢",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-4qwxtn",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-ax06gi",
+    "title": "国家发展改革委召开支持民营企业参与场景建设对接会",
+    "summary": "国家发展改革委召开支持民营企业参与场景建设对接会",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "国家发改委新闻动态",
+    "sourceUrl": "https://www.ndrc.gov.cn/xwdt/",
+    "articleUrl": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261217_1410685.html",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "国家发展改革委召开支持民营企业参与场景建设对接会",
+    "summaryZh": "国家发展改革委召开支持民营企业参与场景建设对接会",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 11,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-13vstq2",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "国家发展改革委召开支持民营企业参与场景建设对接会",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家发改委新闻动态",
+        "materialId": "src-ax06gi",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-fmedfa",
+    "title": "关于核发核电零碳电力证书的通知",
+    "summary": "关于核发核电零碳电力证书的通知",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "国家发改委新闻动态",
+    "sourceUrl": "https://www.ndrc.gov.cn/xwdt/",
+    "articleUrl": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261217_1410679.html",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "关于核发核电零碳电力证书的通知",
+    "summaryZh": "关于核发核电零碳电力证书的通知",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 20,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1qm5z88",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "关于核发核电零碳电力证书的通知",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家发改委新闻动态",
+        "materialId": "src-fmedfa",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1fv6xuo",
+    "title": "全国首批纺织服装创意设计领航集聚区公布 我省一集聚区入选",
+    "summary": "全国首批纺织服装创意设计领航集聚区公布 我省一集聚区入选",
+    "contentType": "政策",
+    "region": "中国福建",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "福建省工业和信息化厅",
+    "sourceUrl": "https://gxt.fujian.gov.cn/",
+    "articleUrl": "https://gxt.fujian.gov.cn/zwgk/xw/jxyw/202612/t20261217_7268575.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "全国首批纺织服装创意设计领航集聚区公布 我省一集聚区入选",
+    "summaryZh": "全国首批纺织服装创意设计领航集聚区公布 我省一集聚区入选",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 9,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1wn4jn4",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国福建"
+      ],
+      "fact": {
+        "title": "全国首批纺织服装创意设计领航集聚区公布 我省一集聚区入选",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-1fv6xuo",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-oy3i54",
+    "title": "习近平对高校思想政治工作作出重要指示",
+    "summary": "习近平对高校思想政治工作作出重要指示",
+    "contentType": "政策",
+    "region": "中国福建",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "福建省工业和信息化厅",
+    "sourceUrl": "https://gxt.fujian.gov.cn/",
+    "articleUrl": "https://gxt.fujian.gov.cn/zwgk/xw/gjdt/202612/t20261217_7268572.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "习近平对高校思想政治工作作出重要指示",
+    "summaryZh": "习近平对高校思想政治工作作出重要指示",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 2,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-ag2lk3",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国福建"
+      ],
+      "fact": {
+        "title": "习近平对高校思想政治工作作出重要指示",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-oy3i54",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-22jpny",
+    "title": "快讯：习近平同美国总统特朗普举行会晤",
+    "summary": "快讯：习近平同美国总统特朗普举行会晤",
+    "contentType": "政策",
+    "region": "中国福建",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "福建省工业和信息化厅",
+    "sourceUrl": "https://gxt.fujian.gov.cn/",
+    "articleUrl": "https://gxt.fujian.gov.cn/zwgk/xw/gjdt/202612/t20261217_7268570.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "快讯：习近平同美国总统特朗普举行会晤",
+    "summaryZh": "快讯：习近平同美国总统特朗普举行会晤",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 9,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-pm3ns9",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国福建"
+      ],
+      "fact": {
+        "title": "快讯：习近平同美国总统特朗普举行会晤",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-22jpny",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-18dcci4",
+    "title": "习近平出席美国总统特朗普举行的晚宴",
+    "summary": "习近平出席美国总统特朗普举行的晚宴",
+    "contentType": "政策",
+    "region": "中国福建",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "福建省工业和信息化厅",
+    "sourceUrl": "https://gxt.fujian.gov.cn/",
+    "articleUrl": "https://gxt.fujian.gov.cn/zwgk/xw/gjdt/202612/t20261217_7268569.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "习近平出席美国总统特朗普举行的晚宴",
+    "summaryZh": "习近平出席美国总统特朗普举行的晚宴",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 2,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-lori1e",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国福建"
+      ],
+      "fact": {
+        "title": "习近平出席美国总统特朗普举行的晚宴",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "福建省工业和信息化厅",
+        "materialId": "src-18dcci4",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-3flznh",
+    "title": "中央网信办举行第三届法律顾问颁证仪式暨法律顾问座谈会",
+    "summary": "中央网信办举行第三届法律顾问颁证仪式暨法律顾问座谈会",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "中央网信办政策与要闻",
+    "sourceUrl": "https://www.cac.gov.cn/",
+    "articleUrl": "https://www.cac.gov.cn/2026-12/17/c_1799265971262942.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "中央网信办举行第三届法律顾问颁证仪式暨法律顾问座谈会",
+    "summaryZh": "中央网信办举行第三届法律顾问颁证仪式暨法律顾问座谈会",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 5,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-186n1bc",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "中央网信办举行第三届法律顾问颁证仪式暨法律顾问座谈会",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-3flznh",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-13tf84l",
+    "title": "视频丨算力网建设迎4万亿元投资新机遇 国产算力产业加速发展",
+    "summary": "视频丨算力网建设迎4万亿元投资新机遇 国产算力产业加速发展",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "中央网信办政策与要闻",
+    "sourceUrl": "https://www.cac.gov.cn/",
+    "articleUrl": "https://www.cac.gov.cn/2026-12/17/c_1799265979172803.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "视频丨算力网建设迎4万亿元投资新机遇 国产算力产业加速发展",
+    "summaryZh": "视频丨算力网建设迎4万亿元投资新机遇 国产算力产业加速发展",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 10,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-g50925",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "视频丨算力网建设迎4万亿元投资新机遇 国产算力产业加速发展",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-13tf84l",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-a4dvxm",
+    "title": "年终报道丨“十五五”开局之年，看中国经济向新向优向好答卷",
+    "summary": "年终报道丨“十五五”开局之年",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "中央网信办政策与要闻",
+    "sourceUrl": "https://www.cac.gov.cn/",
+    "articleUrl": "https://www.cac.gov.cn/2026-12/17/c_1799265959250498.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "年终报道丨“十五五”开局之年，看中国经济向新向优向好答卷",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 5,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-odllhb",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "年终报道丨“十五五”开局之年，看中国经济向新向优向好答卷",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "中央网信办政策与要闻",
+        "materialId": "src-a4dvxm",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -238,7 +1954,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 51,
+      "score": 56,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -250,7 +1966,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Great Barrier Reef faces sever",
+        "title": "大堡礁在第五次全球热应激事件中面临严重珊瑚白化",
         "subject": "",
         "action": "",
         "object": "",
@@ -261,7 +1977,14 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "sourceRefs": [
+      {
+        "sourceName": "app.adjust.com",
+        "sourceUrl": "https://app.adjust.com/w4u7jx3",
+        "title": "free app"
+      }
+    ]
   },
   {
     "id": "src-1gswaiu",
@@ -282,7 +2005,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 32,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -294,7 +2017,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Climate change will drive ‘cat",
+        "title": "气候变化将在未来六个月内引发“灾难性”大规模珊瑚白化",
         "subject": "",
         "action": "",
         "object": "",
@@ -322,6 +2045,20 @@
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
     "titleZh": "海外绿色债券融资能走多远？",
     "summaryZh": "从绿色主权债券到企业跨境融资，中国已在探索利用海外资本支持绿色发展。但这一融资渠道能否进一步拓展，仍面临市场和政策层面的限制。 The post 海外绿色债券融资能走多远？ appeared first on 对话地球 .",
+    "sourceRefs": [
+      {
+        "sourceName": "mof.gov.cn",
+        "sourceUrl": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202611/t20261110_4004375.htm"
+      },
+      {
+        "sourceName": "mof.gov.cn",
+        "sourceUrl": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202504/t20250403_3961408.htm"
+      },
+      {
+        "sourceName": "news.cn",
+        "sourceUrl": "https://www.news.cn/gangao/20260529/a8a527c493b04bcc9095477efc11b2cb/c.html"
+      }
+    ],
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -352,6 +2089,270 @@
     }
   },
   {
+    "id": "src-yai56",
+    "title": "Pricing to win in corporate and commercial banking",
+    "summary": "When pricing is done well, it can deepen relationships, improve profitability, and help support a bank’s growth strategy.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "麦肯锡可持续发展洞察",
+    "sourceUrl": "https://www.mckinsey.com/rss",
+    "articleUrl": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "在企业银行和商业银行业务中通过定价取胜",
+    "summaryZh": "如果定价做得好，它可以深化客户关系、提高盈利能力，并有助于支持银行的增长战略。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 10,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-wgbtkj",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Pricing to win in corporate an",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-yai56",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1pfqdys",
+    "title": "Beyond the balance sheet: Technology is reshaping commercial deposits",
+    "summary": "As technology transforms corporate liquidity, banks will need to move beyond deposit-centric strategies and compete for a deeper role in client workflows.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "麦肯锡可持续发展洞察",
+    "sourceUrl": "https://www.mckinsey.com/rss",
+    "articleUrl": "https://www.mckinsey.com/industries/financial-services/our-insights/beyond-the-balance-sheet-technology-is-reshaping-commercial-deposits",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "超越资产负债表：技术正在重塑商业存款",
+    "summaryZh": "随着技术改变企业流动性，银行将需要超越以存款为中心的战略，并争取在客户工作流程中发挥更深入的作用。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 12,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-3h021l",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Beyond the balance sheet: Tech",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-1pfqdys",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1inqzoa",
+    "title": "How agentic modernization can break the tech-debt spiral to enable AI at scale",
+    "summary": "AI won’t automatically make legacy modernization easy. But it can help companies understand their technology estates to simplify scope before they modernize and then accelerate delivery.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "麦肯锡可持续发展洞察",
+    "sourceUrl": "https://www.mckinsey.com/rss",
+    "articleUrl": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/how-agentic-modernization-can-break-the-tech-debt-spiral-to-enable-ai-at-scale",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "代理式现代化如何打破技术债务螺旋，以实现大规模人工智能应用",
+    "summaryZh": "人工智能不会自动让遗留系统现代化变得容易。但它可以帮助企业在现代化之前了解其技术资产以简化范围，然后加速交付。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 8,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-y16h28",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "How agentic modernization can ",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-1inqzoa",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-pbphwk",
+    "title": "Out-invent, don’t out-execute: Noubar Afeyan on turning ideas into companies",
+    "summary": "The founder and CEO of Flagship Pioneering and cofounder and chairman of Moderna explains how future-back thinking and tackling uncertainty have led to the formation of 130-plus new companies.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "麦肯锡可持续发展洞察",
+    "sourceUrl": "https://www.mckinsey.com/rss",
+    "articleUrl": "https://www.mckinsey.com/industries/life-sciences/our-insights/out-invent-dont-out-execute-noubar-afeyan-on-turning-ideas-into-companies",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "超越发明，而非超越执行：努巴尔·阿费扬谈如何将创意转化为公司",
+    "summaryZh": "Flagship Pioneering的创始人兼首席执行官、Moderna的联合创始人兼董事长阐述了“以未来为起点”的思维方式和应对不确定性如何促成了130多家新公司的创立。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 8,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-xtftap",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Out-invent, don’t out-execute:",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-pbphwk",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-k6rg1y",
+    "title": "Beyond backup: The new economics of battery storage at AI data centers",
+    "summary": "The race to build AI data centers is becoming a race for electricity. Here’s how battery storage is helping operators get on line faster, stay ahead, and improve their economics.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "麦肯锡可持续发展洞察",
+    "sourceUrl": "https://www.mckinsey.com/rss",
+    "articleUrl": "https://www.mckinsey.com/industries/industrials/our-insights/beyond-backup-the-new-economics-of-battery-storage-at-ai-data-centers",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "超越备用：AI数据中心电池储能的新经济学",
+    "summaryZh": "建设AI数据中心的竞赛正演变为一场电力竞赛。以下是电池储能如何帮助运营商更快并网、保持领先并改善其经济效益。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 17,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-1sqj799",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Beyond backup: The new economi",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-k6rg1y",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1aw364w",
+    "title": "From muscle to momentum: The velocity premium in synergy realization",
+    "summary": "Ambition sets the ceiling on synergy value, but speed determines how much of it is reached. Our latest research shows what the fastest acquirers do differently, and where AI can help.",
+    "contentType": "观点",
+    "region": "全球",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "麦肯锡可持续发展洞察",
+    "sourceUrl": "https://www.mckinsey.com/rss",
+    "articleUrl": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/from-muscle-to-momentum-the-velocity-premium-in-synergy-realization",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "从力量到势头：协同效应实现中的速度溢价",
+    "summaryZh": "雄心决定了协同价值的上限，但速度决定了能实现多少。我们的最新研究揭示了最快的收购方有何不同做法，以及AI可以在哪些方面提供帮助。",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 9,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T1_5",
+      "storyId": "story-14q3oso",
+      "heat": 0,
+      "tags": [
+        "观点",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "From muscle to momentum: The v",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "麦肯锡可持续发展洞察",
+        "materialId": "src-1aw364w",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-19rd6xo",
     "title": "Fervo Scores $4.8 Billion Loan Commitment from U.S. DOE to Scale Geothermal Energy Project",
     "summary": "Texas-based geothermal energy project developer Fervo Energy announced that it has secured a conditional commitment",
@@ -370,7 +2371,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 54,
+      "score": 66,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -382,7 +2383,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Fervo Scores $4.8 Billion Loan",
+        "title": "Fervo获得美国能源部48亿美元贷款承诺，以扩大地热能项目",
         "subject": "",
         "action": "",
         "object": "",
@@ -409,12 +2410,34 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
     "titleZh": "鉴证即将到来：您的ESG数据是否已做好审计准备？",
-    "summaryZh": "客座文章作者：SoftExpert首席执行官Josiani Silveira 11月12日，欧盟委员会启动了",
+    "summaryZh": "客座文章作者：SoftExpert首席执行官Josiani Silveira 11月12日",
+    "sourceRefs": [
+      {
+        "sourceName": "softexpert.com",
+        "sourceUrl": "https://www.softexpert.com/en/",
+        "title": "SoftExpert"
+      },
+      {
+        "sourceName": "oecd.org",
+        "sourceUrl": "https://www.oecd.org/en/publications/global-corporate-sustainability-report-2025_bc25ce1e-en.html",
+        "title": "2025 Global Corporate Sustainability Report"
+      },
+      {
+        "sourceName": "iaasb.org",
+        "sourceUrl": "https://www.iaasb.org/focus-areas/understanding-international-standard-sustainability-assurance-5000",
+        "title": "ISSA 5000"
+      },
+      {
+        "sourceName": "softexpert.com",
+        "sourceUrl": "https://www.softexpert.com/en/products/environmental-social-and-corporate-governance-esg/",
+        "title": "ESG digital management software"
+      }
+    ],
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -426,7 +2449,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Assurance Is Coming: Is Your E",
+        "title": "鉴证即将到来：您的ESG数据是否已做好审计准备？",
         "subject": "",
         "action": "",
         "object": "",
@@ -458,7 +2481,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 45,
+      "score": 43,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -470,7 +2493,7 @@
         "全球"
       ],
       "fact": {
-        "title": "BCG, Bain Sign Reforestation-b",
+        "title": "BCG、贝恩与Mombak签署基于重新造林的碳移除协议",
         "subject": "",
         "action": "",
         "object": "",
@@ -502,7 +2525,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 33,
+      "score": 38,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -514,7 +2537,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Bureau Veritas Acquires Europe",
+        "title": "必维集团收购欧洲可再生能源咨询平台Everoze Group",
         "subject": "",
         "action": "",
         "object": "",
@@ -531,7 +2554,7 @@
     "id": "src-86vqo7",
     "title": "SLR Acquires Environmental and Sustainability Engineering Company GICON",
     "summary": "UK-based sustainability-focused consulting firm SLR announced today the acquisition of environmental and sustainability engineering company",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-12-16T12:01:20.000Z",
     "importanceLevel": "中",
@@ -546,19 +2569,19 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
       "storyId": "story-er2dn",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
       "fact": {
-        "title": "SLR Acquires Environmental and",
+        "title": "SLR收购环境与可持续发展工程公司GICON",
         "subject": "",
         "action": "",
         "object": "",
@@ -575,7 +2598,7 @@
     "id": "src-drcrnv",
     "title": "Integrum ESG Acquires Sustainable Investing Research Provider Ethical Screening",
     "summary": "ESG investing data-focused software provider Integrum ESG announced today the acquisition of sustainability-focused investing research",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-12-16T11:14:07.000Z",
     "importanceLevel": "中",
@@ -590,19 +2613,19 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 24,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
       "storyId": "story-i8w071",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
       "fact": {
-        "title": "Integrum ESG Acquires Sustaina",
+        "title": "Integrum ESG收购可持续投资研究提供商Ethica",
         "subject": "",
         "action": "",
         "object": "",
@@ -619,7 +2642,7 @@
     "id": "src-1acu6f9",
     "title": "EU Commission Launches Circular Economy Act",
     "summary": "The European Commission announced the release of its long-awaited Circular Economy Act (CEA)",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-12-16T10:43:26.000Z",
     "importanceLevel": "中",
@@ -634,19 +2657,19 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 72,
+      "score": 66,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
       "storyId": "story-140hfjd",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
       "fact": {
-        "title": "EU Commission Launches Circula",
+        "title": "欧盟委员会推出《循环经济法案》",
         "subject": "",
         "action": "",
         "object": "",
@@ -674,7 +2697,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 35,
+      "score": 32,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -722,7 +2745,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 29,
+      "score": 31,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -766,7 +2789,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -806,7 +2829,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -894,7 +2917,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 0,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -942,7 +2965,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -986,7 +3009,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1030,7 +3053,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 2,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1075,7 +3098,7 @@
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-fs10mz",
-      "heat": 1.3,
+      "heat": 0,
       "tags": [
         "政策",
         "合规与监管",
@@ -1118,7 +3141,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 71,
+      "score": 67,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -1130,7 +3153,7 @@
         "欧盟"
       ],
       "fact": {
-        "title": "Commission approves plans wort",
+        "title": "欧盟委员会批准价值超过26亿欧元的计划，以帮助克罗地亚和荷兰",
         "subject": "",
         "action": "",
         "object": "",
@@ -1156,15 +3179,11 @@
     "articleUrl": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2848",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "欧盟委员会通过首份非经合组织国家名单，这些国家可根据《废物运输条例》接收来自欧盟的某些非危险废物",
-    "summaryZh": "欧盟委员会已通过首份获授权在2027年5月之后接收来自欧盟的某些非危险废物的非经合组织国家名单。",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 72,
+      "score": 78,
       "scoreThreshold": 75,
-      "scorePass": false,
+      "scorePass": true,
       "sourceTier": "T1",
       "storyId": "story-1v03xvq",
       "heat": 0,
@@ -1174,7 +3193,7 @@
         "欧盟"
       ],
       "fact": {
-        "title": "Commission adopts first list o",
+        "title": "欧盟委员会通过首份非经合组织国家名单，这些国家可根据《废物运",
         "subject": "",
         "action": "",
         "object": "",
@@ -1185,7 +3204,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": true,
+    "recommendReason": "首份非经合组织国家名单明确了2027年5月后哪些国家可接收欧盟非危险废物，出口商和回收企业需据此调整跨境废物流向与合规安排。",
+    "titleZh": "欧盟委员会通过首份非经合组织国家名单，这些国家可根据《废物运输条例》接收来自欧盟的某些非危险废物",
+    "summaryZh": "欧盟委员会已通过首份获授权在2027年5月之后接收来自欧盟的某些非危险废物的非经合组织国家名单。"
   },
   {
     "id": "src-1lccdyg",
@@ -1200,15 +3223,11 @@
     "articleUrl": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2626",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "欧盟委员会决定将葡萄牙提交欧盟法院，因其未能确保废物的妥善处理",
-    "summaryZh": "今日，欧盟委员会决定将葡萄牙（INFR(2021)2258）提交欧盟法院，因其未能正确适用《垃圾填埋指令》（经指令(EU) 2018/850修订的关于废物填埋的第1999/31/EC号指令）和《废物框架指令》（经指令(EU)2018/851修订的关于废物的第2008/98/EC号指令）。",
-    "recommended": true,
-    "recommendReason": "欧委会就葡萄牙未正确适用填埋指令与废物框架指令将其诉至欧盟法院，说明成员国废物处理合规缺口正进入司法追责阶段。",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 78,
+      "score": 74,
       "scoreThreshold": 75,
-      "scorePass": true,
+      "scorePass": false,
       "sourceTier": "T1",
       "storyId": "story-h87ez",
       "heat": 0,
@@ -1218,7 +3237,7 @@
         "欧盟"
       ],
       "fact": {
-        "title": "Commission decides to refer Po",
+        "title": "欧盟委员会决定将葡萄牙提交欧盟法院，因其未能确保废物的妥善处",
         "subject": "",
         "action": "",
         "object": "",
@@ -1229,7 +3248,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "欧盟委员会决定将葡萄牙提交欧盟法院，因其未能确保废物的妥善处理",
+    "summaryZh": "今日，欧盟委员会决定将葡萄牙（INFR(2021)2258）提交欧盟法院，因其未能正确适用《垃圾填埋指令》（经指令(EU) 2018/850修订的关于废物填埋的第1999/31/EC号指令）和《废物框架指令》（经指令(EU)2018/851修订的关于废物的第2008/98/EC号指令）。"
   },
   {
     "id": "src-oti6v2",
@@ -1244,13 +3267,9 @@
     "articleUrl": "https://www.ifrs.org/content/ifrs/home/news-and-events/news/2026/12/highlights-from-2026-rast-iasb-conference.html",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "2026年RAST–IASB会议亮点",
-    "summaryZh": "2026年RAST–IASB会议亮点",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1262,7 +3281,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Highlights from the 2026 RAST–",
+        "title": "2026年RAST–IASB会议亮点",
         "subject": "",
         "action": "",
         "object": "",
@@ -1273,7 +3292,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "2026年RAST–IASB会议亮点",
+    "summaryZh": "2026年RAST–IASB会议亮点"
   },
   {
     "id": "src-1jtuec9",
@@ -1294,7 +3317,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1306,7 +3329,7 @@
         "亚洲"
       ],
       "fact": {
-        "title": "What young Bangladeshi climate",
+        "title": "孟加拉国青年气候倡导者希望从COP31获得什么",
         "subject": "",
         "action": "",
         "object": "",
@@ -1332,10 +3355,6 @@
     "articleUrl": "https://www.mee.gov.cn/ywdt/hjywnews/202612/t20261217_1189639.shtml",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "生态环境部党组书记孙金龙赴河南省调研生态环境保护工作2026-12-16",
-    "summaryZh": "生态环境部党组书记孙金龙赴河南省调研生态环境保护工作2026-12-16",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 10,
@@ -1361,7 +3380,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "生态环境部党组书记孙金龙赴河南省调研生态环境保护工作2026-12-16",
+    "summaryZh": "生态环境部党组书记孙金龙赴河南省调研生态环境保护工作2026-12-16"
   },
   {
     "id": "src-mqlqrl",
@@ -1377,12 +3400,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
     "titleZh": "推动绩效管理工作经验做法专题 | 财政部云南监管局：聚力全链条绩效监管...",
-    "summaryZh": "",
+    "summaryZh": "推动绩效管理工作经验做法专题 | 财政部云南监管局：聚力全链条绩效监管",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1421,12 +3444,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
     "titleZh": "推动绩效管理工作经验做法专题 | 财政部青海监管局：聚焦资金使用成效 ...",
-    "summaryZh": "",
+    "summaryZh": "推动绩效管理工作经验做法专题 | 财政部青海监管局：聚焦资金使用成效",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1465,7 +3488,7 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
     "titleZh": "推动绩效管理工作经验做法专题 | 财政部新疆监管局：构建“内外双循环”...",
-    "summaryZh": "",
+    "summaryZh": "推动绩效管理工作经验做法专题 | 财政部新疆监管局：构建“内外双循环”",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -1509,12 +3532,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
     "titleZh": "推动绩效管理工作经验做法专题 | 财政部陕西监管局：“三个强化”抓实预...",
-    "summaryZh": "",
+    "summaryZh": "推动绩效管理工作经验做法专题 | 财政部陕西监管局：“三个强化”抓实预",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1596,13 +3619,9 @@
     "articleUrl": "https://gxt.fujian.gov.cn/zwgk/xw/jxyw/202612/t20261216_7267896.htm",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "“劳模工匠助企行”如何走深走远？",
-    "summaryZh": "“劳模工匠助企行”如何走深走远？",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1625,7 +3644,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "“劳模工匠助企行”如何走深走远？",
+    "summaryZh": "“劳模工匠助企行”如何走深走远？"
   },
   {
     "id": "src-i1damn",
@@ -1646,7 +3669,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1684,10 +3707,6 @@
     "articleUrl": "https://gxt.fujian.gov.cn/zwgk/xw/jxyw/202612/t20261216_7267903.htm",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "应用场景之变与链上协同之道",
-    "summaryZh": "应用场景之变与链上协同之道",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 2,
@@ -1713,13 +3732,17 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "应用场景之变与链上协同之道",
+    "summaryZh": "应用场景之变与链上协同之道"
   },
   {
     "id": "src-b30k52",
     "title": "习近平：扎扎实实建设现代化产业体系",
     "summary": "习近平：扎扎实实建设现代化产业体系",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国福建",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "importanceLevel": "中",
@@ -1734,14 +3757,14 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-1p2occv",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国福建"
       ],
@@ -1763,7 +3786,7 @@
     "id": "src-59l8o1",
     "title": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
     "summary": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国福建",
     "publishedAt": "2026-12-16T00:00:00.000Z",
     "importanceLevel": "中",
@@ -1785,7 +3808,7 @@
       "storyId": "story-1ure8du",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国福建"
       ],
@@ -1822,12 +3845,12 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-fs10mz",
-      "heat": 1.3,
+      "heat": 0,
       "tags": [
         "政策",
         "合规与监管",
@@ -1866,7 +3889,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1910,7 +3933,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1948,13 +3971,9 @@
     "articleUrl": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202612/t20261216_7267848.htm",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "福建省工业和信息化厅关于举办福建省工业企业供需对接平台汽车产业供需对接活动的通知",
-    "summaryZh": "福建省工业和信息化厅关于举办福建省工业企业供需对接平台汽车产业供需对接活动的通知",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1977,7 +3996,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "福建省工业和信息化厅关于举办福建省工业企业供需对接平台汽车产业供需对接活动的通知",
+    "summaryZh": "福建省工业和信息化厅关于举办福建省工业企业供需对接平台汽车产业供需对接活动的通知"
   },
   {
     "id": "src-tv2afn",
@@ -1992,13 +4015,9 @@
     "articleUrl": "https://gxt.fujian.gov.cn/zwgk/zfxxgk/fdzdgknr/gzdt/202612/t20261216_7267673.htm",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "福建省工业和信息化厅关于开展2026年国家级制造业单项冠军企业遴选认定和复核评价工作的通知",
-    "summaryZh": "福建省工业和信息化厅启动2026年国家级制造业单项冠军企业遴选认定和复核评价，符合认定标准的企业可自愿申请，近3年平均主营业务收入未达4亿元但属于有效期内的专精特新“小巨人”企业也可申请。2022年认定的第七批及通过复核的第一批、第四批企业，以及2024年认定的第八批及通过复核的第二批、第五批企业须参加复核，未提交申请将依据管理办法撤销认定。企业须于2027年1月29日前通过工业和信息化部平台完成线上填报，各设区市工信部门须按总推荐企业数的20%开展实地抽查，并于2027年2月28日前报送材料。",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 45,
+      "score": 43,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2021,7 +4040,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "福建省工业和信息化厅关于开展2026年国家级制造业单项冠军企业遴选认定和复核评价工作的通知",
+    "summaryZh": "福建省工业和信息化厅启动2026年国家级制造业单项冠军企业遴选认定和复核评价，符合认定标准的企业可自愿申请，近3年平均主营业务收入未达4亿元但属于有效期内的专精特新“小巨人”企业也可申请。2022年认定的第七批及通过复核的第一批、第四批企业，以及2024年认定的第八批及通过复核的第二批、第五批企业须参加复核，未提交申请将依据管理办法撤销认定。企业须于2027年1月29日前通过工业和信息化部平台完成线上填报，各设区市工信部门须按总推荐企业数的20%开展实地抽查，并于2027年2月28日前报送材料。"
   },
   {
     "id": "src-mscgpy",
@@ -2036,13 +4059,9 @@
     "articleUrl": "https://www.cac.gov.cn/2026-12/16/c_1799183690088029.htm",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "习近平对高校思想政治工作作出重要指示",
-    "summaryZh": "习近平对高校思想政治工作作出重要指示",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 0,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2065,7 +4084,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "习近平对高校思想政治工作作出重要指示",
+    "summaryZh": "习近平对高校思想政治工作作出重要指示"
   },
   {
     "id": "src-95rg2k",
@@ -2080,10 +4103,6 @@
     "articleUrl": "https://www.cac.gov.cn/2026-12/16/c_1799174149466279.htm",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "2026年全国网信系统网信知识大赛结果揭晓",
-    "summaryZh": "2026年全国网信系统网信知识大赛结果揭晓",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 1,
@@ -2109,7 +4128,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "2026年全国网信系统网信知识大赛结果揭晓",
+    "summaryZh": "2026年全国网信系统网信知识大赛结果揭晓"
   },
   {
     "id": "src-181ewwr",
@@ -2168,13 +4191,9 @@
     "articleUrl": "https://www.cac.gov.cn/2026-12/16/c_1799183678598908.htm",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "一见·从G20看完善全球经济治理的中国方案",
-    "summaryZh": "一见·从G20看完善全球经济治理的中国方案",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2197,7 +4216,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "一见·从G20看完善全球经济治理的中国方案",
+    "summaryZh": "一见·从G20看完善全球经济治理的中国方案"
   },
   {
     "id": "src-jrfa7x",
@@ -2212,13 +4235,9 @@
     "articleUrl": "https://www.cac.gov.cn/2026-12/16/c_1799174146903705.htm",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "我国加速推进人工智能赋能科学研究",
-    "summaryZh": "我国加速推进人工智能赋能科学研究",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 7,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2241,7 +4260,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "我国加速推进人工智能赋能科学研究",
+    "summaryZh": "我国加速推进人工智能赋能科学研究"
   },
   {
     "id": "src-1o0anvr",
@@ -2256,13 +4279,9 @@
     "articleUrl": "https://wmo.int/media/news/wmogoogle-flood-forecasting-pilot-shows-ai-potential-and-limitation",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "世界气象组织/谷歌洪水预报试点显示人工智能的潜力与局限",
-    "summaryZh": "世界气象组织/谷歌洪水预报试点显示人工智能的潜力与局限",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 28,
+      "score": 33,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2274,7 +4293,7 @@
         "全球"
       ],
       "fact": {
-        "title": "WMO/Google flood forecasting p",
+        "title": "世界气象组织/谷歌洪水预报试点显示人工智能的潜力与局限",
         "subject": "",
         "action": "",
         "object": "",
@@ -2285,7 +4304,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "世界气象组织/谷歌洪水预报试点显示人工智能的潜力与局限",
+    "summaryZh": "世界气象组织与谷歌的洪水预报试点在捷克、尼日利亚、乌拉圭和越南评估了谷歌机器学习洪水预报模型的性能、价值及业务化准备情况。世界气象组织秘书长Celeste Saulo表示，试点表明机器学习模型可增强预报能力，尤其是在无观测或观测不足的流域，但持续投资国家水文监测、数据共享框架和技术能力仍不可或缺，业务预警须以国家机构专业能力和权威为基础。报告建议继续推动世界气象组织、国家机构与技术伙伴合作，同时确保国家业务服务在预警生成和发布中保持核心地位。"
   },
   {
     "id": "src-w2aatp",
@@ -2306,7 +4329,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 17,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2318,7 +4341,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Malawi Launches Its National E",
+        "title": "马拉维启动其国家“全民早期预警”路线图",
         "subject": "",
         "action": "",
         "object": "",
@@ -2344,13 +4367,9 @@
     "articleUrl": "https://wmo.int/media/news-from-members/canadas-top-10-weather-stories-of-2026",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "加拿大2026年十大天气故事",
-    "summaryZh": "加拿大2026年十大天气故事",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2362,7 +4381,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Canada’s top 10 weather storie",
+        "title": "加拿大2026年十大天气故事",
         "subject": "",
         "action": "",
         "object": "",
@@ -2373,7 +4392,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "加拿大2026年十大天气故事",
+    "summaryZh": "加拿大2026年十大天气故事"
   },
   {
     "id": "src-zmay7s",
@@ -2390,7 +4413,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2434,7 +4457,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 71,
+      "score": 65,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2499,7 +4522,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 62,
+      "score": 64,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2537,13 +4560,9 @@
     "articleUrl": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "智能体需要主数据管理，而主数据管理也需要它们",
-    "summaryZh": "AI智能体既是主数据的依赖者，也是主数据的编排者。它们需要有序的数据才能运行，但也能承担保持数据有序、可访问且可信的工作。",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2555,7 +4574,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Agents need master data manage",
+        "title": "智能体需要主数据管理，而主数据管理也需要它们",
         "subject": "",
         "action": "",
         "object": "",
@@ -2566,7 +4585,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "智能体需要主数据管理，而主数据管理也需要它们",
+    "summaryZh": "AI智能体既是主数据的依赖者，也是主数据的编排者。它们需要有序的数据才能运行，但也能承担保持数据有序、可访问且可信的工作。"
   },
   {
     "id": "src-6dhp61",
@@ -2587,7 +4610,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2599,7 +4622,7 @@
         "全球"
       ],
       "fact": {
-        "title": "The future of US consumer cred",
+        "title": "美国消费信用卡的未来：在奖励竞赛之外展开竞争",
         "subject": "",
         "action": "",
         "object": "",
@@ -2625,13 +4648,9 @@
     "articleUrl": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "在升级时代竞争：科技、媒体和电信行业的六大战略",
-    "summaryZh": "科技、媒体和电信公司帮助构建了当今由AI驱动的经济。然而，要在这个充满活力的时代竞争，许多公司可能不得不选择一种围绕其能够升级的独特优势而构建的新战略。",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 7,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2643,7 +4662,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Competing in an escalation era",
+        "title": "在升级时代竞争：科技、媒体和电信行业的六大战略",
         "subject": "",
         "action": "",
         "object": "",
@@ -2654,7 +4673,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "在升级时代竞争：科技、媒体和电信行业的六大战略",
+    "summaryZh": "科技、媒体和电信公司帮助构建了当今由AI驱动的经济。然而，要在这个充满活力的时代竞争，许多公司可能不得不选择一种围绕其能够升级的独特优势而构建的新战略。"
   },
   {
     "id": "src-elgvmj",
@@ -2671,7 +4694,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2709,6 +4732,10 @@
         "sourceName": "eta-publications.lbl.gov",
         "sourceUrl": "https://eta-publications.lbl.gov/bibcite/reference/36976",
         "title": "latest national data center energy report"
+      },
+      {
+        "sourceName": "sustainabilityreportinginstitute.com",
+        "sourceUrl": "https://www.sustainabilityreportinginstitute.com/courses/issb-disclosure-training?utm_source=esgtoday&utm_medium=display&utm_campaign=issb-dt-leaderboard"
       }
     ]
   },
@@ -2716,7 +4743,7 @@
     "id": "src-1avcshd",
     "title": "IonKraft Raises €9 Million to Make Plastic Packaging Easier to Recycle",
     "summary": "Sustainable packaging technology developer Ionkraft announced today that it has raised €9 million (USD$9.6 million)",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-12-15T14:57:39.000Z",
     "importanceLevel": "中",
@@ -2731,14 +4758,14 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 29,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
       "storyId": "story-rnj0tk",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -2760,7 +4787,7 @@
     "id": "src-bea10t",
     "title": "GRI Calls for Closer Alignment of GRI and ISSB Nature-Related Reporting Requirements",
     "summary": "The Global Reporting Initiative (GRI) has called on the IFRS Foundation’s International Sustainability Standards Board",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-12-15T14:17:00.000Z",
     "importanceLevel": "中",
@@ -2781,14 +4808,14 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 50,
+      "score": 38,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
       "storyId": "story-1ou13j",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
@@ -2825,7 +4852,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 46,
+      "score": 49,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2869,7 +4896,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 57,
+      "score": 75,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2915,7 +4942,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 27,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2963,7 +4990,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 30,
+      "score": 45,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3019,7 +5046,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 28,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3063,7 +5090,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 45,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3117,7 +5144,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 26,
+      "score": 35,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3161,7 +5188,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 36,
+      "score": 50,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3205,7 +5232,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 26,
+      "score": 41,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3244,12 +5271,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-15T06:11:06.650Z",
     "titleZh": "联合国全球契约报告发现：企业正在将可持续发展融入其运营，但将进展扩展至整个价值链仍是一项优先事项",
-    "summaryZh": "联合国全球契约发布的《2025年进展沟通洞察报告》分析了157个国家11529家企业的披露，显示近四分之三的受访企业由最高治理机构监督可持续发展报告，更多企业制定了超出自身运营范围的的行为准则。但政策覆盖仍不均衡：环境议题政策覆盖企业自身运营的比例为58%至73%，延伸至更广泛价值链的仅23%至30%。报告称，进展沟通机制是30%受访企业唯一的可持续发展报告机制，在中小企业中这一比例升至43%。",
+    "summaryZh": "联合国全球契约发布的2025年进展沟通洞察报告分析了157个国家11529家企业的披露，发现近四分之三的受访企业由最高治理机构监督可持续发展报告，更多企业制定了超出自身运营范围的的行为准则。但政策覆盖仍不均衡：环境议题政策覆盖企业自身运营的比例为58%至73%，延伸至更广泛价值链的仅23%至30%。报告称，进展沟通是30%受访企业唯一的可持续发展报告机制，在中小企业中这一比例升至43%。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 42,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3293,7 +5320,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 1,
+      "score": 0,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3333,7 +5360,7 @@
     "firstCollectedAt": "2026-12-15T06:11:06.650Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3376,8 +5403,8 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-15T06:11:06.650Z",
     "pipeline": {
-      "scoreStatus": "scored",
-      "score": 5,
+      "scoreStatus": "unavailable",
+      "score": 0,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3425,7 +5452,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 2,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3513,7 +5540,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 3,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3557,7 +5584,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 0,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3597,7 +5624,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 55,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -3641,7 +5668,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3685,7 +5712,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3733,7 +5760,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3773,7 +5800,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 2,
+      "score": 1,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3817,7 +5844,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3850,7 +5877,7 @@
     "id": "src-f71hqx",
     "title": "New York City Council Passes Sweeping Surveillance Pricing Ban",
     "summary": "New York City Council Passes Sweeping Surveillance Pricing Ban",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-12-15T00:00:00.000Z",
     "importanceLevel": "中",
@@ -3861,14 +5888,14 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 33,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-1nk49tc",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -3905,7 +5932,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3949,7 +5976,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3993,7 +6020,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 2,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4026,7 +6053,7 @@
     "id": "src-14qicav",
     "title": "关于2026年记账式贴现（八十一期）国债发行工作有关事宜的通知",
     "summary": "关于2026年记账式贴现（八十一期）国债发行工作有关事宜的通知",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-12-15T00:00:00.000Z",
     "importanceLevel": "中",
@@ -4041,14 +6068,14 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 1,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-1nj282x",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -4129,7 +6156,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4169,7 +6196,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4213,7 +6240,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 1,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4257,7 +6284,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 1,
+      "score": 3,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4305,7 +6332,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4349,7 +6376,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4393,7 +6420,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 1,
+      "score": 0,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4437,7 +6464,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4481,7 +6508,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4521,7 +6548,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4613,7 +6640,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4642,7 +6669,7 @@
     "id": "src-1v09nvy",
     "title": "SEC’s Exec Pay Proposal Trades Routine for Flexibility",
     "summary": "SEC’s Exec Pay Proposal Trades Routine for Flexibility",
-    "contentType": "观点",
+    "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-12-15T00:00:00.000Z",
     "importanceLevel": "中",
@@ -4657,19 +6684,19 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 25,
+      "score": 27,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-1jpsq70",
       "heat": 0,
       "tags": [
-        "观点",
+        "政策",
         "合规与监管",
         "全球"
       ],
       "fact": {
-        "title": "SEC’s Exec Pay Proposal Trades",
+        "title": "SEC高管薪酬提案以灵活性取代常规做法",
         "subject": "",
         "action": "",
         "object": "",
@@ -4686,7 +6713,7 @@
     "id": "src-15doeel",
     "title": "关于2026年记账式贴现（八十二期）国债发行工作有关事宜的通知",
     "summary": "关于2026年记账式贴现（八十二期）国债发行工作有关事宜的通知",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-12-15T00:00:00.000Z",
     "importanceLevel": "中",
@@ -4708,7 +6735,7 @@
       "storyId": "story-1nj282x",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -4741,7 +6768,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -4873,7 +6900,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -4921,7 +6948,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -4961,7 +6988,7 @@
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5009,7 +7036,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5053,7 +7080,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 36,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5093,7 +7120,7 @@
     "firstCollectedAt": "2026-12-15T06:11:06.650Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 65,
+      "score": 68,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5147,7 +7174,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 37,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5187,7 +7214,7 @@
     "firstCollectedAt": "2026-12-15T06:11:06.650Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5235,7 +7262,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 28,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5335,7 +7362,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 35,
+      "score": 49,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5380,7 +7407,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 48,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5420,7 +7447,7 @@
     "firstCollectedAt": "2026-12-14T09:57:34.689Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5494,7 +7521,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -5973,12 +8000,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-14T09:57:34.689Z",
     "titleZh": "财政部 海关总署 税务总局有关司负责人就调整消费税征收环节等有关事项...",
-    "summaryZh": "财政部 海关总署 税务总局有关司负责人就调整消费税征收环节等有关事项",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -6462,7 +8489,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 24,
+      "score": 38,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -6902,7 +8929,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 23,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -7481,7 +9508,7 @@
     "esgTopic": "温室气体排放",
     "importanceLevel": "中",
     "recommended": true,
-    "recommendReason": "欧盟环境部长未就ETS改革形成共同立场，产业投资确定性、碳泄漏与脱碳支持仍是分歧点；这提醒企业改革尚未落地，现行义务不变。",
+    "recommendReason": "部长级会议未形成共同立场，说明ETS改革仍停留在谈判阶段，产业投资确定性与碳泄漏安排尚无定论，现行企业义务也未改变。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 80,
@@ -7660,7 +9687,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -7704,7 +9731,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -7748,7 +9775,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -8055,7 +10082,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -8182,12 +10209,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-11T06:06:15.024Z",
     "titleZh": "两部门发布标准，从源头保障饮水安全",
-    "summaryZh": "生态环境部与国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》（GB 3838.1—2026），这是我国首个针对饮用水水源功能单独制定的水环境质量标准。生态环境部水生态环境司有关负责人介绍，2025年地级及以上城市集中式饮用水水源地水质达到或优于Ⅲ类的比例为96.5%，较2016年提高6.1个百分点，但现行标准难以适应当前水环境治理的新形势、新要求。新标准坚持“健康优先、科学合理、统筹兼顾、务实可行”原则，统筹“地表”和“地下”，衔接“源头”到“龙头”，为从源头防控水质风险提供科学依据。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 30,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -8226,12 +10253,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-11T06:06:15.024Z",
     "titleZh": "我国首个饮用水水源地水质国标发布",
-    "summaryZh": "生态环境部与国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》，这是我国首个针对饮用水水源功能单独制定的水环境质量标准，也是《地表水环境质量标准》实施24年来首次对集中式饮用水水源地水质项目开展系统性修订。新标准新增高氯酸盐、乙草胺、2-甲基异莰醇等具有显著人体健康效应或感官效应的项目，删减部分健康风险不明显的水质项目。部分项目限值根据最新毒理学参数和人体健康风险限值调整，铁、锰、氟化物等易受高环境背景值影响的项目另行设置特别限值。",
+    "summaryZh": "生态环境部与国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》，这是我国首个针对饮用水水源功能单独制定的水环境质量标准，也是《地表水环境质量标准》实施24年来首次对集中式饮用水水源地水质项目进行系统性修订。新标准以保护人体健康为目标，统筹地表与地下、兼顾“源头”和“龙头”，新增高氯酸盐、乙草胺、2-甲基异莰醇等具有显著人体健康效应或感官效应的项目，删减部分健康风险不明显的项目。部分项目限值依据最新毒理学参数和人体健康风险限值调整，铁、锰、氟化物等易受高环境背景值影响的项目另行设置特别限值。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 73,
+      "score": 64,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -8275,7 +10302,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 55,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -9022,7 +11049,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -9110,7 +11137,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 2,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -9286,7 +11313,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 2,
+      "score": 0,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -9398,6 +11425,50 @@
     "recommendReason": "",
     "titleZh": "WMO社区哀悼Adrian Simmons的离世",
     "summaryZh": "WMO社区哀悼Adrian Simmons的离世"
+  },
+  {
+    "id": "src-1jafqww",
+    "title": "Statement by Astrid Schomaker, Executive Secretary of the Convention on Biological Diversity on International Mountain Day 11 December 2026",
+    "summary": "Statement by Astrid Schomaker, Executive Secretary of the Convention on Biological Diversity on International Mountain Day 11 December 2026",
+    "contentType": "政策",
+    "region": "全球",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "联合国生物多样性公约（CBD）新闻",
+    "sourceUrl": "https://www.cbd.int/",
+    "articleUrl": "https://www.cbd.int/doc/speech/2026/sp-2026-12-11-mountain-en.pdf",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "生物多样性公约执行秘书阿斯特丽德·肖梅克在国际山岳日（2026年12月11日）的声明",
+    "summaryZh": "生物多样性公约执行秘书阿斯特丽德·肖梅克在国际山岳日（2026年12月11日）的声明",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 8,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-kqiaz2",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Statement by Astrid Schomaker,",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "联合国生物多样性公约（CBD）新闻",
+        "materialId": "src-1jafqww",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
   },
   {
     "id": "src-mu0g2v",
@@ -9639,7 +11710,7 @@
     "id": "src-1e412l0",
     "title": "Supply chain resilience in a semiconductor-powered world",
     "summary": "Amid rising risks of obsolescence and geopolitical disruptions, manufacturers that treat chip choices as strategic decisions and establish long-term supply stability will gain a competitive advantage.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-12-10T16:00:00.000Z",
     "importanceLevel": "中",
@@ -9661,7 +11732,7 @@
       "storyId": "story-13ur3s4",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -10113,7 +12184,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 43,
+      "score": 35,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -10202,7 +12273,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -10818,7 +12889,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 62,
+      "score": 63,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -11507,7 +13578,7 @@
     "id": "src-18rizgd",
     "title": "Business value and disruption from AI",
     "summary": "AI will expand value while disrupting who holds it. With up to $12 trillion at stake by 2035, businesses should look to the competitive advantages that AI strengthens and move early.",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-12-09T16:00:00.000Z",
     "importanceLevel": "中",
@@ -11529,7 +13600,7 @@
       "storyId": "story-odv3wq",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -12176,7 +14247,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 43,
+      "score": 49,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -12269,7 +14340,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 65,
+      "score": 69,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -12313,7 +14384,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -12848,7 +14919,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 41,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -14284,7 +16355,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 75,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -14873,7 +16944,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -14999,7 +17070,7 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-09T06:05:55.941Z",
     "titleZh": "随着首席执行官水授权自2023年以来参与度增长两倍，企业在水资源方面的行动加速",
-    "summaryZh": "联合国全球契约与太平洋研究所联合发起的首席执行官水授权宣布，自2023年联合国水会议以来，背书企业已从242家增至700多家，新增近500家。集体行动已在2023年确定的100个优先缺水流域中的35个展开，并发布四份技术指南，帮助企业设定目标、衡量进展并推进“正向水影响”。该倡议将在2026年阿布扎比联合国水会议期间介绍进展，并举办官方边会讨论如何加速企业行动。",
+    "summaryZh": "联合国全球契约与太平洋研究所联合发起的首席执行官水授权宣布，自2023年联合国水事会议以来，背书企业已从242家增至700多家，新增近500家。集体行动已在2023年确定的100个优先缺水流域中的35个展开，并已发布四份技术指南，帮助企业设定目标、衡量进展并推进“正向水影响”。该倡议将在2026年阿布扎比联合国水事会议期间介绍进展，并举办官方边会讨论如何加速企业行动。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -16236,7 +18307,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 28,
+      "score": 24,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -17000,7 +19071,7 @@
   {
     "id": "src-e3zm74",
     "title": "SFC suspends dealings in ContiOcean shares over suspected IPO rigging",
-    "summary": "",
+    "summary": "SFC suspends dealings in ContiOcean shares over suspected IPO rigging",
     "contentType": "政策",
     "region": "香港",
     "publishedAt": "2026-12-07T08:33:19.000Z",
@@ -17101,7 +19172,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -17215,8 +19286,8 @@
   {
     "id": "src-us8j8j",
     "title": "SFC welcomes first four Hong Kong ETF cross-listings in Malaysia",
-    "summary": "",
-    "contentType": "政策",
+    "summary": "SFC welcomes first four Hong Kong ETF cross-listings in Malaysia",
+    "contentType": "行业",
     "region": "香港",
     "publishedAt": "2026-12-07T04:47:23.000Z",
     "importanceLevel": "中",
@@ -17237,7 +19308,7 @@
       "storyId": "story-q3u3he",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "香港"
       ],
@@ -17531,7 +19602,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 53,
+      "score": 43,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -17918,7 +19989,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -17961,7 +20032,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -18607,7 +20678,7 @@
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
-      "storyId": "story-5ih0c7",
+      "storyId": "story-1rlivt3",
       "heat": 0,
       "tags": [
         "政策",
@@ -19785,7 +21856,7 @@
     "titleZh": "卡尼放弃加拿大2030年排放目标，众议院通过法案以快速推进基础设施项目",
     "summaryZh": "总理表示，先前气候计划所围绕的确定性如今已“荡然无存”，并概述了一项倾向于投资而非监管的战略。马克·卡尼表示，加拿大将无法实现其2030年排放目标，同时公布了一项将基础设施投资和激励措施置于监管之前的气候计划。",
     "recommended": true,
-    "recommendReason": "卡尼承认加拿大无法实现2030年排放目标，并将气候战略转向投资优先于监管，同时众议院通过加速基础设施项目法案，政策路径变化值得跟踪。",
+    "recommendReason": "加拿大公开承认无法实现2030年排放目标，并将政策重心从监管转向基础设施投资与激励，这为判断其气候承诺可信度及后续合规预期提供了直接信号。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 88,
@@ -21331,12 +23402,12 @@
     "articleUrl": "https://www.cnenergynews.cn/article/4UI3bsHpWLy",
     "esgTopic": "合规与监管",
     "titleZh": "今年前11个月检察机关办理生态环境检察公益诉讼案件3.9万件",
-    "summaryZh": "中国最高人民检察院披露，今年前11个月检察机关共办理生态环境检察公益诉讼案件3.9万件，其中行政公益诉讼3.2万件、民事公益诉讼0.7万件。最高检同时发布5件生物多样性保护检察公益诉讼典型案例，涉及野生动物保护、候鸟迁徙安全、快递行业管理、外来入侵物种整治和野生植物种质资源保护。其中一起案件在追究非法猎捕鸟类刑事责任的同时，延伸监督寄递和销售环节，督促处罚非法寄递企业并取缔无证网点。最高检表示，下一步将聚焦跨区域倾倒固体废物、溶洞天坑环境污染、外来入侵物种防控和餐饮油烟大气污染等问题加大办案力度。",
+    "summaryZh": "最高人民检察院披露，今年前11个月检察机关共办理生态环境检察公益诉讼案件3.9万件，其中行政公益诉讼3.2万件、民事公益诉讼0.7万件。最高检同时发布5件生物多样性保护检察公益诉讼典型案例，涉及野生动物保护、候鸟迁徙安全、快递行业管理、外来入侵物种整治和野生植物种质资源保护。其中陕西一案在追究非法猎捕鸟类刑事责任的同时，延伸监督寄递和销售环节，督促处罚非法寄递企业并取缔无证网点。检察机关下一步将聚焦跨区域倾倒固体废物、溶洞天坑环境污染、外来入侵物种防控和餐饮油烟大气污染等问题加大办案力度。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 44,
+      "score": 47,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -21400,7 +23471,7 @@
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
     },
     "recommended": true,
-    "recommendReason": "欧盟委员会新开放五项创新基金提案征集，动用52亿欧元ETS收入支持清洁转型，为相关项目方提供了明确的资金窗口和申请机会。",
+    "recommendReason": "52亿欧元ETS收入通过创新基金新开五项提案征集，明确了清洁转型资金的具体规模与申请窗口，对低碳技术项目的融资规划有直接参考价值。",
     "titleZh": "欧盟委员会提供52亿欧元欧盟排放交易收入用于清洁转型投资",
     "summaryZh": "今日，欧盟委员会在创新基金下新开放五项提案征集，总预算为52亿欧元的欧盟排放交易体系（EU ETS）收入。"
   },
@@ -22424,7 +24495,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 17,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -22725,7 +24796,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 14,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -23069,7 +25140,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -26011,12 +28082,12 @@
     "articleUrl": "https://www.cnenergynews.cn/article/4UGHfHfb0rT",
     "esgTopic": "合规与监管",
     "titleZh": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整改",
-    "summaryZh": "广汉市生态环境局经排查确认，四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。此前12月1日，网络反映广汉市与成都市青白江区交界区域存在异味扰民问题，广汉市政府责成生态环境局成立工作组开展全面排查调查。下一步，该局将对企业深入调查，对违法违规行为严肃查处，并及时向社会公布相关情况。",
+    "summaryZh": "广汉市与成都市青白江区交界区域出现异味扰民后，广汉生态环境局排查确认，辖区内的四川华侨凤凰纸业有限公司排放气体存在异味问题，已责令该企业立即停产整改。广汉生态环境局表示，下一步将对企业深入调查，对违法违规行为坚决严肃查处，并及时向社会公布相关情况。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 63,
+      "score": 57,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -26598,7 +28669,7 @@
     "titleZh": "欧盟达成协议，将CBAM碳税范围扩大一倍以上至2650亿欧元进口",
     "summaryZh": "欧洲议会与欧盟成员国就强化碳边境调节机制（CBAM）达成临时协议，将新增417种下游产品，使CBAM覆盖的年度进口商品价值翻倍以上至2650亿欧元。新增产品以钢铁和铝含量高的工业供应链产品为主，预计自2028年初起纳入。协议还包含打击滥用行为、鼓励电力进口脱碳、特殊情况下临时豁免及防范线上平台规避等条款，但仍需欧洲议会和理事会正式通过。",
     "recommended": true,
-    "recommendReason": "CBAM临时协议新增417种下游产品，覆盖进口额翻倍至2650亿欧元，钢铁和铝密集型供应链企业需提前评估2028年起的合规成本。",
+    "recommendReason": "临时协议将CBAM新增417种下游产品、覆盖进口额翻倍至2650亿欧元并拟自2028年初适用，钢铁和铝密集型供应链企业需提前评估成本传导。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -26731,7 +28802,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 55,
+      "score": 60,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -27244,7 +29315,7 @@
     "titleZh": "委员会欢迎就加强碳边境调节机制达成政治协议",
     "summaryZh": "欧盟委员会欢迎欧洲议会与理事会昨晚就修订欧盟碳边境调节机制（CBAM）达成的政治协议。",
     "recommended": true,
-    "recommendReason": "欧盟委员会确认与欧洲议会、理事会就CBAM修订达成政治协议，但协议仍需正式通过，企业应区分政治共识与最终生效义务。",
+    "recommendReason": "欧盟委员会对CBAM修订政治协议的官方表态，可与议会与理事会达成的临时协议相互印证，但正式通过程序尚未完成，义务时点仍需跟踪。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 80,
@@ -29110,7 +31181,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Green finance pilot zones and ",
+        "title": "绿色金融改革创新试验区与企业ESG漂绿：来自中国的DID证据",
         "subject": "",
         "action": "",
         "object": "",
@@ -29299,7 +31370,7 @@
     "id": "src-oi27rk",
     "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
     "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by… The post Q&A: What does right-wing victory in Spain mean for climate and energy? appeared first on Carbon Brief .",
-    "contentType": "观点",
+    "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-11-30T16:53:56.000Z",
     "importanceLevel": "中",
@@ -29320,7 +31391,7 @@
       "storyId": "story-1fd56jf",
       "heat": 0,
       "tags": [
-        "观点",
+        "行业",
         "合规与监管",
         "全球"
       ],
@@ -34560,7 +36631,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 51,
+      "score": 63,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -34715,50 +36786,6 @@
     }
   },
   {
-    "id": "src-11dmcvh",
-    "title": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
-    "summary": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
-    "contentType": "政策",
-    "region": "全球",
-    "publishedAt": "2026-11-27T00:00:00.000Z",
-    "importanceLevel": "中",
-    "sourceName": "IFRS / ISSB 新闻",
-    "sourceUrl": "https://www.ifrs.org/news-and-events/news/",
-    "articleUrl": "https://www.ifrs.org/content/ifrs/home/news-and-events/calendar/2026/december/international-accounting-standards-board.html",
-    "esgTopic": "合规与监管",
-    "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "2026年12月国际会计准则理事会会议议程和会议文件现已发布",
-    "summaryZh": "2026年12月国际会计准则理事会会议议程和会议文件现已发布",
-    "recommended": false,
-    "recommendReason": "",
-    "pipeline": {
-      "scoreStatus": "scored",
-      "score": 10,
-      "scoreThreshold": 75,
-      "scorePass": false,
-      "sourceTier": "T2",
-      "storyId": "story-5ih0c7",
-      "heat": 0,
-      "tags": [
-        "政策",
-        "合规与监管",
-        "全球"
-      ],
-      "fact": {
-        "title": "December 2026 International Ac",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "IFRS / ISSB 新闻",
-        "materialId": "src-11dmcvh",
-        "extractionStatus": "unverified"
-      },
-      "pipelineVersion": "esg-v2.0.0",
-      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
-  },
-  {
     "id": "src-mq9w6v",
     "title": "New trade defence investigation initiated AD768",
     "summary": "The following new trade defence investigation has been initiated on 27/11/2026: Case: AD768 Product: Sustainable aviation fuel (SAF) Countries concerned: People's Republic of China, Singapore Type: Initial Investigation",
@@ -34776,7 +36803,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 52,
+      "score": 46,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -35395,7 +37422,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 70,
+      "score": 68,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -35868,7 +37895,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 43,
+      "score": 44,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -37556,7 +39583,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 27,
+      "score": 45,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -39578,7 +41605,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -42244,7 +44271,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -42431,7 +44458,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 22,
+      "score": 28,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -44148,7 +46175,7 @@
     "titleZh": "Cop31破裂：气候谈判为何分崩离析？- 最新消息",
     "summaryZh": "在Cop31气候峰会上，各国17年来首次未能达成一项基石性协议。此次谈判由土耳其和澳大利亚共同主持，本意是达成一项协议，为气候行动注入紧迫性，并为脆弱国家提供资金支持。然而，由于在化石燃料以及对受气候危机影响国家的支持问题上陷入僵局，该协议最终未能达成。",
     "recommended": true,
-    "recommendReason": "COP31因化石燃料和脆弱国家资金支持陷入僵局，17年来首次未达成基石性协议，反映全球气候谈判的分歧结构而非单一事件。",
+    "recommendReason": "COP31十七年来首次未能达成基石性协议，僵局集中在化石燃料与脆弱国家资金支持，这直接影响对全球气候治理进程和后续谈判节奏的判断。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 85,
@@ -45114,7 +47141,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 71,
+      "score": 68,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -45369,7 +47396,7 @@
     "titleZh": "欧盟与英国同意自2028年起连接碳市场",
     "summaryZh": "欧盟委员会与英国政府宣布达成协议，将双方的排放交易体系连接起来。",
     "recommended": true,
-    "recommendReason": "欧盟与英国同意自2028年起连接排放交易体系，将改变两地碳价联动和跨境履约安排，对覆盖企业的碳成本管理有直接影响。",
+    "recommendReason": "欧盟与英国排放交易体系拟自2028年起连接，将改变两地碳价联动与跨境履约安排，对覆盖行业的碳成本管理和投资决策具有实质影响。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 85,
@@ -45501,7 +47528,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -49944,7 +51971,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 44,
+      "score": 45,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -50417,7 +52444,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -51750,7 +53777,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -53787,7 +55814,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 36,
+      "score": 32,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -54656,7 +56683,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -58763,7 +60790,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -58806,7 +60833,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 22,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -61101,7 +63128,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 70,
+      "score": 71,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -61711,7 +63738,7 @@
     "titleZh": "商务部 科技部公告2026年第48号 就修订《中国禁止出口限制出口技术目录》公开征求意见并对相关技术出口实施临时登记管理",
     "summaryZh": "商务部、科技部拟修订《中国禁止出口限制出口技术目录》，就人工智能、生物医药、光伏三个领域40项技术公开征求意见，并同步对相关技术实施出口前登记管理。人工智能领域涉及大模型、智能体、算力集群等23项技术，已通过开源、发表论文等方式进入公共领域的技术不纳入管理；生物医药领域涉及细胞和基因治疗、小核酸药等5项技术，不涉及所有权转让的对外授权模式适用自动许可等便利措施；光伏领域涉及多晶硅、硅片、电池制造等12项技术。自公告发布之日起至目录正式修订实施之日止，出口附件所列技术前须在商务部业务系统统一平台登记，已开始但尚未完成的出口也在登记范围内。",
     "recommended": true,
-    "recommendReason": "商务部、科技部拟将人工智能、生物医药、光伏40项技术纳入出口目录修订，并同步实施出口前登记，相关企业需关注过渡期合规义务。",
+    "recommendReason": "征求意见稿覆盖人工智能、生物医药、光伏40项技术，并同步对相关出口实施登记管理，已开始未完成的出口也在范围内，企业需立即核查在途交易。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -62531,7 +64558,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 39,
+      "score": 56,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -64596,7 +66623,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -64808,7 +66835,7 @@
     "titleZh": "布干维尔：力拓同意设立 2.5 亿美元的基金，以补救原住民社区的环境和人权影响",
     "summaryZh": "2026 年 11 月 16 日，继七年前就前潘古纳矿场影响提出人权申诉后，力拓与布干维尔社区领袖、布干维尔自治政府和前子公司 BCL 达成协议，设立一个独立补救基金。力拓将在十年内捐款 2.5 亿美元，资助环境修复和社会项目，解决当地原住民社区持续遭受的伤害。",
     "recommended": true,
-    "recommendReason": "力拓就潘古纳矿场影响与布干维尔社区达成协议，十年内出资2.5亿美元设立独立补救基金，为原住民环境与人权争议的补救机制提供案例。",
+    "recommendReason": "力拓就潘古纳矿场人权申诉达成协议，十年内出资2.5亿美元设立独立补救基金，为原住民社区环境与人权损害的补救机制提供了可参照的案例。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 87,
@@ -69579,7 +71606,7 @@
     "id": "src-1jy89xe",
     "title": "关于印发《“十五五”新型储能实施方案》的通知",
     "summary": "关于印发《“十五五”新型储能实施方案》的通知",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-11-13T00:00:00.000Z",
     "importanceLevel": "中",
@@ -69600,7 +71627,7 @@
       "storyId": "story-1lpgoui",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -69851,7 +71878,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -71912,7 +73939,7 @@
     "titleZh": "英国拟议强制性供应链森林砍伐尽职调查规则",
     "summaryZh": "英国政府就拟议的供应链森林砍伐尽职调查法规启动公众咨询，要求使用关键森林砍伐关联商品的企业评估供应链，确保不助长非法森林砍伐。拟议规则覆盖与欧盟森林砍伐法规（EUDR）相同的商品类别，适用全球年收入超过100万英镑的相关企业，涉及咖啡、可可、牛、大豆、油棕、橡胶和木材及其衍生产品。与EUDR不同，英国暂未寻求禁止非无森林砍伐商品，但表示未来有意过渡至无森林砍伐标准。咨询内容包括尽职调查体系要求、商品可追溯性与地理定位数据、风险缓解至可忽略水平、年度报告及包括罚款在内的执法措施，截止日期为2027年1月17日。",
     "recommended": true,
-    "recommendReason": "英国就供应链森林砍伐尽职调查启动咨询，覆盖与EUDR相同商品类别，但暂未禁止非无森林砍伐商品，企业可据此预判未来合规方向。",
+    "recommendReason": "英国拟议规则覆盖与EUDR相同的七类商品、适用年收入超100万英镑企业，但暂未禁止非无森林砍伐商品，企业需关注其与EUDR的差异及2027年1月17日咨询截止。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -77462,7 +79489,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -80471,7 +82498,7 @@
     "titleZh": "商务部 海关总署公告2026年第50号 公布对盾构机等物项实施出口管制的决定",
     "summaryZh": "商务部、海关总署公布对盾构机、岩石隧道掘进机、高原型湿喷机、步履式挖掘机及相关关键部件和技术实施出口管制，自2026年11月18日起正式实施，两用物项出口管制清单同步更新。向与中国存在争议的敏感国家和地区出口须向国务院商务主管部门申请许可，未经许可不得出口；向其他国家和地区出口以登记填报信息方式获得出口凭证，出口经营者及最终用户须承诺未经许可不得向相关敏感国家和地区转移、提供原产于中国的上述物项。海关对填报信息真实性存疑的将依法质疑，质疑期间货物不予放行。",
     "recommended": true,
-    "recommendReason": "盾构机、隧道掘进机等物项自2026年11月18日起实施出口管制，敏感地区须申请许可，其他地区以登记获取凭证，出口企业需调整流程。",
+    "recommendReason": "盾构机等物项自2026年11月18日起实施出口管制，向敏感国家和地区出口须申请许可，其他地区以登记获取凭证，出口经营者需同步核查最终用户承诺。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 80,
@@ -84693,7 +86720,7 @@
     "titleZh": "商务部 海关总署公告2026年第50号 公布对盾构机等物项实施出口管制的决定",
     "summaryZh": "经国务院批准，公告对盾构机、岩石隧道掘进机及其刀具刀盘、螺旋输送机、管片拼装机、主驱动系统等零部件和再制造技术实施出口管制，同时管制具有跨越障碍、涉水、跨壕沟或爬坡特定能力的步履式挖掘机及电液比例控制技术，以及海拔3000米以上使用的高原型湿喷机及发动机、空压机等零部件和相关技术。向与中国存在争议的敏感国家和地区出口须申请许可，向其他国家和地区出口以登记填报信息方式获得出口凭证，境外组织和个人未经许可不得转移、提供原产于中国的上述物项。措施自2026年11月18日起实施。",
     "recommended": true,
-    "recommendReason": "公告细化盾构机零部件、再制造技术及高原型湿喷机等管制范围，并明确境外组织和个人不得未经许可转移，供应链合规边界更清晰。",
+    "recommendReason": "盾构机及再制造技术被纳入出口管制，敏感地区需许可、其他地区登记获凭证，境外转移亦受限，工程装备出口企业须重审合规流程。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 83,
@@ -90719,94 +92746,6 @@
     }
   },
   {
-    "id": "src-1f74x1w",
-    "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "summary": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "contentType": "政策",
-    "region": "中国",
-    "publishedAt": "2026-11-05T00:00:00.000Z",
-    "importanceLevel": "中",
-    "sourceName": "国家能源局新闻动态",
-    "sourceUrl": "https://www.nea.gov.cn/xwzx/",
-    "articleUrl": "https://www.news.cn/politics/leaders/20261104/422b781e47bd45708b0a472c80a01155/c.html",
-    "esgTopic": "合规与监管",
-    "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "summaryZh": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-    "recommended": false,
-    "recommendReason": "",
-    "pipeline": {
-      "scoreStatus": "scored",
-      "score": 4,
-      "scoreThreshold": 75,
-      "scorePass": false,
-      "sourceTier": "T2",
-      "storyId": "story-ksunij",
-      "heat": 0,
-      "tags": [
-        "政策",
-        "合规与监管",
-        "中国"
-      ],
-      "fact": {
-        "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "国家能源局新闻动态",
-        "materialId": "src-1f74x1w",
-        "extractionStatus": "unverified"
-      },
-      "pipelineVersion": "esg-v2.0.0",
-      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
-  },
-  {
-    "id": "src-1mh7698",
-    "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "summary": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "contentType": "政策",
-    "region": "中国",
-    "publishedAt": "2026-11-05T00:00:00.000Z",
-    "importanceLevel": "中",
-    "sourceName": "国家能源局新闻动态",
-    "sourceUrl": "https://www.nea.gov.cn/xwzx/",
-    "articleUrl": "https://www.news.cn/politics/leaders/20261104/ac92fd35bdf14fd4be4c2d58f380914d/c.html",
-    "esgTopic": "合规与监管",
-    "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "summaryZh": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-    "recommended": false,
-    "recommendReason": "",
-    "pipeline": {
-      "scoreStatus": "scored",
-      "score": 4,
-      "scoreThreshold": 75,
-      "scorePass": false,
-      "sourceTier": "T2",
-      "storyId": "story-19x53nx",
-      "heat": 0,
-      "tags": [
-        "政策",
-        "合规与监管",
-        "中国"
-      ],
-      "fact": {
-        "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
-        "subject": "",
-        "action": "",
-        "object": "",
-        "occurredAt": null,
-        "sourceAttribution": "国家能源局新闻动态",
-        "materialId": "src-1mh7698",
-        "extractionStatus": "unverified"
-      },
-      "pipelineVersion": "esg-v2.0.0",
-      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
-  },
-  {
     "id": "src-lrzxs",
     "title": "Beauty, redefined",
     "summary": "Beauty now stretches from skin care to saunas, from downtown department stores to K-beauty reels. Here’s what these shifts mean for brands seeking to connect with consumers.",
@@ -91122,7 +93061,7 @@
     "titleZh": "欧盟委员会废除《绿色声明指令》",
     "summaryZh": "欧盟委员会周三透露，其已正式撤回《绿色声明指令》。",
     "recommended": true,
-    "recommendReason": "欧盟委员会正式撤回《绿色声明指令》，意味着企业绿色宣称的合规路径出现重大转向，需重新评估披露与营销风险。",
+    "recommendReason": "欧盟委员会正式撤回《绿色声明指令》，此前依赖该指令约束漂绿宣传的企业需重新评估声明合规路径与披露策略。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 85,
@@ -91394,7 +93333,7 @@
     "titleZh": "欧盟监管机构提议简化银行、保险公司和投资者的分类法报告规则",
     "summaryZh": "欧洲三大主要金融监管机构——欧洲监管机构（ESAs）宣布发布提议，旨在简化银行、保险公司和投资者的分类法报告规则。",
     "recommended": true,
-    "recommendReason": "欧洲三大监管机构提议简化分类法报告规则，直接影响银行、保险和投资机构的披露负担与合规安排。",
+    "recommendReason": "欧洲三大监管机构提议简化银行、保险和投资者的分类法报告规则，反映分类法披露负担正被重新校准，影响金融机构报告准备。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -92395,7 +94334,7 @@
     "titleZh": "关于同意南方区域电力市场转入正式运行的复函",
     "summaryZh": "国家发展改革委办公厅、国家能源局综合司复函国家能源局南方监管局和南方电网公司，原则同意南方区域电力市场转入正式运行。复函要求一体化建设运营该市场，进一步扩大交易范围和规模，推动除保障性用户外的电力用户全部直接参与市场交易，并完善适应新能源运行特性的市场机制。南方能源监管局需会同有关派出机构加强批发交易监管，协同地方政府规范零售市场；国家发展改革委、国家能源局将持续指导并完善配套政策。",
     "recommended": true,
-    "recommendReason": "南方区域电力市场转入正式运行，并要求除保障性用户外全部直接参与交易，将改变区域电力交易与新能源消纳机制。",
+    "recommendReason": "南方区域电力市场转入正式运行，要求除保障性用户外全部直接参与交易并完善新能源市场机制，区域电力交易与绿电采购规则将实质变化。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -93473,7 +95412,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -93559,7 +95498,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -102474,7 +104413,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -105010,7 +106949,7 @@
     "titleZh": "商务部 海关总署公告2026年第50号 公布对盾构机等物项实施出口管制的决定",
     "summaryZh": "经国务院批准，商务部、海关总署决定对盾构机等物项实施出口管制，涵盖全断面隧道掘进机及刀具刀盘、螺旋输送机、管片拼装机、主驱动系统等零部件和相关再制造技术，以及跨越垂直障碍超1.2米等特定性能的步履式挖掘机和用于海拔3000米以上地区的高原型湿喷机及其零部件、相关技术。向与中国存在争议的敏感国家和地区出口须申请许可，向全球其他国家和地区出口以登记填报信息方式获得出口凭证，出口经营者及最终用户须承诺未经许可不得向相关国家和地区转移。措施自2026年11月18日起实施，管制清单同步更新。",
     "recommended": true,
-    "recommendReason": "盾构机及关键零部件、再制造技术被纳入出口管制，相关装备企业的出口许可与最终用户承诺义务需提前梳理。",
+    "recommendReason": "管制清单明确涵盖全断面掘进机零部件、再制造技术及高原型湿喷机，并设敏感地区许可与其他地区登记凭证双轨，出口企业需按物项逐项核对。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 86,
@@ -105053,7 +106992,7 @@
     "titleZh": "商务部 海关总署 中央军委装备发展部公告2026年第49号 公布优化调整无人机相关物项出口管制措施的决定",
     "summaryZh": "经国务院、中央军委批准，商务部等三部门公布优化调整无人机相关物项出口管制措施，自2026年11月18日起实施，两用物项出口管制清单同步更新。管制范围涵盖自动驾驶仪、云台稳定与任务载荷技术、特定续航与抗风能力的无人驾驶航空器及飞艇、专用发动机、无线电通信设备、射程300公里以上或具备气雾剂布撒能力的无人机，以及无刷电机、电子调速器、碳纤维桨叶等部件和相关软件技术。出口须向商务主管部门申请许可，报关时须申报特性指标并注明是否属于管制物项。符合条件的企业可适用登记填报获取出口凭证、通用许可等便利措施。",
     "recommended": true,
-    "recommendReason": "无人机出口管制优化调整覆盖自动驾驶仪、任务载荷及碳纤维桨叶等部件，出口企业需按新清单核对报关与许可要求。",
+    "recommendReason": "无人机管制优化调整覆盖自动驾驶仪、任务载荷、无刷电机等部件及软件技术，报关须申报特性指标，相关供应链企业面临新的许可与申报义务。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -105139,7 +107078,7 @@
     "titleZh": "商务部 科技部公告2026年第48号 就修订《中国禁止出口限制出口技术目录》公开征求意见并对相关技术出口实施临时登记管理",
     "summaryZh": "商务部、科技部拟在《中国禁止出口限制出口技术目录》中增列人工智能、生物医药、光伏三个领域共40项技术，并于2026年10月16日至11月15日公开征求意见。其中人工智能23项，已通过开源、发表论文进入公共领域的技术不纳入管理；生物医药5项，不涉及所有权转让的对外授权适用自动许可等便利措施；光伏12项，管理范围含关键核心设备。公告发布之日起至目录正式修订实施前，相关技术出口须在商务部平台办理出口前登记，已开始未完成的出口也在登记范围内。",
     "recommended": true,
-    "recommendReason": "人工智能、生物医药、光伏共40项技术拟列入出口限制目录，且目录修订前已实施临时登记，技术出口企业需立即评估。",
+    "recommendReason": "拟增列人工智能、生物医药、光伏共40项技术，且目录修订前相关出口须先行登记，技术出口企业需立即评估在途交易与开源例外适用。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -105529,7 +107468,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 29,
+      "score": 33,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -106475,7 +108414,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -106558,7 +108497,7 @@
     "titleZh": "关于同意南方区域电力市场转入正式运行的复函",
     "summaryZh": "国家发展改革委、国家能源局原则同意南方区域电力市场转入正式运行。南方电网公司和南方能源监管局需一体化建设运营该市场，扩大交易范围和规模，落实省间送电，完善保供中长期合同高比例签约履约机制和适应新能源特性的市场机制，推动除保障性用户外的电力用户全部直接参与市场交易，并强化与跨电网经营区常态化交易的衔接。南方能源监管局将会同有关派出机构加强批发交易监管，并协同地方政府规范电力零售市场。",
     "recommended": true,
-    "recommendReason": "复函要求落实省间送电、保供中长期合同高比例签约履约，并衔接跨电网经营区交易，区域电力市场规则进一步明确。",
+    "recommendReason": "复函要求落实省间送电、保供中长期合同高比例签约履约并衔接跨电网经营区交易，南方区域电力市场正式运行后的交易与保供规则更具体。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -109398,7 +111337,7 @@
     "titleZh": "证监会发布《上市公司可持续发展报告电子化规范》等3项行业标准",
     "summaryZh": "中国证监会发布公告〔2026〕13号，公布《上市公司可持续发展报告电子化规范》（JR/T 0356—2026）等3项金融行业推荐性标准，自2026年10月26日公布之日起施行。该规范对上市公司可持续发展报告的数据元素、分类编码、实例文档生成和文件格式作出统一规定，为ESG报告数据的机器读取、采集和比较提供标准基础。",
     "recommended": true,
-    "recommendReason": "可持续发展报告电子化规范统一数据元素、分类编码和实例文档格式，为ESG报告机器读取与跨公司比较提供标准基础。",
+    "recommendReason": "可持续发展报告电子化规范统一数据元素、分类编码与实例文档格式，为ESG报告机器读取和比较提供标准基础，影响上市公司披露系统建设。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -109465,7 +111404,7 @@
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
     },
     "recommended": true,
-    "recommendReason": "证监会公布可持续发展报告电子化规范等3项行业标准并即日施行，上市公司ESG报告的数据格式与采集方式将受影响。",
+    "recommendReason": "三项金融行业推荐性标准同日施行，除ESG报告电子化规范外还涉及基础大模型选型评估，证券期货机构需同步对照技术标准调整系统。",
     "titleZh": "【第13号公告】《〈上市公司可持续发展报告电子化规范〉等3项行业标准》",
     "summaryZh": "中国证券监督管理委员会公告 〔2026〕13号 现公布金融行业推荐性标准《上市公司可持续发展报告电子化规范》（JR/T 0356—2026）、《证券期货业基础大模型选型评估指引》（JR/T 0357—2026）、《证券期货业业务域数据元规范 第3部分：期货公司》（JR/T 0331.3—2026），自公布之日起施行。"
   },
@@ -109918,7 +111857,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -111767,7 +113706,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -111810,7 +113749,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -112025,7 +113964,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -113488,7 +115427,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 60,
+      "score": 48,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -115764,7 +117703,7 @@
     "titleZh": "【第12号公告】《违规转让证券案件行政处罚实施规则》",
     "summaryZh": "中国证券监督管理委员会公告 〔2026〕12号 现公布《违规转让证券案件行政处罚实施规则》。",
     "recommended": true,
-    "recommendReason": "证监会公布违规转让证券案件行政处罚实施规则，涉及证券违规转让的处罚口径与程序，需关注对相关主体的约束。",
+    "recommendReason": "证监会公布违规转让证券案件行政处罚实施规则，明确此类案件的处罚适用口径，对股东减持与证券转让合规管理具有直接约束意义。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -115831,7 +117770,7 @@
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
     },
     "recommended": true,
-    "recommendReason": "违规转让证券案件行政处罚实施规则明确自2026年12月1日施行，相关主体需按新规则评估证券转让合规风险。",
+    "recommendReason": "该处罚实施规则自2026年12月1日起施行，为违规转让证券案件提供统一处罚依据，股东及上市公司需据此审视减持与转让安排。",
     "titleZh": "【第12号公告】《违规转让证券案件行政处罚实施规则》",
     "summaryZh": "中国证券监督管理委员会公告 〔2026〕12号 现公布《违规转让证券案件行政处罚实施规则》，自2026年12月1日起施行。"
   },
@@ -116108,7 +118047,7 @@
     "titleZh": "加利福尼亚锁定11月第一份企业气候报告的截止日期",
     "summaryZh": "加利福尼亚州行政法办公室（OAL）已批准该州新的企业温室气体与气候风险披露法规，并将2026年11月10日定为首次温室气体排放报告的截止日期。",
     "recommended": true,
-    "recommendReason": "加州批准企业温室气体与气候风险披露法规，并锁定2026年11月10日首份排放报告截止日，在加州经营企业需倒排合规时间。",
+    "recommendReason": "加州新规经行政法办公室批准，首次温室气体排放报告截止日锁定2026年11月10日，在加州经营的企业需据此倒排数据采集与披露准备。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -116889,7 +118828,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 32,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -118827,7 +120766,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -118870,7 +120809,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -120470,7 +122409,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 55,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -122963,7 +124902,7 @@
     "articleUrl": "http://kjs.mof.gov.cn/gongzuotongzhi/202609/t20260929_3998329.htm",
     "esgTopic": "合规与监管",
     "recommended": true,
-    "recommendReason": "财政部同步就气候准则应用指南及电力、钢铁、煤炭等9项行业指南征求意见，反馈截止10月26日，企业需据此判断行业披露口径与准备节奏。",
+    "recommendReason": "财政部就气候准则应用指南及电力、钢铁、水泥等9项行业指南征求意见，反馈截止10月26日，相关企业可据此判断行业披露口径与落地节奏。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 88,
@@ -125907,7 +127846,7 @@
     "articleUrl": "https://unglobalcompact.org/news/companies-un-global-compact-across-europe-make-tangible-contributions-sustainable-development",
     "esgTopic": "合规与监管",
     "titleZh": "欧洲各地的联合国全球契约组织企业在可持续发展目标方面作出了切实贡献，但仍缺乏推进环境目标的运营层面行动",
-    "summaryZh": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136个数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康目标（SDG 3）得分最高，为73.6分；气候变化目标（SDG 13）平均仅45.8分，且只有28.1%的受访企业制定了气候适应计划。报告显示，社会议题相关目标的贡献高于环境议题，工业企业的环境实践嵌入程度相对更深，但多数企业仍难以将政策承诺转化为运营行动，中小企业尤为明显。参与研究的欧洲网络据此向欧洲私营部门提出四项建议。",
+    "summaryZh": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其等网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136项数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），健康目标得分最高，为73.6分；气候变化目标平均仅45.8分，且只有28.1%的受访企业制定了气候适应计划。报告指出，企业在社会议题上的贡献高于环境议题，多数企业已作出政策承诺并实施内部预防措施，但难以将承诺转化为运营行动，中小企业尤其如此；仅半数实施社会议题措施的企业衡量了进展，提供可持续发展培训的企业不足40%。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -127103,7 +129042,7 @@
     "link": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fkumi.consulting%2Finsights%2F5%2Daugust%2D2026%2Da%2Dturning%2Dpoint%2Dfor%2Dsupply%2Dchain%2Ddue%2Ddiligence%2Din%2Dchina%2F&rut=0b1ab9142ae84757557604cb3ccce1e4fede3b9f7a44752e8884e4b07999bdb2",
     "titleZh": "2026年8月5日：中国供应链尽职调查的转折点？",
     "summaryZh": "摘要：中国决定将责任商业联盟 (RBA)、Verité 和其他四个尽职调查和追溯组织置于反制裁制度之下，这给在中国进行供应链尽职调查的公司带来了不确定性。",
-    "recommendReason": "RBA、Verité等六家尽职调查与追溯机构被纳入反制裁制度，在华开展供应链尽调的企业面临交易与合作限制的不确定性，需重新评估合规路径。",
+    "recommendReason": "RBA、Verité等六家尽职调查与追溯组织被列入反制清单，在华开展供应链审核的企业需重新评估第三方审计与追溯安排，但该文属观点分析，具体义务应以商务部原文为准。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -128331,7 +130270,7 @@
     "link": "https://www.esgtoday.com/eu-publishes-final-revised-european-sustainability-reporting-standards-in-official-journal/",
     "titleZh": "欧盟在官方公报上发布最终修订版欧洲可持续发展报告标准",
     "summaryZh": "欧盟委员会已在欧盟官方公报发布最终修订版欧洲可持续发展报告标准（ESRS），适用于《企业可持续发展报告指令》（CSRD）覆盖的企业，并同时发布面向较小企业的自愿报告标准。",
-    "recommendReason": "最终修订版ESRS在官方公报发布，并配套较小企业自愿标准，CSRD覆盖企业的披露口径由此确定，跨境供应链与出口企业需据此校准数据要求。",
+    "recommendReason": "最终修订版ESRS在欧盟官方公报发布，并配套较小企业自愿标准，CSRD覆盖企业需据此调整披露范围与数据要求，标准文本本身比报道更值得核对。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 91,
@@ -129029,7 +130968,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -129067,12 +131006,12 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-launches-sustainable-procurement-implementation-framework-help-companies",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织推出可持续采购实施框架，帮助企业将承诺转化为行动",
-    "summaryZh": "联合国全球契约组织在联合国大会期间举行的可持续采购高级别论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续性承诺转化为采购全流程的日常实践。该框架由联合国全球契约组织可持续采购联盟联合领先企业和专家机构制定，定位为补充而非替代现有法规、标准和可持续性框架，适用于不同行业、规模和地区的企业。框架提供结构化方法，帮助企业评估自身成熟度、建立治理与问责机制、将企业可持续性优先事项转化为采购决策、加强供应商参与并衡量绩效。联合国全球契约组织首席执行官兼执行主任桑达·奥吉安博表示，目标是使可持续采购成为全球规范，并将与政府、企业、行业协会等合作推动框架的采用与实施。",
+    "summaryZh": "联合国全球契约组织在联合国大会期间举行的可持续采购高级别论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续性承诺转化为采购全流程的日常实践。该框架由联合国全球契约组织可持续采购联盟联合领先企业和专家机构制定，用于补充而非替代现有法规、标准和可持续性框架，帮助企业评估自身成熟度、建立治理与问责机制、将企业可持续性优先事项转化为采购决策、加强供应商参与并衡量绩效。框架适用于不同行业、规模和地区的企业，联合国全球契约组织表示将联合政府、企业、行业协会等推动其全球采用，并计划在2026年高级别论坛上继续讨论采购如何加速可持续发展。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 41,
+      "score": 52,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -129110,12 +131049,12 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-unep-fi-and-wwf-strengthen-ocean-investment-protocol-address-financial-risks",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织、UNEP FI和WWF加强海洋投资协议，以应对金融风险并释放可持续海洋金融",
-    "summaryZh": "联合国全球契约组织、UNEP FI可持续蓝色经济金融倡议与WWF绿色金融监管倡议联合发布修订版《海洋投资协议》，在强化金融机构指引的同时，首次纳入面向央行、金融监管机构和监管者的建议。该协议最初于2025年5月推出，修订版基于联合国全球契约可持续海洋原则和UNEP FI可持续蓝色经济金融原则，为金融机构、保险公司、海洋产业、政府、发展金融机构及金融主管部门提供实践框架。协议强调海洋健康下降不仅是环境挑战，也是影响金融稳定、主权信用、粮食与能源安全及贸易的经济金融风险，旨在帮助金融主体管理海洋相关风险、识别投资机会并引导资本流向支持健康海洋的活动。",
+    "summaryZh": "联合国全球契约组织、UNEP FI可持续蓝色经济金融倡议与WWF绿色金融监管倡议联合发布修订版《海洋投资协议》，在强化金融机构指引的同时，首次纳入面向央行、金融监管机构和监管者的建议。该协议最初于2025年5月推出，修订版基于联合国全球契约可持续海洋原则和UNEP FI可持续蓝色经济金融原则，为金融机构、保险公司、海洋产业、政府、发展金融机构及金融主管部门提供实践框架。协议强调海洋健康下降不仅是环境挑战，也是影响金融稳定、主权信用、粮食与能源安全及贸易的经济和金融风险，旨在帮助金融主体管理海洋相关风险、识别投资机会并引导资本流向支持健康海洋的活动。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 65,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -129809,7 +131748,7 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbTdIUXhLZGxyeFgta0Y0YjFqMzVxOG1BMnl4am1pM1U2YnJaWXNiTUZ5OV9NVUZZN0pTYjkzZUU3ZG80ajBQQ0lnRmVRMGZlemdpQnJlUS1tUzV2aXdHc19WQ1I3LXJnbFl3djc5ZG80UHhFRkJlVjJPZ1V0bUZvOUNMNXd4Qlp5bVNxcGpFY0RfYWRsaWRCZVpuNFhnT0JONnNnOW13TFZEcDRfelo1R2lYS3dlaGYzTXF0QWlMVk1YN0JmWmRucDRn?oc=5",
     "titleZh": "从隐形到保护：国际劳工组织通过具有里程碑意义的平台工人保护措施",
     "summaryZh": "国际劳工组织（ILO）通过了针对平台工人的里程碑式保护措施。",
-    "recommendReason": "ILO通过平台工人保护措施，将平台用工的劳工风险从企业自律推向国际标准层面，依赖平台用工的企业需关注其对人权尽调与用工合规的影响。",
+    "recommendReason": "ILO通过平台工人保护措施，为平台经济用工的劳工风险判断提供新的国际基准，但材料未给出具体条款与约束力，需查阅ILO原文确认适用范围。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 79,
@@ -130852,7 +132791,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 26,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -135327,7 +137266,7 @@
     "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1762",
     "titleZh": "委员会批准希腊 48 亿欧元的社会气候计划，以支持弱势家庭、交通用户和微型企业进行清洁转型",
     "summaryZh": "今天，欧盟委员会通过了希腊的社会气候计划。这是迄今为止在社会气候基金下通过的第五个也是最大的国家计划，该计划将利用排放配额收入推动清洁转型并支持弱势消费者和企业。",
-    "recommendReason": "希腊48亿欧元社会气候计划获欧委会批准，是迄今社会气候基金下最大国家计划，显示排放配额收入如何定向支持弱势家庭与微型企业转型。",
+    "recommendReason": "希腊48亿欧元社会气候计划获欧委会批准，是迄今社会气候基金下最大国家计划，展示了排放配额收入如何定向支持弱势家庭、交通用户与微型企业。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -136586,7 +138525,7 @@
     "esgTopic": "合规与监管",
     "recommended": true,
     "aiDraft": false,
-    "recommendReason": "商务部将RBA、维泰集团等6家美国实体列入反制清单，自8月5日起禁止境内组织与其交易合作，直接影响企业使用相关尽调与追溯服务的合规安排。",
+    "recommendReason": "商务部依据《反外国制裁法》将RBA、维泰集团等6家美国实体列入反制清单，自8月5日起禁止境内组织与其交易合作，直接影响在华供应链审核与尽职调查服务采购。",
     "recommendBullets": [
       "6家美国实体列入反制清单，包括责任商业联盟（RBA）",
       "禁止境内组织、个人与其开展有关交易、合作等活动",
@@ -136636,7 +138575,7 @@
     "esgTopic": "合规与监管",
     "recommended": true,
     "aiDraft": false,
-    "recommendReason": "无人机及关键零部件、相关技术对美出口改为逐案从严审核且不适用许可便利，出口企业需重新评估许可路径与交付时间表。",
+    "recommendReason": "无人机及关键零部件、相关技术对美出口改为逐案从严审核且不适用许可便利，出口企业需重新评估对美订单的许可路径与交付时间表。",
     "recommendBullets": [
       "对列入两用物项出口管制清单的无人机及其关键零部件、技术逐案从严审核",
       "不适用许可便利措施，自 2026-08-05 公布起实施",
@@ -136686,7 +138625,7 @@
     "esgTopic": "合规与监管",
     "recommended": true,
     "aiDraft": false,
-    "recommendReason": "商务部因合规性测试公司协助FCC涉华措施而对其采取反制，自8月5日施行，涉及美方认证测试环节的企业需排查相关交易风险。",
+    "recommendReason": "商务部因美国合规性测试公司协助FCC涉华措施而对其采取反制，自8月5日起施行，涉及对美认证测试的企业需核查相关合作是否落入禁止范围。",
     "recommendBullets": [
       "经国家反外国制裁工作协调机制批准，2026-08-05 起施行",
       "针对协助 FCC 涉华措施的美国合规性测试公司",
@@ -137451,7 +139390,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 53,
+      "score": 45,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -138395,7 +140334,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 60,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -138481,7 +140420,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 32,
+      "score": 29,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -139210,7 +141149,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -139425,7 +141364,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 65,
+      "score": 63,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -139463,10 +141402,6 @@
     "articleUrl": "https://www.asset.tv/video/climate-investing-2026-ambition-real-world-impact-sustainable-investing-masterclass",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "立即观看：AssetTV合作伙伴可持续投资大师课 | 2026年气候投资：从雄心到现实影响",
-    "summaryZh": "立即观看：AssetTV合作伙伴可持续投资大师课 | 2026年气候投资：从雄心到现实影响",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 5,
@@ -139481,7 +141416,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Watch Now: AssetTV Partner Sus",
+        "title": "立即观看：AssetTV合作伙伴可持续投资大师课 | 202",
         "subject": "",
         "action": "",
         "object": "",
@@ -139492,7 +141427,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "立即观看：AssetTV合作伙伴可持续投资大师课 | 2026年气候投资：从雄心到现实影响",
+    "summaryZh": "立即观看：AssetTV合作伙伴可持续投资大师课 | 2026年气候投资：从雄心到现实影响"
   },
   {
     "id": "src-1o4gv5u",
@@ -139507,10 +141446,6 @@
     "articleUrl": "https://www.brighttalk.com/webcast/19061/667109",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "立即观看：网络研讨会回放 | 聚焦ESG韧性：市场如何为风险定价及其对投资组合的意义",
-    "summaryZh": "立即观看：网络研讨会回放 | 聚焦ESG韧性：市场如何为风险定价及其对投资组合的意义",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 6,
@@ -139525,7 +141460,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Watch Now: Webinar Replay | ES",
+        "title": "立即观看：网络研讨会回放 | 聚焦ESG韧性：市场如何为风险",
         "subject": "",
         "action": "",
         "object": "",
@@ -139536,7 +141471,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "立即观看：网络研讨会回放 | 聚焦ESG韧性：市场如何为风险定价及其对投资组合的意义",
+    "summaryZh": "立即观看：网络研讨会回放 | 聚焦ESG韧性：市场如何为风险定价及其对投资组合的意义"
   },
   {
     "id": "src-rpklpg",
@@ -139680,10 +141619,6 @@
     "articleUrl": "https://www.brighttalk.com/webcast/2163/666913",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "立即观看：IPE合作伙伴网络研讨会回放 | SFDR 2.0：哪些已明确，哪些尚未明确，以及资产管理公司如何应对这一重置",
-    "summaryZh": "立即观看：IPE合作伙伴网络研讨会回放 | SFDR 2.0：哪些已明确，哪些尚未明确，以及资产管理公司如何应对这一重置",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 10,
@@ -139698,7 +141633,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Watch Now: IPE Partner Webinar",
+        "title": "立即观看：IPE合作伙伴网络研讨会回放 | SFDR 2.0",
         "subject": "",
         "action": "",
         "object": "",
@@ -139709,7 +141644,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "立即观看：IPE合作伙伴网络研讨会回放 | SFDR 2.0：哪些已明确，哪些尚未明确，以及资产管理公司如何应对这一重置",
+    "summaryZh": "立即观看：IPE合作伙伴网络研讨会回放 | SFDR 2.0：哪些已明确，哪些尚未明确"
   },
   {
     "id": "src-id6roe",
@@ -139982,10 +141921,6 @@
     "articleUrl": "https://www.brighttalk.com/webcast/2163/663655",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
-    "titleZh": "立即观看：IPE合作伙伴网络研讨会回放 | 解读转型：利用气候数据为投资组合构建提供依据",
-    "summaryZh": "立即观看：IPE合作伙伴网络研讨会回放 | 解读转型：利用气候数据为投资组合构建提供依据",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 10,
@@ -140000,7 +141935,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Watch Now: IPE Partner Webinar",
+        "title": "立即观看：IPE合作伙伴网络研讨会回放 | 解读转型：利用气",
         "subject": "",
         "action": "",
         "object": "",
@@ -140011,7 +141946,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "立即观看：IPE合作伙伴网络研讨会回放 | 解读转型：利用气候数据为投资组合构建提供依据",
+    "summaryZh": "立即观看：IPE合作伙伴网络研讨会回放 | 解读转型：利用气候数据为投资组合构建提供依据"
   },
   {
     "id": "src-9xmarr",
@@ -140117,7 +142056,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 32,
+      "score": 43,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -140203,7 +142142,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -141493,7 +143432,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 36,
+      "score": 30,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -141536,7 +143475,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -141579,7 +143518,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 65,
+      "score": 63,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -141622,7 +143561,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -141794,7 +143733,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 60,
+      "score": 63,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -141837,7 +143776,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 41,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -142009,7 +143948,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 27,
+      "score": 33,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -142095,7 +144034,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 31,
+      "score": 41,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -142310,7 +144249,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -142612,7 +144551,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -142910,7 +144849,7 @@
     "titleZh": "台湾：自行车制造商巨大机械及品牌Trek与Scott被指涉及对外籍移工收取费用及恶劣居住条件的指控；含公司回应 - 商业与人权中心",
     "summaryZh": "台湾自行车制造商巨大机械以及品牌Trek与Scott被指涉及对外籍移工收取费用及提供恶劣居住条件，相关材料包含公司方面的回应。",
     "recommended": true,
-    "recommendReason": "巨大机械及Trek、Scott被指对外籍移工收取费用并提供恶劣居住条件，材料含公司回应，可用于观察自行车供应链的移工费用与住宿风险及企业应对。",
+    "recommendReason": "巨大机械及Trek、Scott被指对外籍移工收费并提供恶劣居住条件，材料含公司回应，属未决指控；对自行车供应链的移工费用与住宿审核具有直接风险提示意义。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -143080,15 +145019,15 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT3R6Uy1ES3ZoeGgzOGFoOWgtY2M4MFRTc21lZ2V4LXQwRG5HbWVNcmFBVnUxa1FiVXNMcVdMUTV5UFRnWHBYTGZzUTE2bU9zQ1VKRnRUX3NORGRDdFJsRlpEcjV6V2R5ZVJXZ3Q0Tk5LczVyNnl3bjdZVERKT1hPUEV4Mm91WHUxUjdmbXVTWTdQQlh4ck93MUJYallQTnoyQ2xvVkNyTDhrS1VhZjFtZ2dBelpQTG5qLWRIUS1MU1BNcXFlb2NXSTRQMXc5VkFfQ1ljMVJjNE8zcy01bFZDanFIcmw?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "以色列/被占领巴勒斯坦领土：随着对加沙的战争持续，Samsung Next宣布计划关闭在以色列的业务 - 商业与人权中心",
-    "summaryZh": "以色列/被占领巴勒斯坦领土：随着对加沙的战争持续，Samsung Next宣布计划关闭在以色列的业务 - 商业与人权中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 28,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T1_5",
+      "sourceTier": "T2",
       "storyId": "story-clu2qo",
       "heat": 0,
       "tags": [
@@ -143485,7 +145424,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Vicente de Paula Ferreira - Bu",
+        "title": "Vicente de Paula Ferreira - 商业",
         "subject": "",
         "action": "",
         "object": "",
@@ -144586,7 +146525,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORk5HQm9rcHMtOWJTTGxOMlBMRWRsYXJmUGRIWXJiU1owYVh5RjVSeDNoX2xrVXFiNjNOWlVXcU9Xbkt2OGs0ck9OOEtwR1I5SENkcTQybjhoYmxOSkVhcURKUDBrcHZqQ19BU0p1aWh3ckFCSC1oZTN6M2M3WERycWxjVGRrQ0ZpakZwX3dpMmJrczdpeFRlMExBbTRoVGM1enl3SkIxTXhEQQ?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "乌干达和坦桑尼亚：东非原油管道（EACOP） - 商业与人权资源中心",
-    "summaryZh": "乌干达和坦桑尼亚：东非原油管道（EACOP） 商业与人权中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -144594,7 +146533,7 @@
       "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T1_5",
+      "sourceTier": "T2",
       "storyId": "story-ekyuiv",
       "heat": 0,
       "tags": [
@@ -144936,7 +146875,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -145022,7 +146961,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -145366,7 +147305,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 61,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -146313,7 +148252,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 7,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -147818,7 +149757,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -148205,7 +150144,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 29,
+      "score": 28,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -148244,7 +150183,7 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-16T06:06:55.418Z",
     "titleZh": "科技问责 - 商业与人权中心",
-    "summaryZh": "",
+    "summaryZh": "科技问责 - 商业与人权中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -148252,7 +150191,7 @@
       "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-qa9z3q",
       "heat": 0,
       "tags": [
@@ -148373,7 +150312,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NZ3V0ektqQTZDekJDamtpX0d6bTNUcWJ5MTJqWE93Q0RQYXZOTnoxN1J3QWhMMW5uMDVuLTBIMEQweTZBRlp2TnJ2VHB0a2ZzNzRkWnNLUDVfNXpKYTh0V1ctUy1OdjA?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "Apple - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "Apple - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -148381,7 +150320,7 @@
       "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-qa9z3q",
       "heat": 0,
       "tags": [
@@ -148464,7 +150403,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 14,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -148637,7 +150576,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 54,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -148649,7 +150588,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Australia: Rio Tinto mining bl",
+        "title": "澳大利亚：力拓矿业爆破摧毁古老的原住民圣地 - 商业与人权中",
         "subject": "",
         "action": "",
         "object": "",
@@ -148742,6 +150681,50 @@
         "occurredAt": null,
         "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
         "materialId": "src-5pytlg",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-xuxkwu",
+    "title": "Nevsun lawsuit (re Bisha mine, Eritrea) - Business and Human Rights Centre",
+    "summary": "Nevsun lawsuit (re Bisha mine, Eritrea) Business and Human Rights Centre",
+    "contentType": "行业",
+    "region": "全球",
+    "publishedAt": "2020-08-21T14:12:25.000Z",
+    "importanceLevel": "中",
+    "sourceName": "Business & Human Rights（全球企业人权/劳工风险案例）",
+    "sourceUrl": "https://www.business-humanrights.org/en/feeds/latest-news/3/",
+    "articleUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHh5UHFTQTVQX2wwT1VqaTFHZ1Y3V2NScm5UeHlYcmh6Wjd3aUlFOWl4Z0VuYzBvSkg5aUZWUWlJV1g5TmRkZ2w3bU0tQ2lkMGhEYVYzSnV5eGptd244dUl6WEFWS1RwQi1lR3RuU043azh4WDRMNG0xb1ptZDBJUEhEN252TmxxOEdFeG02bjhOTDA?oc=5",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-18T06:11:59.946Z",
+    "titleZh": "Nevsun诉讼案（涉及厄立特里亚比沙矿）- 商业与人权中心",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 12,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-qa9z3q",
+      "heat": 0,
+      "tags": [
+        "行业",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "Nevsun lawsuit (re Bisha mine,",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "Business & Human Rights（全球企业人权/劳工风险案例）",
+        "materialId": "src-xuxkwu",
         "extractionStatus": "unverified"
       },
       "pipelineVersion": "esg-v2.0.0",
@@ -148896,7 +150879,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -148908,7 +150891,7 @@
         "全球"
       ],
       "fact": {
-        "title": "Rio Tinto - Business and Human",
+        "title": "力拓 - 商业与人权中心",
         "subject": "",
         "action": "",
         "object": "",
@@ -149197,7 +151180,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 0,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -149321,7 +151304,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xVVQ5ZE1HRkZ0SUIwVVRYZWlqZ0lxbGJJZHdKYTFNSXJoNHFjRFozUFROWnc3VmdtWVdZTU9LVVVJOVZYa2I1TGozZG5td0EwMXlfbWRFSXlYVm8?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "活动 - 商业与人权资源中心",
-    "summaryZh": "",
+    "summaryZh": "活动 - 商业与人权资源中心",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -149329,7 +151312,7 @@
       "score": 1,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-qa9z3q",
       "heat": 0,
       "tags": [
