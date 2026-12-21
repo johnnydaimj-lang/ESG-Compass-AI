@@ -12,10 +12,6 @@
     "articleUrl": "https://www.eco-business.com/news/filipino-jeepney-drivers-run-on-empty-amid-the-worlds-longest-christmas-season/",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-21T03:46:41.657Z",
-    "titleZh": "菲律宾吉普尼司机在全球最长的圣诞季中空车行驶",
-    "summaryZh": "菲律宾吉普尼司机在全球最长的圣诞季中空车行驶",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 15,
@@ -30,7 +26,7 @@
         "亚洲"
       ],
       "fact": {
-        "title": "Filipino jeepney drivers run o",
+        "title": "菲律宾吉普尼司机在全球最长的圣诞季中空车行驶",
         "subject": "",
         "action": "",
         "object": "",
@@ -41,7 +37,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "菲律宾吉普尼司机在全球最长的圣诞季中空车行驶",
+    "summaryZh": "菲律宾吉普尼司机在全球最长的圣诞季中空车行驶"
   },
   {
     "id": "src-hdudgw",
@@ -56,13 +56,9 @@
     "articleUrl": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261221_1410725.html",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-21T03:46:41.657Z",
-    "titleZh": "关于印发《集装箱铁水联运高质量发展行动方案》的通知",
-    "summaryZh": "国家发展改革委、交通运输部、国家铁路局和中国国家铁路集团有限公司联合印发《集装箱铁水联运高质量发展行动方案》，提出到2028年铁路与重点港口物理隔离基本消除、铁水联运制度体系基本健全，沿海港口多式联运港区铁路进港率达到78%，“一箱制”集装箱铁水联运量年均增长率7%以上。方案围绕设施设备、制度体系和组织效率部署任务，包括推进“一箱制”“一单制”“一口价”，推动承运和交接环节不再重复开箱、掏箱，并研究制定《锂电池铁路运输技术要求》。方案还提出以西部陆海新通道铁海联运班列为试点探索单证物权化，在有条件港区码头分步推进“车船直取”作业。",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 55,
+      "score": 37,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -85,6 +81,54 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "关于印发《集装箱铁水联运高质量发展行动方案》的通知",
+    "summaryZh": "国家发展改革委、交通运输部、国家铁路局和中国国家铁路集团有限公司联合印发《集装箱铁水联运高质量发展行动方案》，提出到2028年铁路与重点港口物理隔离基本消除、铁水联运制度体系基本健全，沿海港口多式联运港区铁路进港率达到78%，“一箱制”集装箱铁水联运量年均增长率7%以上。方案围绕设施设备、制度体系和组织效率部署任务，包括推进“一箱制”“一单制”“一口价”，推动承运和交接环节不再重复开箱、掏箱，并研究制定《锂电池铁路运输技术要求》。方案还提出以西部陆海新通道铁海联运班列为试点探索单证物权化，在有条件港区码头分步推进“车船直取”作业。"
+  },
+  {
+    "id": "src-myzz2u",
+    "title": "财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障...",
+    "summary": "财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "财政部政策发布",
+    "sourceUrl": "https://www.mof.gov.cn/zhengwuxinxi/",
+    "articleUrl": "http://zyhj.mof.gov.cn/gzdt/202612/t20261221_4007015.htm",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-21T06:08:45.815Z",
+    "titleZh": "财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资金 全力保障...",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 26,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-1w7iwi7",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "财政部、应急管理部下达36.6亿元中央冬春临时生活困难救助资",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "财政部政策发布",
+        "materialId": "src-myzz2u",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
     }
   },
   {
@@ -102,7 +146,7 @@
     "firstCollectedAt": "2026-12-20T16:16:17.137Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 7,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -146,7 +190,7 @@
     "firstCollectedAt": "2026-12-20T16:16:17.137Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 50,
+      "score": 48,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -190,7 +234,7 @@
     "firstCollectedAt": "2026-12-20T16:16:17.137Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -284,7 +328,7 @@
     "firstCollectedAt": "2026-12-20T16:16:17.137Z",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 66,
+      "score": 70,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -327,12 +371,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-20T16:16:17.137Z",
     "titleZh": "刚果民主共和国的2035年气候承诺对森林意味着什么",
-    "summaryZh": "刚果民主共和国在COP31期间提交新的国家自主贡献，承诺到2035年温室气体排放较“照常发展”情景减少21%，累计减排约7亿吨二氧化碳，减排重点集中在遏制森林流失。该国土地利用、土地利用变化和林业排放占其排放总量九成以上，2024年原始森林流失达到历史高位。刚果盆地研究者Majambu认为该目标“不令人满意”，指出其相较2021年承诺的2030年减排21%并未提高力度，且新文件中无条件减排比例存在2%与全部21%两种表述。绿色和平非洲的Bondo则指出承诺与行动之间存在“矛盾”。",
+    "summaryZh": "刚果民主共和国在COP31期间提交新的国家自主贡献，承诺到2035年将温室气体排放较“照常发展”情景减少21%，累计减排约7亿吨二氧化碳，减排重点放在遏制森林流失。该国土地利用、土地利用变化和林业排放占其排放量九成以上，2024年初级森林流失达到历史高位。刚果盆地研究者Majambu认为目标不够令人满意，且新目标旨在放缓排放增长而非减少排放；新承诺中无条件减排比例在不同章节分别列为2%和21%，环境部未回应澄清请求。绿色和平非洲的Bondo指出，承诺与拍卖泥炭地等油气区块等行动存在矛盾。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 36,
+      "score": 35,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -382,7 +426,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 56,
+      "score": 52,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -432,7 +476,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 45,
+      "score": 36,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -471,12 +515,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-20T16:16:17.137Z",
     "titleZh": "NBCUniversal晋升Audrey Vinant-Tang为可持续发展高级副总裁",
-    "summaryZh": "媒体与娱乐巨头NBCUniversal已任命Audrey Vinant-Tang为高级副总裁",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -520,7 +564,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -564,7 +608,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 56,
+      "score": 65,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -608,7 +652,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 2,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -1267,7 +1311,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1311,7 +1355,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1355,7 +1399,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1399,7 +1443,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1619,7 +1663,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1751,7 +1795,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 32,
+      "score": 48,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -1927,7 +1971,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 33,
+      "score": 51,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2059,7 +2103,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -2427,7 +2471,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 30,
+      "score": 26,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2477,7 +2521,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 26,
+      "score": 37,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2516,7 +2560,7 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-18T06:11:59.946Z",
     "titleZh": "普华永道：2027年医疗保健并购将聚焦投资组合战略与财务可持续性 - HCI创新集团",
-    "summaryZh": "普华永道：2027年医疗保健并购将聚焦投资组合战略、财务可持续性 HCI创新集团",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -2565,7 +2609,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 44,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2673,7 +2717,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -2717,7 +2761,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 60,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -3071,12 +3115,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-18T06:11:59.946Z",
     "titleZh": "Nikola Johnny Mirkovic | Unsplash 2026年12月17日 COP31气候峰会推动了电动时代和气候承诺的落实。但仍需要更多努力 观点",
-    "summaryZh": "Nikola Johnny Mirkovic | Unsplash 2026年12月17日 COP31气候峰会推动了电气时代的发展以及气候承诺的落实。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3120,7 +3164,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 27,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3516,7 +3560,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3824,7 +3868,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3868,7 +3912,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -3897,7 +3941,7 @@
     "id": "src-62ii8r",
     "title": "强化内部控制建设 提升单位治理效能 更加科学有效地把权力关进制度笼子...",
     "summary": "强化内部控制建设 提升单位治理效能 更加科学有效地把权力关进制度笼子",
-    "contentType": "政策",
+    "contentType": "行业",
     "region": "中国",
     "publishedAt": "2026-12-17T00:00:00.000Z",
     "importanceLevel": "中",
@@ -3907,7 +3951,7 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-21T03:46:41.657Z",
     "titleZh": "强化内部控制建设 提升单位治理效能 更加科学有效地把权力关进制度笼子...",
-    "summaryZh": "",
+    "summaryZh": "强化内部控制建设 提升单位治理效能 更加科学有效地把权力关进制度笼子",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -3919,7 +3963,7 @@
       "storyId": "story-165yl6v",
       "heat": 0,
       "tags": [
-        "政策",
+        "行业",
         "合规与监管",
         "中国"
       ],
@@ -3950,10 +3994,6 @@
     "articleUrl": "https://gxt.fujian.gov.cn/zwgk/xw/tpxw/202612/t20261217_7268569.htm",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-21T03:46:41.657Z",
-    "titleZh": "习近平出席美国总统特朗普举行的晚宴",
-    "summaryZh": "习近平出席美国总统特朗普举行的晚宴",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 6,
@@ -3979,7 +4019,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "习近平出席美国总统特朗普举行的晚宴",
+    "summaryZh": "习近平出席美国总统特朗普举行的晚宴"
   },
   {
     "id": "src-jaw5qj",
@@ -4051,7 +4095,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 36,
+      "score": 33,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -4109,7 +4153,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 21,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -4329,7 +4373,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -4923,7 +4967,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 3,
+      "score": 1,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -5183,13 +5227,13 @@
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
     "titleZh": "欧盟委员会批准价值超过26亿欧元的计划，以帮助克罗地亚和荷兰削减能源和交通成本",
     "summaryZh": "今日，欧盟委员会通过了克罗地亚和荷兰的社会气候计划。这两项计划到2032年将共同从社会气候基金中调动超过26亿欧元。",
-    "recommended": true,
-    "recommendReason": "两项社会气候计划到2032年共同调动逾26亿欧元，显示欧盟社会气候基金进入具体落地阶段，可观察资金如何用于削减能源和交通成本。",
+    "recommended": false,
+    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 80,
+      "score": 72,
       "scoreThreshold": 75,
-      "scorePass": true,
+      "scorePass": false,
       "sourceTier": "T1",
       "storyId": "story-gn8azv",
       "heat": 0,
@@ -5627,7 +5671,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -6375,7 +6419,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 23,
+      "score": 19,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -6568,7 +6612,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 63,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -6656,7 +6700,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -6827,7 +6871,13 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "sourceRefs": [
+      {
+        "sourceName": "sustainabilityreportinginstitute.com",
+        "sourceUrl": "https://www.sustainabilityreportinginstitute.com/courses/issb-disclosure-training?utm_source=esgtoday&utm_medium=display&utm_campaign=issb-dt-leaderboard"
+      }
+    ]
   },
   {
     "id": "src-bea10t",
@@ -6921,7 +6971,13 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "sourceRefs": [
+      {
+        "sourceName": "sustainabilityreportinginstitute.com",
+        "sourceUrl": "https://www.sustainabilityreportinginstitute.com/courses/issb-disclosure-training?utm_source=esgtoday&utm_medium=display&utm_campaign=issb-dt-leaderboard"
+      }
+    ]
   },
   {
     "id": "src-110570w",
@@ -7092,7 +7148,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 27,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -7234,7 +7290,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 0,
+      "score": 27,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -7317,12 +7373,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-15T06:11:06.650Z",
     "titleZh": "联合国全球契约报告发现：企业正在将可持续发展融入其运营，但将进展扩展至整个价值链仍是一项优先事项",
-    "summaryZh": "联合国全球契约发布的2025年进展沟通洞察报告分析了157个国家11529家企业的披露，显示近四分之三受访企业由最高治理机构监督可持续发展报告，更多企业制定了延伸至自身运营之外的的行为准则。但政策覆盖范围仍不均衡：环境议题政策覆盖企业自身运营的比例为58%至73%，延伸至更广泛价值链的仅23%至30%。报告称，进展沟通是30%受访企业唯一的可持续发展报告机制，在中小企业中这一比例为43%。联合国全球契约表示，这些发现将用于其2026至2030年战略的实施。",
+    "summaryZh": "联合国全球契约发布的2025年进展沟通洞察报告分析了157个国家11529家企业的披露，显示近四分之三受访企业由最高治理机构监督可持续发展报告，更多企业制定了延伸至自身运营之外的的行为准则。但政策覆盖仍不均衡：环境议题政策覆盖自身运营的比例为58%至73%，延伸至更广泛价值链的仅23%至30%。报告称，进展沟通是30%受访企业唯一的可持续发展报告机制，在中小企业中升至43%；相关发现将用于指导该组织2026至2030年战略。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 51,
+      "score": 44,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -8686,7 +8742,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 17,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -8906,7 +8962,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -8994,7 +9050,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 19,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -9082,7 +9138,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -9149,7 +9205,13 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "sourceRefs": [
+      {
+        "sourceName": "sustainabilityreportinginstitute.com",
+        "sourceUrl": "https://www.sustainabilityreportinginstitute.com/courses/issb-disclosure-training?utm_source=esgtoday&utm_medium=display&utm_campaign=issb-dt-leaderboard"
+      }
+    ]
   },
   {
     "id": "src-1iob916",
@@ -9453,7 +9515,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 43,
+      "score": 53,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -9567,7 +9629,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -10535,7 +10597,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 37,
+      "score": 40,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -11239,7 +11301,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 4,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -11554,7 +11616,7 @@
     "esgTopic": "温室气体排放",
     "importanceLevel": "中",
     "recommended": true,
-    "recommendReason": "部长级会议未就ETS改革形成共同立场，产业投资确定性、碳泄漏与脱碳支持仍是分歧点；这提醒企业改革尚未通过，现行义务不自动改变。",
+    "recommendReason": "谈判未达成共同立场，说明ETS改革仍处协商阶段，现行企业义务未变；产业投资确定性与碳泄漏风险是成员国分歧焦点。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 80,
@@ -11733,7 +11795,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -11772,12 +11834,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-13T12:01:36.010Z",
     "titleZh": "“石油黑手党”：是什么驱使巴拿马在COP31和航运谈判中采取相反立场？",
-    "summaryZh": "巴拿马环境部长Juan Carlos Navarro因在COP31气候峰会上点名“石油黑手党”而赢得国际赞誉。……文章《“石油黑手党”：是什么推动了巴拿马在COP31和航运谈判中的相反立场？》最初发表于Carbon Brief。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -11821,7 +11883,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -12244,7 +12306,7 @@
   {
     "id": "src-e1fblh",
     "title": "两部门发布标准，从源头保障饮水安全",
-    "summary": "这位负责人说，标准的制定实施将统筹“地表”和“地下”，衔接“源头”到“龙头”，筑牢饮用水水源地水质安全底线",
+    "summary": "这位负责人说，标准的制定实施将统筹“地表”和“地下”，衔接“源头”到“龙头”，筑牢饮用水水源地水质安全底线，让人民群众喝上更安全、更放心的水",
     "contentType": "观点",
     "region": "中国",
     "publishedAt": "2026-12-11T00:00:00.000Z",
@@ -12260,7 +12322,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 22,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -12288,7 +12350,7 @@
   {
     "id": "src-mdri7o",
     "title": "我国首个饮用水水源地水质国标发布",
-    "summary": "这是我国第一个针对饮用水水源功能单独制定的水环境质量标准",
+    "summary": "这是我国第一个针对饮用水水源功能单独制定的水环境质量标准，也是《地表水环境质量标准》颁布实施24年来",
     "contentType": "观点",
     "region": "中国",
     "publishedAt": "2026-12-11T00:00:00.000Z",
@@ -12299,12 +12361,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-11T06:06:15.024Z",
     "titleZh": "我国首个饮用水水源地水质国标发布",
-    "summaryZh": "生态环境部与国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》，这是我国首个针对饮用水水源功能单独制定的水环境质量标准，也是《地表水环境质量标准》实施24年来首次对集中式饮用水水源地水质项目进行系统性修订。新标准统筹地表与地下水源，新增高氯酸盐、乙草胺、2-甲基异莰醇等具有显著人体健康效应或感官效应的项目，删减部分健康风险不明显的项目。部分项目限值依据最新毒理学参数和人体健康风险限值调整，铁、锰、氟化物等易受高环境背景值影响的项目另行设置特别限值。",
+    "summaryZh": "生态环境部与国家市场监督管理总局联合发布《饮用水水源地水环境质量标准》，这是我国首个针对饮用水水源功能单独制定的水环境质量标准，也是对实施24年的《地表水环境质量标准》中集中式饮用水水源地水质项目的首次系统性修订。新标准统筹地表与地下水源，新增高氯酸盐、乙草胺、2-甲基异莰醇等具有显著人体健康效应或感官效应的项目，删减部分健康风险不明显的项目。限值方面，氯乙烯、三氯乙烯、乐果等依据最新毒理学参数和人体健康风险限值调整，铁、锰、氟化物等易受高环境背景值影响的项目另行设置特别限值。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 72,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -12348,7 +12410,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 63,
+      "score": 55,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -13095,7 +13157,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -13183,7 +13245,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 1,
+      "score": 3,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -13359,7 +13421,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 2,
+      "score": 0,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -14186,7 +14248,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -14230,7 +14292,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 33,
+      "score": 42,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -14319,7 +14381,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -14935,7 +14997,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 55,
+      "score": 39,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -16293,7 +16355,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 47,
+      "score": 40,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -16337,7 +16399,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 30,
+      "score": 26,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -16365,7 +16427,7 @@
   {
     "id": "src-wn9blc",
     "title": "From invisibility to protection: ILO adopts landmark protections for platform workers - Business and Human Rights Centre",
-    "summary": "From invisibility to protection: ILO adopts landmark protections for platform workers Business and Human Rights Centre.",
+    "summary": "From invisibility to protection: ILO adopts landmark protections for platform workers Business and Human Rights Centre",
     "contentType": "行业",
     "region": "全球",
     "publishedAt": "2026-12-09T08:00:00.000Z",
@@ -16381,14 +16443,14 @@
       "note": "Publisher page explicitly dates this opinion 14 Jul 2026; the Google RSS discovery is dated 9 Dec 2026. Identity/date requires review; do not present it as a new December adoption."
     },
     "titleZh": "从隐形到保护：ILO通过针对平台工作者的里程碑式保护措施 - 商业与人权中心",
-    "summaryZh": "从隐形到保护：国际劳工组织通过具有里程碑意义的平台工作者保护措施 商业与人权中心。",
-    "recommended": true,
-    "recommendReason": "国际劳工组织通过针对平台工作者的保护措施，为平台用工的劳工与人权风险提供新的国际参照，值得关注其具体适用范围及对企业合规的影响。",
+    "summaryZh": "",
+    "recommended": false,
+    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 79,
+      "score": 73,
       "scoreThreshold": 75,
-      "scorePass": true,
+      "scorePass": false,
       "sourceTier": "T2",
       "storyId": "story-17c4hse",
       "heat": 0,
@@ -16430,7 +16492,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -16965,7 +17027,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 48,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -18990,7 +19052,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -19116,12 +19178,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-09T06:05:55.941Z",
     "titleZh": "随着首席执行官水授权自2023年以来参与度增长两倍，企业在水资源方面的行动加速",
-    "summaryZh": "自上次联合国水事会议以来，又有近500家公司签署了CEO水使命，目前集体行动正在100个优先缺水流域中的35个流域展开。CEO水使命是联合国全球契约与太平洋研究所的联合倡议，今天宣布自2023年联合国水事会议以来在动员企业水行动方面取得重大进展。签署CEO水使命的公司数量已从2023年的242家增至如今的700多家。",
+    "summaryZh": "联合国全球契约与太平洋研究所联合发起的首席执行官水授权宣布，自2023年联合国水会议以来，背书企业数量从242家增至700多家，新增近500家。集体行动已在2023年确定的100个优先缺水流域中的35个展开，并发布四份技术指南，帮助企业设定目标、衡量进展并推进“积极水影响”。该倡议将在2026年阿布扎比联合国水会议期间介绍进展，并举办官方边会讨论如何加速企业集体行动。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 27,
+      "score": 33,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -19561,7 +19623,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -20353,7 +20415,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 33,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -20890,7 +20952,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -21218,7 +21280,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -21648,7 +21710,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 55,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1",
@@ -22078,7 +22140,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -22724,7 +22786,7 @@
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
-      "storyId": "story-1rlivt3",
+      "storyId": "story-5ih0c7",
       "heat": 0,
       "tags": [
         "政策",
@@ -23902,7 +23964,7 @@
     "titleZh": "卡尼放弃加拿大2030年排放目标，众议院通过法案以快速推进基础设施项目",
     "summaryZh": "总理表示，先前气候计划所围绕的确定性如今已“荡然无存”，并概述了一项倾向于投资而非监管的战略。马克·卡尼表示，加拿大将无法实现其2030年排放目标，同时公布了一项将基础设施投资和激励措施置于监管之前的气候计划。",
     "recommended": true,
-    "recommendReason": "加拿大总理明确承认无法实现2030年排放目标，并转向投资优先于监管的气候战略，反映国家气候承诺与执行路径之间的落差，影响相关投资与合规预期。",
+    "recommendReason": "加拿大明确无法实现2030年排放目标，并将投资与激励置于监管之前，为评估其气候政策转向及企业合规预期提供关键信号。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 88,
@@ -24765,7 +24827,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -25448,12 +25510,12 @@
     "articleUrl": "https://www.cnenergynews.cn/article/4UI3bsHpWLy",
     "esgTopic": "合规与监管",
     "titleZh": "今年前11个月检察机关办理生态环境检察公益诉讼案件3.9万件",
-    "summaryZh": "中国最高人民检察院披露，今年前11个月检察机关共办理生态环境检察公益诉讼案件3.9万件，其中行政公益诉讼3.2万件、民事公益诉讼0.7万件。最高检同时发布5件生物多样性保护检察公益诉讼典型案例，涉及野生动物保护、候鸟迁徙安全、快递行业管理、外来入侵物种整治和野生植物种质资源保护。其中一起案件在追究非法猎捕鸟类刑事责任的同时，延伸监督寄递、销售环节，督促处罚非法寄递企业并取缔无证网点。最高检表示，下一步将聚焦跨区域倾倒固体废物、溶洞天坑环境污染、外来入侵物种防控和餐饮油烟大气污染等问题加大办案力度。",
+    "summaryZh": "中国最高人民检察院披露，今年前11个月检察机关共办理生态环境检察公益诉讼案件3.9万件，其中行政公益诉讼3.2万件、民事公益诉讼0.7万件。最高检同时发布5件生物多样性保护检察公益诉讼典型案例，涵盖野生动物保护、候鸟迁徙安全、快递行业管理、外来入侵物种整治和野生植物种质资源保护等类型。其中一起案件在追究非法猎捕野生鸟类刑事责任的同时，延伸监督寄递、销售环节，督促处罚非法寄递企业并取缔无证网点。最高检表示，下一步将聚焦跨区域倾倒固体废物、溶洞天坑环境污染、外来入侵物种防控和餐饮油烟大气污染等问题加大办案力度。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 57,
+      "score": 54,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -25517,7 +25579,7 @@
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
     },
     "recommended": true,
-    "recommendReason": "欧盟委员会新开放五项提案征集，动用52亿欧元EU ETS收入支持清洁转型，为技术项目和转型投资提供明确资金窗口，值得跟踪申请条件与投向。",
+    "recommendReason": "52亿欧元ETS收入通过创新基金开放五项提案征集，直接关系清洁转型项目的资金可得性与申报窗口。",
     "titleZh": "欧盟委员会提供52亿欧元欧盟排放交易收入用于清洁转型投资",
     "summaryZh": "今日，欧盟委员会在创新基金下新开放五项提案征集，总预算为52亿欧元的欧盟排放交易体系（EU ETS）收入。"
   },
@@ -26541,7 +26603,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -27186,7 +27248,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 23,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -30118,7 +30180,7 @@
   {
     "id": "src-2pv437",
     "title": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整改",
-    "summary": "下一步，广汉生态环境局将对该企业深入调查",
+    "summary": "下一步，广汉生态环境局将对该企业深入调查，对违法违规行为坚决严肃查处",
     "contentType": "观点",
     "region": "中国",
     "publishedAt": "2026-12-02T00:00:00.000Z",
@@ -30128,7 +30190,7 @@
     "articleUrl": "https://www.cnenergynews.cn/article/4UGHfHfb0rT",
     "esgTopic": "合规与监管",
     "titleZh": "四川广汉通报异味扰民：纸业公司排放气体存在异味，已责令停产整改",
-    "summaryZh": "广汉市与成都市青白江区交界区域出现异味扰民后，广汉生态环境局成立工作组排查，确认辖区内的四川华侨凤凰纸业有限公司排放气体存在异味，已责令该企业立即停产整改。广汉生态环境局表示，下一步将对该企业深入调查，对违法违规行为坚决严肃查处，并及时向社会公布相关情况。",
+    "summaryZh": "广汉市辖区内的四川华侨凤凰纸业有限公司被查实排放气体存在异味，广汉生态环境局已责令其立即停产整改。此前12月1日网络反映广汉市与成都市青白江区交界区域异味扰民，广汉市政府责成生态环境局成立工作组全面排查调查。下一步，广汉生态环境局将对该企业深入调查，对违法违规行为严肃查处，并及时向社会公布相关情况。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -30715,7 +30777,7 @@
     "titleZh": "欧盟达成协议，将CBAM碳税范围扩大一倍以上至2650亿欧元进口",
     "summaryZh": "欧洲议会与欧盟成员国就强化碳边境调节机制（CBAM）达成临时协议，将新增417种下游产品，使CBAM覆盖的年度进口商品价值翻倍以上至2650亿欧元。新增产品以钢铁和铝含量高的工业供应链产品为主，预计自2028年初起纳入。协议还包含打击滥用行为、鼓励电力进口脱碳、特殊情况下临时豁免及防范线上平台规避等条款，但仍需欧洲议会和理事会正式通过。",
     "recommended": true,
-    "recommendReason": "临时协议拟新增417种下游产品，使CBAM覆盖进口价值翻倍以上至2650亿欧元，并预计自2028年初纳入；钢铁和铝密集型供应链需提前评估成本与合规。",
+    "recommendReason": "CBAM临时协议新增417种下游产品、覆盖进口价值翻倍以上至2650亿欧元，钢铁铝供应链企业需提前评估2028年起的合规成本。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -30848,7 +30910,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 42,
+      "score": 63,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -31361,7 +31423,7 @@
     "titleZh": "委员会欢迎就加强碳边境调节机制达成政治协议",
     "summaryZh": "欧盟委员会欢迎欧洲议会与理事会昨晚就修订欧盟碳边境调节机制（CBAM）达成的政治协议。",
     "recommended": true,
-    "recommendReason": "欧盟委员会欢迎欧洲议会与理事会就修订CBAM达成政治协议，表明扩围进入正式立法程序；但协议仍需正式通过，企业应区分政治共识与最终生效义务。",
+    "recommendReason": "欧盟委员会确认与议会、理事会就CBAM修订达成政治协议，但协议仍需正式通过，企业应区分政治共识与最终生效义务。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 80,
@@ -32912,7 +32974,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -33297,10 +33359,6 @@
     "articleUrl": "https://doi.org/10.1016/j.iref.2026.106274",
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-21T03:46:41.657Z",
-    "titleZh": "绿色金融中的ESG问题：面向战略转型的系统性综述",
-    "summaryZh": "绿色金融中的ESG问题：面向战略转型的系统性综述",
-    "recommended": false,
-    "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 21,
@@ -33315,7 +33373,7 @@
         "全球"
       ],
       "fact": {
-        "title": "ESG Issues in Green Finance: A",
+        "title": "绿色金融中的ESG问题：面向战略转型的系统性综述",
         "subject": "",
         "action": "",
         "object": "",
@@ -33326,7 +33384,11 @@
       },
       "pipelineVersion": "esg-v2.0.0",
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
-    }
+    },
+    "recommended": false,
+    "recommendReason": "",
+    "titleZh": "绿色金融中的ESG问题：面向战略转型的系统性综述",
+    "summaryZh": "绿色金融中的ESG问题：面向战略转型的系统性综述"
   },
   {
     "id": "src-1wqvenr",
@@ -36528,7 +36590,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -38765,7 +38827,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 51,
+      "score": 48,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -38920,6 +38982,50 @@
     }
   },
   {
+    "id": "src-11dmcvh",
+    "title": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
+    "summary": "December 2026 International Accounting Standards Board agenda and meeting papers now available",
+    "contentType": "政策",
+    "region": "全球",
+    "publishedAt": "2026-11-27T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "IFRS / ISSB 新闻",
+    "sourceUrl": "https://www.ifrs.org/news-and-events/news/",
+    "articleUrl": "https://www.ifrs.org/content/ifrs/home/news-and-events/calendar/2026/december/international-accounting-standards-board.html",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-21T06:08:45.815Z",
+    "titleZh": "2026年12月国际会计准则理事会会议议程和会议文件现已发布",
+    "summaryZh": "2026年12月国际会计准则理事会会议议程和会议文件现已发布",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 8,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-5ih0c7",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "全球"
+      ],
+      "fact": {
+        "title": "December 2026 International Ac",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "IFRS / ISSB 新闻",
+        "materialId": "src-11dmcvh",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-mq9w6v",
     "title": "New trade defence investigation initiated AD768",
     "summary": "The following new trade defence investigation has been initiated on 27/11/2026: Case: AD768 Product: Sustainable aviation fuel (SAF) Countries concerned: Singapore, People's Republic of China Type: Initial Investigation",
@@ -38937,7 +39043,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 50,
+      "score": 48,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -40029,7 +40135,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 53,
+      "score": 32,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -41717,7 +41823,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 30,
+      "score": 39,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -43304,15 +43410,15 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRXlpTzN4ajlxc0IwMEZubThrQkNKVHFnWUt0SmRyM19GNXBwZld4dWlYNGVxVmYyQzZVT2dud19oVnJXelhkN2szXzhQWW1id2FaVWxLS1d0WS1pM0I1SE9NcHNseTVobjRPV2pUZ1pxSTltdFI2aGRmeldZQ0FzREpMci03SGhhTmZjV21kdkt2eVktTnlxQlBLcXc0ejJzajZZZ0t0cDJiMUhOZVN4a1N3MEl6TlUycFN2Mjdn?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "15家以上投资者承诺采取行动打击间谍软件扩散——商业与人权中心",
-    "summaryZh": "15家以上投资者承诺采取行动打击间谍软件扩散——商业与人权中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T1_5",
+      "sourceTier": "T2",
       "storyId": "story-1cqvdmp",
       "heat": 0,
       "tags": [
@@ -43739,7 +43845,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -46400,12 +46506,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSlc0WjVuU1pVcmpBbmF5NWwzVXZqaTVSbEJoaGJHQ2pUSWFaMVF4U040Vk1xeXpoTjJsRldIakg1NjVJV21iZ0U2VW5xejdHdGcxNWR1WlNQaGdxdjZKMlVScHMwcURKeUhpQmFuT3ZKb0h1dER2TU9iNGFWNTBWTll3ZzloSE1nc3ZsRzlrbG9oMGFINjlxd2Z1ZHNrWEJKb0pqRVMxSHBwR2JYc1BfR2psNXA5ODlwRUE?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "ITF供应链指南弥合了运输工人参与方面的差距 - 商业与人权中心",
-    "summaryZh": "ITF供应链指南弥合了运输工作者参与方面的差距 商业与人权中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -46592,7 +46698,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 22,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -48309,7 +48415,7 @@
     "titleZh": "Cop31破裂：气候谈判为何分崩离析？- 最新消息",
     "summaryZh": "在Cop31气候峰会上，各国17年来首次未能达成一项基石性协议。此次谈判由土耳其和澳大利亚共同主持，本意是达成一项协议，为气候行动注入紧迫性，并为脆弱国家提供资金支持。然而，由于在化石燃料以及对受气候危机影响国家的支持问题上陷入僵局，该协议最终未能达成。",
     "recommended": true,
-    "recommendReason": "COP31因化石燃料和脆弱国家支持问题陷入僵局，17年来首次未达成基石性协议，显示气候谈判的结构性分歧，影响后续资金安排与政策预期。",
+    "recommendReason": "COP31十七年来首次未能达成基石性协议，化石燃料与脆弱国家资金分歧导致僵局，反映全球气候治理协调机制面临实质阻力。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 85,
@@ -49275,7 +49381,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 63,
+      "score": 65,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -49530,7 +49636,7 @@
     "titleZh": "欧盟与英国同意自2028年起连接碳市场",
     "summaryZh": "欧盟委员会与英国政府宣布达成协议，将双方的排放交易体系连接起来。",
     "recommended": true,
-    "recommendReason": "欧盟与英国同意自2028年起连接碳市场，若落地将改变跨境碳成本与配额价格联动，值得关注连接机制、覆盖范围和过渡安排。",
+    "recommendReason": "欧盟与英国碳市场自2028年起连接，将改变两地配额价格联动与跨境履约安排，影响覆盖企业的碳成本管理。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 85,
@@ -49662,7 +49768,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -54578,7 +54684,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 20,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -55906,12 +56012,12 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-brings-business-and-government-together-cop31-accelerate-clean-energy",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织在COP31汇聚企业与政府，加速清洁能源转型",
-    "summaryZh": "联合国全球契约今天结束了在安塔利亚COP31为期两周的参与活动，汇聚了来自企业、金融、政府和联合国的领导人，参加了由联合国全球契约及其国家网络主导的20多场会议，以加速清洁能源转型，推进循环性和公正转型，并将气候承诺转化为切实行动。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -58726,12 +58832,12 @@
     "articleUrl": "https://unfccc.int/news/these-are-crucial-days-ahead-for-climate-cooperation-and-we-have-no-time-to-lose-un-climate-chief-at",
     "esgTopic": "合规与监管",
     "titleZh": "“未来这些天对气候合作至关重要。我们一刻也不能浪费”——联合国气候负责人在COP31新闻发布会上的发言 联合国气候声明",
-    "summaryZh": "Kiara Worth | 联合国气候变化 2026年11月19日 “未来几天对气候合作至关重要。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 10,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -58817,7 +58923,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 11,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -62924,7 +63030,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -62962,12 +63068,12 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-launches-business-integrity-accelerator-help-companies-fight-corruption",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织推出商业诚信加速器，帮助企业打击腐败",
-    "summaryZh": "联合国全球契约今天启动了商业诚信加速器（BIA），这是一个以行动为导向的全球能力建设计划，专注于在各类规模、行业和地区的公司中推进反腐败、商业道德和合规。该倡议赋能企业超越合规，将诚信置于企业战略、决策和政策的核心，帮助在当今日益复杂的运营环境中推动负责任的行为。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 24,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -65872,7 +65978,7 @@
     "titleZh": "商务部 科技部公告2026年第48号 就修订《中国禁止出口限制出口技术目录》公开征求意见并对相关技术出口实施临时登记管理",
     "summaryZh": "商务部、科技部拟修订《中国禁止出口限制出口技术目录》，就人工智能、生物医药、光伏三个领域40项技术公开征求意见，并同步对相关技术实施出口前登记管理。人工智能领域涉及大模型、智能体、算力集群等23项技术，已通过开源、发表论文等方式进入公共领域的技术不纳入管理；生物医药领域涉及细胞和基因治疗、小核酸药等5项技术，不涉及所有权转让的对外授权模式适用自动许可等便利措施；光伏领域涉及多晶硅、硅片、电池制造等12项技术。自公告发布之日起至目录正式修订实施之日止，出口附件所列技术前须在商务部业务系统统一平台登记，已开始但尚未完成的出口也在登记范围内。",
     "recommended": true,
-    "recommendReason": "拟修订目录涉及人工智能、生物医药、光伏40项技术，并同步实施出口前登记，已开始未完成的出口也在范围内；相关企业需立即评估技术出口合规。",
+    "recommendReason": "目录修订征求意见覆盖人工智能、生物医药、光伏40项技术，并同步实施出口前登记，相关企业出口流程已受临时管理约束。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -66692,7 +66798,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 38,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -68757,7 +68863,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 19,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -68969,7 +69075,7 @@
     "titleZh": "布干维尔：力拓同意设立 2.5 亿美元的基金，以补救原住民社区的环境和人权影响",
     "summaryZh": "2026 年 11 月 16 日，继七年前就前潘古纳矿场影响提出人权申诉后，力拓与布干维尔社区领袖、布干维尔自治政府和前子公司 BCL 达成协议，设立一个独立补救基金。力拓将在十年内捐款 2.5 亿美元，资助环境修复和社会项目，解决当地原住民社区持续遭受的伤害。",
     "recommended": true,
-    "recommendReason": "力拓同意十年内捐款2.5亿美元设立独立补救基金，回应潘古纳矿场原住民社区环境与人权申诉，为矿业历史遗留风险的补救机制提供具体案例。",
+    "recommendReason": "力拓就潘古纳矿场人权申诉设立2.5亿美元独立补救基金，十年捐款安排为跨国矿企历史环境与人权责任的处置提供参照。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 87,
@@ -74012,7 +74118,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -76073,7 +76179,7 @@
     "titleZh": "英国拟议强制性供应链森林砍伐尽职调查规则",
     "summaryZh": "英国政府就拟议的供应链森林砍伐尽职调查法规启动公众咨询，要求使用关键森林砍伐关联商品的企业评估供应链，确保不助长非法森林砍伐。拟议规则覆盖与欧盟森林砍伐法规（EUDR）相同的商品类别，适用全球年收入超过100万英镑的相关企业，涉及咖啡、可可、牛、大豆、油棕、橡胶和木材及其衍生产品。与EUDR不同，英国暂未寻求禁止非无森林砍伐商品，但表示未来有意过渡至无森林砍伐标准。咨询内容包括尽职调查体系要求、商品可追溯性与地理定位数据、风险缓解至可忽略水平、年度报告及包括罚款在内的执法措施，截止日期为2027年1月17日。",
     "recommended": true,
-    "recommendReason": "英国拟议强制性供应链森林砍伐尽职调查，覆盖与EUDR相同的七类商品，要求可追溯与地理定位数据；虽尚未禁止非无森林砍伐商品，但已释放未来过渡信号。",
+    "recommendReason": "英国拟议规则覆盖与EUDR相同商品类别，但暂不禁止非无森林砍伐商品，企业需关注尽职调查、可追溯性与2027年1月咨询截止。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -81618,7 +81724,7 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-calls-faster-climate-action-business-leaders-gather-cop31",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织呼吁加快气候行动，商界领袖齐聚COP31",
-    "summaryZh": "企业和联合国领导人今天齐聚COP31，讨论全球气候行动中最紧迫的挑战之一：在政治不确定性加剧和经济压力增大的时期，如何将企业承诺转化为可衡量的减排。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -84632,7 +84738,7 @@
     "titleZh": "商务部 海关总署公告2026年第50号 公布对盾构机等物项实施出口管制的决定",
     "summaryZh": "商务部、海关总署公布对盾构机、岩石隧道掘进机、高原型湿喷机、步履式挖掘机及相关关键部件和技术实施出口管制，自2026年11月18日起正式实施，两用物项出口管制清单同步更新。向与中国存在争议的敏感国家和地区出口须向国务院商务主管部门申请许可，未经许可不得出口；向其他国家和地区出口以登记填报信息方式获得出口凭证，出口经营者及最终用户须承诺未经许可不得向相关敏感国家和地区转移、提供原产于中国的上述物项。海关对填报信息真实性存疑的将依法质疑，质疑期间货物不予放行。",
     "recommended": true,
-    "recommendReason": "管制覆盖盾构机整机及关键部件技术，对敏感地区须逐项申请许可，其他地区凭登记凭证出口，出口企业需重估客户与最终用途审查。",
+    "recommendReason": "盾构机等物项出口管制自2026年11月18日实施，敏感地区须许可、其他地区登记填报，工程装备出口企业需调整合同与物流安排。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 80,
@@ -88854,7 +88960,7 @@
     "titleZh": "商务部 海关总署公告2026年第50号 公布对盾构机等物项实施出口管制的决定",
     "summaryZh": "经国务院批准，公告对盾构机、岩石隧道掘进机及其刀具刀盘、螺旋输送机、管片拼装机、主驱动系统等零部件和再制造技术实施出口管制，同时管制具有跨越障碍、涉水、跨壕沟或爬坡特定能力的步履式挖掘机及电液比例控制技术，以及海拔3000米以上使用的高原型湿喷机及发动机、空压机等零部件和相关技术。向与中国存在争议的敏感国家和地区出口须申请许可，向其他国家和地区出口以登记填报信息方式获得出口凭证，境外组织和个人未经许可不得转移、提供原产于中国的上述物项。措施自2026年11月18日起实施。",
     "recommended": true,
-    "recommendReason": "管制清单细化到刀具刀盘、主驱动系统及再制造技术，并延伸至境外主体转移行为，供应链合规需覆盖技术输出与再制造环节。",
+    "recommendReason": "管制范围细化至刀具刀盘、主驱动系统及再制造技术，并含高原型湿喷机，出口企业需按零部件与技术清单逐项核查。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 83,
@@ -94880,6 +94986,94 @@
     }
   },
   {
+    "id": "src-1f74x1w",
+    "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "summary": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-11-05T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "国家能源局新闻动态",
+    "sourceUrl": "https://www.nea.gov.cn/xwzx/",
+    "articleUrl": "https://www.news.cn/politics/leaders/20261104/422b781e47bd45708b0a472c80a01155/c.html",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-21T06:08:45.815Z",
+    "titleZh": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "summaryZh": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 4,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-ksunij",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "全国政协十四届常委会第十九次会议闭幕 王沪宁主持并讲话",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家能源局新闻动态",
+        "materialId": "src-1f74x1w",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
+    "id": "src-1mh7698",
+    "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "summary": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "contentType": "政策",
+    "region": "中国",
+    "publishedAt": "2026-11-05T00:00:00.000Z",
+    "importanceLevel": "中",
+    "sourceName": "国家能源局新闻动态",
+    "sourceUrl": "https://www.nea.gov.cn/xwzx/",
+    "articleUrl": "https://www.news.cn/politics/leaders/20261104/ac92fd35bdf14fd4be4c2d58f380914d/c.html",
+    "esgTopic": "合规与监管",
+    "firstCollectedAt": "2026-12-21T06:08:45.815Z",
+    "titleZh": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "summaryZh": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+    "recommended": false,
+    "recommendReason": "",
+    "pipeline": {
+      "scoreStatus": "scored",
+      "score": 1,
+      "scoreThreshold": 75,
+      "scorePass": false,
+      "sourceTier": "T2",
+      "storyId": "story-19x53nx",
+      "heat": 0,
+      "tags": [
+        "政策",
+        "合规与监管",
+        "中国"
+      ],
+      "fact": {
+        "title": "十四届全国人大常委会举行第七十五次委员长会议 赵乐际主持",
+        "subject": "",
+        "action": "",
+        "object": "",
+        "occurredAt": null,
+        "sourceAttribution": "国家能源局新闻动态",
+        "materialId": "src-1mh7698",
+        "extractionStatus": "unverified"
+      },
+      "pipelineVersion": "esg-v2.0.0",
+      "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
+    }
+  },
+  {
     "id": "src-lrzxs",
     "title": "Beauty, redefined",
     "summary": "Beauty now stretches from skin care to saunas, from downtown department stores to K-beauty reels. Here’s what these shifts mean for brands seeking to connect with consumers.",
@@ -95195,7 +95389,7 @@
     "titleZh": "欧盟委员会废除《绿色声明指令》",
     "summaryZh": "欧盟委员会周三透露，其已正式撤回《绿色声明指令》。",
     "recommended": true,
-    "recommendReason": "欧盟委员会正式撤回《绿色声明指令》，意味着企业绿色营销声明将失去该统一规则约束，反漂绿合规路径需重新评估。",
+    "recommendReason": "欧盟委员会正式撤回《绿色声明指令》，意味着企业绿色营销宣称的强制核证要求被取消，需重新评估现有合规与披露安排。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 85,
@@ -95467,7 +95661,7 @@
     "titleZh": "欧盟监管机构提议简化银行、保险公司和投资者的分类法报告规则",
     "summaryZh": "欧洲三大主要金融监管机构——欧洲监管机构（ESAs）宣布发布提议，旨在简化银行、保险公司和投资者的分类法报告规则。",
     "recommended": true,
-    "recommendReason": "欧洲三大监管机构提议简化分类法报告规则，银行、保险和投资者需关注披露负担变化及分类法数据口径的调整。",
+    "recommendReason": "欧洲三大监管机构提议简化银行、保险和投资者的分类法报告规则，反映欧盟在减轻可持续金融披露负担上的具体调整方向。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -96468,7 +96662,7 @@
     "titleZh": "关于同意南方区域电力市场转入正式运行的复函",
     "summaryZh": "国家发展改革委办公厅、国家能源局综合司复函国家能源局南方监管局和南方电网公司，原则同意南方区域电力市场转入正式运行。复函要求一体化建设运营该市场，进一步扩大交易范围和规模，推动除保障性用户外的电力用户全部直接参与市场交易，并完善适应新能源运行特性的市场机制。南方能源监管局需会同有关派出机构加强批发交易监管，协同地方政府规范零售市场；国家发展改革委、国家能源局将持续指导并完善配套政策。",
     "recommended": true,
-    "recommendReason": "南方区域电力市场转入正式运行，要求保障性用户外全部直接参与交易并完善新能源市场机制，影响区域电力交易与新能源消纳安排。",
+    "recommendReason": "南方区域电力市场转入正式运行，并要求除保障性用户外全部直接参与交易，直接影响区域电力用户与新能源企业的市场准入和交易安排。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -97546,7 +97740,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -97627,12 +97821,12 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-convenes-latin-american-leaders-montevideo-and-launches-ceo-led-coalition",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约在蒙得维的亚召集拉丁美洲领导人并启动由CEO领导的联盟",
-    "summaryZh": "联合国全球契约今天在乌拉圭蒙得维的亚召开了第二届拉丁美洲和加勒比领导人论坛，汇聚了来自企业、政府、金融、联合国和学术界的300多位领导人，以加速可持续发展的集体行动，并展示拉丁美洲和加勒比地区如何为全球挑战提供创新、可扩展的解决方案。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 14,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -106532,7 +106726,7 @@
   {
     "id": "src-1cso2ih",
     "title": "Closing statement by the Executive Secretary of the Convention on Biological Diversity at the 2026 United Nations Biodiversity Conference, Yerevan, 30...",
-    "summary": "Closing statement by the Executive Secretary of the Convention on Biological Diversity at the 2026 United Nations Biodiversity Conference",
+    "summary": "Closing statement by the Executive Secretary of the Convention on Biological Diversity at the 2026 United Nations Biodiversity Conference, Yerevan",
     "contentType": "政策",
     "region": "全球",
     "publishedAt": "2026-10-30T00:00:00.000Z",
@@ -109083,7 +109277,7 @@
     "titleZh": "商务部 海关总署公告2026年第50号 公布对盾构机等物项实施出口管制的决定",
     "summaryZh": "经国务院批准，商务部、海关总署决定对盾构机等物项实施出口管制，涵盖全断面隧道掘进机及刀具刀盘、螺旋输送机、管片拼装机、主驱动系统等零部件和相关再制造技术，以及跨越垂直障碍超1.2米等特定性能的步履式挖掘机和用于海拔3000米以上地区的高原型湿喷机及其零部件、相关技术。向与中国存在争议的敏感国家和地区出口须申请许可，向全球其他国家和地区出口以登记填报信息方式获得出口凭证，出口经营者及最终用户须承诺未经许可不得向相关国家和地区转移。措施自2026年11月18日起实施，管制清单同步更新。",
     "recommended": true,
-    "recommendReason": "公告明确跨越垂直障碍超1.2米等性能门槛及海拔3000米以上湿喷机管制，出口企业需按技术参数逐项判定是否落入清单。",
+    "recommendReason": "盾构机及关键零部件、再制造技术被纳入出口管制，并区分敏感国家和地区与其他地区的许可路径，影响相关装备企业的出口合规。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 86,
@@ -109126,7 +109320,7 @@
     "titleZh": "商务部 海关总署 中央军委装备发展部公告2026年第49号 公布优化调整无人机相关物项出口管制措施的决定",
     "summaryZh": "经国务院、中央军委批准，商务部等三部门公布优化调整无人机相关物项出口管制措施，自2026年11月18日起实施，两用物项出口管制清单同步更新。管制范围涵盖自动驾驶仪、云台稳定与任务载荷技术、特定续航与抗风能力的无人驾驶航空器及飞艇、专用发动机、无线电通信设备、射程300公里以上或具备气雾剂布撒能力的无人机，以及无刷电机、电子调速器、碳纤维桨叶等部件和相关软件技术。出口须向商务主管部门申请许可，报关时须申报特性指标并注明是否属于管制物项。符合条件的企业可适用登记填报获取出口凭证、通用许可等便利措施。",
     "recommended": true,
-    "recommendReason": "无人机管制优化调整涵盖自动驾驶仪、任务载荷及无刷电机等部件，并设登记填报与通用许可便利，企业需对照指标申报并评估适用条件。",
+    "recommendReason": "无人机出口管制优化调整，覆盖自动驾驶仪、任务载荷、发动机及碳纤维桨叶等部件，并设置登记填报等便利措施，供应链企业需核对清单。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -109212,7 +109406,7 @@
     "titleZh": "商务部 科技部公告2026年第48号 就修订《中国禁止出口限制出口技术目录》公开征求意见并对相关技术出口实施临时登记管理",
     "summaryZh": "商务部、科技部拟在《中国禁止出口限制出口技术目录》中增列人工智能、生物医药、光伏三个领域共40项技术，并于2026年10月16日至11月15日公开征求意见。其中人工智能23项，已通过开源、发表论文进入公共领域的技术不纳入管理；生物医药5项，不涉及所有权转让的对外授权适用自动许可等便利措施；光伏12项，管理范围含关键核心设备。公告发布之日起至目录正式修订实施前，相关技术出口须在商务部平台办理出口前登记，已开始未完成的出口也在登记范围内。",
     "recommended": true,
-    "recommendReason": "拟增列人工智能、生物医药、光伏共40项技术，且目录修订前相关技术出口须临时登记，技术出口企业需立即核查在途交易。",
+    "recommendReason": "拟增列人工智能、生物医药、光伏共40项技术，且目录修订前相关出口须办理临时登记，涉及技术出口的企业需提前评估授权与登记义务。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -109602,7 +109796,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 46,
+      "score": 50,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -110548,7 +110742,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -110631,7 +110825,7 @@
     "titleZh": "关于同意南方区域电力市场转入正式运行的复函",
     "summaryZh": "国家发展改革委、国家能源局原则同意南方区域电力市场转入正式运行。南方电网公司和南方能源监管局需一体化建设运营该市场，扩大交易范围和规模，落实省间送电，完善保供中长期合同高比例签约履约机制和适应新能源特性的市场机制，推动除保障性用户外的电力用户全部直接参与市场交易，并强化与跨电网经营区常态化交易的衔接。南方能源监管局将会同有关派出机构加强批发交易监管，并协同地方政府规范电力零售市场。",
     "recommended": true,
-    "recommendReason": "复函要求落实省间送电、保供中长期合同高比例签约履约及新能源市场机制，区域电力市场正式运行将改变交易与保供安排。",
+    "recommendReason": "复函要求落实省间送电、完善保供中长期合同高比例签约履约机制，并推动用户全部直接参与交易，是南方区域电力市场正式运行的关键制度安排。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -113471,7 +113665,7 @@
     "titleZh": "证监会发布《上市公司可持续发展报告电子化规范》等3项行业标准",
     "summaryZh": "中国证监会发布公告〔2026〕13号，公布《上市公司可持续发展报告电子化规范》（JR/T 0356—2026）等3项金融行业推荐性标准，自2026年10月26日公布之日起施行。该规范对上市公司可持续发展报告的数据元素、分类编码、实例文档生成和文件格式作出统一规定，为ESG报告数据的机器读取、采集和比较提供标准基础。",
     "recommended": true,
-    "recommendReason": "电子化规范统一可持续发展报告的数据元素、分类编码与实例文档格式，为ESG报告机器读取和跨公司比较提供标准基础。",
+    "recommendReason": "证监会发布可持续发展报告电子化规范，统一数据元素、分类编码和实例文档格式，为ESG报告机器读取与跨公司比较提供标准基础。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -113538,7 +113732,7 @@
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
     },
     "recommended": true,
-    "recommendReason": "公告同时发布可持续发展报告电子化规范等三项推荐性标准并即日施行，上市公司需按统一数据元与格式准备ESG报告。",
+    "recommendReason": "公告同时发布可持续发展报告电子化规范、基础大模型选型评估指引等三项金融行业标准，自公布之日起施行，披露与数据治理需同步适配。",
     "titleZh": "【第13号公告】《〈上市公司可持续发展报告电子化规范〉等3项行业标准》",
     "summaryZh": "中国证券监督管理委员会公告 〔2026〕13号 现公布金融行业推荐性标准《上市公司可持续发展报告电子化规范》（JR/T 0356—2026）、《证券期货业基础大模型选型评估指引》（JR/T 0357—2026）、《证券期货业业务域数据元规范 第3部分：期货公司》（JR/T 0331.3—2026），自公布之日起施行。"
   },
@@ -113991,7 +114185,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 16,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -115840,7 +116034,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 5,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -115883,7 +116077,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -116098,7 +116292,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 21,
+      "score": 31,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -117561,7 +117755,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 48,
+      "score": 50,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -118760,12 +118954,12 @@
     "articleUrl": "https://www.cbd.int/doc/speech/2026/sp-2026-10-19-cop17-en.pdf",
     "esgTopic": "合规与监管",
     "titleZh": "生物多样性公约执行秘书在缔约方大会第十七次会议开幕式上的发言……",
-    "summaryZh": "生物多样性公约执行秘书在缔约方大会第十七次会议开幕式上的致辞",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 9,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -119837,7 +120031,7 @@
     "titleZh": "【第12号公告】《违规转让证券案件行政处罚实施规则》",
     "summaryZh": "中国证券监督管理委员会公告 〔2026〕12号 现公布《违规转让证券案件行政处罚实施规则》。",
     "recommended": true,
-    "recommendReason": "《违规转让证券案件行政处罚实施规则》明确违规转让证券的处罚口径，涉及减持、转让安排的上市公司及股东需关注合规边界。",
+    "recommendReason": "证监会公布违规转让证券案件行政处罚实施规则，明确此类案件的处罚依据，对上市公司股东及证券合规管理具有直接约束意义。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -119904,7 +120098,7 @@
       "promptVersion": "content-understanding+structure+selection-score+recommend-reason@3b0385ba0578"
     },
     "recommended": true,
-    "recommendReason": "证监会明确违规转让证券案件的行政处罚规则，并设定2026年12月1日施行，为减持、转让合规与执法预期提供直接依据。",
+    "recommendReason": "违规转让证券案件行政处罚实施规则自2026年12月1日起施行，为减持、转让等证券违规行为提供统一处罚尺度，相关主体需据此调整合规安排。",
     "titleZh": "【第12号公告】《违规转让证券案件行政处罚实施规则》",
     "summaryZh": "中国证券监督管理委员会公告 〔2026〕12号 现公布《违规转让证券案件行政处罚实施规则》，自2026年12月1日起施行。"
   },
@@ -120181,7 +120375,7 @@
     "titleZh": "加利福尼亚锁定11月第一份企业气候报告的截止日期",
     "summaryZh": "加利福尼亚州行政法办公室（OAL）已批准该州新的企业温室气体与气候风险披露法规，并将2026年11月10日定为首次温室气体排放报告的截止日期。",
     "recommended": true,
-    "recommendReason": "加州新规获批并锁定2026年11月10日首份温室气体报告截止日，在加州经营的企业需据此倒排排放核算与披露准备。",
+    "recommendReason": "加州新企业温室气体与气候风险披露法规获批，首次排放报告截止日锁定2026年11月10日，在加州经营的企业需按此时间表准备披露。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -120962,7 +121156,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 23,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -122900,7 +123094,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 22,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -122943,7 +123137,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T1_5",
@@ -124543,7 +124737,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 51,
+      "score": 60,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -126216,12 +126410,12 @@
     "articleUrl": "https://unglobalcompact.org/news/africa-business-and-human-rights-forum-concludes-dakar-call-stronger-action-human-rights-and",
     "esgTopic": "合规与监管",
     "titleZh": "非洲商业与人权论坛在达喀尔闭幕，呼吁在人权与环境方面采取更有力行动",
-    "summaryZh": "第五届区域论坛汇聚政府、企业、民间社会和联合国，推动非洲各地的负责任商业行为。第五届非洲商业与人权（BHR）论坛今天在塞内加尔达喀尔闭幕，汇聚了政府、企业、联合国、民间社会、工人代表、人权专家和原住民社区，以加速负责任商业行为并加强整个非洲大陆的人权保护。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 14,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -127036,7 +127230,7 @@
     "articleUrl": "http://kjs.mof.gov.cn/gongzuotongzhi/202609/t20260929_3998329.htm",
     "esgTopic": "合规与监管",
     "recommended": true,
-    "recommendReason": "财政部就气候准则应用指南及电力、钢铁、煤炭等9项行业指南征求意见，反馈截止2026年10月26日，是判断中国气候披露落地口径的关键窗口。",
+    "recommendReason": "财政部同步就气候准则应用指南及电力、钢铁、煤炭等9项行业指南征求意见，意味着气候披露正从原则走向分行业操作口径，相关企业需在10月26日前评估自身适用与准备差距。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 88,
@@ -129980,12 +130174,12 @@
     "articleUrl": "https://unglobalcompact.org/news/companies-un-global-compact-across-europe-make-tangible-contributions-sustainable-development",
     "esgTopic": "合规与监管",
     "titleZh": "欧洲各地的联合国全球契约组织企业在可持续发展目标方面作出了切实贡献，但仍缺乏推进环境目标的运营层面行动",
-    "summaryZh": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136个数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康目标（SDG 3）得分最高，为73.6分；气候变化目标（SDG 13）平均仅45.8分，且只有28.1%的受访企业制定了气候适应计划。报告显示，社会议题相关目标的贡献高于环境议题，工业企业的环境实践嵌入程度相对更深，但多数企业仍难以将政策承诺转化为运营行动，中小企业尤为明显。参与研究的欧洲网络据此向欧洲私营部门提出四项建议。",
+    "summaryZh": "联合国全球契约组织保加利亚、芬兰、法国、德国、意大利、英国和土耳其网络发布第二版《欧洲私营部门可持续发展目标盘点》，基于21个欧洲国家5793家参与企业的136个数据点，首次估算私营部门对可持续发展目标的贡献水平。企业总体平均贡献得分为58.2分（满分100），其中健康目标得分最高，为73.6分；气候目标平均为45.8分，仅28.1%的受访企业制定了气候适应计划。报告指出，企业对社会议题的贡献高于环境议题，工业企业在气候和负责任消费与生产方面贡献更大，但多数企业仍难以将政策承诺转化为运营行动，中小企业尤其如此。希腊、土耳其和意大利企业总体得分最高，波兰、丹麦以及瑞士和列支敦士登较低。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 41,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -130855,12 +131049,12 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-leaders-summit-calls-business-leaders-turn-sustainability-ambition-action",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织领导人峰会呼吁商界领袖将可持续发展雄心转化为大规模行动",
-    "summaryZh": "全球领导人齐聚纽约，推进商业韧性、气候与自然、人权、可持续金融以及更具韧性的全球市场方面的切实行动 联合国全球契约今天结束了其2026年领导人峰会，汇聚了750多位企业领导人、投资者、政策制定者、联合国代表和可持续发展专家，参加为期两天的峰会，重点是将企业可持续发展承诺转化为可衡量的行动，并构建实现长期可持续增长所需的体系。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 12,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -131176,7 +131370,7 @@
     "link": "//duckduckgo.com/l/?uddg=https%3A%2F%2Fkumi.consulting%2Finsights%2F5%2Daugust%2D2026%2Da%2Dturning%2Dpoint%2Dfor%2Dsupply%2Dchain%2Ddue%2Ddiligence%2Din%2Dchina%2F&rut=0b1ab9142ae84757557604cb3ccce1e4fede3b9f7a44752e8884e4b07999bdb2",
     "titleZh": "2026年8月5日：中国供应链尽职调查的转折点？",
     "summaryZh": "摘要：中国决定将责任商业联盟 (RBA)、Verité 和其他四个尽职调查和追溯组织置于反制裁制度之下，这给在中国进行供应链尽职调查的公司带来了不确定性。",
-    "recommendReason": "RBA、Verité等六家尽职调查与追溯组织被纳入反制裁制度，直接改变在华供应链审核的合规边界，企业需重新评估供应商审计安排。",
+    "recommendReason": "RBA、Verité等六家尽职调查与追溯机构被纳入反制裁制度，使在华供应链尽调面临合规不确定性；需结合商务部令第2号原文判断哪些交易与合作被禁止。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -132404,7 +132598,7 @@
     "link": "https://www.esgtoday.com/eu-publishes-final-revised-european-sustainability-reporting-standards-in-official-journal/",
     "titleZh": "欧盟在官方公报上发布最终修订版欧洲可持续发展报告标准",
     "summaryZh": "欧盟委员会已在欧盟官方公报发布最终修订版欧洲可持续发展报告标准（ESRS），适用于《企业可持续发展报告指令》（CSRD）覆盖的企业，并同时发布面向较小企业的自愿报告标准。",
-    "recommendReason": "欧盟官方公报发布最终修订版ESRS，并同步推出面向较小企业的自愿标准，CSRD覆盖企业的报告口径与适用范围由此确定。",
+    "recommendReason": "最终修订版ESRS在官方公报发布，并配套较小企业自愿标准，直接决定CSRD覆盖企业的披露口径与简化程度，是评估欧盟报告义务落地的关键节点。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 91,
@@ -133097,12 +133291,12 @@
     "articleUrl": "https://unglobalcompact.org/news/dangote-calls-africa-keep-its-capital-home-industrialization-takes-center-stage-unstoppable",
     "esgTopic": "合规与监管",
     "titleZh": "丹格特呼吁非洲将资本留在本土，工业化成为“不可阻挡的非洲”活动焦点",
-    "summaryZh": "非洲企业领导人呼吁在非洲大陆增长中获得更大份额，投资和本地价值创造被列为议程重点。Dangote集团总裁兼首席执行官Aliko Dangote在Unstoppable Africa 2026上向全球企业领导人表示，非洲必须停止将资本输往国外，并开始投资于自身的工业未来，同时他提出了一个雄心勃勃的非洲工业化愿景，以数十亿美元的投资、新的炼油产能和更广泛的公众所有权为支撑。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 11,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -133140,7 +133334,7 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-launches-sustainable-procurement-implementation-framework-help-companies",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织推出可持续采购实施框架，帮助企业将承诺转化为行动",
-    "summaryZh": "联合国全球契约组织在联合国大会期间的高级别可持续采购论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续承诺转化为采购全流程中的日常实践。该框架由联合国全球契约组织可持续采购联盟联合领先企业和专家机构制定，用于补充而非替代现有法规、标准和可持续框架，重点回答企业如何落实的问题。框架可适用于不同行业、企业规模和地区，帮助企业评估自身成熟度、建立治理与问责机制、将企业可持续优先事项转化为采购决策、加强供应商参与并衡量绩效。联合国全球契约组织首席执行官兼执行主任桑达·奥吉安博表示，目标是使可持续采购成为全球规范，并将与政府、企业、行业协会等伙伴合作推动框架的采用和实施。",
+    "summaryZh": "联合国全球契约组织在联合国大会期间的高级别可持续采购论坛上发布《可持续采购实施框架》，旨在帮助企业将可持续承诺和要求转化为日常采购实践。该框架由联合国全球契约组织可持续采购联盟联合领先企业和专家机构制定，提供评估成熟度、建立治理与问责、将企业可持续优先事项转化为采购决策、加强供应商参与及衡量绩效的结构化路径。框架定位为补充而非替代现有法规、标准和可持续框架，适用于不同行业、企业规模和地区。联合国全球契约组织首席执行官兼执行主任桑达·奥吉安博表示，下一步将与政府、企业、商业协会等合作推动框架的全球采用和实施。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -133183,12 +133377,12 @@
     "articleUrl": "https://unglobalcompact.org/news/un-global-compact-unep-fi-and-wwf-strengthen-ocean-investment-protocol-address-financial-risks",
     "esgTopic": "合规与监管",
     "titleZh": "联合国全球契约组织、UNEP FI和WWF加强海洋投资协议，以应对金融风险并释放可持续海洋金融",
-    "summaryZh": "联合国全球契约组织、联合国环境规划署金融倡议可持续蓝色经济金融倡议与WWF绿色金融监管倡议联合发布修订版《海洋投资协议》，首次纳入面向中央银行、金融监管机构和监管者的建议。该协议最初于2025年5月推出，此次修订反映可持续海洋金融领域的发展，以及海洋相关风险与机遇作为金融稳定、经济韧性和长期投资重要考量因素日益受到认可。修订版为金融机构、保险公司、海洋产业、政府、发展金融机构和金融主管部门提供实践框架，帮助其管理海洋相关风险、识别新兴投资机会，并将资本导向支持健康和有韧性海洋的活动，以推动可持续发展目标、巴黎协定和全球生物多样性承诺的进展。",
+    "summaryZh": "联合国全球契约组织、联合国环境规划署金融倡议（UNEP FI）主办的可持续蓝色经济金融倡议，与世界自然基金会绿色金融监管倡议（WWF GFRI）合作发布修订版《海洋投资协议》。新版协议加强对金融参与者的指导，并首次提出面向中央银行、金融监管机构和监管者的建议。协议最初于2025年5月推出，此次修订反映可持续海洋金融领域的发展，以及海洋相关风险与机遇日益被视为金融稳定、经济韧性和长期投资的重要考量。协议为金融机构、保险公司、海洋产业、政府、发展金融机构和金融主管部门提供实践框架，以推动金融决策与可持续、包容和有韧性的海洋经济相一致。",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 58,
+      "score": 60,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -133882,7 +134076,7 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbTdIUXhLZGxyeFgta0Y0YjFqMzVxOG1BMnl4am1pM1U2YnJaWXNiTUZ5OV9NVUZZN0pTYjkzZUU3ZG80ajBQQ0lnRmVRMGZlemdpQnJlUS1tUzV2aXdHc19WQ1I3LXJnbFl3djc5ZG80UHhFRkJlVjJPZ1V0bUZvOUNMNXd4Qlp5bVNxcGpFY0RfYWRsaWRCZVpuNFhnT0JONnNnOW13TFZEcDRfelo1R2lYS3dlaGYzTXF0QWlMVk1YN0JmWmRucDRn?oc=5",
     "titleZh": "从隐形到保护：国际劳工组织通过具有里程碑意义的平台工人保护措施",
     "summaryZh": "国际劳工组织（ILO）通过了针对平台工人的里程碑式保护措施。",
-    "recommendReason": "国际劳工组织通过平台工人保护措施，为平台经济用工的劳工与人权风险管理提供新的国际标准参照。",
+    "recommendReason": "ILO通过平台工人保护措施，将平台用工的劳工权利纳入国际标准框架，对依赖零工与外包的平台企业及供应链人权尽调具有直接参照意义。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 79,
@@ -134920,12 +135114,12 @@
     "articleUrl": "https://www.sustainalytics.com/esg-news/news-details/2026/09/16/morningstar-survey--asset-owners-increase-u.s.-and-private-market-exposure-as-ai-risks-rise",
     "esgTopic": "合规与监管",
     "titleZh": "晨星调查：随着人工智能风险上升，资产所有者增加美国和私人市场的风险敞口",
-    "summaryZh": "晨星调查：资产所有者增加美国",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 20,
+      "score": 23,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -139400,7 +139594,7 @@
     "link": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1762",
     "titleZh": "委员会批准希腊 48 亿欧元的社会气候计划，以支持弱势家庭、交通用户和微型企业进行清洁转型",
     "summaryZh": "今天，欧盟委员会通过了希腊的社会气候计划。这是迄今为止在社会气候基金下通过的第五个也是最大的国家计划，该计划将利用排放配额收入推动清洁转型并支持弱势消费者和企业。",
-    "recommendReason": "希腊48亿欧元社会气候计划获欧盟委员会批准，是迄今社会气候基金下最大国家计划，展示排放配额收入支持弱势家庭与微型企业的具体安排。",
+    "recommendReason": "希腊48亿欧元社会气候计划是迄今社会气候基金下最大国家计划，展示排放配额收入如何用于弱势家庭、交通用户和微型企业，为其他成员国设计转型补偿提供样本。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 77,
@@ -140659,7 +140853,7 @@
     "esgTopic": "合规与监管",
     "recommended": true,
     "aiDraft": false,
-    "recommendReason": "商务部将RBA、维泰集团等6家美国实体列入反制清单，自2026年8月5日起禁止境内组织与其交易合作，直接影响供应链尽职调查服务采购。",
+    "recommendReason": "商务部将RBA、Verité等六家美国实体列入反制清单并禁止境内交易合作，直接影响企业使用其尽调工具与追溯服务的合规安排，需核对清单范围与生效日期。",
     "recommendBullets": [
       "6家美国实体列入反制清单，包括责任商业联盟（RBA）",
       "禁止境内组织、个人与其开展有关交易、合作等活动",
@@ -140709,7 +140903,7 @@
     "esgTopic": "合规与监管",
     "recommended": true,
     "aiDraft": false,
-    "recommendReason": "无人机及其关键零部件、相关技术对美出口改为逐案从严审核且不适用许可便利，出口企业的许可路径与交付节奏面临实质收紧。",
+    "recommendReason": "对美无人机及关键零部件、相关技术出口改为逐案从严审核且不适用许可便利，出口企业的许可路径与交付节奏将实质收紧，需重新评估对美业务安排。",
     "recommendBullets": [
       "对列入两用物项出口管制清单的无人机及其关键零部件、技术逐案从严审核",
       "不适用许可便利措施，自 2026-08-05 公布起实施",
@@ -140759,7 +140953,7 @@
     "esgTopic": "合规与监管",
     "recommended": true,
     "aiDraft": false,
-    "recommendReason": "商务部对美国合规性测试公司采取反制措施，自2026年8月5日起施行，涉及FCC合规测试环节的企业需核查相关交易是否受限。",
+    "recommendReason": "合规性测试公司因协助FCC涉华措施被反制，提示检测认证环节也可能触发反制裁风险，出口企业需审视其测试服务商的合规暴露。",
     "recommendBullets": [
       "经国家反外国制裁工作协调机制批准，2026-08-05 起施行",
       "针对协助 FCC 涉华措施的美国合规性测试公司",
@@ -141524,7 +141718,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 50,
+      "score": 66,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -142230,7 +142424,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 9,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -142468,7 +142662,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 65,
+      "score": 63,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -142554,7 +142748,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 42,
+      "score": 31,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -143278,12 +143472,12 @@
     "articleUrl": "https://www.ey.com/en_gl/insights/consulting/how-can-ai-build-resilience-for-the-risks-we-are-yet-to-imagine",
     "esgTopic": "合规与监管",
     "titleZh": "人工智能将如何为尚未想象到的风险重新定义韧性？在当今复杂的风险环境中，人工智能的速度、规模和洞察力推动韧性增长。了解更多。2026年6月23日 企业文化",
-    "summaryZh": "人工智能将如何重新定义应对尚未想象到的风险的韧性？人工智能的速度、规模和洞察力在当今复杂的风险环境中推动韧性增长。了解更多。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -143498,7 +143692,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 70,
+      "score": 65,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -144190,7 +144384,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 48,
+      "score": 41,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -144276,7 +144470,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 12,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -144357,12 +144551,12 @@
     "articleUrl": "https://www.ey.com/en_gl/insights/ai/as-ai-moves-from-advice-to-authority-who-defines-its-limits",
     "esgTopic": "合规与监管",
     "titleZh": "随着人工智能从提供建议走向拥有权威，谁来界定其界限？了解人工智能的使用如何从辅助性转向自主性，而这一转变由普通人的选择所引领。2026年3月26日 技术",
-    "summaryZh": "随着人工智能从提供建议走向拥有权威，谁来界定其界限？了解人工智能的使用如何从辅助性转向自主性，而这一转变由普通人的选择所引领。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -145566,7 +145760,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 15,
+      "score": 24,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -145609,7 +145803,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 15,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -145652,7 +145846,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 67,
+      "score": 57,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -145695,7 +145889,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 4,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -145862,12 +146056,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNX1BraW9yc0ZDOGxmX2hhbjhpZnI4V2w1aXRWY3BMU2F6OEh4ZFFRZGxkMEk3ZFRNNnktd1BUQXR4cEJIaTRvOW1sTFc1MmRaU2puRHhwVG1EQWFvVnhsZ3pmRjg1WlAxM3I5R1M4ZEVGS0pudDFkUEIwNm53dTNuY3JkTERHTGxLN1h2TllVNUNSOGFwZExDQTl0R0VYUnpVYVgyLWs3MmNfM2h5QmsyYU5YMjZYdGYwZ2NZNXpHRzZfX013NEpXbWR1Mjcxb0U?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "美国：特斯拉因钴供应链中涉嫌强迫劳动和漂绿行为被起诉 - 商业与人权中心",
-    "summaryZh": "特斯拉在美国被起诉，指控涉及其钴供应链中的强迫劳动和漂绿行为。商业与人权中心收录了这一诉讼信息，但现有材料未提供原告、法院或具体指控细节。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 60,
+      "score": 59,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -145910,7 +146104,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 38,
+      "score": 31,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -146082,7 +146276,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 40,
+      "score": 24,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -146153,7 +146347,7 @@
   {
     "id": "src-vb3bvn",
     "title": "RMI Releases New Standard Suite for Social, Environmental, OHS and Governance Risks",
-    "summary": "RMI Releases New Standard Suite for Social",
+    "summary": "RMI Releases New Standard Suite for Social, Environmental",
     "contentType": "观点",
     "region": "全球",
     "publishedAt": "2025-04-30T00:00:00.000Z",
@@ -146163,12 +146357,12 @@
     "articleUrl": "https://www.responsiblebusiness.org/news/news/rmi-releases-new-standard-suite/",
     "esgTopic": "合规与监管",
     "titleZh": "RMI发布新的社会、环境、职业健康安全与治理风险标准套件",
-    "summaryZh": "RMI发布了一套新的标准套件，覆盖社会、环境、职业健康安全与治理风险。现有材料未说明标准的适用范围、生效时间或发布背景。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 30,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -146378,12 +146572,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOblFjcFIzVXNSampObndQQjBsRmJNUGYzbkI0eGExUWo0VHM2dm5vZzVYbWRNMU5pSGJQOGozMFpPd3lmeW9zWUh0bFZmTWhLMmwtaUVSRDZHRnFRTE1ZWkdmVmwwZlo4M29HeUZmZ0JHVUtZUEI2WG9pcld1VTRRMFJ5d25ZUVY0SS1FRzY2Z2dweXpGVk5lVW9RMjFxVkotZXVPaGRERzJSUW9sRFJmTFJPOVQtaWxjM25ucTU4SHQ4TFFRMjdfS3dFMA?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "美联社揭露大型科技公司人工智能系统在以色列加沙战争期间直接参与作战 - 商业与人权中心",
-    "summaryZh": "美联社揭露大型科技公司人工智能系统在以色列加沙战争期间直接参与战争 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 28,
+      "score": 37,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -146688,7 +146882,7 @@
       "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
-      "sourceTier": "T2",
+      "sourceTier": "T1_5",
       "storyId": "story-f99kqb",
       "heat": 0,
       "tags": [
@@ -146900,7 +147094,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -146943,7 +147137,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 36,
+      "score": 33,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -146983,7 +147177,7 @@
     "titleZh": "台湾：自行车制造商巨大机械及品牌Trek与Scott被指涉及对外籍移工收取费用及恶劣居住条件的指控；含公司回应 - 商业与人权中心",
     "summaryZh": "台湾自行车制造商巨大机械以及品牌Trek与Scott被指涉及对外籍移工收取费用及提供恶劣居住条件，相关材料包含公司方面的回应。",
     "recommended": true,
-    "recommendReason": "巨大机械及Trek、Scott被指对外籍移工收费并提供恶劣居住条件，材料含公司回应，可用于观察供应链劳工风险与品牌方责任边界。",
+    "recommendReason": "巨大机械及Trek、Scott被指对外籍移工收费并提供恶劣居住条件，材料含公司回应；这是区分已证实事实与未决指控、评估自行车供应链劳工风险的典型案例。",
     "pipeline": {
       "scoreStatus": "scored",
       "score": 78,
@@ -148659,12 +148853,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORk5HQm9rcHMtOWJTTGxOMlBMRWRsYXJmUGRIWXJiU1owYVh5RjVSeDNoX2xrVXFiNjNOWlVXcU9Xbkt2OGs0ck9OOEtwR1I5SENkcTQybjhoYmxOSkVhcURKUDBrcHZqQ19BU0p1aWh3ckFCSC1oZTN6M2M3WERycWxjVGRrQ0ZpakZwX3dpMmJrczdpeFRlMExBbTRoVGM1enl3SkIxTXhEQQ?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "乌干达和坦桑尼亚：东非原油管道（EACOP） - 商业与人权资源中心",
-    "summaryZh": "乌干达和坦桑尼亚：东非原油管道（EACOP） 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 10,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -149090,12 +149284,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVnNaM0t0M3lTZHZSRmZLeEZXVUZGZmtyNTlVSEl2T2hFajF6ZmRKN0FVdm1yeU1NQjJySGRJMHJ6bGJrbFR1OVZmTUZieXQtS1Rfc2FBUGZUZzVrR3VSeVl2S3k4ZzVld1lTRjVEX3FWU3VLenpTNmRQUVJqaXRHeXlB?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "转型矿产追踪器 - 商业与人权资源中心",
-    "summaryZh": "转型矿产追踪器 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 8,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -149263,12 +149457,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-20T16:16:17.137Z",
     "titleZh": "清单：记录企业人权影响——商业与人权中心",
-    "summaryZh": "清单：记录企业人权影响 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 13,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -149478,12 +149672,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNNGJUQUlJcXpfcWdqSW1RQXFCOVlia3NtNG15bWxHMkpkdHZlbi1wWHdDRVFyTDBJcDRGY2otRzZPZ1VseEpFVEtWMGZrV01rVlNYc3NUZEdEbkgtRUpZLXZsQms3cE0xc0VTOGxnUDlnczVLNmFjMFdQdURUQXdYM3ZIUGFrMjdXV2w3Qi1WakdrWmsyZXJPR1RZYld2dFAtZTl1cEZScy1DSGtXNWNDMmpUQm5HSkNtcjQ0M210V19xNG9FamdSNFdubFl6NmdUZENmaG82WWVuUEZzS0RQVkNXNDNQVmN1UlRGdGNKMVdnc3lUZm9TaE1ldUVEZW90WjFyZ2RCLUUzRXc?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "刚果民主共和国：报告揭示为电动汽车制造商供货的钴矿中存在恶劣的工作条件、歧视和低薪 - 商业与人权中心",
-    "summaryZh": "一份报告揭示，为电动汽车制造商供货的刚果民主共和国钴矿普遍存在恶劣工作条件、歧视和低薪问题。商业与人权中心收录了该报告信息，但现有材料未提供报告发布机构、调查范围或矿企回应。",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 65,
+      "score": 58,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -149693,12 +149887,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwNE1yR2RTOVNnLV8tUngxREVXTC1PMDF1dW5ibzlCYnZUQ0pnLVpSYWRGdE5DOW8xM21GRkg0SDRwYXdudWRKZ0ZKMHRrNUJNaTNXWFZaendjX1lEVVQwSjZ2RGRlWFpwSmc?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "Integrity Labs（前身为Candiru） - 商业与人权资源中心",
-    "summaryZh": "Integrity Labs（前身为Candiru） 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 13,
+      "score": 7,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -150124,12 +150318,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-20T16:16:17.137Z",
     "titleZh": "中国：据报道太阳能公司被指与新疆强迫劳动指控有关联——商业与人权中心",
-    "summaryZh": "中国：据报道太阳能公司被指与新疆强迫劳动指控有关联 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 35,
+      "score": 38,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -150384,12 +150578,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-20T16:16:17.137Z",
     "titleZh": "COVID-19服装门户——商业与人权中心",
-    "summaryZh": "COVID-19服装门户 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 6,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -150513,7 +150707,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnNDQXpIUk9HMXE4U214N1JURmt1RHZqenNNd0U5aGZpdlpSVXJsamhMdks1YktHNlFxMUoxbFY2a0VBMHhSOGdBdC01eWZVMHhEOHZIdmNIbTdabkhLUFBURTZXR3hBVEZ6MlZBdDNMYTdaTDdpWTFYVXVFbWhfTXFnNjFLOHo1UUhoTEFMRURZOFIyaDhmX1d5Ti1HczkyV2xsbg?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "SLAPPs：关键资源 - 商业与人权中心",
-    "summaryZh": "SLAPPs：关键资源 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -151030,12 +151224,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-20T16:16:17.137Z",
     "titleZh": "法国《警惕义务法》——英文译本——商业与人权中心",
-    "summaryZh": "法国《警惕义务法》——英文译本 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 16,
+      "score": 17,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -152062,12 +152256,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwRHoxckV0dmNiczZBMllMSHZTZWgwbVN2U2lMbTlBbldlTnE2R25wZldaRzVfTFlNYlBaZWJqdm9na3hQQ0tlNUZ3cGRCQmtuRDhMLTh0YmVrQWtvTW1BRWdfNTE1NDdWd1E?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "ELEVATE（LRQA旗下） - 商业与人权资源中心",
-    "summaryZh": "ELEVATE（由LRQA所有） 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -152320,12 +152514,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jaUlLalgzNVRHNnl1SDR1cU0xQWMySXJWM2lmeFZ2R3c3MDB0RDFrcEJIZ0I4elJraFRaZFYydjFtZHBnUDV0dElJQnhqRTgzVHFKYmdfNTdMSEs0WXdaN2pBN3NTSFhZelFkZ2wtcW83STJ1ZndubFdn?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "华为 - 商业与人权资源中心",
-    "summaryZh": "华为 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 2,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -152454,7 +152648,7 @@
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 30,
+      "score": 18,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -152536,12 +152730,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51NG1ZdEFsX1FGM01yaFpucmlHU3F6Z2J6ZVc0eUJiSm8yWXk5WVd4NUlPNE1NZ2hWWHJhbG5EN3d6T0VBTGZvQ0R0RnhaSFNiTERtNTNSQ052UDdvTV9ONDJzemZmNWVWZHlCN3o0dGd4Rmk1ejM5NA?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "自然资源与公正能源转型 - 商业与人权中心",
-    "summaryZh": "自然资源与公正能源转型 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 8,
+      "score": 6,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -152837,12 +153031,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hYWVnVGpwMURLMU5SaERIcUgxdDRRLTVfWGNJRTdzZS0wQXV5cXo1a2FFQ0paQnZPenZYWmR3UkdHNU5fZHJzRjdMMDNkRlo3YkF2dlNKOGZyX0dJOE9FcnpIakFmdEE?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "Mango - 商业与人权资源中心",
-    "summaryZh": "Mango 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 0,
+      "score": 5,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -153011,12 +153205,12 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-18T06:11:59.946Z",
     "titleZh": "Nevsun诉讼案（涉及厄立特里亚比沙矿）- 商业与人权中心",
-    "summaryZh": "Nevsun诉讼案（涉及厄立特里亚Bisha矿） 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 18,
+      "score": 25,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -153184,7 +153378,7 @@
     "esgTopic": "合规与监管",
     "firstCollectedAt": "2026-12-17T06:05:33.183Z",
     "titleZh": "力拓 - 商业与人权中心",
-    "summaryZh": "力拓 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -153399,7 +153593,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xRklhZFdQRmRNVGxzSGo2MlpxWDhWWl9WLXhncXRHU0tLVmtsZDJic0pBSWd3RFBZSHhQd2pIV1NGWVZBbWNHQlA5aDhYX2RfMFZGc1dNMlZSVmpVc2ZHb2h2b1RHbFpwN1lpYg?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "联系我们 - 商业与人权中心",
-    "summaryZh": "联系我们 商业与人权资源中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
@@ -153442,12 +153636,12 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82V2lndUZfM0lNMjJkckxNV2pzMjJEdkhKbnltb04zMDJVT2lUNk1uUVdLeXZuTUtkRWVTUjVOdVQxYkVYdDFiQWxCTTdmUXNzdDlxUHctUklGZlJfZm5V?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "加入我们的电子邮件列表 - 商业与人权资源中心",
-    "summaryZh": "加入我们的邮件列表 商业与人权中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
       "scoreStatus": "scored",
-      "score": 2,
+      "score": 1,
       "scoreThreshold": 75,
       "scorePass": false,
       "sourceTier": "T2",
@@ -153485,7 +153679,7 @@
     "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jTVdrRTNaR2ptdEJMOXZLS1RldnNrQ0dLaTJVNk95czFCNnpYSHhMd0pGY3ZkYU1keFY1X1E4dng1NHhOX0VXMWdycjR2MUczNFVYbUZMNHBlVDI3czRV?oc=5",
     "esgTopic": "合规与监管",
     "titleZh": "公司 - 商业与人权资源中心",
-    "summaryZh": "公司 商业与人权中心",
+    "summaryZh": "",
     "recommended": false,
     "recommendReason": "",
     "pipeline": {
